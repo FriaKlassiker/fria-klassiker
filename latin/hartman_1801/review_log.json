@@ -1,0 +1,1018 @@
+{
+  "version": "0.1",
+  "entries": [
+    {
+      "action": "initial_import",
+      "result": "Exact Latin paragraphs extracted from supplied DOCX. No independent collation."
+    },
+    {
+      "action": "normalization",
+      "result": "Conservative mechanical normalization, with original strings preserved.",
+      "changes": [
+        {
+          "source_paragraphs": [
+            3,
+            4
+          ],
+          "kind": "join_page_continuation",
+          "after": "Axiomatum, imprimis ultimorum principiorum cognitionis humanae."
+        },
+        {
+          "source_paragraph": 24,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "Constat nos cogitare. Cogitatio vero per se alium non respicit finem, quam cognitionem veri ut a falso discernatur, & boni rectique, ut a pravo. Cognitio autem omnis omni caret pretio, nisi persuasi sumus eam esse veram & rei, de qua agatur, naturae respondentem. Sed omnis de veritate cognitionis persuasio nititur demonstrationibus aut tacitis, aut expressis. Demostratio autem non potest exsistere sine axiomatibus [axiomatis] seu principiis ex quibus suam vim persuadendi hauriat. Hoc tam certum habemus, ut omnino nulla cogitatio aut cognitio, cui pretium veritatis aliquo modo tribui possit, inveniatur, quae a principiis non pendeat. Quod si igitur in omni cogitatione ita insunt axiomata, quaestio illa (a philosophis saepe proposita, & de qua saepius est disputatum, quae verum tamen adhuc recte & satis neque explicata, neque dijudicata est) maximi est pretii: Ubi fons principiorum cognitionis quaerendus & quomodo inde deriventur. Praeterea, qua natura, quoque pretio in applicatione sint. Cum itaque quaedam de his rebus cogitationes ad quaestionem illustrandam & dijudicandam pertinentes, mihi in mentem venerint, volui eas oculatiorum maturiori subjicere examini.",
+          "after": "Constat nos cogitare. Cogitatio vero per se alium non respicit finem, quam cognitionem veri ut a falso discernatur, & boni rectique, ut a pravo. Cognitio autem omnis omni caret pretio, nisi persuasi sumus eam esse veram & rei, de qua agatur, naturae respondentem. Sed omnis de veritate cognitionis persuasio nititur demonstrationibus aut tacitis, aut expressis. Demostratio autem non potest exsistere sine axiomatis seu principiis ex quibus suam vim persuadendi hauriat. Hoc tam certum habemus, ut omnino nulla cogitatio aut cognitio, cui pretium veritatis aliquo modo tribui possit, inveniatur, quae a principiis non pendeat. Quod si igitur in omni cogitatione ita insunt axiomata, quaestio illa (a philosophis saepe proposita, & de qua saepius est disputatum, quae verum tamen adhuc recte & satis neque explicata, neque dijudicata est) maximi est pretii: Ubi fons principiorum cognitionis quaerendus & quomodo inde deriventur. Praeterea, qua natura, quoque pretio in applicatione sint. Cum itaque quaedam de his rebus cogitationes ad quaestionem illustrandam & dijudicandam pertinentes, mihi in mentem venerint, volui eas oculatiorum maturiori subjicere examini."
+        },
+        {
+          "source_paragraphs": [
+            28,
+            32
+          ],
+          "kind": "join_page_continuation",
+          "after": "Primum, quod esse meum putavi, fuit attente inquirere, & accurate exponere ea, quae in re, de qua sermo est, sint certa data & facta. Et cum animum ad rem, summa cum attentione, quae quidem in mea esset potestate, applicarem, inveni has, a nemine (ut ego quidem judico) sano negatas res, quas exprimere sequentibus enunciationibus placet."
+        },
+        {
+          "source_paragraph": 36,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "a) Quod fit [sit?] etiam in cogitatione maxime quotidiana & vulgari. Videns enim Amicum, cum alloquor, quia credo scil. [scilicet] cum non esse alium quam amicum, fretus principio contradictionis. Sic quoque nixus principio causalitatis Amicus ad me se vertit, cum audit sonum meae allocutionis, non dubitans, quin aliquis, qui hunc sonum edat, adsit.",
+          "after": "a) Quod fit [sit?] etiam in cogitatione maxime quotidiana & vulgari. Videns enim Amicum, cum alloquor, quia credo scilicet cum non esse alium quam amicum, fretus principio contradictionis. Sic quoque nixus principio causalitatis Amicus ad me se vertit, cum audit sonum meae allocutionis, non dubitans, quin aliquis, qui hunc sonum edat, adsit."
+        },
+        {
+          "source_paragraph": 39,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "b) Sunt quidem, qui judicent, nos experiendo, interveniente nulla ratiocinatione, de natura rerum obvenientium certiores fieri; hi vero perpendant necesse est, illam fidem, quam sensuum testimoniis & experientiae praebemus, reipsa [re ipsa] niti principio causalitatis. Ab ideis enim, ad res realiter exsistentes conclusionem facimus, quoniam ideae sine caussis efficientibus exsistere non possunt.",
+          "after": "b) Sunt quidem, qui judicent, nos experiendo, interveniente nulla ratiocinatione, de natura rerum obvenientium certiores fieri; hi vero perpendant necesse est, illam fidem, quam sensuum testimoniis & experientiae praebemus, re ipsa niti principio causalitatis. Ab ideis enim, ad res realiter exsistentes conclusionem facimus, quoniam ideae sine caussis efficientibus exsistere non possunt."
+        },
+        {
+          "source_paragraph": 41,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "IV. Principia vero, quibus ita uti licet, non sunt nisi Judicia absolute universalia & necessaria, quae verbis expressa evadunt hujusmodi enunciationes sive axiomata; h. e. talia judicia, quibus mens nostra fidem immediate tribuit, quaeque per se videntur nobis tam clara & perspicua, ut omnino nulla dubitatio locum habere possit.  Quod vero sic sumatur, volo, ut nos de his judiciis aut principiis ita <st>atuamus, antequam eorum naturam, originem atque usum non vulgari ratione perscrutati sumus.",
+          "after": "IV. Principia vero, quibus ita uti licet, non sunt nisi Judicia absolute universalia & necessaria, quae verbis expressa evadunt hujusmodi enunciationes sive axiomata; h. e. talia judicia, quibus mens nostra fidem immediate tribuit, quaeque per se videntur nobis tam clara & perspicua, ut omnino nulla dubitatio locum habere possit.  Quod vero sic sumatur, volo, ut nos de his judiciis aut principiis ita statuamus, antequam eorum naturam, originem atque usum non vulgari ratione perscrutati sumus."
+        },
+        {
+          "source_paragraph": 48,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "VI. Facile autem apparet, nos ejusmodi judiciis (axiomatibus [axiomatis]) revera esse instructos. Nam genera judiciorum universalium sunt evidenter duo: unum scil. [scilicet] eorum, quae absolute necessaria non sunt, quorumque exemplum hoc erit: Homines sunt mortales; a{l}terum vero eorum, quibus insunt absoluta universalitas atque necessitas, e. gr. Totum est majus quavis sua parte.",
+          "after": "VI. Facile autem apparet, nos ejusmodi judiciis (axiomatis) revera esse instructos. Nam genera judiciorum universalium sunt evidenter duo: unum scilicet eorum, quae absolute necessaria non sunt, quorumque exemplum hoc erit: Homines sunt mortales; alterum vero eorum, quibus insunt absoluta universalitas atque necessitas, e. gr. Totum est majus quavis sua parte."
+        },
+        {
+          "source_paragraph": 54,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "Devia vero cavenda sunt, & adversarium telis privare prudentis est. Quapropter etiam oportet nos, antequam viam propositam securi pergamus, circumspicere conscientiae campum & vias in errorem ducentes no<t>are, ne in eas inciden-",
+          "after": "Devia vero cavenda sunt, & adversarium telis privare prudentis est. Quapropter etiam oportet nos, antequam viam propositam securi pergamus, circumspicere conscientiae campum & vias in errorem ducentes notare, ne in eas inciden-"
+        },
+        {
+          "source_paragraph": 58,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "tes ad metam nunquam pervenire possimus. Quae devia, quibus fons judiciorum necessariorum & absolute universalium ab homine non insano inquiri potest, & saepe a multis quaesitus est, sunt, me judice, haec quat<t>uor.",
+          "after": "tes ad metam nunquam pervenire possimus. Quae devia, quibus fons judiciorum necessariorum & absolute universalium ab homine non insano inquiri potest, & saepe a multis quaesitus est, sunt, me judice, haec quattuor."
+        },
+        {
+          "source_paragraphs": [
+            54,
+            58
+          ],
+          "kind": "join_page_continuation",
+          "after": "Devia vero cavenda sunt, & adversarium telis privare prudentis est. Quapropter etiam oportet nos, antequam viam propositam securi pergamus, circumspicere conscientiae campum & vias in errorem ducentes notare, ne in eas incidentes ad metam nunquam pervenire possimus. Quae devia, quibus fons judiciorum necessariorum & absolute universalium ab homine non insano inquiri potest, & saepe a multis quaesitus est, sunt, me judice, haec quattuor."
+        },
+        {
+          "source_paragraph": 63,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "III. Opinio, qua, esse a priori [priore] in mente insita axiomata, statuitur.",
+          "after": "III. Opinio, qua, esse a priore in mente insita axiomata, statuitur."
+        },
+        {
+          "source_paragraph": 65,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "IV. Opinio, qua esse a priori [priore], quasi per certas formas insitas praestabilita, existimantur.",
+          "after": "IV. Opinio, qua esse a priore, quasi per certas formas insitas praestabilita, existimantur."
+        },
+        {
+          "source_paragraph": 69,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "Axiomata sunt aliquid. Quod igitur alicunde proveniat necesse est. Fons vero illorum quaeri non potest nisi aut intus in animo vel ente cogitante, aut extrinsecus, ita ut statuatur ea sensuum & experientiae ope esse in mentem ingressa. Quod cum ita sit, alii, arbitrati nos omnem cognitionem experientiae ope obtinere, in eam transiverunt sententiam, ut axiomata etiam eadem via nata esse existimaverint. Alii autem, quando oculo intento inspexerunt axiomatum necessitatem & absolutam universalitatem, putaverunt ea fuisse in mente a priori [priore], quoniam sit impossibile, ea experientae ope obtineri. Utriusque autem generis Philosophos a vero aberrasse, ostendere conabor.",
+          "after": "Axiomata sunt aliquid. Quod igitur alicunde proveniat necesse est. Fons vero illorum quaeri non potest nisi aut intus in animo vel ente cogitante, aut extrinsecus, ita ut statuatur ea sensuum & experientiae ope esse in mentem ingressa. Quod cum ita sit, alii, arbitrati nos omnem cognitionem experientiae ope obtinere, in eam transiverunt sententiam, ut axiomata etiam eadem via nata esse existimaverint. Alii autem, quando oculo intento inspexerunt axiomatum necessitatem & absolutam universalitatem, putaverunt ea fuisse in mente a priore, quoniam sit impossibile, ea experientae ope obtineri. Utriusque autem generis Philosophos a vero aberrasse, ostendere conabor."
+        },
+        {
+          "source_paragraph": 75,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "Experientiae ope, h. e. a posteriori [posteriore], non potest Axioma quoddam ortum habere ob sequentia momenta:",
+          "after": "Experientiae ope, h. e. a posteriore, non potest Axioma quoddam ortum habere ob sequentia momenta:"
+        },
+        {
+          "source_paragraph": 91,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "Ut vero ostia, quibus in errorem circa hanc rem ruere possunt homines dilligentius occludantur, non est sententia eorum praetermittenda, qui adstruere forsitan velint, axiomata nobis, traditione, educationis ope inculcari & ob veritatis speciem a tradentibus proposita, a nobis pro veris & omnino indubitatis accepta esse. Afferre scil. [scilicet] possunt suae sententiae firmandae caussa, homines semper pro veris & quasi a tripode dictis habuisse omnia, quae parentes plena cum confidentia illis tradiderint; quorum exemplum appareat in omnium nationum religione: & cum homines res quoque absurdissimas pro gravissimis veritatibus educationis ope atque respectu religionis teneant, quanto plus fidei ponant in his (axiomatibus [axiomatis]), quae non modo non sint absurda, verum etiam multo magis ab omni experientia probentur & firmentur? Quos autem ut infringam, sequentia afferam:",
+          "after": "Ut vero ostia, quibus in errorem circa hanc rem ruere possunt homines dilligentius occludantur, non est sententia eorum praetermittenda, qui adstruere forsitan velint, axiomata nobis, traditione, educationis ope inculcari & ob veritatis speciem a tradentibus proposita, a nobis pro veris & omnino indubitatis accepta esse. Afferre scilicet possunt suae sententiae firmandae caussa, homines semper pro veris & quasi a tripode dictis habuisse omnia, quae parentes plena cum confidentia illis tradiderint; quorum exemplum appareat in omnium nationum religione: & cum homines res quoque absurdissimas pro gravissimis veritatibus educationis ope atque respectu religionis teneant, quanto plus fidei ponant in his (axiomatis), quae non modo non sint absurda, verum etiam multo magis ab omni experientia probentur & firmentur? Quos autem ut infringam, sequentia afferam:"
+        },
+        {
+          "source_paragraph": 98,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "III. Nunquam fuerunt neque alia, neque sibi invicem contraria: & homines omnibus temporibus de eorum in judicando & ratiocinando effectu sic fuerunt persuasi, ut, qui dederunt systemata religionis gentibus, ne, examinando & principiis rationis adhibendis, fal<s>itatem suarum doctrinarum homines cernerent, & eas despicerent, usum etiam rationis legibus suis subjicere conati sint.",
+          "after": "III. Nunquam fuerunt neque alia, neque sibi invicem contraria: & homines omnibus temporibus de eorum in judicando & ratiocinando effectu sic fuerunt persuasi, ut, qui dederunt systemata religionis gentibus, ne, examinando & principiis rationis adhibendis, falsitatem suarum doctrinarum homines cernerent, & eas despicerent, usum etiam rationis legibus suis subjicere conati sint."
+        },
+        {
+          "source_paragraph": 100,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "IV. Et quamvis homines, rationis usus expertes, axiomatibus [axiomatis] usi esse non videantur; certum tamen est, quemque rationis participem eadem, quamquam non expresse, tamen tacite & in mente & usu agnovisse, iisdemque usum esse.",
+          "after": "IV. Et quamvis homines, rationis usus expertes, axiomatis usi esse non videantur; certum tamen est, quemque rationis participem eadem, quamquam non expresse, tamen tacite & in mente & usu agnovisse, iisdemque usum esse."
+        },
+        {
+          "source_paragraph": 109,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "Si quis sit, qui judicet axiomata sic esse a priori [priore], ut in mente ante omnem experientiam exsistant talia, qualia in homine adulto inveniuntur; eum in animo suo perpendere haec oportet momenta.",
+          "after": "Si quis sit, qui judicet axiomata sic esse a priore, ut in mente ante omnem experientiam exsistant talia, qualia in homine adulto inveniuntur; eum in animo suo perpendere haec oportet momenta."
+        },
+        {
+          "source_paragraph": 114,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "enti. Unde sequitur, si etiam sunt a priori [priore] derivanda, eadem tamen ante omnem experientiam utique haud potuisse in mente exsistere.",
+          "after": "enti. Unde sequitur, si etiam sunt a priore derivanda, eadem tamen ante omnem experientiam utique haud potuisse in mente exsistere."
+        },
+        {
+          "source_paragraphs": [
+            110,
+            114
+          ],
+          "kind": "join_page_continuation",
+          "after": "I. Ideae, ex quibus constant axiomata, omnes sunt experiendo & abstrahendo acquisitae. Quod erit, puto, indubium cuique acutiori oculo naturam cognitionis adspicienti. Unde sequitur, si etiam sunt a priore derivanda, eadem tamen ante omnem experientiam utique haud potuisse in mente exsistere."
+        },
+        {
+          "source_paragraph": 116,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "II. Evidens & perspectum cuique sano debet esse, non cognitionem, sed facultatem cognitionis acquirendae, nihil nisi vires hoc vel illud accipiendi, acquirendi, faciendi, esse homini innatas. Quapropter non axiomata sed tantum facultas eorum formandorum aut inveniendorum in mente a priori [priore] quaerenda est.",
+          "after": "II. Evidens & perspectum cuique sano debet esse, non cognitionem, sed facultatem cognitionis acquirendae, nihil nisi vires hoc vel illud accipiendi, acquirendi, faciendi, esse homini innatas. Quapropter non axiomata sed tantum facultas eorum formandorum aut inveniendorum in mente a priore quaerenda est."
+        },
+        {
+          "source_paragraph": 120,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "Sed cum de facultate axiomatum formandorum quaestio movetur, a quibusdam Philosophis creditum est, eam facultatem esse a priori [priore] sic o{r}dinatam, comparatam & dispositam, ut quasi per internas formas, subjecto cognitionis a priori [priore] datas, determinet & praestabiliat axiomatum naturam, numerum & qualitates. Qui Philosophi sequentia perpendere debent.",
+          "after": "Sed cum de facultate axiomatum formandorum quaestio movetur, a quibusdam Philosophis creditum est, eam facultatem esse a priore sic ordinatam, comparatam & dispositam, ut quasi per internas formas, subjecto cognitionis a priore datas, determinet & praestabiliat axiomatum naturam, numerum & qualitates. Qui Philosophi sequentia perpendere debent."
+        },
+        {
+          "source_paragraph": 121,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "I. Si axiomata a formis praestabilitis, insitis, & propterea etiam mere subjectivis, non necessariis, pendent; pretio etiam mere subjectivo, & vi cogitationes secundum legem, non ad verum inveniendum dirigente gaudeant, necesse est. Nam si hae formae essent a priori [priore] spiritibus datae, possent etiam esse aliae aliorum spirituum, adeoque possent aliis & sibi invicem contrariis axiomatibus [axiomatis] alii uti. Quapropter in illis nihil esset necessario veri & naturae rerum respondentis. Rationi itaque omne in indaganda rerum atque veritatum natura pretium denegaretur: certum esset omnino nihil praeter exsistentiam nostrarum incertarum cogitationum: & Scepticismus suum ad coelum [caelum] attolleret caput.",
+          "after": "I. Si axiomata a formis praestabilitis, insitis, & propterea etiam mere subjectivis, non necessariis, pendent; pretio etiam mere subjectivo, & vi cogitationes secundum legem, non ad verum inveniendum dirigente gaudeant, necesse est. Nam si hae formae essent a priore spiritibus datae, possent etiam esse aliae aliorum spirituum, adeoque possent aliis & sibi invicem contrariis axiomatis alii uti. Quapropter in illis nihil esset necessario veri & naturae rerum respondentis. Rationi itaque omne in indaganda rerum atque veritatum natura pretium denegaretur: certum esset omnino nihil praeter exsistentiam nostrarum incertarum cogitationum: & Scepticismus suum ad caelum attolleret caput."
+        },
+        {
+          "source_paragraph": 127,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "III:tio loco afferenda est mihi caussa, cur eorum sententia, qui, per formas vel proprietates cuique enti spirituali a priori [priore] separatim concessas & insitas, axiomata habere suam vim a priori [priore] adstruere volunt, a vera rei natura valde abhorreat. Quae caussa omnium est gravissima, & ad evitandos errores aptissima, quamprimum pro vera agnoscitur. Nam illa sita est in demonstratione, quam afferre mihi incumbit, quaque ostendere conabor, axiomata omnino aliunde originem ducere, quam crediderunt hi Philosophi.",
+          "after": "III:tio loco afferenda est mihi caussa, cur eorum sententia, qui, per formas vel proprietates cuique enti spirituali a priore separatim concessas & insitas, axiomata habere suam vim a priore adstruere volunt, a vera rei natura valde abhorreat. Quae caussa omnium est gravissima, & ad evitandos errores aptissima, quamprimum pro vera agnoscitur. Nam illa sita est in demonstratione, quam afferre mihi incumbit, quaque ostendere conabor, axiomata omnino aliunde originem ducere, quam crediderunt hi Philosophi."
+        },
+        {
+          "source_paragraph": 129,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "Errarunt in hac re Philosophi quod opposuerunt tÕ a priori [priore] tù a posteriori [posteriore], & tertium penitus excluderunt.",
+          "after": "Errarunt in hac re Philosophi quod opposuerunt tÕ a priore tù a posteriore, & tertium penitus excluderunt."
+        },
+        {
+          "source_paragraphs": [
+            133,
+            137
+          ],
+          "kind": "join_page_continuation",
+          "after": "Si vero tamen quaeritur, qua via fons Judiciorum absolute universalium & necessariorum sit investigandus; respondeo, nos illum fontem certe invenire tantum posse inquirendo in facultates animi essentiales & possibilitatem cognitionis constituentes, atque inde principia illa saepius laudata deducendo. Quod asserere audeo his adductus momentis:"
+        },
+        {
+          "source_paragraph": 138,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "I. Quaestioni, an axiomata sint in mente a priori [priore], praemitti debet illa: Quid est in mente a priori [priore]? Nam ut aliquid perspicui & certi in doctrina de axiomatum origine & natura habeamus; debemus ascendere usque ad ultimum omnis cognitionis principium, mentis scil. [scilicet] attributa essentialia, sine quibus cognitio omnis omnino est impossibilis, h. e. ad ipsam considerandam cognitionis facultatem. Qua explorata, per gradus, sine saltu & praecipitantia descendere oportet, usque dum perveniamus ad locum, ubi Axiomata sive principia (judicia universalia & necessaria) quasi e fonte suo scaturiunt. Qua vero in re expendendum est, utrum tantum axiomatum necessitas & universalitas, an ipsa judicia ibi oriantur.",
+          "after": "I. Quaestioni, an axiomata sint in mente a priore, praemitti debet illa: Quid est in mente a priore? Nam ut aliquid perspicui & certi in doctrina de axiomatum origine & natura habeamus; debemus ascendere usque ad ultimum omnis cognitionis principium, mentis scilicet attributa essentialia, sine quibus cognitio omnis omnino est impossibilis, h. e. ad ipsam considerandam cognitionis facultatem. Qua explorata, per gradus, sine saltu & praecipitantia descendere oportet, usque dum perveniamus ad locum, ubi Axiomata sive principia (judicia universalia & necessaria) quasi e fonte suo scaturiunt. Qua vero in re expendendum est, utrum tantum axiomatum necessitas & universalitas, an ipsa judicia ibi oriantur."
+        },
+        {
+          "source_paragraph": 146,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "Cognitio, cujuscunque sit generis & naturae, non potest exsistere, nec locum habere, sine facultate sibi consciendi praesentium idearum praesentiam & qualitatem e{)}; quia cognitio nunquam potest esse in re cognita, neque in se ipsa, sed tan-",
+          "after": "Cognitio, cujuscunque sit generis & naturae, non potest exsistere, nec locum habere, sine facultate sibi consciendi praesentium idearum praesentiam & qualitatem e); quia cognitio nunquam potest esse in re cognita, neque in se ipsa, sed tan-"
+        },
+        {
+          "source_paragraph": 150,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "tum in subjecto, quod rem cognoscit. Hoc vero omnino nullam cognitionem habet, si non sibi suarum idearum (rerum scil. [scilicet] formarum in mente, seu potius in conspectu mentis exsistentium) conscium est: h. e. si non mente concipit se id scire quod scit. Quare certum est, neminem posse nec concedere, nec negare vel ideam, vel cogitationem vel tandem cognitionem exsistere, (nam ipsa vel concessio vel negatio etiam prodit cogitationem) nisi simul concedat conscientiae exsistentiam & veritatem; h. e. quisque concedere debet, omne ens cognitione quadam gaudens conscire, conscire ea quae percipit & scire quid scit, h. e. sentire quod sentit.",
+          "after": "tum in subjecto, quod rem cognoscit. Hoc vero omnino nullam cognitionem habet, si non sibi suarum idearum (rerum scilicet formarum in mente, seu potius in conspectu mentis exsistentium) conscium est: h. e. si non mente concipit se id scire quod scit. Quare certum est, neminem posse nec concedere, nec negare vel ideam, vel cogitationem vel tandem cognitionem exsistere, (nam ipsa vel concessio vel negatio etiam prodit cogitationem) nisi simul concedat conscientiae exsistentiam & veritatem; h. e. quisque concedere debet, omne ens cognitione quadam gaudens conscire, conscire ea quae percipit & scire quid scit, h. e. sentire quod sentit."
+        },
+        {
+          "source_paragraphs": [
+            146,
+            150
+          ],
+          "kind": "join_page_continuation",
+          "after": "Cognitio, cujuscunque sit generis & naturae, non potest exsistere, nec locum habere, sine facultate sibi consciendi praesentium idearum praesentiam & qualitatem e); quia cognitio nunquam potest esse in re cognita, neque in se ipsa, sed tantum in subjecto, quod rem cognoscit. Hoc vero omnino nullam cognitionem habet, si non sibi suarum idearum (rerum scilicet formarum in mente, seu potius in conspectu mentis exsistentium) conscium est: h. e. si non mente concipit se id scire quod scit. Quare certum est, neminem posse nec concedere, nec negare vel ideam, vel cogitationem vel tandem cognitionem exsistere, (nam ipsa vel concessio vel negatio etiam prodit cogitationem) nisi simul concedat conscientiae exsistentiam & veritatem; h. e. quisque concedere debet, omne ens cognitione quadam gaudens conscire, conscire ea quae percipit & scire quid scit, h. e. sentire quod sentit."
+        },
+        {
+          "source_paragraphs": [
+            155,
+            159
+          ],
+          "kind": "join_page_continuation",
+          "after": "Conscii vero etiam sumus, quod ideas perceptas, non eodem, quo percipiuntur, tempore amittimus, sed eas intra mentem retinere, in conspectum mentis, occasione data, revocare, ad eas attendere, eas mutare, dividere, componere, inter se comparare, quid in quaque sit videre, valemus. Immo, sine cogitatione, cognitio non potest exsistere; cogitatio autem omnis nititur libera tractatione f) idearum & notionum in mente jam exsistentium. Quapropter, tum ex exsistentia cognitionis & cogitationis necessario sequitur, tum in mente, conscientia indice & teste immediate percipitur, vis libere tractandi f) ea, quae intra orbem mentis sunt – ideas & notiones."
+        },
+        {
+          "source_paragraph": 167,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "Cum Idea quaelibet in conspectu mentis adest, aut apprehensione proposita, aut mentis libertate provocata, aut quocunque modo nata; Conscientia semper in unaquaque tres res essentiales agnoscit, denotat & discernit: 1:o, quod revera adest & exsistit in conspectu mentis; 2:do, qualis sit, quatenus scil. [scilicet] intra orbem mentis est; & 3:tio, an inter eam & nostram subjectivam naturam intercedat harmonia aut disharmonia. Quorum primum dat nobis omne absolute necessarium & universale, & propterea etiam judicia de quibus nunc agitur; alterum tradit materiam sive argumentum cognitionis; tertium vero est fundamentum felicitatis & moralitatis. His autem duobus missis, ad primum illustrandum & demonstrandum adgredimur.",
+          "after": "Cum Idea quaelibet in conspectu mentis adest, aut apprehensione proposita, aut mentis libertate provocata, aut quocunque modo nata; Conscientia semper in unaquaque tres res essentiales agnoscit, denotat & discernit: 1:o, quod revera adest & exsistit in conspectu mentis; 2:do, qualis sit, quatenus scilicet intra orbem mentis est; & 3:tio, an inter eam & nostram subjectivam naturam intercedat harmonia aut disharmonia. Quorum primum dat nobis omne absolute necessarium & universale, & propterea etiam judicia de quibus nunc agitur; alterum tradit materiam sive argumentum cognitionis; tertium vero est fundamentum felicitatis & moralitatis. His autem duobus missis, ad primum illustrandum & demonstrandum adgredimur."
+        },
+        {
+          "source_paragraph": 178,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "potest, quod, si ex experientia ortum habent axiomata, pendant etiam ab illius qualitate: & si haec diversa sit diversorum spirituum ex diversis, pro organorum & subjectivae spirituum naturae conditionisque diversitate & ratione, apprehensionibus orta, (ut e. gr. ictericis flavum videtur, quod nobis album); videtur etiam argumentum axiomatum variari & diversum esse debere, ut aliud sit aliorum spirituum, ideoque ipsa axiomata aliis alia esse. – Observandum autem est; hanc objectionem axiomatum naturam non ferire; quia non pendet haec natura ab idearum qualitate, sed ab eorum exsistentia. Qualitas Idearum materiam cognitionis suppeditat: exsistentia earum dat axiomata, ut normas cogitandi & concludendi. Idem igitur est, respectu axiomatum, utrum sit flavus, an albus hic color; nam de qualitate hujus vel illius ideae axiomata nihil dicunt, nisi eam esse talem, qualis est; sed axiomate nisi concludimus; colorem, qualiscunque sit nobis, talem in ejusmodi occasionibus semper fore: flavum colorem, ut flavum exsistentem, nec esse nec posse esse album: res, uni eidemque rei similes exsistentes, inter se etiam esse similes, cujuscunque generis alias sit eorum natura & qualitas. Cum de ideis aliquid statuimus, tantum de illis ut ideis axioma valet; cum vero de rebus ipsis, de illis tantum, quatenus subditae sint iis conditionibus, sub quibus ponantur, valent axiomata. Longe aliud est adstruere audere, colorem, qui mihi est flavus, habere caussam cur flavus est, & omnibus in eodem statu & conditione (h. e. caeteris [ceteris] paribus) flavum etiam esse & fore, quam statuere cum revera exsistere in re, in qua cernitur, & omnibus in omni quoque casu & situ eundem esse. Potest alter spirituum aliud quasi latus aut aliam frontem rerum cernere, alter utique aliam, sed quisque de suis tantum perceptionibus judicat, non de caeterorum [ceterorum], & judicat tamen nixus iisdem fundamentis, quia omnibus est commune, quod ideae qualiscunque sint generis exsistunt, & exsistentiam tantum spectant axiomata. Objecta earum, sive materia circa quam versantur, possint esse valde diversa; sunt tamen objecta: & axiomata, ab objectis suis accurate distinguenda, semper sunt eadem, eodemque immutabili fundamento superstructa. Quod etiam (nisi fallor) statim videbit Lector benevolus, praesertim respectu ultimorum cogni-",
+          "after": "potest, quod, si ex experientia ortum habent axiomata, pendant etiam ab illius qualitate: & si haec diversa sit diversorum spirituum ex diversis, pro organorum & subjectivae spirituum naturae conditionisque diversitate & ratione, apprehensionibus orta, (ut e. gr. ictericis flavum videtur, quod nobis album); videtur etiam argumentum axiomatum variari & diversum esse debere, ut aliud sit aliorum spirituum, ideoque ipsa axiomata aliis alia esse. – Observandum autem est; hanc objectionem axiomatum naturam non ferire; quia non pendet haec natura ab idearum qualitate, sed ab eorum exsistentia. Qualitas Idearum materiam cognitionis suppeditat: exsistentia earum dat axiomata, ut normas cogitandi & concludendi. Idem igitur est, respectu axiomatum, utrum sit flavus, an albus hic color; nam de qualitate hujus vel illius ideae axiomata nihil dicunt, nisi eam esse talem, qualis est; sed axiomate nisi concludimus; colorem, qualiscunque sit nobis, talem in ejusmodi occasionibus semper fore: flavum colorem, ut flavum exsistentem, nec esse nec posse esse album: res, uni eidemque rei similes exsistentes, inter se etiam esse similes, cujuscunque generis alias sit eorum natura & qualitas. Cum de ideis aliquid statuimus, tantum de illis ut ideis axioma valet; cum vero de rebus ipsis, de illis tantum, quatenus subditae sint iis conditionibus, sub quibus ponantur, valent axiomata. Longe aliud est adstruere audere, colorem, qui mihi est flavus, habere caussam cur flavus est, & omnibus in eodem statu & conditione (h. e. ceteris paribus) flavum etiam esse & fore, quam statuere cum revera exsistere in re, in qua cernitur, & omnibus in omni quoque casu & situ eundem esse. Potest alter spirituum aliud quasi latus aut aliam frontem rerum cernere, alter utique aliam, sed quisque de suis tantum perceptionibus judicat, non de ceterorum, & judicat tamen nixus iisdem fundamentis, quia omnibus est commune, quod ideae qualiscunque sint generis exsistunt, & exsistentiam tantum spectant axiomata. Objecta earum, sive materia circa quam versantur, possint esse valde diversa; sunt tamen objecta: & axiomata, ab objectis suis accurate distinguenda, semper sunt eadem, eodemque immutabili fundamento superstructa. Quod etiam (nisi fallor) statim videbit Lector benevolus, praesertim respectu ultimorum cogni-"
+        },
+        {
+          "source_paragraphs": [
+            174,
+            178,
+            182
+          ],
+          "kind": "join_page_continuation",
+          "after": "h) Cum his concedo argumentum axiomatum, vel potius, ut accuratius exprimam rei naturam, ideas, quibus constant axiomata ex experientia derivari debere; mihi objici & obverti potest, quod, si ex experientia ortum habent axiomata, pendant etiam ab illius qualitate: & si haec diversa sit diversorum spirituum ex diversis, pro organorum & subjectivae spirituum naturae conditionisque diversitate & ratione, apprehensionibus orta, (ut e. gr. ictericis flavum videtur, quod nobis album); videtur etiam argumentum axiomatum variari & diversum esse debere, ut aliud sit aliorum spirituum, ideoque ipsa axiomata aliis alia esse. – Observandum autem est; hanc objectionem axiomatum naturam non ferire; quia non pendet haec natura ab idearum qualitate, sed ab eorum exsistentia. Qualitas Idearum materiam cognitionis suppeditat: exsistentia earum dat axiomata, ut normas cogitandi & concludendi. Idem igitur est, respectu axiomatum, utrum sit flavus, an albus hic color; nam de qualitate hujus vel illius ideae axiomata nihil dicunt, nisi eam esse talem, qualis est; sed axiomate nisi concludimus; colorem, qualiscunque sit nobis, talem in ejusmodi occasionibus semper fore: flavum colorem, ut flavum exsistentem, nec esse nec posse esse album: res, uni eidemque rei similes exsistentes, inter se etiam esse similes, cujuscunque generis alias sit eorum natura & qualitas. Cum de ideis aliquid statuimus, tantum de illis ut ideis axioma valet; cum vero de rebus ipsis, de illis tantum, quatenus subditae sint iis conditionibus, sub quibus ponantur, valent axiomata. Longe aliud est adstruere audere, colorem, qui mihi est flavus, habere caussam cur flavus est, & omnibus in eodem statu & conditione (h. e. ceteris paribus) flavum etiam esse & fore, quam statuere cum revera exsistere in re, in qua cernitur, & omnibus in omni quoque casu & situ eundem esse. Potest alter spirituum aliud quasi latus aut aliam frontem rerum cernere, alter utique aliam, sed quisque de suis tantum perceptionibus judicat, non de ceterorum, & judicat tamen nixus iisdem fundamentis, quia omnibus est commune, quod ideae qualiscunque sint generis exsistunt, & exsistentiam tantum spectant axiomata. Objecta earum, sive materia circa quam versantur, possint esse valde diversa; sunt tamen objecta: & axiomata, ab objectis suis accurate distinguenda, semper sunt eadem, eodemque immutabili fundamento superstructa. Quod etiam (nisi fallor) statim videbit Lector benevolus, praesertim respectu ultimorum cognitionis principiorum, h. e. axiomatum universalissimorum, contingere, si animum attentum ad sequentia advertere illi placet."
+        },
+        {
+          "source_paragraph": 184,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "Unde vero – & hoc est status quaestionis – habemus certitudinem, h. e. absolutam universalitatem & necessitatem, quas in axiomatibus inesse invenimus? – Sunt necessariae consequentiae ex ipsa vi provenientes sibi consciendi. Si verbis exprimere volumus id, quod in mente a priori [priore] exsistens ad cognitionem adplicari potest, id tantum sit hoc unum: Quod sentimus, vel cujus conscii sumus, id revera sentimus & percipimus, & de ejus praesentia, quatenus conscientia de ea loquatur, summo jure persuasi sumus; & e contrario: Quod non sentimus, id revera non sentimus, & de ejus absentia per conscientiam indubie persuademur. Volumus scil. [scilicet] ita exprimere non judicium quoddam in mente a priori [priore] insitum, sed sensum & actum conscientiae, qui ad omnes mentis operationes adest, quemque nemo (ut arbitror) potest negare revera esse necessarium cuique enti, quod cognitione gaudere possit.",
+          "after": "Unde vero – & hoc est status quaestionis – habemus certitudinem, h. e. absolutam universalitatem & necessitatem, quas in axiomatibus inesse invenimus? – Sunt necessariae consequentiae ex ipsa vi provenientes sibi consciendi. Si verbis exprimere volumus id, quod in mente a priore exsistens ad cognitionem adplicari potest, id tantum sit hoc unum: Quod sentimus, vel cujus conscii sumus, id revera sentimus & percipimus, & de ejus praesentia, quatenus conscientia de ea loquatur, summo jure persuasi sumus; & e contrario: Quod non sentimus, id revera non sentimus, & de ejus absentia per conscientiam indubie persuademur. Volumus scilicet ita exprimere non judicium quoddam in mente a priore insitum, sed sensum & actum conscientiae, qui ad omnes mentis operationes adest, quemque nemo (ut arbitror) potest negare revera esse necessarium cuique enti, quod cognitione gaudere possit."
+        },
+        {
+          "source_paragraph": 186,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "Hic actus, qui in ipsa conscientia praesentiae idearum, ut materiae cogitationis & cognitionis, consistit, omnium axiomatum & principiorum (secundum pretium categoricum) fons & mater est foecundissima [fecundissima].",
+          "after": "Hic actus, qui in ipsa conscientia praesentiae idearum, ut materiae cogitationis & cognitionis, consistit, omnium axiomatum & principiorum (secundum pretium categoricum) fons & mater est fecundissima."
+        },
+        {
+          "source_paragraph": 188,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "Nam, cum ideam in mente sentio praesentem, h. e. cum ejus sentio actualem exsistentiam, non possum negare exsistentiam, quam ita immediate sentio. Hic sensus, qui non est nisi conscientia effectivae praesentiae, & in mentis conspectu actualis exsistentiae praesentium idearum, cujuscunque sint generis, verbis expressus, primum dat omnium principiorum, ultimum axioma & judicium universalis<<s>>imum: Quod est, est revera, h. e. aliquid non potest simul esse & non esse.",
+          "after": "Nam, cum ideam in mente sentio praesentem, h. e. cum ejus sentio actualem exsistentiam, non possum negare exsistentiam, quam ita immediate sentio. Hic sensus, qui non est nisi conscientia effectivae praesentiae, & in mentis conspectu actualis exsistentiae praesentium idearum, cujuscunque sint generis, verbis expressus, primum dat omnium principiorum, ultimum axioma & judicium universalissimum: Quod est, est revera, h. e. aliquid non potest simul esse & non esse."
+        },
+        {
+          "source_paragraph": 194,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "Eodem modo, ubi clare sentimus nihil esse, ibi aliquid sentire non possumus; & propterea, quia nihil est nihil, non possumus credere aliquid ibi esse. Qui sensus non-ex<<s>>istentiae oppositae exsistentiae, aut conscientiae indubium testimonium de absentia omnis realitatis, fundamentum est principii caussalitatis, hac scil. [scilicet] ratione.",
+          "after": "Eodem modo, ubi clare sentimus nihil esse, ibi aliquid sentire non possumus; & propterea, quia nihil est nihil, non possumus credere aliquid ibi esse. Qui sensus non-exsistentiae oppositae exsistentiae, aut conscientiae indubium testimonium de absentia omnis realitatis, fundamentum est principii caussalitatis, hac scilicet ratione."
+        },
+        {
+          "source_paragraph": 201,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "orbem cognitionis nostrae est, & intra cum pervenire non potest. Cum vero Theologi s<t>a<t>uunt omnia ex nihilo facta esse, tunc etiam concedant illi nihilo unam quasi facultatem, eam scil. [scilicet] adventu creatoris vi, aliquid fiendi. Verba non mutant rem. Nec ego dicere volo materiam fuisse aeternam, sed creatoris opera natam esse, non ex se, sed ex nihilo, gaudente facultate materiam fiendi. Sed abstrahe hanc facultatem, pone purum nihil omni facultate & vi carens; si dicis aliquid inde posse provenire, contra te ipsum dicis, contra conscientiae testimonium agis.",
+          "after": "orbem cognitionis nostrae est, & intra cum pervenire non potest. Cum vero Theologi statuunt omnia ex nihilo facta esse, tunc etiam concedant illi nihilo unam quasi facultatem, eam scilicet adventu creatoris vi, aliquid fiendi. Verba non mutant rem. Nec ego dicere volo materiam fuisse aeternam, sed creatoris opera natam esse, non ex se, sed ex nihilo, gaudente facultate materiam fiendi. Sed abstrahe hanc facultatem, pone purum nihil omni facultate & vi carens; si dicis aliquid inde posse provenire, contra te ipsum dicis, contra conscientiae testimonium agis."
+        },
+        {
+          "source_paragraphs": [
+            197,
+            201
+          ],
+          "kind": "join_page_continuation",
+          "after": "i) Nihil hoc loco sumitur tam purum, omnique realitate carens, ut nec sit aliquid, nec faciat, nec fiat aliquid, nec sit alicujus mutationis aut modificationis, aut realitatis aut actionis, per se, capax. Nam cum damus, nihil frui vi aliquid fiendi aut faciendi, non est amplius purum nihil, seu aliquid. Et cum de substantia rerum oritur quaestio, omnino impossibile est de natura ejus, qualis est, aut qualis fuit, aut qualis erit, aliquid constituere aut asserere, nam extra orbem cognitionis nostrae est, & intra cum pervenire non potest. Cum vero Theologi statuunt omnia ex nihilo facta esse, tunc etiam concedant illi nihilo unam quasi facultatem, eam scilicet adventu creatoris vi, aliquid fiendi. Verba non mutant rem. Nec ego dicere volo materiam fuisse aeternam, sed creatoris opera natam esse, non ex se, sed ex nihilo, gaudente facultate materiam fiendi. Sed abstrahe hanc facultatem, pone purum nihil omni facultate & vi carens; si dicis aliquid inde posse provenire, contra te ipsum dicis, contra conscientiae testimonium agis."
+        },
+        {
+          "source_paragraph": 203,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "Caetera [Cetera] Axiomata eadem ratione proveniunt e conscientiae indicio & sensu, aut immediate, aut mediate ex aliis deducendo. Ut autem Lectori clarior sit res, exempli gratia afferre volo hoc vel illud axioma simul cum ratione suae derivationis.",
+          "after": "Cetera Axiomata eadem ratione proveniunt e conscientiae indicio & sensu, aut immediate, aut mediate ex aliis deducendo. Ut autem Lectori clarior sit res, exempli gratia afferre volo hoc vel illud axioma simul cum ratione suae derivationis."
+        },
+        {
+          "source_paragraph": 207,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "Totum majus est parte sua. In hoc axiomate etiam obveniunt tria, totum A, pars B, & summa caeterarum [ceterarum] partium = x. Quoniam in B + x non est plus vel minus quam in A, ex natura divisionis, quae nec minuit, nec auget, sed tantum dividit; Conscientia, perspiciens B esse minus A, quoniam x etiam est aliquid, immediate testatur A esse majus B, h. e. totum esse majus parte sua.",
+          "after": "Totum majus est parte sua. In hoc axiomate etiam obveniunt tria, totum A, pars B, & summa ceterarum partium = x. Quoniam in B + x non est plus vel minus quam in A, ex natura divisionis, quae nec minuit, nec auget, sed tantum dividit; Conscientia, perspiciens B esse minus A, quoniam x etiam est aliquid, immediate testatur A esse majus B, h. e. totum esse majus parte sua."
+        },
+        {
+          "source_paragraphs": [
+            209,
+            213
+          ],
+          "kind": "join_page_continuation",
+          "after": "Affirmare etiam possemus, haec principia suam veritatem ex principio contradictionis derivare, idque recte. Nam cum conscientia percipiat partem esse minorem toto, non potest simul concedere eam aliter se habere, h. e. ex principio contradictionis sequitur, totum etiam esse majus parte sua. Videt enim quisque illum sensum mentis adesse in his conscientiae testimoniis, quem diximus esse fundamentum principii contradictionis."
+        },
+        {
+          "source_paragraph": 215,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "Eodem modo, atque ex eodem fonte, profluunt caetera [cetera] Axiomata. Quod facile demonstratu esset, si locus non vetaret in re amplius explananda morari. Puto tamen quemque mihi concedere, aliam praecipuam originem non esse quaerendam caeterorum [ceterorum] axiomatum, cum videat haec maxime universalia & necessaria, atque quasi fundamentalia consideranda immediate proficisci a facultatibus mentis essentialibus, ab ipsa scil. [scilicet] conscientia. Addo, quodcunque Judicium, cujus veritas non immediate pendet ex conscientiae perceptione & indicio, h. e. in quo non est veritas intuituva, nomine axiomatis utique esse indignum.",
+          "after": "Eodem modo, atque ex eodem fonte, profluunt cetera Axiomata. Quod facile demonstratu esset, si locus non vetaret in re amplius explananda morari. Puto tamen quemque mihi concedere, aliam praecipuam originem non esse quaerendam ceterorum axiomatum, cum videat haec maxime universalia & necessaria, atque quasi fundamentalia consideranda immediate proficisci a facultatibus mentis essentialibus, ab ipsa scilicet conscientia. Addo, quodcunque Judicium, cujus veritas non immediate pendet ex conscientiae perceptione & indicio, h. e. in quo non est veritas intuituva, nomine axiomatis utique esse indignum."
+        },
+        {
+          "source_paragraph": 219,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "Hujusmodi judicia, (quae scil. [scilicet] immediate conscientia nituntur) sunt necessario universalia, quoniam semper in conscientia adsunt, & neque ulla idea, neque ulla cogitatio potest esse in mente, ut scil. [scilicet] menti obversans & ab ea possessa, nisi simul mens earum exsistentiae aut non-exsistantiae [non-exsistentiae] sibi sit [sic?] conscia, ac igitur, haec judicia semper in promptu sunt & ad omnem partem cognitionis aeque bene adplicari & referri possunt – itaque sunt maxime, & e rei ipsius natura Universalia. Absolute vero Necessaria sunt, quoniam omnis cognitio subdita est illi legi, ut non possit locum habere, nisi ens cognoscens sibi illius sit conscium, i. e. nisi ideae, ex quibus constat cognitio, ut in conspectu mentis exsistentes aut non-",
+          "after": "Hujusmodi judicia, (quae scilicet immediate conscientia nituntur) sunt necessario universalia, quoniam semper in conscientia adsunt, & neque ulla idea, neque ulla cogitatio potest esse in mente, ut scilicet menti obversans & ab ea possessa, nisi simul mens earum exsistentiae aut non-exsistentiae sibi sit [sic?] conscia, ac igitur, haec judicia semper in promptu sunt & ad omnem partem cognitionis aeque bene adplicari & referri possunt – itaque sunt maxime, & e rei ipsius natura Universalia. Absolute vero Necessaria sunt, quoniam omnis cognitio subdita est illi legi, ut non possit locum habere, nisi ens cognoscens sibi illius sit conscium, i. e. nisi ideae, ex quibus constat cognitio, ut in conspectu mentis exsistentes aut non-"
+        },
+        {
+          "source_paragraphs": [
+            219,
+            223
+          ],
+          "kind": "join_page_continuation",
+          "after": "Hujusmodi judicia, (quae scilicet immediate conscientia nituntur) sunt necessario universalia, quoniam semper in conscientia adsunt, & neque ulla idea, neque ulla cogitatio potest esse in mente, ut scilicet menti obversans & ab ea possessa, nisi simul mens earum exsistentiae aut non-exsistentiae sibi sit [sic?] conscia, ac igitur, haec judicia semper in promptu sunt & ad omnem partem cognitionis aeque bene adplicari & referri possunt – itaque sunt maxime, & e rei ipsius natura Universalia. Absolute vero Necessaria sunt, quoniam omnis cognitio subdita est illi legi, ut non possit locum habere, nisi ens cognoscens sibi illius sit conscium, i. e. nisi ideae, ex quibus constat cognitio, ut in conspectu mentis exsistentes aut non-exsistentes, sentiantur. Quapropter omnia judicia universaliter & absolute in cognitione sunt necessaria, quae ex conscientia immediate proficiscuntur, & eo, tanquam unico suo fundamento nituntur."
+        },
+        {
+          "source_paragraph": 237,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "Sed quaestio accuratiore examine digna, e dictis & e postulatis rationis oritur enodanda, de pretio & veritate objectiva, quae sit in axiomatibus [axiomatis] vel principiis rationis. Scimus quidem ejusmodi Judicia, a conscientia (ut fundamento omnis",
+          "after": "Sed quaestio accuratiore examine digna, e dictis & e postulatis rationis oritur enodanda, de pretio & veritate objectiva, quae sit in axiomatis vel principiis rationis. Scimus quidem ejusmodi Judicia, a conscientia (ut fundamento omnis"
+        },
+        {
+          "source_paragraphs": [
+            237,
+            241
+          ],
+          "kind": "join_page_continuation",
+          "after": "Sed quaestio accuratiore examine digna, e dictis & e postulatis rationis oritur enodanda, de pretio & veritate objectiva, quae sit in axiomatis vel principiis rationis. Scimus quidem ejusmodi Judicia, a conscientia (ut fundamento omnis cognitionis) immediate effecta & approbata, habere vim cogitationis dirigendae plenam, h. e. veritatem subjectivam possidere & pretio subjectivo gaudere. Quapropter quoque omnia, quae his nituntur principiis, nobis non possunt non videri vera & certa, etiam cum non quadrant cum rebus, quibus respondere debeant. Sed Axiomata non solum subjectivo pretio, verum etiam absolutissimo objectivo gaudere, ostendere conabor."
+        },
+        {
+          "source_paragraph": 244,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "I. Quoniam omnibus entibus spiritualibus necessaria sunt, & necessario sunt eadem k), (conscientia enim omnibus est necessaria & eadem); non possunt igitur axiomata esse casu quodam orta, nec ut aliquid accidens ad spiritum pertinere, eaque ratione vim tantum subjectivam tenere. Sed ut necessariae, ex ipsa spiritualis vitae possibilitate consequentiae, revera non possunt non esse in omni re, (quatenus intra pomoeria [pomeria] cognitionis cujusque spiritus est), veritatis criteria.",
+          "after": "I. Quoniam omnibus entibus spiritualibus necessaria sunt, & necessario sunt eadem k), (conscientia enim omnibus est necessaria & eadem); non possunt igitur axiomata esse casu quodam orta, nec ut aliquid accidens ad spiritum pertinere, eaque ratione vim tantum subjectivam tenere. Sed ut necessariae, ex ipsa spiritualis vitae possibilitate consequentiae, revera non possunt non esse in omni re, (quatenus intra pomeria cognitionis cujusque spiritus est), veritatis criteria."
+        },
+        {
+          "source_paragraph": 245,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "k) Hoc loco, ubi asserere audeamus axiomata esse omnibus spiritibus eadem, sermo tantum est de ultimis axiomatibus, primis principiis, quae scil. [scilicet] immediate oriuntur e conscientia exsistentiae & non-exsistentiae idearum; cujus generis (ut antea demonstratum est) sunt principia contradictionis & caussalitatis, quibus etiam alia quaedam addi possunt. Si vero est quaestio de caeteris [ceteris] axiomatibus [axiomatis], qu{a}e ad unam aut aliam tantum partem cognitionis possibilis pertineant, idem de iis praedicari non plane potest. Nam quamquam eorum certitudo immediate pendet e conscientia; eorum tamen exsistentia",
+          "after": "k) Hoc loco, ubi asserere audeamus axiomata esse omnibus spiritibus eadem, sermo tantum est de ultimis axiomatibus, primis principiis, quae scilicet immediate oriuntur e conscientia exsistentiae & non-exsistentiae idearum; cujus generis (ut antea demonstratum est) sunt principia contradictionis & caussalitatis, quibus etiam alia quaedam addi possunt. Si vero est quaestio de ceteris axiomatis, quae ad unam aut aliam tantum partem cognitionis possibilis pertineant, idem de iis praedicari non plane potest. Nam quamquam eorum certitudo immediate pendet e conscientia; eorum tamen exsistentia"
+        },
+        {
+          "source_paragraph": 249,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "pendet ex exsistentia idearum, ita scil. [scilicet] ut, si quis spirituum caret idea extensionis, careat etiam omnibus axiomatibus [axiomatis] tantum geometricis, quod nempe attinet ad formam eorum, non vero ad fundamentum. Sed ut haec magis perspecta sit lectori, sequentes observationes afferam.",
+          "after": "pendet ex exsistentia idearum, ita scilicet ut, si quis spirituum caret idea extensionis, careat etiam omnibus axiomatis tantum geometricis, quod nempe attinet ad formam eorum, non vero ad fundamentum. Sed ut haec magis perspecta sit lectori, sequentes observationes afferam."
+        },
+        {
+          "source_paragraphs": [
+            245,
+            249
+          ],
+          "kind": "join_page_continuation",
+          "after": "k) Hoc loco, ubi asserere audeamus axiomata esse omnibus spiritibus eadem, sermo tantum est de ultimis axiomatibus, primis principiis, quae scilicet immediate oriuntur e conscientia exsistentiae & non-exsistentiae idearum; cujus generis (ut antea demonstratum est) sunt principia contradictionis & caussalitatis, quibus etiam alia quaedam addi possunt. Si vero est quaestio de ceteris axiomatis, quae ad unam aut aliam tantum partem cognitionis possibilis pertineant, idem de iis praedicari non plane potest. Nam quamquam eorum certitudo immediate pendet e conscientia; eorum tamen exsistentia pendet ex exsistentia idearum, ita scilicet ut, si quis spirituum caret idea extensionis, careat etiam omnibus axiomatis tantum geometricis, quod nempe attinet ad formam eorum, non vero ad fundamentum. Sed ut haec magis perspecta sit lectori, sequentes observationes afferam."
+        },
+        {
+          "source_paragraph": 254,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "3. Omnia eodem modo proveniant necesse est; ideoque sunt omnibus spiritibus absolute eadem; quamquam alii his uti possunt, illis alii. Num quisque illis tantum utitur axiomatibus [axiomatis], quae ideas, quarum particeps est, spectant; caetera [cetera] vero omnia nondum animadversa jacent in mente, usque dum occurrit occasio illis utendi, quando statim immediate expergiscuntur, & quasi e fonte suo proveniunt. Quare solum tamdiu diversis diversi spiritus utuntur axiomatibus [axiomatis], quamdiu diversarum rerum cognitionem teneant. Sed in eodem casu, h. e. quando easdem ideas in conspectu mentis habeant p<rae>sentes, iisdem prorsus axiomatibus [axiomatis] necassario utuntur.",
+          "after": "3. Omnia eodem modo proveniant necesse est; ideoque sunt omnibus spiritibus absolute eadem; quamquam alii his uti possunt, illis alii. Num quisque illis tantum utitur axiomatis, quae ideas, quarum particeps est, spectant; cetera vero omnia nondum animadversa jacent in mente, usque dum occurrit occasio illis utendi, quando statim immediate expergiscuntur, & quasi e fonte suo proveniunt. Quare solum tamdiu diversis diversi spiritus utuntur axiomatis, quamdiu diversarum rerum cognitionem teneant. Sed in eodem casu, h. e. quando easdem ideas in conspectu mentis habeant praesentes, iisdem prorsus axiomatis necassario utuntur."
+        },
+        {
+          "source_paragraph": 256,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "4. Nam quandoquidem axiomata non sunt, nisi ut rivuli ex eodem fonte, ipsa scil. [scilicet] conscientia, profruentes, consideranda, non possunt aliqua ratione esse sibi invicem contraria sed absolutissime consentanea: minime vero potest aliquis adhibere axiomata contraria illis, quibus alii in eadem occasione utantur.",
+          "after": "4. Nam quandoquidem axiomata non sunt, nisi ut rivuli ex eodem fonte, ipsa scilicet conscientia, profruentes, consideranda, non possunt aliqua ratione esse sibi invicem contraria sed absolutissime consentanea: minime vero potest aliquis adhibere axiomata contraria illis, quibus alii in eadem occasione utantur."
+        },
+        {
+          "source_paragraph": 262,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "omnes necessario utuntur axiomatibus [axiomatis], quia sine conscientia, cognitio locum non invenit), non sunt nisi partes, ex quibus constat systema perfectissimum omnium veritatum universalium & necessariarum, quod universum adest in ratione absolutissima, in mente quam perfectissimi Spiritus.",
+          "after": "omnes necessario utuntur axiomatis, quia sine conscientia, cognitio locum non invenit), non sunt nisi partes, ex quibus constat systema perfectissimum omnium veritatum universalium & necessariarum, quod universum adest in ratione absolutissima, in mente quam perfectissimi Spiritus."
+        },
+        {
+          "source_paragraphs": [
+            258,
+            262
+          ],
+          "kind": "join_page_continuation",
+          "after": "5. Omnia igitur omnium spirituum, qui exsistentia non modo fruantur, sed etiam frui possint, axiomata (& omnes necessario utuntur axiomatis, quia sine conscientia, cognitio locum non invenit), non sunt nisi partes, ex quibus constat systema perfectissimum omnium veritatum universalium & necessariarum, quod universum adest in ratione absolutissima, in mente quam perfectissimi Spiritus."
+        },
+        {
+          "source_paragraph": 272,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "non de datis, ut ipsa materia cognitionis, judicandi, sed ex datis conclusiones faciendi. E. gr. data in mente idea, intellectus est perspicere quid in ea sit; rationis autem est inde concludere ad exsistentiam & naturam objecti, & ad alia quae inde derivari possint. In quibus operationibus axiomatibus [axiomatis] utitur ratio, ut veritatibus universalibus & necessariis, sub quibus casus singulares subsumantur.",
+          "after": "non de datis, ut ipsa materia cognitionis, judicandi, sed ex datis conclusiones faciendi. E. gr. data in mente idea, intellectus est perspicere quid in ea sit; rationis autem est inde concludere ad exsistentiam & naturam objecti, & ad alia quae inde derivari possint. In quibus operationibus axiomatis utitur ratio, ut veritatibus universalibus & necessariis, sub quibus casus singulares subsumantur."
+        },
+        {
+          "source_paragraphs": [
+            268,
+            272
+          ],
+          "kind": "join_page_continuation",
+          "after": "8. Praeterea monendum puto, axiomatum omnium esse proprium, esse principia non intellectus, sed rationis, non de datis, ut ipsa materia cognitionis, judicandi, sed ex datis conclusiones faciendi. E. gr. data in mente idea, intellectus est perspicere quid in ea sit; rationis autem est inde concludere ad exsistentiam & naturam objecti, & ad alia quae inde derivari possint. In quibus operationibus axiomatis utitur ratio, ut veritatibus universalibus & necessariis, sub quibus casus singulares subsumantur."
+        },
+        {
+          "source_paragraph": 276,
+          "kind": "normalize_existing_editorial_markup",
+          "before": "III. Axiomatum (ultimorum imprimis) demonstrare falsitatem maxime esset absurdum; quoniam eorum tantum ope demonstratio locum habere potest, & eorum principio, ipsa scil. [scilicet] sibi consciendi facultate, omnis cognitionis exsistentia nititur, tanquam unico suo fundamento.",
+          "after": "III. Axiomatum (ultimorum imprimis) demonstrare falsitatem maxime esset absurdum; quoniam eorum tantum ope demonstratio locum habere potest, & eorum principio, ipsa scilicet sibi consciendi facultate, omnis cognitionis exsistentia nititur, tanquam unico suo fundamento."
+        },
+        {
+          "source_paragraphs": [
+            278,
+            282
+          ],
+          "kind": "join_page_continuation",
+          "after": "Nomen itaque principiorum ac veritatum necessariarum & universalium, promerentur Axiomata, & sunt in Scientiis nec non in omnibus partibus cognitionis nostrae, aliorumque entium spiritualium, non tantum regulativa, sed revera constitutiva."
+        }
+      ]
+    },
+    {
+      "action": "translation",
+      "result": "All Latin sections and author notes translated; stable passage identifiers and provisional philological/argumentation annotations added."
+    },
+    {
+      "action": "coverage_check",
+      "result": "All 14 main units present, author note markers a–i and k matched; paragraph-level source mappings structurally checked."
+    },
+    {
+      "action": "quality_status",
+      "result": "No independent translation review or comparison against facsimile; all passages Q0, not Q1 or higher."
+    }
+  ],
+  "quality_scale": {
+    "Q0": "unverified machine-assisted text",
+    "Q1": "automatic quality checks of translation/transcription, beyond coverage",
+    "Q2": "multiple model checks",
+    "Q3": "partial human review",
+    "Q4": "full human review",
+    "Q5": "qualified language and philosophical expert review"
+  },
+  "passage_status": [
+    {
+      "id": "H1801-TITLE",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-INTRO-P01",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-INTRO-P02",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-INTRO-P03",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-INTRO-P04",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-I-P01",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-I-P02",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-I-P03",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-I-P04",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-I-P05",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-I-P06",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-I-P07",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-I-P08",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-I-N01",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-I-N02",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-I-N03",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-II-P01",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-II-P02",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-II-P03",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-II-P04",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-II-P05",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-II-P06",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-II-P07",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-III-P01",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-III-P02",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-III-P03",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-III-P04",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-III-P05",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-III-P06",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-III-N01",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-IV-P01",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-IV-P02",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-IV-P03",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-IV-P04",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-IV-P05",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-IV-P06",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-V-P01",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-V-P02",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-V-P03",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-V-P04",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-VI-P01",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-VI-P02",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-VI-P03",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-VI-P04",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-VI-P05",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-VII-P01",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-VII-P02",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-VII-P03",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-VII-P04",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-VIII-P01",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-VIII-P02",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-VIII-P03",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-VIII-P04",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-VIII-P05",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-VIII-N01",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-VIII-N02",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-VIII-N03",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-IX-P01",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-IX-P02",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-IX-P03",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-IX-P04",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-IX-P05",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-IX-P06",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-IX-P07",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-IX-P08",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-IX-P09",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-IX-P10",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-IX-P11",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-IX-P12",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-IX-P13",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-IX-N01",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-IX-N02",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-IX-N03",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-IX-N04",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-IX-N05",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-IX-N06",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-X-P01",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-X-P02",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-XI-P01",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-XI-P02",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-XI-P03",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-XI-P04",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-XII-P01",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-XII-P02",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-XII-P03",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-XII-P04",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-XII-P05",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-XII-P06",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-XII-N01",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-XII-N02",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-XII-N03",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-XII-N04",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-XII-N05",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-XII-N06",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-XII-N07",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-XII-N08",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-XII-N09",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    },
+    {
+      "id": "H1801-XIII-P01",
+      "transcription_q": "Q0",
+      "translation_q": "Q0",
+      "open_review": true
+    }
+  ]
+}

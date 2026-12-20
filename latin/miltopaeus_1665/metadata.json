@@ -1,0 +1,49 @@
+{
+  "id": "miltopaeus_platinus_1665",
+  "pilot_id": "004",
+  "version": "0.1",
+  "date": "2026-12-20",
+  "title_latin": "De abstractione et conceptu, eorumq; usu",
+  "title_swedish": "Om abstraktion och begrepp samt deras användning",
+  "roles_as_printed": "Martinus Miltopoeus, preses; Petrus Sven. Platinus, respondent",
+  "date_as_printed": "14 oktober 1665",
+  "language_original": [
+    "la",
+    "grc"
+  ],
+  "language_translation": "sv",
+  "source_files": [
+    {
+      "path": "sources/miltopaeus1665_2.pdf",
+      "sha256": "54d6049e03fb529d5ea7d2a41793f160e0790fff2444c74424738e1ab9fa27cb",
+      "library_file_id": "libfile_5473ce8a31208191b80b416973c0999a"
+    }
+  ],
+  "source_locator": "Titelblad och redaktionellt numrerade textsidor [1]–[24] i den bifogade PDF-filen, PDF-sidor 1–14; originalet saknar tryckt sidnumrering",
+  "source_kind": "Bifogad skannad PDF och tidigare AI-assisterad bildkontrollerad transkription v0.1",
+  "transcription_verification": "Visuellt AI-kontrollerad mot samtliga uppslag; markerade osäkerheter kvarstår",
+  "translation_verification": "Q0: arbetsöversättning med AI-granskning; ingen dokumenterad mänsklig slutgranskning",
+  "status": "Arbetsmaterial för Fria Klassiker; inte publicerat på webbplatsen",
+  "normalization": "Ord som avstavats över rader eller sidor sammanförs inom varje passage. Stavning, förkortningar och osäkerhetsmarkeringar i transkriptionen bevaras. Förkortningar kan upplösas vid svensk översättning med kommentar.",
+  "reading_edition": "Samma svenska grundtext utan huvuddelen av kommentarsapparaten; inte en självständig andra översättning",
+  "source_index": "Nollbaserat page_index och block_index i medföljande latin_radtrogen.json. Varje tryckt textblock förekommer i exakt en passage; marginalanteckningar hålls separat.",
+  "counts": {
+    "translation_passages": 49,
+    "source_blocks_covered": 80,
+    "translation_commentaries": 146,
+    "argument_records": 24,
+    "terminology_records": 69,
+    "open_readings": 18,
+    "swedish_translation_words": 7646
+  },
+  "bibliographic_verification": "Uppgifter från titelblad och originaltext; citerade externa verk ej separat verifierade",
+  "editorial_conventions": [
+    "Översättningen är fullständig och textnära, med modern svensk meningsbyggnad där latinets långa perioder behöver delas. Textnära översättning, läsutgåva och kommenterad version bygger på samma svenska grundtext; de är inte tre oberoende översättningar.",
+    "Förstånd, begrepp, abstraktion och distinkt kunskap används som bärande termer. Species betyder art i logiska indelningar men föreställningsform i beskrivningen av varseblivning. Varje val ska bedömas i sitt sammanhang; en gemensam termlista ersätter inte tolkning.",
+    "Formellt begrepp avser den föreställningsform genom vilken förståndet uppfattar. Objektivt begrepp avser saken såsom den är föremål för begreppet; objektivt betyder därför inte automatiskt opartiskt eller säkert. Subjectum återges efter funktion med bärare, ämne eller logiskt subjekt.",
+    "Numrerade avsnitt och tryckets huvudrubriker följer originalet. Svenska innehållsrubriker, förklaringar inom hakparentes, kommentarer och argumentanalyser är redaktionella tillägg. Ursprungliga hänvisningar och religiösa formuleringar återges i översättningen.",
+    "Källans osäkra läsningar och misstänkta tryckfel rättas inte tyst. Ett tolkningsförslag som ljus i Wexionius vers markeras uttryckligen som osäkert. Förkortade verkhänvisningar lämnas identifierbara utan att obekräftade bibliografiska uppgifter läggs till.",
+    "Sidhänvisningar avser transkriptionens redaktionella numrering [1]–[24], eftersom den tryckta skriften saknar sidnummer. De är inte detta dokuments sidnummer. Passage-ID:n binder samman svensk text, exakt latinsk transkription, PDF-sida och redaktionell analys.",
+    "Handskrivna anteckningar hålls skilda från det tryckta verket. Den tidigare transkriptionens läsnoter, sidkarta och osäkerheter följer med paketet. Saknade eller oläsliga ord fylls inte ut som om de vore säkert avlästa."
+  ]
+}

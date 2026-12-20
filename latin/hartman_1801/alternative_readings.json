@@ -1,0 +1,254 @@
+[
+  {
+    "id": "ALT-001",
+    "section": "I",
+    "source_paragraphs": [
+      36
+    ],
+    "source_reading": "cum alloquor ... cum non esse",
+    "proposed_reading": "eum alloquor ... eum non esse",
+    "translation": "Tilltalar honom; tror att han inte är någon annan än vännen.",
+    "comment": "Båda formerna är osäkra; kontrollera trycket.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "ALT-002",
+    "section": "I",
+    "source_paragraphs": [
+      36
+    ],
+    "source_reading": "fit [sit?]",
+    "proposed_reading": "fit",
+    "translation": "Detta sker även ...",
+    "comment": "Alternativt konjunktiv sit; båda kan förmedla sammanhanget.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "ALT-003",
+    "section": "III",
+    "source_paragraphs": [
+      78
+    ],
+    "source_reading": "fune occasionalia",
+    "proposed_reading": "sunt occasionalia",
+    "translation": "är beroende av tillfället",
+    "comment": "Kontextuell emendation; lämnas orörd i normaliserad Latin.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "ALT-004",
+    "section": "III",
+    "source_paragraphs": [
+      81
+    ],
+    "source_reading": "METON",
+    "proposed_reading": "METON",
+    "translation": "abbé METON",
+    "comment": "Bibliografisk identifiering ej verifierad; ingen tyst rättelse.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "ALT-005",
+    "section": "IV",
+    "source_paragraphs": [
+      94
+    ],
+    "source_reading": "prespecta necessitate",
+    "proposed_reading": "perspecta necessitate",
+    "translation": "insedda nödvändighet",
+    "comment": "Sannolikt felskrivning; lämnas i Latin tills verifierad.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "ALT-006",
+    "section": "VI",
+    "source_paragraphs": [
+      129
+    ],
+    "source_reading": "tÕ ... tù",
+    "proposed_reading": "grekiska artikeluttryck, osäker teckenkodning",
+    "translation": "a priori mot a posteriori",
+    "comment": "Funktionen klar, exakt grafem ej kontrollerat.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "ALT-007",
+    "section": "VIII",
+    "source_paragraphs": [
+      146
+    ],
+    "source_reading": "e{)}",
+    "proposed_reading": "e)",
+    "translation": "fotnot e",
+    "comment": "Befintlig transkriptionsmarkör upplöst i normaliserad text.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "ALT-008",
+    "section": "VIII",
+    "source_paragraphs": [
+      153
+    ],
+    "source_reading": "species",
+    "proposed_reading": "species",
+    "translation": "åskådlig gestalt",
+    "comment": "Alternativ: form/sinnesbild.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "ALT-009",
+    "section": "IX",
+    "source_paragraphs": [
+      186
+    ],
+    "source_reading": "pretium categoricum",
+    "proposed_reading": "pretium categoricum",
+    "translation": "kategoriskt värde",
+    "comment": "Alternativ: ovillkorlig giltighet.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "ALT-010",
+    "section": "IX",
+    "source_paragraphs": [
+      178
+    ],
+    "source_reading": "axiomate nisi concludimus",
+    "proposed_reading": "axiomate ... concludimus",
+    "translation": "med hjälp av axiomet drar vi endast slutsatsen",
+    "comment": "Ordföljd/partikel osäker; sammanhanget anger en begränsning.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "ALT-011",
+    "section": "IX",
+    "source_paragraphs": [
+      197
+    ],
+    "source_reading": "non est amplius purum nihil, seu aliquid",
+    "proposed_reading": "möjligen sed aliquid eller förstått kontrastivt",
+    "translation": "inte längre rent intet, utan något",
+    "comment": "Konjunktionens exakta läsning ej verifierad.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "ALT-012",
+    "section": "IX",
+    "source_paragraphs": [
+      201
+    ],
+    "source_reading": "intra cum",
+    "proposed_reading": "intra eum",
+    "translation": "in i det [kunskapens område]",
+    "comment": "Kontextuell läsning.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "ALT-013",
+    "section": "IX",
+    "source_paragraphs": [
+      205
+    ],
+    "source_reading": "tÁ B ... tÁn A ... tÁn C",
+    "proposed_reading": "grekiska artiklar, osäker teckenkodning",
+    "translation": "B ... A ... C",
+    "comment": "Ingen gissad grafemrestaurering.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "ALT-014",
+    "section": "IX",
+    "source_paragraphs": [
+      205
+    ],
+    "source_reading": "magnitudenem",
+    "proposed_reading": "magnitudinem",
+    "translation": "storlek",
+    "comment": "Kontextuell grammatik; ej ändrat i normaliserad Latin.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "ALT-015",
+    "section": "X",
+    "source_paragraphs": [
+      219
+    ],
+    "source_reading": "sit [sic?]",
+    "proposed_reading": "sit",
+    "translation": "är medvetet",
+    "comment": "Läsningen ger begriplig syntaktisk konstruktion; markören kvarstår.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "ALT-016",
+    "section": "XII",
+    "source_paragraphs": [
+      256
+    ],
+    "source_reading": "profruentes",
+    "proposed_reading": "profluentes",
+    "translation": "flyter fram",
+    "comment": "Kontextuell läsning; tryckkontroll behövs.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "ALT-017",
+    "section": "XII",
+    "source_paragraphs": [
+      254
+    ],
+    "source_reading": "necassario",
+    "proposed_reading": "necessario",
+    "translation": "med nödvändighet",
+    "comment": "Kontextuell läsning.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "ALT-018",
+    "section": "XIII",
+    "source_paragraphs": [
+      286
+    ],
+    "source_reading": "Criticos",
+    "proposed_reading": "Criticos",
+    "translation": "kritikerna",
+    "comment": "Kan syfta på kritisk filosofi; inte explicit Kant.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "ALT-019",
+    "section": "IX",
+    "source_paragraphs": [
+      215
+    ],
+    "source_reading": "intuituva",
+    "proposed_reading": "intuitiva",
+    "translation": "intuitiv",
+    "comment": "Kontextuell grammatik; tryckkontroll behövs.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "ALT-020",
+    "section": "XII",
+    "source_paragraphs": [
+      245
+    ],
+    "source_reading": "pomoeria [pomeria]",
+    "proposed_reading": "pomeria",
+    "translation": "gränser",
+    "comment": "Konkret gränsmetafor; normaliserat enligt befintligt förslag.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "ALT-021",
+    "section": "XII",
+    "source_paragraphs": [
+      254
+    ],
+    "source_reading": "Num quisque",
+    "proposed_reading": "Nam quisque (möjligen)",
+    "translation": "Ty var och en",
+    "comment": "Kontexten talar för en förklarande konjunktion; trycket måste kontrolleras.",
+    "status": "open_Q0"
+  }
+]

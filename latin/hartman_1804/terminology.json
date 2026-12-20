@@ -1,0 +1,634 @@
+[
+  {
+    "latin": "specimen philosophicum",
+    "svenska": "filosofisk avhandling",
+    "alternatives": [],
+    "locations": "FRONT",
+    "comment": "Filosofiskt prov, filosofiskt specimen. Specimen betecknar här en akademisk avhandling framlagd i fyra disputationsdelar; inte fyra skilda verk.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "notiones instrumentales et reales",
+    "svenska": "instrumentella och reala begrepp",
+    "alternatives": [],
+    "locations": "FRONT",
+    "comment": "Instrumentella respektive sakliga eller objektrelaterade begrepp. Reala behålls för att inte förväxla motsättningen med en modern realism–antirealism-debatt.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "cogitata",
+    "svenska": "tankar, det tänkta",
+    "alternatives": [],
+    "locations": "INTRO",
+    "comment": "Avser innehållet eller resultatet av tänkandet, inte nödvändigtvis själva tankeakten.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "cognitio / cogitatio",
+    "svenska": "kunskap / tänkande",
+    "alternatives": [],
+    "locations": "INTRO",
+    "comment": "Distinktionen är programmatiskt viktig. Kunskap avser det representerade, tänkande behandlingen av detta.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "sensus communis",
+    "svenska": "sunt förnuft",
+    "alternatives": [],
+    "locations": "INTRO",
+    "comment": "Alternativ: gemensamt sinne eller allmänna erfarenheten. Här åberopar Hartman vardagliga, allmänt tillgängliga fakta snarare än ett bestämt filosofiskt system.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "spiritus finiti",
+    "svenska": "ändliga andar",
+    "alternatives": [],
+    "locations": "1",
+    "comment": "Alternativ: ändliga tänkande väsen. Ande bevarar den metafysiska terminologin; det betyder här inte en spöklik varelse.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "communicatio mediata",
+    "svenska": "förmedlad kommunikation",
+    "alternatives": [],
+    "locations": "1",
+    "comment": "Medelbar kommunikation, det vill säga kommunikation genom ett tredje medium.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "signa externa",
+    "svenska": "yttre tecken",
+    "alternatives": [],
+    "locations": "1",
+    "comment": "Inte endast ord: ljud, visuella tecken och andra sinnesåtkomliga medel omfattas.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "idea / idea realis",
+    "svenska": "föreställning / real föreställning",
+    "alternatives": [],
+    "locations": "2.I",
+    "comment": "Inte endast en abstrakt idé; den kan vara en rik, sammanhängande representation av ett enskilt ting. Även möjliga och föreställda ting omfattas senare i § 3.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "scire / cognoscere",
+    "svenska": "veta / känna, lära känna",
+    "alternatives": [],
+    "locations": "2.I",
+    "comment": "Hartman säger uttryckligen i not c att orden används som synonymer här, till skillnad från scientia som demonstrativ kunskap.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "tractare",
+    "svenska": "behandla",
+    "alternatives": [],
+    "locations": "2.I",
+    "comment": "Not e anger Hartmans egen svenska glossa ”behandla”. Avser inre operationer som delning, sammansättning, förändring och fördubbling.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "veritas realis, materialis, objectiva",
+    "svenska": "real, materiell, objektiv sanning",
+    "alternatives": [],
+    "locations": "2.I",
+    "comment": "I not f är detta tankarnas överensstämmelse med de tänkta tingen sådana de är i sig. Skiljs från logisk överensstämmelse mellan begrepp.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "Anschauung / Vorstellung / Begriff",
+    "svenska": "åskådning / föreställning / begrepp",
+    "alternatives": [],
+    "locations": "2.I",
+    "comment": "De tyska citatens terminologi hålls skild. Hartmans latinska idea är inte automatiskt identisk med Kants Anschauung.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "notio universalis",
+    "svenska": "allmänt begrepp",
+    "alternatives": [],
+    "locations": "2.II",
+    "comment": "Universaliteten gäller begreppets bruk, inte en universell entitet som föreligger i begreppet självt.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "notio instrumentalis",
+    "svenska": "instrumentellt begrepp",
+    "alternatives": [],
+    "locations": "2.II",
+    "comment": "En återanvändbar mental beståndsdel som kan sättas in i flera sammanhang; inte detsamma som dess yttre term.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "idea prima / idea secunda",
+    "svenska": "första / andra föreställningen",
+    "alternatives": [],
+    "locations": "2.II",
+    "comment": "Den första är förebilden, den andra den med hjälp av instrumentella begrepp konstruerade representationen. Termerna är avsiktligt numrerade för att bevara teorin.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "protypum / exemplar",
+    "svenska": "prototyp, förebild / exemplar",
+    "alternatives": [],
+    "locations": "2.II",
+    "comment": "Förebild för konstruktion; inte automatiskt en typisk medlem i en modern psykologisk kategoriteori.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "memoria / penus",
+    "svenska": "minne / förråd",
+    "alternatives": [],
+    "locations": "2.II",
+    "comment": "Hartman liknar det återanvändbara begreppsförrådet vid samlarens bok, reskistan och typkasten i ett tryckeri.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "prolatio",
+    "svenska": "frambringande",
+    "alternatives": [],
+    "locations": "2.III",
+    "comment": "Uttryckande eller yttrande; omfattar såväl tal som skrift och andra medel.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "expositio",
+    "svenska": "framställning",
+    "alternatives": [],
+    "locations": "2.III",
+    "comment": "Gör redan föreliggande innehåll tillgängligt i ett yttre medium, inte identiskt med upptäckt av nytt innehåll.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "impressio / apprehensio",
+    "svenska": "intryck / fattande",
+    "alternatives": [],
+    "locations": "2.IV",
+    "comment": "Impressio avser här mottagandet av tecknet, inte redan förståelsen av dess innehåll.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "sensus externus",
+    "svenska": "yttre sinne",
+    "alternatives": [],
+    "locations": "2.IV",
+    "comment": "Den förmåga varigenom något utanför det tänkande subjektet uppfattas. Mellins tyska citat återges i svensk översättning.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "conventio",
+    "svenska": "överenskommelse",
+    "alternatives": [],
+    "locations": "2.V",
+    "comment": "Konvention, tidigare samordning av begrepp och tecken.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "analysis / synthesis",
+    "svenska": "analys / syntes",
+    "alternatives": [],
+    "locations": "2.V",
+    "comment": "Upplösning av föreställningens delar hos avsändaren respektive återsammansättning hos mottagaren. Skall skiljas från analytiska och syntetiska propositioner i § 4.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "idea eadem / similis",
+    "svenska": "samma / liknande föreställning",
+    "alternatives": [],
+    "locations": "2.VI",
+    "comment": "Rubriken talar om samma föreställning, medan förklaringen och avslutande schemat uttryckligen anger likhet. Spänningen bevaras.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "applicatio mentis",
+    "svenska": "sinnets uppmärksamhet, inriktning",
+    "alternatives": [],
+    "locations": "2.VI",
+    "comment": "En särskild aktivitet för att föra det uppfattade samman till en helhet.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "ordo / series",
+    "svenska": "ordning / serie",
+    "alternatives": [],
+    "locations": "3",
+    "comment": "Tre funktionella kategorier: reala föreställningar, instrumentella begrepp, yttre tecken.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "sermo internus",
+    "svenska": "inre tal",
+    "alternatives": [],
+    "locations": "3",
+    "comment": "Hartman använder här ett platonskt uttryck om instrumentella begrepp. Det betyder inte att alla tankar är ett inre språk.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "relationes possibiles",
+    "svenska": "möjliga relationer",
+    "alternatives": [],
+    "locations": "3",
+    "comment": "Relationer mellan begrepp kan bli tillämpliga på verkliga ting under villkor om motsvarighet.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "judicium / propositio / enunciatio",
+    "svenska": "omdöme / proposition / utsaga",
+    "alternatives": [],
+    "locations": "4",
+    "comment": "Omdöme är för Hartman en mental iakttagelse, proposition dess uttryck genom två eller flera tecken eller begrepp. Skiljs konsekvent.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "subjectum / praedicatum",
+    "svenska": "subjekt / predikat",
+    "alternatives": [],
+    "locations": "4",
+    "comment": "Subjektet i en proposition är en term; det får inte utan vidare likställas med det kännande subjektet eller den reala föreställningen.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "analytica / synthetica",
+    "svenska": "analytisk / syntetisk",
+    "alternatives": [],
+    "locations": "4",
+    "comment": "Hartman flyttar huvuddelen av åtskillnaden till uttrycksnivån. Läs inte detta som att Kant själv avsåg enbart ordens betydelse.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "a parte ante / a parte post",
+    "svenska": "a parte ante / a parte post",
+    "alternatives": [],
+    "locations": "4",
+    "comment": "Latinet behålls; här gäller det om slutledningen går tillbaka till föreställningens ursprung eller utgår från en redan given föreställning och undersöker följderna.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "ars logices",
+    "svenska": "den logiska konsten",
+    "alternatives": [],
+    "locations": "5",
+    "comment": "Logik som historiskt lärd färdighet och system för bevisföring; Hartman inskränker uttryckligen kritiken till logiken så förstådd.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "demonstratio / syllogismus",
+    "svenska": "bevisföring / syllogism",
+    "alternatives": [],
+    "locations": "5",
+    "comment": "Demonstratio omfattar framställning och försvar av det som redan är känt. Bevarar skillnaden mellan formellt giltig slutledning och objektivt sann kunskap.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "scientia",
+    "svenska": "vetenskap, demonstrativt vetande",
+    "alternatives": [],
+    "locations": "5",
+    "comment": "Inte alltid vetenskap i den moderna institutionella meningen. Här den förvärvade förmågan att demonstrera sina utsagor.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "En nubem pro Junone",
+    "svenska": "se ett moln i stället för Juno",
+    "alternatives": [],
+    "locations": "5",
+    "comment": "Mytologisk anspelning på att ta en skenbild för det som egentligen söks. Latinsk läsning har tydliga transkriptionsmarkörer.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "pretium instrumentale / reale",
+    "svenska": "instrumentellt / realt värde",
+    "alternatives": [],
+    "locations": "6",
+    "comment": "Pretium återges med värde men innefattar i sammanhanget epistemisk giltighet eller räckvidd.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "hypothesis",
+    "svenska": "hypotes",
+    "alternatives": [],
+    "locations": "6",
+    "comment": "En möjlig konstruktion som inte enbart genom begreppsbehandling etablerats såsom faktisk sanning.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "formalis et hypothetica relatio",
+    "svenska": "formell och hypotetisk relation",
+    "alternatives": [],
+    "locations": "7",
+    "comment": "Begreppens abstrakta förhållanden är villkorliga med avseende på tingen.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "facultas cognoscendi / sensualitas",
+    "svenska": "kunskapsförmåga / sinnlighet",
+    "alternatives": [],
+    "locations": "7",
+    "comment": "Sinnlighet är det tekniska begreppet i Kantdiskussionen, inte vardagligt känsloliv.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "a priori",
+    "svenska": "a priori",
+    "alternatives": [],
+    "locations": "7",
+    "comment": "Behålls, även om transkriptionen ibland föreslår a priore. Hartman ifrågasätter här vad nödvändigheten berättigar oss att sluta till om ursprunget.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "mens / animus",
+    "svenska": "sinne",
+    "alternatives": [
+      "själ",
+      "medvetandets bärare"
+    ],
+    "locations": "hela texten",
+    "comment": "Sinnet som mentalt subjekt; hålls isär från sensus, ett sinnesorgan eller sinnesförmåga.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "conscientia",
+    "svenska": "medvetande",
+    "alternatives": [
+      "medvetenhet"
+    ],
+    "locations": "§ 2.I–VI",
+    "comment": "Medveten närvaro av innehåll; inte moraliskt samvete.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "perceptio / percipere",
+    "svenska": "uppfattning / uppfatta",
+    "alternatives": [
+      "perception",
+      "förnimmelse"
+    ],
+    "locations": "§ 2.I, IV–V",
+    "comment": "Medveten uppfattning av innehåll, både inre och yttre beroende på sammanhang.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "apperceptio",
+    "svenska": "apperception",
+    "alternatives": [
+      "medvetenhet om perception"
+    ],
+    "locations": "§ 2.I, not d",
+    "comment": "Wolffs term i Hartmans kritiska återgivning.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "ratio",
+    "svenska": "förnuft",
+    "alternatives": [
+      "sätt",
+      "grund",
+      "förhållande"
+    ],
+    "locations": "hela texten",
+    "comment": "Välj efter syntax. Ratio som förnuft bör hållas isär från modus och indoles.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "intellectus",
+    "svenska": "förstånd",
+    "alternatives": [
+      "intellekt"
+    ],
+    "locations": "§ 2.II, not l",
+    "comment": "Hos Hartman och i de kantianska citaten.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "sensationes / sentire",
+    "svenska": "förnimmelser / förnimma",
+    "alternatives": [
+      "sensation",
+      "känna"
+    ],
+    "locations": "§ 2.I–II",
+    "comment": "Används om sinnesinnehåll.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "affectio / relatio",
+    "svenska": "egenskap / relation",
+    "alternatives": [
+      "bestämning",
+      "förhållande"
+    ],
+    "locations": "§ 2–3",
+    "comment": "Affectiones är inte nödvändigtvis affekter.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "indoles",
+    "svenska": "beskaffenhet",
+    "alternatives": [
+      "natur",
+      "karaktär"
+    ],
+    "locations": "hela texten",
+    "comment": "Ofta beskrivande, inte en separat metafysisk term.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "res ipsae",
+    "svenska": "tingen själva",
+    "alternatives": [
+      "sakerna själva"
+    ],
+    "locations": "§ 5–7",
+    "comment": "Avser den sakliga grunden utanför instrumentella begrepp; bör inte automatiskt läsas som Kants Ding an sich.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "experientia / experiendo",
+    "svenska": "erfarenhet / genom att erfara",
+    "alternatives": [
+      "genom erfarenhet"
+    ],
+    "locations": "§ 2, 4–7",
+    "comment": "Innefattar hos Hartman såväl yttre sinnen som inre medvetandets iakttagelser.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "terminus",
+    "svenska": "term",
+    "alternatives": [
+      "ord",
+      "uttryck"
+    ],
+    "locations": "hela texten",
+    "comment": "Yttre språktecken, inte det mentala begreppet.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "repraesentatio / repraesentare",
+    "svenska": "representation / representera",
+    "alternatives": [
+      "föreställning",
+      "återge"
+    ],
+    "locations": "§ 2–3",
+    "comment": "Återger eller står i stället för något.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "conspectus mentis",
+    "svenska": "sinnets blick",
+    "alternatives": [
+      "sinnets synfält"
+    ],
+    "locations": "§ 2–3",
+    "comment": "Metafor för det uppmärksammade eller närvarande mentala innehållet.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "axioma / postulatum",
+    "svenska": "axiom / postulat",
+    "alternatives": [
+      "grundsats",
+      "fordran"
+    ],
+    "locations": "§ 5",
+    "comment": "Axiomets uttryckliga roll i logiken behandlas i § 5.3.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "subsumi",
+    "svenska": "subsumeras",
+    "alternatives": [
+      "falla under",
+      "hänföras till"
+    ],
+    "locations": "§ 4–5",
+    "comment": "Ett fall under ett allmänt begrepp.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "nexus",
+    "svenska": "förbindelse",
+    "alternatives": [
+      "samband"
+    ],
+    "locations": "§ 1, 3, 7",
+    "comment": "Används om tecken–begrepp och sinne–ting.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "veritas logica",
+    "svenska": "logisk sanning",
+    "alternatives": [
+      "begreppens inbördes överensstämmelse"
+    ],
+    "locations": "§ 2.I not f, § 6",
+    "comment": "Hartmans historiska begrepp, inte exakt dagens semantiska eller syntaktiska sanning.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "necessarius / accidentalis",
+    "svenska": "nödvändig / tillfällig",
+    "alternatives": [
+      "kontingent"
+    ],
+    "locations": "§ 4, 7",
+    "comment": "Modal åtskillnad, men ursprung förblir en annan fråga.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "certum / certitudo",
+    "svenska": "det vissa / visshet",
+    "alternatives": [
+      "säkerhet"
+    ],
+    "locations": "hela texten",
+    "comment": "Visshet skiljs från sanning och från subjektiv övertygelse.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "signum externum",
+    "svenska": "yttre tecken",
+    "alternatives": [
+      "yttre symbol"
+    ],
+    "locations": "§ 1–3",
+    "comment": "Tecknet är sinnesåtkomligt och kan bära information, men är inte det betecknade innehållet.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "typotheta / typus / forma",
+    "svenska": "sättare / trycktyp / tryckform",
+    "alternatives": [
+      "typograf",
+      "typ",
+      "form"
+    ],
+    "locations": "§ 2.II",
+    "comment": "Historisk boktryckarmetafor; ej modern typteori.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "similitudo",
+    "svenska": "likhet",
+    "alternatives": [
+      "liknelse",
+      "likartadhet"
+    ],
+    "locations": "§ 2–3",
+    "comment": "Kontexten avgör om ordet betecknar analogi eller relation mellan föreställningar.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "convenientia",
+    "svenska": "överensstämmelse",
+    "alternatives": [
+      "samstämmighet"
+    ],
+    "locations": "§ 2.I, § 6",
+    "comment": "Kan avse intern begreppskoherens eller relationen till ting.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "conclusio / consequentia",
+    "svenska": "slutsats / följd",
+    "alternatives": [
+      "slutledning",
+      "konsekvens"
+    ],
+    "locations": "§ 4–6",
+    "comment": "Skilj slutledning som aktivitet från dess resultat.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "ens cognoscens",
+    "svenska": "kunskapssubjekt",
+    "alternatives": [
+      "kännande väsen"
+    ],
+    "locations": "§ 7",
+    "comment": "Väsen med förmåga till kunskap, inte enbart emotionell känsla.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "praedicare",
+    "svenska": "utsäga",
+    "alternatives": [
+      "predicera",
+      "tillskriva"
+    ],
+    "locations": "§ 3–4",
+    "comment": "Utsaga om subjekt eller ting under villkor.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "idea imaginaria",
+    "svenska": "inbillad föreställning",
+    "alternatives": [
+      "föreställning om ett imaginärt ting"
+    ],
+    "locations": "§ 2.II, § 3",
+    "comment": "En real föreställning kan vara om något inbillat, så real betyder inte med nödvändighet sann.",
+    "status": "provisional_Q0"
+  }
+]

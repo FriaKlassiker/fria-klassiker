@@ -1,0 +1,672 @@
+[
+  {
+    "argument_id": "H-EPIS-001",
+    "section": "INTRO",
+    "source": "Hartman / Åkerman 1801, Introduktion",
+    "source_paragraphs": [
+      24
+    ],
+    "original_formulation_excerpt": "Constat nos cogitare. Cogitatio vero per se alium non respicit finem, quam cognitionem veri ut a falso discernatur, & boni rectique, ut a pravo. Cognitio autem omnis omni caret pretio, nisi persuasi sumus eam esse veram & rei, de qua agatur, naturae respondentem. Sed omnis de veritate cognitionis persuasio nititur demonstrationibus aut tacitis, aut expressis. Demostratio autem non potest exsistere sine axiomatibus [axiomatis] seu principiis ex quibus suam vim persuadendi hauriat. Hoc tam certum habemus, ut omnino nulla cogitatio aut cognitio, cui pretium veritatis aliquo modo tribui possit, inveniatur, quae a principiis non pendeat. Quod si igitur in omni cogitatione ita insunt axiomata, quaestio illa (a philosophis saepe proposita, & de qua saepius est disputatum, quae verum tamen adhuc recte & satis neque explicata, neque dijudicata est) maximi est pretii: Ubi fons principiorum cognitionis quaerendus & quomodo inde deriventur. Praeterea, qua natura, quoque pretio in applicatione sint. Cum itaque quaedam de his rebus cogitationes ad quaestionem illustrandam & dijudicandam pertinentes, mihi in mentem venerint, volui eas oculatiorum maturiori subjicere examini.",
+    "philosophical_problem": "all kunskap och grundprinciper",
+    "explicit_premises_reconstruction": [
+      "Tänkandet riktas mot sanning.",
+      "Övertygelse om kunskapens sanning förutsätter bevisföring.",
+      "Bevisföring förutsätter axiom."
+    ],
+    "implicit_premises_editorial": [
+      "Sanningens värde kräver rättfärdigad övertygelse."
+    ],
+    "inference_editorial": "Kedja från kunskap till dess rättfärdigandevillkor.",
+    "conclusion_reconstruction": "Kunskapens grundprinciper måste undersökas.",
+    "alternative_reading_or_critique": "Viss kunskap skulle kunna vara icke-inferentiell.",
+    "status": "provisional_editorial_analysis"
+  },
+  {
+    "argument_id": "H-EPIS-002",
+    "section": "I",
+    "source": "Hartman / Åkerman 1801, § I",
+    "source_paragraphs": [
+      38
+    ],
+    "original_formulation_excerpt": "III. Omne in cognitione certum, cujus participes esse possumus, ex principiis oritur, vel saltem illis adhibitis probatur, & ad altiorem certi gradum, quam haec principia offerunt non possumus pervenire. b)",
+    "philosophical_problem": "visshet",
+    "explicit_premises_reconstruction": [
+      "All visshet härstammar från eller bevisas med principer."
+    ],
+    "implicit_premises_editorial": [
+      "Slutledning kan inte förstärka vissheten bortom sin grund."
+    ],
+    "inference_editorial": "Principernas visshet sätter en övre gräns.",
+    "conclusion_reconstruction": "Vissheten överstiger inte grundprincipernas.",
+    "alternative_reading_or_critique": "Oberoende samstämmiga evidenskällor kan utgöra en annan modell.",
+    "status": "provisional_editorial_analysis"
+  },
+  {
+    "argument_id": "H-LOG-001",
+    "section": "I",
+    "source": "Hartman / Åkerman 1801, § I",
+    "source_paragraphs": [
+      41,
+      48
+    ],
+    "original_formulation_excerpt": "IV. Principia vero, quibus ita uti licet, non sunt nisi Judicia absolute universalia & necessaria, quae verbis expressa evadunt hujusmodi enunciationes sive axiomata; h. e. talia judicia, quibus mens nostra fidem immediate tribuit, quaeque per se videntur nobis tam clara & perspicua, ut omnino nulla dubitatio locum habere possit.  Quod vero sic sumatur, volo, ut nos de his judiciis aut principiis ita <st>atuamus, antequam eorum naturam, originem atque usum non vulgari ratione perscrutati sumus.",
+    "philosophical_problem": "axiom och omdöme",
+    "explicit_premises_reconstruction": [
+      "Principer är absolut allmängiltiga och nödvändiga omdömen.",
+      "De blir axiom uttryckta i ord."
+    ],
+    "implicit_premises_editorial": [
+      "Omedelbar tilltro avser en nödvändig sanning."
+    ],
+    "inference_editorial": "Distinktion omdöme/utsaga.",
+    "conclusion_reconstruction": "Axiom uttrycker nödvändiga allmängiltiga omdömen.",
+    "alternative_reading_or_critique": "Skilj psykologisk självuppenbarhet från logisk giltighet.",
+    "status": "provisional_editorial_analysis"
+  },
+  {
+    "argument_id": "H-CAUS-001",
+    "section": "I",
+    "source": "Hartman / Åkerman 1801, § I",
+    "source_paragraphs": [
+      39
+    ],
+    "original_formulation_excerpt": "b) Sunt quidem, qui judicent, nos experiendo, interveniente nulla ratiocinatione, de natura rerum obvenientium certiores fieri; hi vero perpendant necesse est, illam fidem, quam sensuum testimoniis & experientiae praebemus, reipsa [re ipsa] niti principio causalitatis. Ab ideis enim, ad res realiter exsistentes conclusionem facimus, quoniam ideae sine caussis efficientibus exsistere non possunt.",
+    "philosophical_problem": "erfarenhetens giltighet",
+    "explicit_premises_reconstruction": [
+      "Sinnenas vittnesbörd beror på kausalitetsprincipen.",
+      "Föreställningar kan inte existera utan verkande orsaker."
+    ],
+    "implicit_premises_editorial": [
+      "Tillgång till yttre ting förutsätter slutsats från inre tillstånd."
+    ],
+    "inference_editorial": "Kausal slutledning.",
+    "conclusion_reconstruction": "Tilltro till erfarenhet förutsätter kausalitetsprincipen.",
+    "alternative_reading_or_critique": "Orsaken kan vara intern; korrespondens följer inte.",
+    "status": "provisional_editorial_analysis"
+  },
+  {
+    "argument_id": "H-PERC-001",
+    "section": "I",
+    "source": "Hartman / Åkerman 1801, § I",
+    "source_paragraphs": [
+      39
+    ],
+    "original_formulation_excerpt": "b) Sunt quidem, qui judicent, nos experiendo, interveniente nulla ratiocinatione, de natura rerum obvenientium certiores fieri; hi vero perpendant necesse est, illam fidem, quam sensuum testimoniis & experientiae praebemus, reipsa [re ipsa] niti principio causalitatis. Ab ideis enim, ad res realiter exsistentes conclusionem facimus, quoniam ideae sine caussis efficientibus exsistere non possunt.",
+    "philosophical_problem": "perception",
+    "explicit_premises_reconstruction": [
+      "Från föreställningar sluter vi till verkligt existerande ting."
+    ],
+    "implicit_premises_editorial": [
+      "Föreställningen ger information om sin orsak."
+    ],
+    "inference_editorial": "Inferens från representation till föremål.",
+    "conclusion_reconstruction": "Perceptionens kunskapsanspråk är kausalt medierat.",
+    "alternative_reading_or_critique": "Direkt realism; hallucinationer.",
+    "status": "provisional_editorial_analysis"
+  },
+  {
+    "argument_id": "H-EPIS-003",
+    "section": "I",
+    "source": "Hartman / Åkerman 1801, § I",
+    "source_paragraphs": [
+      50
+    ],
+    "original_formulation_excerpt": "VII. Sed cum verum sit, demonstrationem quamlibet suam vim persuadendi ex principiis de quibus nunc quaestio mota est, sumere & deducere; perspicuum quoque est, nobis, in fonte principiorum indagando, & pretio eorum aestimando, demonstratione ordinaria & vulgari uti non licere. Quod enim de natura & pretio cujusdam principii demonstramus, nixi illo ipso principio, involvit circulum & nullius est momenti. Via, autem, qua ad cognitionem fontis principiorum naturaeque eorum pervenire liceat, non est nisi haec, ut attente observemus quod conscientia nostra nobis exhibet in his rebus investigandis, evidens & certum.",
+    "philosophical_problem": "cirkularitet",
+    "explicit_premises_reconstruction": [
+      "All bevisföring hämtar sin kraft från principer.",
+      "Bevis om en princip med samma princip blir cirkulärt."
+    ],
+    "implicit_premises_editorial": [
+      "Ett cirkelresonemang rättfärdigar inte självständigt principen."
+    ],
+    "inference_editorial": "Metodisk begränsning.",
+    "conclusion_reconstruction": "Vanlig bevisföring kan inte ensam grunda axiom.",
+    "alternative_reading_or_critique": "Regelcirkularitet och premisscirkularitet kan behöva skiljas.",
+    "status": "provisional_editorial_analysis"
+  },
+  {
+    "argument_id": "H-CONS-001",
+    "section": "I",
+    "source": "Hartman / Åkerman 1801, § I",
+    "source_paragraphs": [
+      50
+    ],
+    "original_formulation_excerpt": "VII. Sed cum verum sit, demonstrationem quamlibet suam vim persuadendi ex principiis de quibus nunc quaestio mota est, sumere & deducere; perspicuum quoque est, nobis, in fonte principiorum indagando, & pretio eorum aestimando, demonstratione ordinaria & vulgari uti non licere. Quod enim de natura & pretio cujusdam principii demonstramus, nixi illo ipso principio, involvit circulum & nullius est momenti. Via, autem, qua ad cognitionem fontis principiorum naturaeque eorum pervenire liceat, non est nisi haec, ut attente observemus quod conscientia nostra nobis exhibet in his rebus investigandis, evidens & certum.",
+    "philosophical_problem": "metod",
+    "explicit_premises_reconstruction": [
+      "Vanlig bevisföring om grundprincipen blir cirkulär."
+    ],
+    "implicit_premises_editorial": [
+      "Medvetandets vittnesbörd kan undvika detta."
+    ],
+    "inference_editorial": "Alternativ omedelbar undersökning.",
+    "conclusion_reconstruction": "Medvetandet föreslås som källa till axiomens natur och ursprung.",
+    "alternative_reading_or_critique": "Introspektionen kan själv förutsätta normer.",
+    "status": "provisional_editorial_analysis"
+  },
+  {
+    "argument_id": "H-ORIG-001",
+    "section": "II",
+    "source": "Hartman / Åkerman 1801, § II",
+    "source_paragraphs": [
+      59,
+      61,
+      63,
+      65,
+      69
+    ],
+    "original_formulation_excerpt": "I. Si quaeritur fons principiorum istorum in campo Experientiae aut purae, aut inductione formatae.",
+    "philosophical_problem": "axiomens ursprung",
+    "explicit_premises_reconstruction": [
+      "Axiom måste komma någonstans ifrån.",
+      "Fyra vanliga förklaringar listas."
+    ],
+    "implicit_premises_editorial": [
+      "Indelningen täcker de rivaler som behöver bemötas."
+    ],
+    "inference_editorial": "Taxonomi och plan för vederläggning.",
+    "conclusion_reconstruction": "Erfarenhet, tradition, färdiga medfödda axiom och förutbestämmande former undersöks.",
+    "alternative_reading_or_critique": "Hybridteorier kan falla mellan kategorierna.",
+    "status": "provisional_editorial_analysis"
+  },
+  {
+    "argument_id": "H-IND-001",
+    "section": "III",
+    "source": "Hartman / Åkerman 1801, § III",
+    "source_paragraphs": [
+      76,
+      78,
+      80,
+      83
+    ],
+    "original_formulation_excerpt": "I. Ob Experientiae Particularitatem. Nam experientia nobis tantum tradit hanc vel illam rem, hoc vel illud rei attributum, aliud singulare post aliud; utique nihil absolute universale & necessarium.",
+    "philosophical_problem": "induktion och nödvändighet",
+    "explicit_premises_reconstruction": [
+      "Erfarenhet ger enskilda fall.",
+      "Den varierar.",
+      "Induktion sträcker sig analogiskt.",
+      "Erfarenhet visar inte att något inte kan vara annorlunda."
+    ],
+    "implicit_premises_editorial": [
+      "Absolut nödvändighet kan inte komma från fallibel generalisering."
+    ],
+    "inference_editorial": "Modal distinktion mellan är och måste vara.",
+    "conclusion_reconstruction": "Erfarenhet ensam grundar inte axiomens nödvändighet.",
+    "alternative_reading_or_critique": "Fallibel empirisk kunskap utesluts inte.",
+    "status": "provisional_editorial_analysis"
+  },
+  {
+    "argument_id": "H-TRAD-001",
+    "section": "IV",
+    "source": "Hartman / Åkerman 1801, § IV",
+    "source_paragraphs": [
+      92,
+      94,
+      98,
+      100
+    ],
+    "original_formulation_excerpt": "I. Axiomata non modo non nituntur fide historica, verum haec e contrario per axiomata aestimatur & dijudicatur, atque Axiomatum ope fit, ut multi homines a traditione parentum & institutis majorum recedant, inque aliam, valde ab iis diversam sententiam, religionem &c. transeant.",
+    "philosophical_problem": "tradition",
+    "explicit_premises_reconstruction": [
+      "Axiom används för att pröva tradition.",
+      "De sägs vara evidenta och nödvändiga.",
+      "De används även underförstått."
+    ],
+    "implicit_premises_editorial": [
+      "Kriteriets giltighet är oberoende av källan till inlärning."
+    ],
+    "inference_editorial": "Skiljer kriterium från auktoritetsvittnesbörd.",
+    "conclusion_reconstruction": "Tradition förklarar inte axiomens giltighet.",
+    "alternative_reading_or_critique": "Social inlärning kan ändå förklara förvärvet.",
+    "status": "provisional_editorial_analysis"
+  },
+  {
+    "argument_id": "H-INN-001",
+    "section": "V",
+    "source": "Hartman / Åkerman 1801, § V",
+    "source_paragraphs": [
+      110,
+      114,
+      116
+    ],
+    "original_formulation_excerpt": "I. Ideae, ex quibus constant axiomata, omnes sunt experiendo & abstrahendo acquisitae. Quod erit, puto, indubium cuique acutiori oculo naturam cognitionis adspici-",
+    "philosophical_problem": "medföddhet",
+    "explicit_premises_reconstruction": [
+      "Axiom består av erfarenhetsförvärvade föreställningar.",
+      "Det medfödda är en förmåga, inte kunskap."
+    ],
+    "implicit_premises_editorial": [
+      "Ett omdöme kan inte finnas utan sina beståndsdelar."
+    ],
+    "inference_editorial": "Skiljer förmåga från färdigt innehåll.",
+    "conclusion_reconstruction": "Färdiga axiom är inte medfödda; förmågan kan vara det.",
+    "alternative_reading_or_critique": "Epistemiskt a priori behöver inte vara temporalt före erfarenhet.",
+    "status": "provisional_editorial_analysis"
+  },
+  {
+    "argument_id": "H-SUBJ-001",
+    "section": "VI",
+    "source": "Hartman / Åkerman 1801, § VI",
+    "source_paragraphs": [
+      121,
+      125,
+      127,
+      129
+    ],
+    "original_formulation_excerpt": "I. Si axiomata a formis praestabilitis, insitis, & propterea etiam mere subjectivis, non necessariis, pendent; pretio etiam mere subjectivo, & vi cogitationes secundum legem, non ad verum inveniendum dirigente gaudeant, necesse est. Nam si hae formae essent a priori [priore] spiritibus datae, possent etiam esse aliae aliorum spirituum, adeoque possent aliis & sibi invicem contrariis axiomatibus [axiomatis] alii uti. Quapropter in illis nihil esset necessario veri & naturae rerum respondentis. Rationi itaque omne in indaganda rerum atque veritatum natura pretium denegaretur: certum esset omnino nihil praeter exsistentiam nostrarum incertarum cogitationum: & Scepticismus suum ad coelum [caelum] attolleret caput.",
+    "philosophical_problem": "subjektiva former",
+    "explicit_premises_reconstruction": [
+      "Kontingenta subjektiva former kan variera mellan väsen.",
+      "Bevis för dem använder de ifrågasatta principerna."
+    ],
+    "implicit_premises_editorial": [
+      "Objektiv giltighet kräver invarians över möjliga kunskapssubjekt."
+    ],
+    "inference_editorial": "Reductio mot kontingenta former.",
+    "conclusion_reconstruction": "Enbart sådana former kan inte grunda objektiv sanning.",
+    "alternative_reading_or_critique": "Subjektiva former kan vara nödvändiga snarare än kontingenta.",
+    "status": "provisional_editorial_analysis"
+  },
+  {
+    "argument_id": "H-METH-001",
+    "section": "VII",
+    "source": "Hartman / Åkerman 1801, § VII",
+    "source_paragraphs": [
+      133,
+      137,
+      138,
+      140,
+      142
+    ],
+    "original_formulation_excerpt": "Si vero tamen quaeritur, qua via fons Judiciorum absolute universalium & necessariorum sit investigandus; respondeo, nos illum fontem certe invenire tantum posse inquirendo in facultates animi essentiales & possibilitatem cognitionis",
+    "philosophical_problem": "möjlighetsvillkor",
+    "explicit_premises_reconstruction": [
+      "Kunskap förutsätter vissa väsentliga förmågor.",
+      "Medvetandets vittnesbörd är metodisk grund."
+    ],
+    "implicit_premises_editorial": [
+      "Dessa förmågor kan undersökas utan cirkulär demonstration."
+    ],
+    "inference_editorial": "Stegvis härledning från möjlighetsvillkor.",
+    "conclusion_reconstruction": "Undersök förmågorna och skilj innehåll från nödvändighet.",
+    "alternative_reading_or_critique": "Introspektion hos människor kanske inte generaliserar.",
+    "status": "provisional_editorial_analysis"
+  },
+  {
+    "argument_id": "H-CONS-002",
+    "section": "VIII",
+    "source": "Hartman / Åkerman 1801, § VIII",
+    "source_paragraphs": [
+      146,
+      150,
+      153
+    ],
+    "original_formulation_excerpt": "Cognitio, cujuscunque sit generis & naturae, non potest exsistere, nec locum habere, sine facultate sibi consciendi praesentium idearum praesentiam & qualitatem e{)}; quia cognitio nunquam potest esse in re cognita, neque in se ipsa, sed tan-",
+    "philosophical_problem": "medvetandets nödvändighet",
+    "explicit_premises_reconstruction": [
+      "Kunskap finns i subjektet.",
+      "Subjektet måste vara medvetet om sina föreställningar.",
+      "Förnekande/medgivande visar tänkande."
+    ],
+    "implicit_premises_editorial": [
+      "All genuin kunskap är medveten."
+    ],
+    "inference_editorial": "Argument från kunskapens subjektiva förekomst och reflexivitet.",
+    "conclusion_reconstruction": "Kunskap kräver medvetande.",
+    "alternative_reading_or_critique": "Omedveten eller dispositionell kunskap; självreferens räcker inte.",
+    "status": "provisional_editorial_analysis"
+  },
+  {
+    "argument_id": "H-COG-001",
+    "section": "VIII",
+    "source": "Hartman / Åkerman 1801, § VIII",
+    "source_paragraphs": [
+      155,
+      159,
+      162,
+      163
+    ],
+    "original_formulation_excerpt": "Conscii vero etiam sumus, quod ideas perceptas, non eodem, quo percipiuntur, tempore amittimus, sed eas intra mentem retinere, in conspectum mentis, occasione data, revocare, ad eas attendere, eas mutare, dividere, componere, inter se comparare, quid in quaque sit videre, valemus. Immo, sine cogitatione, cognitio non potest exsistere; cogitatio autem omnis nititur libera tractatione f) idearum & notionum in mente jam exsistentium. Quapropter, tum ex exsistentia cognitionis & cogitationis necessario sequitur, tum in mente,",
+    "philosophical_problem": "två väsentliga förmågor",
+    "explicit_premises_reconstruction": [
+      "Vi kan bevara och bearbeta föreställningar.",
+      "Tänkandet förutsätter fri bearbetning.",
+      "Kunskap förutsätter medvetenhet."
+    ],
+    "implicit_premises_editorial": [
+      "Inga ytterligare förmågor är väsentligen nödvändiga."
+    ],
+    "inference_editorial": "Nödvändighet och möjlighet till kunskap.",
+    "conclusion_reconstruction": "Medvetenhet och fri bearbetning krävs och möjliggör kunskap.",
+    "alternative_reading_or_critique": "Tillräcklighet och viljekrav behöver oberoende argument.",
+    "status": "provisional_editorial_analysis"
+  },
+  {
+    "argument_id": "H-CONS-003",
+    "section": "VIII",
+    "source": "Hartman / Åkerman 1801, § VIII",
+    "source_paragraphs": [
+      167
+    ],
+    "original_formulation_excerpt": "Cum Idea quaelibet in conspectu mentis adest, aut apprehensione proposita, aut mentis libertate provocata, aut quocunque modo nata; Conscientia semper in unaquaque tres res essentiales agnoscit, denotat & discernit: 1:o, quod revera adest & exsistit in conspectu mentis; 2:do, qualis sit, quatenus scil. [scilicet] intra orbem mentis est; & 3:tio, an inter eam & nostram subjectivam naturam intercedat harmonia aut disharmonia. Quorum primum dat nobis omne absolute necessarium & universale, & propterea etiam judicia de quibus nunc agitur; alterum tradit materiam sive argumentum cognitionis; tertium vero est fundamentum felicitatis & moralitatis. His autem duobus missis, ad primum illustrandum & demonstrandum adgredimur.",
+    "philosophical_problem": "medvetandets tre aspekter",
+    "explicit_premises_reconstruction": [
+      "Medvetandet urskiljer närvaro, beskaffenhet och harmoni."
+    ],
+    "implicit_premises_editorial": [
+      "Närvaro har annan epistemisk status än kvalitet."
+    ],
+    "inference_editorial": "Tredelning av medvetandets innehåll.",
+    "conclusion_reconstruction": "Närvaro ger axiom; beskaffenhet innehåll; harmoni moral och lycksalighet.",
+    "alternative_reading_or_critique": "Tredelningens uttömmande karaktär är inte visad.",
+    "status": "provisional_editorial_analysis"
+  },
+  {
+    "argument_id": "H-AXIOM-001",
+    "section": "IX",
+    "source": "Hartman / Åkerman 1801, § IX",
+    "source_paragraphs": [
+      171,
+      173,
+      184,
+      186
+    ],
+    "original_formulation_excerpt": "Ut eo attentius animum ad originem judiciorum absolute universalium & necessariorum advertere possimus, debemus in illis separatim considerare duas partes essentiales & ad nostrum propositum pertinentes: Argumentum & Certitudinem.",
+    "philosophical_problem": "innehåll och visshet",
+    "explicit_premises_reconstruction": [
+      "Begrepp förvärvas via erfarenhet och abstraktion.",
+      "Medvetandets akt är nödvändig för kunskap."
+    ],
+    "implicit_premises_editorial": [
+      "Axiomets modalitet beror på denna akt, inte på innehållets härkomst."
+    ],
+    "inference_editorial": "Dubbelt ursprung, innehåll respektive visshet.",
+    "conclusion_reconstruction": "Erfarenheten ger innehåll, medvetandet nödvändig visshet.",
+    "alternative_reading_or_critique": "En nödvändig akt kan inte utan vidare överföra modalitet till ett omdöme.",
+    "status": "provisional_editorial_analysis"
+  },
+  {
+    "argument_id": "H-LOG-002",
+    "section": "IX",
+    "source": "Hartman / Åkerman 1801, § IX",
+    "source_paragraphs": [
+      188,
+      192
+    ],
+    "original_formulation_excerpt": "Nam, cum ideam in mente sentio praesentem, h. e. cum ejus sentio actualem exsistentiam, non possum negare exsistentiam, quam ita immediate sentio. Hic sensus, qui non est nisi conscientia effectivae praesentiae, & in mentis conspectu actualis exsistentiae praesentium idearum, cujuscunque sint generis, verbis expressus, primum dat omnium principiorum, ultimum axioma & judicium universalis<<s>>imum: Quod est, est revera, h. e. aliquid non potest simul esse & non esse.",
+    "philosophical_problem": "icke-motsägelse",
+    "explicit_premises_reconstruction": [
+      "Närvarande föreställning förnims som faktiskt existerande.",
+      "Den förnumna existensen kan inte förnekas."
+    ],
+    "implicit_premises_editorial": [
+      "Detta gäller allt varande, inte bara mentala föreställningar."
+    ],
+    "inference_editorial": "Generalisering från medvetandeakt.",
+    "conclusion_reconstruction": "Något kan inte samtidigt vara och inte vara.",
+    "alternative_reading_or_critique": "Övergång från psykologisk omöjlighet till logisk/ontologisk nödvändighet.",
+    "status": "provisional_editorial_analysis"
+  },
+  {
+    "argument_id": "H-CAUS-002",
+    "section": "IX",
+    "source": "Hartman / Åkerman 1801, § IX",
+    "source_paragraphs": [
+      194,
+      196,
+      197,
+      201
+    ],
+    "original_formulation_excerpt": "Eodem modo, ubi clare sentimus nihil esse, ibi aliquid sentire non possumus; & propterea, quia nihil est nihil, non possumus credere aliquid ibi esse. Qui sensus non-ex<<s>>istentiae oppositae exsistentiae, aut conscientiae indubium testimonium de absentia omnis realitatis, fundamentum est principii caussalitatis, hac scil. [scilicet] ratione.",
+    "philosophical_problem": "kausalitetsprincipens ursprung",
+    "explicit_premises_reconstruction": [
+      "Rent intet saknar realitet och kraft.",
+      "Intet kan inte verka eller bli något."
+    ],
+    "implicit_premises_editorial": [
+      "Varje tillblivelse kräver ett uttömmande orsaksalternativ.",
+      "En orsak är tillräcklig."
+    ],
+    "inference_editorial": "Från ex nihilo nihil till allmän kausalitet.",
+    "conclusion_reconstruction": "Allt som blir till har materiell eller verkande orsak; allt har tillräcklig orsak.",
+    "alternative_reading_or_critique": "Kausalitet och tillräcklighet är starkare än definitionen av intet.",
+    "status": "provisional_editorial_analysis"
+  },
+  {
+    "argument_id": "H-PERC-002",
+    "section": "IX",
+    "source": "Hartman / Åkerman 1801, § IX",
+    "source_paragraphs": [
+      174,
+      178,
+      182
+    ],
+    "original_formulation_excerpt": "h) Cum his concedo argumentum axiomatum, vel potius, ut accuratius exprimam rei naturam, ideas, quibus constant axiomata ex experientia derivari debere; mihi objici & obverti",
+    "philosophical_problem": "variation mellan subjekt",
+    "explicit_premises_reconstruction": [
+      "Sinnesorgan och subjektiva tillstånd kan ge olika föreställningar.",
+      "Föreställningarnas existens är gemensam."
+    ],
+    "implicit_premises_editorial": [
+      "Axiom gäller existens oberoende av kvalitet."
+    ],
+    "inference_editorial": "Invarians trots variation och villkorad objektutsaga.",
+    "conclusion_reconstruction": "Samma grundprinciper kan gälla trots olika upplevelser.",
+    "alternative_reading_or_critique": "Invarians garanterar inte korrekt korrespondens.",
+    "status": "provisional_editorial_analysis"
+  },
+  {
+    "argument_id": "H-MATH-001",
+    "section": "IX",
+    "source": "Hartman / Åkerman 1801, § IX",
+    "source_paragraphs": [
+      205,
+      207,
+      209,
+      213
+    ],
+    "original_formulation_excerpt": "Res uni eidemque rei aequales, inter se sunt aequales, axioma est mathematicum, in quo propositae sunt tres res, A, B, C. Quarum A, quoniam aequalis est tÁ B, eandem habet magnitudinem ac B: & quoniam C aequalis etiam est tÁ B, conscientia immediate percipit eandem in omnibus magnitudinem; quare testatur tÁn A etiam & tÁn C inter se esse aequales, non ex regula quadam, sed quoniam immediate perspicit eandem magnitudenem esse in utraque.",
+    "philosophical_problem": "matematiska axiom",
+    "explicit_premises_reconstruction": [
+      "A och C har samma storlek som B.",
+      "A = B + x med x något."
+    ],
+    "implicit_premises_editorial": [
+      "Likhet är transitiv.",
+      "x är positiv i en additiv ordnad storhetsstruktur."
+    ],
+    "inference_editorial": "Omedelbar insikt i likhet och delning.",
+    "conclusion_reconstruction": "A = C; A > B.",
+    "alternative_reading_or_critique": "Dessa strukturella antaganden följer inte av icke-motsägelse ensam.",
+    "status": "provisional_editorial_analysis"
+  },
+  {
+    "argument_id": "H-NEC-001",
+    "section": "X",
+    "source": "Hartman / Åkerman 1801, § X",
+    "source_paragraphs": [
+      219,
+      223
+    ],
+    "original_formulation_excerpt": "Hujusmodi judicia, (quae scil. [scilicet] immediate conscientia nituntur) sunt necessario universalia, quoniam semper in conscientia adsunt, & neque ulla idea, neque ulla cogitatio potest esse in mente, ut scil. [scilicet] menti obversans & ab ea possessa, nisi simul mens earum exsistentiae aut non-exsistantiae [non-exsistentiae] sibi sit [sic?] conscia, ac igitur, haec judicia semper in promptu sunt & ad omnem partem cognitionis aeque bene adplicari & referri possunt – itaque sunt maxime, & e rei ipsius natura Universalia. Absolute vero Necessaria sunt, quoniam omnis cognitio subdita est illi legi, ut non possit locum habere, nisi ens cognoscens sibi illius sit conscium, i. e. nisi ideae, ex quibus constat cognitio, ut in conspectu mentis exsistentes aut non-",
+    "philosophical_problem": "allmängiltighet och nödvändighet",
+    "explicit_premises_reconstruction": [
+      "All kunskap förutsätter medvetande.",
+      "Axiom härstammar omedelbart från det."
+    ],
+    "implicit_premises_editorial": [
+      "Förmågan är närvarande i varje fall."
+    ],
+    "inference_editorial": "Överföring av nödvändighet från villkor till princip.",
+    "conclusion_reconstruction": "Axiomen är nödvändiga inom kunskapen.",
+    "alternative_reading_or_critique": "Modal överföring behöver försvaras.",
+    "status": "provisional_editorial_analysis"
+  },
+  {
+    "argument_id": "H-RULE-001",
+    "section": "XI",
+    "source": "Hartman / Åkerman 1801, § XI",
+    "source_paragraphs": [
+      229,
+      231,
+      233
+    ],
+    "original_formulation_excerpt": "Ex dictis autem quisque facile potest videre, Axiomata, respectu sui fundamenti & internae suae naturae, non esse regulas ante occasionem eis utendi pro certis constitutas, & cogitationem dirigentes, sed conscientiae apprehensiones, terminis expressas, quae immediate adsunt in quaque occasione ubi tali utamur principio.",
+    "philosophical_problem": "implicit regelanvändning",
+    "explicit_premises_reconstruction": [
+      "Axiom föreligger som uppfattningar vid användning.",
+      "De uttrycks ibland för att övertyga andra."
+    ],
+    "implicit_premises_editorial": [
+      "Uppfattningen är grundläggande för explicit formulering."
+    ],
+    "inference_editorial": "Skiljer akt från uttryckt regel.",
+    "conclusion_reconstruction": "Axiom är inte färdiga explicit styrande regler.",
+    "alternative_reading_or_critique": "En implicit regelstruktur kan ändå föregå akten.",
+    "status": "provisional_editorial_analysis"
+  },
+  {
+    "argument_id": "H-OBJ-001",
+    "section": "XII",
+    "source": "Hartman / Åkerman 1801, § XII",
+    "source_paragraphs": [
+      237,
+      241,
+      243,
+      244,
+      266
+    ],
+    "original_formulation_excerpt": "Sed quaestio accuratiore examine digna, e dictis & e postulatis rationis oritur enodanda, de pretio & veritate objectiva, quae sit in axiomatibus [axiomatis] vel principiis rationis. Scimus quidem ejusmodi Judicia, a conscientia (ut fundamento omnis",
+    "philosophical_problem": "objektiv giltighet",
+    "explicit_premises_reconstruction": [
+      "Medvetandet är nödvändigt och gemensamt.",
+      "Axiom härstammar från medvetandet.",
+      "Korrekt slutsats ur säkra data sägs motsvara ting."
+    ],
+    "implicit_premises_editorial": [
+      "Gemensamma nödvändiga villkor ger objektiv sanning."
+    ],
+    "inference_editorial": "Från nödvändiga villkor via invarians till objektiva kriterier.",
+    "conclusion_reconstruction": "Axiom har objektivt värde inom kunskapens område.",
+    "alternative_reading_or_critique": "Sanna premisser krävs; invarians är inte korrespondens.",
+    "status": "provisional_editorial_analysis"
+  },
+  {
+    "argument_id": "H-INV-001",
+    "section": "XII",
+    "source": "Hartman / Åkerman 1801, § XII",
+    "source_paragraphs": [
+      245,
+      249,
+      250,
+      252,
+      254,
+      256,
+      264,
+      266
+    ],
+    "original_formulation_excerpt": "k) Hoc loco, ubi asserere audeamus axiomata esse omnibus spiritibus eadem, sermo tantum est de ultimis axiomatibus, primis principiis, quae scil. [scilicet] immediate oriuntur e conscientia exsistentiae & non-exsistentiae idearum; cujus generis (ut antea demonstratum est) sunt principia contradictionis & caussalitatis, quibus etiam alia quaedam addi possunt. Si vero est quaestio de caeteris [ceteris] axiomatibus [axiomatis], qu{a}e ad unam aut aliam tantum partem cognitionis possibilis pertineant, idem de iis praedicari non plane potest. Nam quamquam eorum certitudo immediate pendet e conscientia; eorum tamen exsistentia",
+    "philosophical_problem": "subjektöverskridande invarians",
+    "explicit_premises_reconstruction": [
+      "Alla axiom har samma grund.",
+      "Innehåll kan skilja sig mellan subjekt.",
+      "Samma föreställningar sägs ge samma axiom."
+    ],
+    "implicit_premises_editorial": [
+      "Medvetandets grundakt är identisk."
+    ],
+    "inference_editorial": "Invarians av grund och villkorad variation av innehåll.",
+    "conclusion_reconstruction": "Yttersta principerna är desamma för alla kunskapssubjekt.",
+    "alternative_reading_or_critique": "En gemensam grund behöver inte ensamt garantera unik regeluppsättning.",
+    "status": "provisional_editorial_analysis"
+  },
+  {
+    "argument_id": "H-DIV-001",
+    "section": "XII",
+    "source": "Hartman / Åkerman 1801, § XII",
+    "source_paragraphs": [
+      258,
+      262,
+      274
+    ],
+    "original_formulation_excerpt": "5. Omnia igitur omnium spirituum, qui exsistentia non modo fruantur, sed etiam frui possint, axiomata (&",
+    "philosophical_problem": "teologisk grund för objektivitet",
+    "explicit_premises_reconstruction": [
+      "Gud bejakas som fullkomligt vetande väsen.",
+      "Alla vetande väsen har samma axiom."
+    ],
+    "implicit_premises_editorial": [
+      "Det fullkomligt vetande väsendets axiom är objektivt sanna."
+    ],
+    "inference_editorial": "Från delade axiom med Gud till objektiv giltighet.",
+    "conclusion_reconstruction": "Människans grundaxiom har fullkomligt objektivt värde.",
+    "alternative_reading_or_critique": "Guds existens är premiss i denna passage, inte slutsats.",
+    "status": "provisional_editorial_analysis"
+  },
+  {
+    "argument_id": "H-REAS-001",
+    "section": "XII",
+    "source": "Hartman / Åkerman 1801, § XII",
+    "source_paragraphs": [
+      268,
+      272
+    ],
+    "original_formulation_excerpt": "8. Praeterea monendum puto, axiomatum omnium esse proprium, esse principia non intellectus, sed rationis,",
+    "philosophical_problem": "förstånd och förnuft",
+    "explicit_premises_reconstruction": [
+      "Förståndet ser vad föreställningen innehåller.",
+      "Förnuftet drar slutsatser om föremål ur det givna."
+    ],
+    "implicit_premises_editorial": [
+      "Slutledningar kan inordnas under nödvändiga principer."
+    ],
+    "inference_editorial": "Arbetsdelning mellan två förmågor.",
+    "conclusion_reconstruction": "Axiom är förnuftets, inte förståndets, principer.",
+    "alternative_reading_or_critique": "Vad garanterar att det givna är korrekt om föremålet?",
+    "status": "provisional_editorial_analysis"
+  },
+  {
+    "argument_id": "H-REG-001",
+    "section": "XII",
+    "source": "Hartman / Åkerman 1801, § XII",
+    "source_paragraphs": [
+      276,
+      278,
+      282
+    ],
+    "original_formulation_excerpt": "III. Axiomatum (ultimorum imprimis) demonstrare falsitatem maxime esset absurdum; quoniam eorum tantum ope demonstratio locum habere potest, & eorum principio, ipsa scil. [scilicet] sibi consciendi facultate, omnis cognitionis exsistentia nititur, tanquam unico suo fundamento.",
+    "philosophical_problem": "konstitutiv status",
+    "explicit_premises_reconstruction": [
+      "Bevis kräver axiom.",
+      "All kunskap grundas i medvetandeförmågan."
+    ],
+    "implicit_premises_editorial": [
+      "Att inte kunna förneka principen utan den visar dess oumbärlighet."
+    ],
+    "inference_editorial": "Argument om självförutsättning.",
+    "conclusion_reconstruction": "Axiom är konstitutiva och inte bara regulativa.",
+    "alternative_reading_or_critique": "Oumbärlighet för ett system visar inte att varje axiom är ontologiskt sant.",
+    "status": "provisional_editorial_analysis"
+  },
+  {
+    "argument_id": "H-FINAL-001",
+    "section": "XIII",
+    "source": "Hartman / Åkerman 1801, § XIII",
+    "source_paragraphs": [
+      286
+    ],
+    "original_formulation_excerpt": "Rationibus igitur allatis fretus, adstruere audeo, contra Empiristas, axiomata non tantum non esse, ut per inductionem ex sensualibus formata, incertissimam cognitionis nostrae partem (ut statuerunt eorum crassiores), sed e contrario, absolutissima gaudere universalitate & necessitate; contra Criticos, ea vim objectivam veritatem dijudicandi habere; contraque omnes, qui eorum pretium imminuere conentur, ea supra omnem dubitationem esse, ut conditiones, sub quibus cognitio est possibilis.",
+    "philosophical_problem": "avhandlingens slutsatser",
+    "explicit_premises_reconstruction": [
+      "Tidigare argument mot empirister och kritiker."
+    ],
+    "implicit_premises_editorial": [
+      "Tidigare härledningar är hållbara."
+    ],
+    "inference_editorial": "Sammanfattning av tre huvudsakliga teser.",
+    "conclusion_reconstruction": "Absolut allmängiltighet, objektiv kraft och otvivelaktighet som villkor för kunskap.",
+    "alternative_reading_or_critique": "Beror på öppna frågor i § IX och XII.",
+    "status": "provisional_editorial_analysis"
+  }
+]

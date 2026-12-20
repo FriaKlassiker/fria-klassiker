@@ -1,0 +1,86 @@
+{
+  "work_id": "miltopaeus_platinus_1665",
+  "pilot_id": "004",
+  "stem": "Miltopaeus_Platinus_1665",
+  "title_latin": "De abstractione et conceptu, eorumq; usu",
+  "title_swedish": "Om abstraktion och begrepp samt deras användning",
+  "source_file": "miltopaeus1665_2.pdf",
+  "source_library_id": "libfile_5473ce8a31208191b80b416973c0999a",
+  "transcription_directory": "/workspace/scratch/1c7106723a80/tmp/miltopaeus/package/Miltopaeus_Platinus_1665_transkription_v0.1",
+  "roles": "Martinus Miltopoeus, preses; Petrus Sven. Platinus, respondent",
+  "date_printed": "14 oktober 1665",
+  "source_locator": "Titelblad och redaktionellt numrerade textsidor [1]–[24] i den bifogade PDF-filen, PDF-sidor 1–14; originalet saknar tryckt sidnumrering",
+  "introduction": [
+    "Denna arbetsöversättning omfattar hela den tryckta skriften: titelblad, motto, avhandlingens fyrtio avsnitt, avslutande lovprisning och de två lyckönskningarna. Den följer den bildkontrollerade transkriptionen v0.1. Texten är en första läsning för Fria Klassiker; redaktionella kommentarer och argumentrekonstruktioner är skilda från översättningen.",
+    "Avhandlingen undersöker hur abstraktion och begrepp samverkar i kunskapen. Abstraktionen avskiljer vissa bestämningar så att en sak kan uppfattas ur en bestämd synvinkel. Begreppet representerar det som förståndet uppfattar. Mottot säger att vi genom abstraktionen når sanningen och genom begreppet äger den; denna skillnad utvecklas genom definitioner, invändningar, svar och tillämpningar.",
+    "Texten hävdar att saken är mått för det mänskliga förståndets kunskap och att förståndet kan ta miste (§ II). Senare beskrivs en kedja från yttre sinnen genom det gemensamma sinnet och fantasin till det verksamma och det mottagande förståndet (§ XXXII). Detta är avhandlingens historiska teori. Översättningen behåller dess särskilda termer, så att den kan undersökas utan att göras om till en nutida modell av perception.",
+    "Teologiska exempel och förutsättningar bär flera resonemang, bland annat om det oskapade varandet, allmänbegrepp och individkunskap. De återges tillsammans med den övriga argumentationen. Titelbladets roller preses och respondent används inte som ett självständigt bevis för författarskap. Bibliografiska hänvisningar följer originalet; de citerade verken har inte kollationerats separat."
+  ],
+  "conventions": [
+    "Översättningen är fullständig och textnära, med modern svensk meningsbyggnad där latinets långa perioder behöver delas. Textnära översättning, läsutgåva och kommenterad version bygger på samma svenska grundtext; de är inte tre oberoende översättningar.",
+    "Förstånd, begrepp, abstraktion och distinkt kunskap används som bärande termer. Species betyder art i logiska indelningar men föreställningsform i beskrivningen av varseblivning. Varje val ska bedömas i sitt sammanhang; en gemensam termlista ersätter inte tolkning.",
+    "Formellt begrepp avser den föreställningsform genom vilken förståndet uppfattar. Objektivt begrepp avser saken såsom den är föremål för begreppet; objektivt betyder därför inte automatiskt opartiskt eller säkert. Subjectum återges efter funktion med bärare, ämne eller logiskt subjekt.",
+    "Numrerade avsnitt och tryckets huvudrubriker följer originalet. Svenska innehållsrubriker, förklaringar inom hakparentes, kommentarer och argumentanalyser är redaktionella tillägg. Ursprungliga hänvisningar och religiösa formuleringar återges i översättningen.",
+    "Källans osäkra läsningar och misstänkta tryckfel rättas inte tyst. Ett tolkningsförslag som ljus i Wexionius vers markeras uttryckligen som osäkert. Förkortade verkhänvisningar lämnas identifierbara utan att obekräftade bibliografiska uppgifter läggs till.",
+    "Sidhänvisningar avser transkriptionens redaktionella numrering [1]–[24], eftersom den tryckta skriften saknar sidnummer. De är inte detta dokuments sidnummer. Passage-ID:n binder samman svensk text, exakt latinsk transkription, PDF-sida och redaktionell analys.",
+    "Handskrivna anteckningar hålls skilda från det tryckta verket. Den tidigare transkriptionens läsnoter, sidkarta och osäkerheter följer med paketet. Saknade eller oläsliga ord fylls inte ut som om de vore säkert avlästa."
+  ],
+  "overview": [
+    {
+      "sections": "I–III",
+      "topic": "Kunskapens föremål och sanningsmått",
+      "claim": "Sakerna sägs vara möjliga att känna och utgöra mått för det mänskliga förståndets kunskap; människans förstånd kan ta miste."
+    },
+    {
+      "sections": "IV–XXI",
+      "topic": "Abstraktionens innebörd och indelningar",
+      "claim": "Texten avgränsar olika slags abstraktion och deras förhållande till materia, individbestämningar och vetenskaper."
+    },
+    {
+      "sections": "XXII–XXIV",
+      "topic": "Abstraktionens användning",
+      "claim": "Distinktionerna tillämpas bland annat på relationer, alstring och skillnaden mellan substanser och accidenser."
+    },
+    {
+      "sections": "XXV–XXXIV",
+      "topic": "Begrepp, representation och förstånd",
+      "claim": "Begreppet definieras, dess formella och objektiva betydelser skiljs åt och kunskapens förlopp beskrivs genom sinnenas och förståndets verksamhet."
+    },
+    {
+      "sections": "XXXV–XL",
+      "topic": "Individkunskap, begreppsindelningar och användning",
+      "claim": "Invändningar mot förståndets kunskap om enskilda ting bemöts; olika begrepp skiljs åt och deras nödvändighet för kunskap framhålls."
+    },
+    {
+      "sections": "Sluttexter",
+      "topic": "Två akademiska lyckönskningar",
+      "claim": "Olaus Wexionius och Magnus Baaz berömmer respondentens lärdom, studier och förtjänster."
+    }
+  ],
+  "process_observations": [
+    "Flera av de viktigaste orden är flertydiga. Species, subjectum, ratio och conceptus behöver lokala användningsanvisningar, inte en mekanisk ersättningstabell.",
+    "Pneumatica betecknar här läran om andliga väsen. Samma ordstam finns i Hasselboms antlia pneumatica, luftpumpen. En gemensam ordbok över många verk måste därför lagra betydelse och textmiljö.",
+    "Invändning och svar måste hållas ihop vid uppdelning för översättning. Annars kan ett påstående som avhandlingen bemöter felaktigt bli läst som dess egen slutsats.",
+    "Teologiska premisser är en del av argumenten och behöver bevaras även när det moderna läsintresset gäller perception, representation och kunskap.",
+    "Ett sannolikt ord i en lovvers är inte detsamma som ett avläst ord. Konjekturen lumina behöver vara synlig bredvid transkriptionens preliminära Lamina även om svenskans ljus låter naturligt.",
+    "Sid- och radgränser får inte styra argumentens uppdelning. Den radtrogna avskriften och den sammanförda texten behövs parallellt för att granskaren både ska kunna läsa och kontrollera.",
+    "Denna pilot ger konkreta granskningsfall, men inga uppmätta resultat för öppna modeller. Effektivitet och kvalitet måste senare bedömas mot ett separat granskat urval och med registrerad granskningstid."
+  ],
+  "translation_parts": [
+    "translation_miltopaeus_front.json",
+    "translation_miltopaeus_I_XIV.json",
+    "translation_miltopaeus_XV_XXVII.json",
+    "translation_miltopaeus_XXVIII_XL.json"
+  ],
+  "review_status": "Samtliga förtexter och §§ I–XL AI-granskade mot den latinska transkriptionen; kvarstående tolkningsfrågor markerade",
+  "review_findings": [
+    "Grundöversättningen av samtliga fyrtio avsnitt, båda lyckönskningarna och hela doxologin har lästs mot latinet.",
+    "Förtexterna, §§ I–XIV och §§ XV–XXVII har dessutom genomgått separata AI-granskningar utan nya säkra materiella fel.",
+    "Formellt begrepp beskrivs som föreställningsform enligt §§ XXVII och XXX, utan att en allmän läroboksdefinition som tankeakt skrivs in.",
+    "Baaz præsagia läses som det som gåvorna förebådar; den kontextuella genitivtolkningen kommenteras.",
+    "Invändningar och svar samt citerade författares uppfattningar hålls isär, särskilt i XVII–XXI och XXVIII–XXXV.",
+    "Lamina/lumina, communibus, Habitu primorum principiorum och andra öppna uttryck förblir markerade för fortsatt granskning.",
+    "Tryckavvikelser som ed materiam, donceptus och intelligibilibus har explicita noter; latinets underlag är bevarat.",
+    "Indifferens, species, subjectum och ratio formalis samordnas efter funktion; ska används i den svenska löptexten."
+  ]
+}

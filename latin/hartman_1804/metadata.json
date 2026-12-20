@@ -1,0 +1,85 @@
+{
+  "id": "hartman_1804",
+  "pilot_id": "002",
+  "version": "0.1",
+  "language_original": "lat (with de, en, fr and Greek quotations)",
+  "language_translation": "sv",
+  "author_on_title_page": "Gabriel Israel Hartman",
+  "respondents": [
+    {
+      "part": "I",
+      "name": "Andreas Lundgren",
+      "date": "1804-11-28"
+    },
+    {
+      "part": "II",
+      "name": "Carl Gabriel Westzynthius",
+      "date": "1804-12-05"
+    },
+    {
+      "part": "III",
+      "name": "Johan Adam Edman",
+      "date": "1804-12-15"
+    },
+    {
+      "part": "IV",
+      "name": "Adolf Simon Appelgren",
+      "date": "1804-12-18"
+    }
+  ],
+  "title_latin": "Specimen philosophicum de differentia notionum instrumentalium et realium",
+  "title_swedish": "Om skillnaden mellan instrumentella och reala begrepp",
+  "institution": "Kungliga Akademien i Åbo",
+  "place": "Åbo",
+  "printer": "Frenckellska tryckeriet",
+  "date": "1804",
+  "source_files": [
+    {
+      "part": "I",
+      "path": "sources/taafha1_0.docx",
+      "sha256": "3c5ad4add9357acc8a49e6ae60843f534b83986bb38acef039e5d1ea2578ddfc",
+      "original_main_pages": "1–16"
+    },
+    {
+      "part": "II",
+      "path": "sources/taafha1_1.docx",
+      "sha256": "e272a5eb030426824abccfb6b9bf6b45bcb1cf8f7d68590b42207c9132051869",
+      "original_main_pages": "17–32"
+    },
+    {
+      "part": "III",
+      "path": "sources/faafha1.docx",
+      "sha256": "f0ebf136f561bb7c6e3d6e87f3a5ba99d2eea83743738ff48c320edcc7aaaffe",
+      "original_main_pages": "33–42"
+    },
+    {
+      "part": "IV",
+      "path": "sources/taafha2.docx",
+      "sha256": "35ea00f0145118948eac49cb42fb776f106778b1999b6ed44f898fea28900bc5",
+      "original_main_pages": "43–51"
+    }
+  ],
+  "source_kind": "four supplied DOCX transcriptions (not independent collation)",
+  "original_facsimile": null,
+  "original_page_markers": "printed page labels preserved in diplomatic extraction; page 32 [24] cited as 24 per original errata",
+  "transcription_verification": "Q0",
+  "translation_verification": "Q0",
+  "scope": "all authorial title pages, dedication, epigraph, introduction, §§ 1–7 across parts I–IV, all supplied authorial notes and original errata; later summaries separately",
+  "normalization": "only selected existing explicit orthographic/editorial corrections and unambiguous letter inserts; obvious hyphenated word continuations joined within a mapped passage; uncertain marks retained; passages arranged in reading order",
+  "reading_edition": "same Swedish translation without apparatus or passage IDs, not independent",
+  "status": "initial working translation; unpublished",
+  "rights": "original 1804 work historical public-domain material; terms for supplied transcription and modern summaries not independently verified",
+  "source_paragraph_index": "zero-based per DOCX, including blank paragraphs; passage records list source filename, exact paragraph indices and printed page labels",
+  "counts": {
+    "source_text_paragraphs_covered": 269,
+    "translation_passages": 111,
+    "main_text_passages": 65,
+    "author_note_passages": 39,
+    "argument_records": 43,
+    "terminology_records": 70,
+    "alternative_readings": 41,
+    "normalization_operations": 106,
+    "swedish_translation_words": 18464
+  },
+  "bibliographic_verification": "title pages and supplied transcriptions only; original printing and citations not independently checked"
+}

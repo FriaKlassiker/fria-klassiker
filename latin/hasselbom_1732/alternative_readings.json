@@ -1,0 +1,142 @@
+[
+  {
+    "id": "H1732-TIT-Q01",
+    "passage_id": "H1732-TIT",
+    "anchor": "D. F. F. Q. S.",
+    "issue": "Den fullständiga böneformeln är inte utskriven.",
+    "proposal": "Behåll förkortningen tills den fullständiga formeln har kunnat beläggas."
+  },
+  {
+    "id": "H1732-DED-Q01",
+    "passage_id": "H1732-DED",
+    "anchor": "Dedikationens skymda radslut",
+    "issue": "Flera bokstäver ligger i bokfalsen; den svenska meningen bygger på de markerade latinska läsförslagen.",
+    "proposal": "Kontrollera mot en bättre bild om en sådan blir tillgänglig."
+  },
+  {
+    "id": "H1732-DED-Q02",
+    "passage_id": "H1732-DED",
+    "anchor": "Chiliarchæ locum Tenenti",
+    "issue": "Den svenska ämbetstiteln är en kontextuell återgivning, inte en separat verifierad tjänstebeteckning.",
+    "proposal": "Behåll överstelöjtnant som arbetsläsning och kontrollera den vid bibliografisk granskning."
+  },
+  {
+    "id": "H1732-I-Q01",
+    "passage_id": "H1732-I",
+    "anchor": "maximumqve ejus … ostendit usum",
+    "issue": "Pronomenet ejus kan syfta på den tredelade kunskapen eller närmare på den nyss presenterade begreppsliga åtskillnaden.",
+    "proposal": "Svenskans nyttan av detta lämnar referensen öppen i arbetsversionen. Undvik att lägga in en mer bestämd filosofisk tes utan kontroll av förlagan eller parallelltexten hos Wolff."
+  },
+  {
+    "id": "H1732-II-Q01",
+    "passage_id": "H1732-II",
+    "anchor": "parum sollicitus",
+    "issue": "Den latinska satsen växlar från kunskapen till en underförstådd person som är föga bekymrad om förklaringen.",
+    "proposal": "Behåll den uttryckliga svenska referenten den som stannar där i arbetsversionen; kontrollera gärna konstruktionen i en framtida filologisk granskning."
+  },
+  {
+    "id": "H1732-III-Q01",
+    "passage_id": "H1732-III",
+    "anchor": "arte fusoria",
+    "issue": "Uttrycket kan betona gjutning eller metallsmältning; texten specificerar inte vilket förfarande som avses.",
+    "proposal": "Gjutkonsten används i arbetsöversättningen. Vid en senare terminologisk kontroll kan smältkonsten eller smält- och gjutkonsten övervägas."
+  },
+  {
+    "id": "H1732-III-Q02",
+    "passage_id": "H1732-III",
+    "anchor": "subinde latentium",
+    "issue": "Subinde kan ge en tidslig nyans som ibland eller återkommande; gränsen mellan de två kunskapsformerna är samtidigt beroende av tillgängliga hjälpmedel.",
+    "proposal": "Behåll ibland är dolt för oss och undvik att göra det fördolda till något som principiellt inte kan observeras."
+  },
+  {
+    "id": "H1732-IV-Q01",
+    "passage_id": "H1732-IV",
+    "anchor": "cognitionem abstracte consideratam; nullas … limites",
+    "issue": "Det är oklart hur starkt gränslösheten ska förstås: som en egenskap hos kunskapens begrepp eller som en hållning till undersökningens fortsättning.",
+    "proposal": "Arbetsöversättningen bevarar ordalydelsen. Kommentaren skiljer den från en tes om att människan faktiskt kan få fullständig kunskap om alla orsaker."
+  },
+  {
+    "id": "H1732-V-Q01",
+    "passage_id": "H1732-V",
+    "anchor": "Geometriæ Elementis",
+    "issue": "Formuleringen kan avse elementär geometri generellt eller en särskild etablerad framställning.",
+    "proposal": "Behåll den neutrala översättningen tills en eventuell förlaga har identifierats."
+  },
+  {
+    "id": "H1732-V-Q02",
+    "passage_id": "H1732-V",
+    "anchor": "Wolff. hor. subs §. 7.",
+    "issue": "Förkortningen och citatets exakta utsträckning är inte bibliografiskt verifierade i detta arbete.",
+    "proposal": "Behåll hänvisningen som tryckt och jämför vid senare granskning med den åsyftade Wolfftexten innan en utvecklad titel eller exakta citatgränser införs."
+  },
+  {
+    "id": "H1732-V-Q03",
+    "passage_id": "H1732-V",
+    "anchor": "ex eo, quod … ex alto decidat, directe demonstrat",
+    "issue": "Det anges inte vilka ytterligare bestämningar av den fallande kroppen eller rörelsen som demonstrationen ska utgå från.",
+    "proposal": "Översätt relationen utifrån att ordagrant och håll den kritiska frågan om saknade premisser i kommentaren, inte i originalets löptext."
+  },
+  {
+    "id": "H1732-VI-Q01",
+    "passage_id": "H1732-VI",
+    "anchor": "vis inertiæ",
+    "issue": "Avsnittet anger inte närmare vilken teknisk bestämning av tröghetskraft som förutsätts.",
+    "proposal": "Behåll tröghetskraft i arbetsöversättningen och undersök termens närmare innehåll först vid en senare naturfilosofisk kommentar."
+  },
+  {
+    "id": "H1732-VII-Q01",
+    "passage_id": "H1732-VII",
+    "anchor": "distinctam ejus exhauriamus ideam",
+    "issue": "Pronomenets syftning och den ganska starka bilden i exhauriamus är inte helt entydiga.",
+    "proposal": "Behåll den öppna syftningen i första versionen. Vid närmare granskning kan utveckla en uttömmande föreställning jämföras med alternativet fullt ut klargöra begreppet."
+  },
+  {
+    "id": "H1732-VIII-Q01",
+    "passage_id": "H1732-VIII",
+    "anchor": "ignota ab ignotis",
+    "issue": "Den tydliga tryckläsningen ger en oväntad upprepning.",
+    "proposal": "Behåll den bokstavliga formuleringen. En senare textkritisk behandling kan pröva exempelvis ignota a notis eller ignota ab cognitis, men dessa är rättelseförslag och inte belagda ord i det föreliggande trycket."
+  },
+  {
+    "id": "H1732-VIII-Q02",
+    "passage_id": "H1732-VIII",
+    "anchor": "subjective consideratorum",
+    "issue": "Med avseende på egenskapernas bärare är en kontextstödd tolkning, men uttryckets exakta omfattning är inte utvecklad här.",
+    "proposal": "Behåll den försiktiga översättningen betraktade hos sina bärare med kommentar; undvik att ersätta den med subjektivt värderade."
+  },
+  {
+    "id": "H1732-VIII-Q03",
+    "passage_id": "H1732-VIII",
+    "anchor": "⟦mathematicæ?⟧",
+    "issue": "Slutet av ordet är hoptryckt nära bokfalsen i transkriptionsunderlaget.",
+    "proposal": "Låt osäkerhetsmarkeringen stå kvar tills ett bättre bildunderlag eller en förnyad säker läsning finns."
+  },
+  {
+    "id": "H1732-IX-Q01",
+    "passage_id": "H1732-IX",
+    "anchor": "§. V.",
+    "issue": "Hänvisningen stämmer inte direkt med var den utförliga nyttodiskussionen återfinns.",
+    "proposal": "Bevara § V i huvudtexten och ange §§ VI–VII som redaktionell jämförelsehänvisning."
+  },
+  {
+    "id": "H1732-IX-Q02",
+    "passage_id": "H1732-IX",
+    "anchor": "fidelissima manuductrice",
+    "issue": "Vägvisarens referent är underförstådd.",
+    "proposal": "Behåll den öppna formuleringen i arbetsöversättningen; pröva möjliga syftningar vid en närmare analys av hur de tre kunskapsformerna kopplas ihop."
+  },
+  {
+    "id": "H1732-IX-Q03",
+    "passage_id": "H1732-IX",
+    "anchor": "cognitis⟦,?⟧",
+    "issue": "Skiljetecknet efter cognitis är osäkert i transkriptionen.",
+    "proposal": "Använd normal svensk kommatering för den föreslagna satsförbindelsen, men behåll originalets läsosäkerhet i den latinska parallelltexten och kontrollapparaten."
+  },
+  {
+    "id": "H1732-X-Q01",
+    "passage_id": "H1732-X",
+    "anchor": "philos. rationalem",
+    "issue": "Den avslutande hänvisningen är förkortad och ger ingen upplaga eller sida.",
+    "proposal": "Behåll förkortningen i arbetsöversättningen och identifiera hänvisningen separat om en senare utgåva ska få fullständig bibliografi."
+  }
+]

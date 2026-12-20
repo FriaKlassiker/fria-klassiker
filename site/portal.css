@@ -157,3 +157,64 @@ body.reading-night .edition-alert{background:#3b322c;color:#e8d1ab;border-color:
 .staten-ref-links a{font:650 .76rem system-ui,sans-serif;white-space:nowrap}
 .staten-page section[id^="stephanus-"]{scroll-margin-top:24px}
 @media(max-width:620px){.staten-collection-links{grid-template-columns:1fr}}
+
+/* Svensk filosofi på latin (1650–1850) */
+.latin-section{background:linear-gradient(180deg,#f2eadc 0%,#f8f4eb 100%);border-top:1px solid var(--line)}
+.latin-intro-strip{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:18px 22px;margin-bottom:28px;background:#fffaf0;border:1px solid #d8c6aa;border-left:4px solid var(--wine);border-radius:10px;font:500 .9rem/1.6 system-ui,sans-serif;color:#4a3f38}
+.latin-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.latin-visual{background:radial-gradient(circle at 55% 55%,#d5dde4,#e6dfd3 75%)}
+.latin-orig-title{font:italic .84rem/1.45 Georgia,serif;color:#6d5a4b;margin:0 0 10px!important}
+.latin-upcoming{margin-top:30px;padding:20px 24px;background:#fffcf6;border:1px solid var(--line);border-radius:12px}
+.latin-upcoming h3{font-size:1.18rem;margin:0 0 12px;color:var(--wine)}
+.latin-upcoming ul{margin:0;padding-left:20px;color:#544a42;font:.9rem/1.65 system-ui,sans-serif}
+.latin-upcoming li{margin-bottom:7px}
+.muted-note{color:#7c6f62}
+.stats-4{grid-template-columns:repeat(4,1fr)}
+.latin-wide-main{max-width:1040px!important}
+.latin-subtitle{font:italic 1.05rem/1.55 Georgia,serif;color:#6d5d51;margin:6px 0 18px!important;text-indent:0!important}
+.coming-soon-banner{padding:16px 20px;margin:0 0 22px;background:#edf2f5;border:1px solid #bfd0dc;border-left:4px solid #2b4a62;border-radius:8px;font:500 .9rem/1.6 system-ui,sans-serif;color:#22384a}
+.latin-meta-box p{text-indent:0!important;margin:0}
+.layer-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 24px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.layer-tab{border:1px solid #d4c4ae;background:#fffbf3;color:#54473e;border-radius:30px;padding:9px 15px;cursor:pointer;font:700 .78rem system-ui,sans-serif;transition:background .15s,color .15s}
+.layer-tab:hover{background:#efe4d2}
+.layer-tab[aria-selected="true"]{background:var(--wine);border-color:var(--wine);color:#fff}
+.layer-panel[hidden]{display:none!important}
+.layer-panel p{text-indent:0;margin:0 0 .95em}
+.panel-lead{font:500 .92rem/1.6 system-ui,sans-serif;color:#695d52;margin-bottom:18px!important}
+.panel-search-row{margin-bottom:16px}
+.par-list{display:flex;flex-direction:column;gap:14px}
+.par-row{background:#fffdf8;border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.par-meta{font:700 .73rem system-ui,sans-serif;color:#826d58;letter-spacing:.04em;margin-bottom:10px}
+.par-cols{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.par-col-label{font:700 .68rem system-ui,sans-serif;text-transform:uppercase;letter-spacing:.1em;color:var(--wine);margin-bottom:6px}
+.par-la{border-right:1px solid #ebe2d4;padding-right:16px}
+.par-col p{font-size:.95rem;line-height:1.65;margin:0!important}
+.latin-pre{background:#fffcf6;border:1px solid var(--line);border-radius:8px;padding:18px 20px;overflow-x:auto;font:400 .86rem/1.65 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre-wrap;color:#332d29}
+.latin-table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:#fffdf8}
+.latin-table{width:100%;border-collapse:collapse;font:400 .86rem/1.55 system-ui,sans-serif;text-align:left}
+.latin-table th{background:#efe6d7;color:#4a3b30;font-weight:750;padding:11px 13px;border-bottom:1px solid var(--line);white-space:nowrap}
+.latin-table td{padding:10px 13px;border-bottom:1px solid #eee5d8;vertical-align:top}
+.latin-table tbody tr:last-child td{border-bottom:0}
+.latin-table tbody tr[hidden]{display:none!important}
+.arg-card{background:#fffdf8;border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:14px}
+.arg-card[hidden]{display:none!important}
+.arg-head{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:8px;font:700 .74rem system-ui,sans-serif}
+.arg-id{background:var(--wine);color:#fff;padding:3px 9px;border-radius:4px}
+.arg-work{background:#efe6d7;color:#5a4636;padding:3px 9px;border-radius:4px}
+.arg-sec{color:#7c6d5f}
+.arg-card h4{font:600 1.06rem/1.35 Georgia,serif;margin:6px 0 10px;color:#302826}
+.arg-latin{margin:0 0 12px;padding:10px 14px;background:#f8f3e8;border-left:3px solid var(--gold);font:italic .9rem/1.55 Georgia,serif;color:#4b3f36}
+.arg-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:10px;font:.86rem/1.55 system-ui,sans-serif}
+.arg-grid ul{margin:5px 0 0;padding-left:18px}
+.arg-crit{color:#5e5045;font-size:.9rem}
+.method-two-col{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+body.reading-night .coming-soon-banner{background:#23313d;border-color:#3d566b;color:#d6e5f0}
+body.reading-night .layer-tab{background:#342d2d;border-color:#5b4d49;color:#e8dcc9}
+body.reading-night .layer-tab[aria-selected="true"]{background:#8d4548;border-color:#8d4548;color:#fff}
+body.reading-night .par-row,body.reading-night .arg-card,body.reading-night .latin-table-wrap,body.reading-night .latin-pre{background:#2a2526;border-color:#544748;color:#ebe3d5}
+body.reading-night .par-la{border-color:#4b3f40}
+body.reading-night .par-col-label,body.reading-night .arg-card h4{color:#f0cc99}
+body.reading-night .arg-latin{background:#332c2d;color:#e5d8c5}
+body.reading-night .latin-table th{background:#382f30;color:#f0cc99;border-color:#544748}
+body.reading-night .latin-table td{border-color:#423839}
+@media(max-width:860px){.latin-grid,.par-cols,.arg-grid,.method-two-col,.stats-4{grid-template-columns:1fr}.par-la{border-right:0;border-bottom:1px solid #ebe2d4;padding-right:0;padding-bottom:12px}}

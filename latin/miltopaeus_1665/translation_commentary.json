@@ -1,0 +1,1024 @@
+[
+  {
+    "id": "M1665-TIT-K01",
+    "passage_id": "M1665-TIT",
+    "anchor": "Q. F. F. Q. S.",
+    "text": "Formeln tolkas som Quod felix faustumque sit. Den svenska önskan är en upplösning av initialerna; originalet skriver inte ut orden. Bokstäverna är därför kvar så att upplösningen kan kontrolleras.",
+    "category": "textproblem"
+  },
+  {
+    "id": "M1665-TIT-K02",
+    "passage_id": "M1665-TIT",
+    "anchor": "MARTINO MILTOPOEO; PETRUS SVEN. PLATINUS",
+    "text": "Latinet anger Miltopoeus som preses och Platinus som respondent. Namnformen Miltopaeus i filnamn följer den tillhandahållna PDF-filens namn. Sven. lämnas som förkortning. Roller vid examinationen används inte som ett självständigt bevis för avhandlingens författarskap.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-TIT-K03",
+    "passage_id": "M1665-TIT",
+    "anchor": "Eloq. Prof. Ordinario; S. R. M. Stip.",
+    "text": "Den första titeln återges som ordinarie professor i vältalighet. Den senare förkortningen läses funktionellt som Hans Kungliga Majestäts stipendiat. Förkortningarna och deras upplösning är skilda åt i källkopplingen; ingen kompletterande tjänstehistorik har skrivits in.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-TIT-K04",
+    "passage_id": "M1665-TIT",
+    "anchor": "fautore & promotore suo ætatem colendo",
+    "text": "Välgörare och främjare återger de två hedersorden utan att här identifiera promotor med en särskild senare examensceremoni. Uttrycket om livslång vördnad syftar på respondentens förhållande till preses.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-EPI-K01",
+    "passage_id": "M1665-EPI",
+    "anchor": "Abstractione consequimur veritatem: conceptu possidemus eandem",
+    "text": "Mottot anger den arbetsfördelning som avhandlingen återkommer till: abstraktionen för fram till sanningen, medan begreppet gör att vi kan äga eller inneha den. Äger är medvetet nära possidemus; det ska inte ensamt läsas som ett bevis för ofelbar mänsklig kunskap.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-EPI-K02",
+    "passage_id": "M1665-EPI",
+    "anchor": "D. CALOV. GNOST. part. 1. c. 5. can. 2. p. m. 16.",
+    "text": "Hänvisningen bevaras i sin förkortade form. Calovius namnges också i avhandlingen, men den åsyftade utgåvan och den exakta citatöverensstämmelsen har inte kontrollerats separat.",
+    "category": "textproblem"
+  },
+  {
+    "id": "M1665-PRO-K01",
+    "passage_id": "M1665-PRO",
+    "anchor": "Προαύλιον",
+    "text": "Det grekiska ordet betecknar bokstavligen en förgård. Som rubrik för ett inledande avsnitt får det här den funktionella svenska motsvarigheten inledning; bilden av en förgård bevaras i denna kommentar.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-I-K01",
+    "passage_id": "M1665-I",
+    "anchor": "animam nostram; intellectui nostro; mensurare",
+    "text": "Själ återger anima och mens; förstånd återger intellectus. Att sakerna mäter förståndet betyder här att de utgör det som dess kunskap ska rätta sig efter. Det handlar inte om mätning med numeriska mått.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-I-K02",
+    "passage_id": "M1665-I",
+    "anchor": "ens increatum; actuali Gentilium cognitione",
+    "text": "Det oskapade varandet avser här Gud. Hedningarnas kunskap anförs som stöd för att också Gud kan bli föremål för kunskap. Översättningen bevarar denna teologiska premiss och textens eget anspråk på vad erfarenheten visar.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-I-K03",
+    "passage_id": "M1665-I",
+    "anchor": "essentialiter … idealitèr; species spiritales",
+    "text": "Förståndet sägs inte materiellt bli det som det känner. Species återges som föreställningsform och spiritales som andliga. Det är textens historiska förklaring med likhet och mottagande av former, inte en införd modern teori om mentala representationer.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-II-K01",
+    "passage_id": "M1665-II",
+    "anchor": "Transcendentalitèr … intellectu … divino",
+    "text": "Texten skiljer tingens sanning i förhållande till det gudomliga förståndet från det mänskliga förståndets sanning i förhållande till tingen. Transcendental har här denna metafysiska användning. Översättningen tolkar inte in någon senare lära om det mänskliga förståndets villkor för erfarenhet.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-II-K02",
+    "passage_id": "M1665-II",
+    "anchor": "prout nempè hic præscindit ab istis modis determinationibus cognoscendi & normandi",
+    "text": "Arbetsöversättningen knyter hic till det nyss nämnda gudomliga förståndet och återger præscindit som bortser från. Vilka sätt och bestämningar som åsyftas är inte tydligt förklarat i avsnittet; denna sats bör kontrolleras mot den anförda Thuroniuspassagen.",
+    "category": "textproblem"
+  },
+  {
+    "id": "M1665-II-K03",
+    "passage_id": "M1665-II",
+    "anchor": "statu suo objectivo; dependentiâ … objectiva",
+    "text": "Objektiv återges här genom föremål: saken betraktad som kunskapens föremål, och idéns beroende av detta föremål. Ordet betyder inte i sig opartisk eller vetenskapligt verifierad.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-II-K04",
+    "passage_id": "M1665-II",
+    "anchor": "cum Philosopis; Philosophus",
+    "text": "Tryckets Philosopis har återgetts efter den tydliga innebörden, med filosoferna. Det senare Filosofen är bevarat som hänvisningsbeteckning; citatet får ingen ny verktitel eller lokalisering som originalet inte anger.",
+    "category": "textproblem"
+  },
+  {
+    "id": "M1665-III-K01",
+    "passage_id": "M1665-III",
+    "anchor": "respectu nostri infinita",
+    "text": "I förhållande till oss bevarar begränsningen i påståendet om oändligt många enskilda ting. Texten behöver här inte hävda en bevisad absolut eller matematisk oändlighet.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-III-K02",
+    "passage_id": "M1665-III",
+    "anchor": "concreta & composita; rem â re præcisam",
+    "text": "Konkreta och sammansatta betecknar här sådant där flera moment är förenade. Avskiljandet är en operation som gör distinkt kunskap möjlig. Skillnaden mellan denna operation och verklig sönderdelning utvecklas uttryckligen i § VI.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-III-K03",
+    "passage_id": "M1665-III",
+    "anchor": "scibile in mente … repræsentatur; sub incudem disputationis",
+    "text": "Det som kan vetas framställs i själen, men själva saken tas inte in där. Metaforen disputationens städ bevarar att texten framläggs för offentlig prövning, inte som en redan avslutad redovisning av alla invändningar.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-IV-K01",
+    "passage_id": "M1665-IV",
+    "anchor": "apprehendere vel cognoscere unum sine alio",
+    "text": "Uppfatta och ha kunskap om hålls isär som två uttryck i definitionen. Utan en annan avser här hur saken tas upp i kunskapen; det säger inte att den måste existera skild från allt annat.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-IV-K02",
+    "passage_id": "M1665-IV",
+    "anchor": "terminare cognitionem ad unum",
+    "text": "Avgränsa återger terminare. Att det medföljande inte är känt gäller den här avgränsade kunskapsakten, inte nödvändigtvis att personen aldrig har eller kan ha kunskap om det.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-V-K01",
+    "passage_id": "M1665-V",
+    "anchor": "Grammatica; nomen substantivum … adjectivum",
+    "text": "Kopplingen abstrakt–substantiv och konkret–adjektiv återges som den uppfattning som texten avvisar. Den ska inte läsas som översättningens egen grammatiska regel.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-V-K02",
+    "passage_id": "M1665-V",
+    "anchor": "connotatione subjecti; formam cum subjecto",
+    "text": "Subjectum betyder här bärare, alltså det som har den angivna formen eller bestämningen. Medbeteckna återger connotare: uttrycket låter både bestämningen och dess bärare ingå i vad som avses.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-V-K03",
+    "passage_id": "M1665-V",
+    "anchor": "Hæc abstractio dicitus",
+    "text": "Trycket har dicitus där dicitur är grammatiskt väntat. Översättningen kallas följer den tydliga satsinnebörden; avvikelsen har inte överförts till svenskan som ett eget språkfel.",
+    "category": "textproblem"
+  },
+  {
+    "id": "M1665-VI-K01",
+    "passage_id": "M1665-VI",
+    "anchor": "realis … separatio; §. XIX",
+    "text": "Verklig separation ställs här mot ett avskiljande i kunskapen. Exemplen med själ och gren återges båda; jag gör inte textens själ till en materiell kroppsdel. Hänvisningen till § XIX hindrar också att all senare fysisk abstraktion likställs med denna separation.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-VI-K02",
+    "passage_id": "M1665-VI",
+    "anchor": "abstracta naturarum ab abstractis personæ",
+    "text": "Natur och person hålls isär i den teologiska terminologin. Abstrakta uttryck är ett försiktigt val för abstracta; originalet ger här inga exempel som skulle fastställa exakt vilka uttryck om Guds son som avses.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-VI-K03",
+    "passage_id": "M1665-VI",
+    "anchor": "speciei … sensibilis; oculus colorem pomi",
+    "text": "Föreställningsform återger species även när formen är sinnlig. Sinnesexemplet gäller att ett sinne uppfattar en egenskap utan de andra; det är inte ett påstående att äpplets färg faktiskt bryts loss från äpplet.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-VII-K01",
+    "passage_id": "M1665-VII",
+    "anchor": "non tam Negativa … Quam Præcisiva",
+    "text": "Inte så mycket … snarare bevarar prioriteringen. Texten säger inte att negativ abstraktion alltid är felaktig eller att den saknar plats i kunskapen om Gud.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-VII-K02",
+    "passage_id": "M1665-VII",
+    "anchor": "Præcisiva; distinctæ cognitionis gratiâ",
+    "text": "Avskiljande abstraktion betyder en avgränsning i förståndets uppfattning. Målet är distinkt kunskap; inte fysisk delning. Även det som inte redan är förenat kan enligt ordalydelsen behandlas på detta sätt.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-VII-K03",
+    "passage_id": "M1665-VII",
+    "anchor": "ente perfectissimo; entibus infimæ conditionis",
+    "text": "Det allra fullkomligaste varandet och varanden av allra lägsta slag behåller textens värdehierarki. Den negativa vägen sägs här vara användbar i båda ändarna av denna skala.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-VIII-K01",
+    "passage_id": "M1665-VIII",
+    "anchor": "Abstractum sed nominalitèr acceptum; præcisionem",
+    "text": "Abstractum har lämnats synligt därför att texten här diskuterar själva benämningen och dess substantiviska användning. Præcisio blir avskiljande, samma ordstam som i avskiljande abstraktion.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-VIII-K02",
+    "passage_id": "M1665-VIII",
+    "anchor": "abstractionem … præcisione latiorem; ratio formalis",
+    "text": "Trots uppräkningen av synonymer redovisas en invändning mot att orden är helt likvärdiga. Formell bestämning anger här vad abstraktionen är, inte dess typografiska eller yttre form.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-IX-K01",
+    "passage_id": "M1665-IX",
+    "anchor": "operatio intellectus; res â re præcisa",
+    "text": "Definitionen gör abstraktionen till en verksamhet hos förståndet. Befrias och förs beskriver därför ett avskiljande i kunskapen; formuleringen ska inte på egen hand läsas som att saken fysiskt förändras.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-IX-K02",
+    "passage_id": "M1665-IX",
+    "anchor": "conditionibus individuantibus; imperfectionibus accidentalibus",
+    "text": "Individuerande villkor är de villkor som bestämmer något såsom detta enskilda ting. Accidentella ofullkomligheter återger sådana ofullkomligheter som här betecknas som accidenser; accidentell betyder inte oavsiktlig eller orsakad av en olycka.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-IX-K03",
+    "passage_id": "M1665-IX",
+    "anchor": "in universalem vel eminentem",
+    "text": "Allmänt och upphöjt är två alternativa tillstånd. Skillnaden utvecklas i §§ XI–XII: allmänna begrepp om flera ting skiljs från framställningen av Gud. Upphöjt är här en teologisk bestämning, inte ett känslotillstånd.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-X-K01",
+    "passage_id": "M1665-X",
+    "anchor": "Conceptus … latior; Conceptus … Strictior",
+    "text": "Vidare och snävare gäller definitionens omfång. Förståndsverksamhet omfattar fler verksamheter än abstraktion; de följande bestämningarna avgränsar just abstraktionen.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-X-K02",
+    "passage_id": "M1665-X",
+    "anchor": "privationem non considerato subjecto",
+    "text": "Privation betecknar en avsaknad eller berövning, som här kan betraktas utan sin bärare. Exemplet motiverar att det varande ska fattas mycket brett som abstraktionens föremål; subjectum blir inte ett medvetet subjekt.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-X-K03",
+    "passage_id": "M1665-X",
+    "anchor": "Effectu … immediatus vel mediatus; distinctâ … distinctorum cognitione",
+    "text": "Omedelbar eller förmedlad verkan har behållits som två led. Distinkt kunskap om det som är åtskilt bevarar skillnaden mellan kunskapens kvalitet och de åtskilda föremål som den gäller.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-XI-K01",
+    "passage_id": "M1665-XI",
+    "anchor": "idea … ratio ab intellectu concepta; latissimo (adæquato tamen) conceptu",
+    "text": "Idé förklaras här som en i förståndet fattad bestämning som framställer något gemensamt. Adekvata har behållits för att ett vitt begrepp inte utan vidare ska uppfattas som ett godtyckligt eller otillräckligt begrepp.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XI-K02",
+    "passage_id": "M1665-XI",
+    "anchor": "differentijs contrahentibus; quidditatum",
+    "text": "Inskränkande skillnader avgränsar den gemensamma naturen till mer bestämda fall. Quidditates återges som väsensbestämningar, alltså sådant som anger vad något är; det betyder här inte numeriska mängder.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XI-K03",
+    "passage_id": "M1665-XI",
+    "anchor": "ex Habitu primorum principiorum",
+    "text": "Frasen har lämnats identifierbar. Den kan vara en förkortad hänvisning till det arbete som tidigare citeras under Gutkius, men kan även läsas som insikten eller färdigheten beträffande de första principerna. Arbetsversionen avgör inte den bibliografiska frågan.",
+    "category": "textproblem"
+  },
+  {
+    "id": "M1665-XI-K04",
+    "passage_id": "M1665-XI",
+    "anchor": "Proportionem … inter creatorem & creaturam",
+    "text": "Proportio återges som motsvarighetsförhållande, inte som ett numeriskt förhållande. De gemensamma predikaten ska enligt texten göra jämförelse möjlig, samtidigt som fullständig likhet mellan skaparen och det skapade förnekas. Det är därför för starkt att läsa passagen som en likställning av deras väsen.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-XII-K01",
+    "passage_id": "M1665-XII",
+    "anchor": "res maximè singularis; multiplicabilitas",
+    "text": "Gud behandlas som i högsta grad enskild, inte som ett fall av en natur som kan mångfaldigas i flera. Mångfaldigande gäller här möjligheten till flera enskilda fall av det gemensamma; det betyder inte att den tänkande personen tillverkar nya ting.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XII-K02",
+    "passage_id": "M1665-XII",
+    "anchor": "conditionum singularium; signi formalis … formalitatem",
+    "text": "De tre skälen har bevarats var för sig: högsta enkelhet, otillräckligheten hos ett formellt tecken inför oändlig fullkomlighet samt den enkla enhetens oförenlighet med gemenskap för flera. Första ledet förnekar inte Guds enskildhet, som avsnittet tvärtom betonar; det gäller vilka villkor som kan skiljas av.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-XII-K03",
+    "passage_id": "M1665-XII",
+    "anchor": "status eminentiæ; ratione repræsentationis intellectualis",
+    "text": "Upphöjt tillstånd gäller den intellektuella framställningen. Operationen ska frånkänna Gud ofullkomligheter och tillskriva honom fullkomligheter i högsta grad. Texten säger inte att Gud själv förändras eller att ett psykiskt upphöjningstillstånd ska uppnås.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XII-K04",
+    "passage_id": "M1665-XII",
+    "anchor": "per analogiam; caute & sobriè",
+    "text": "Analogi och den avslutande försiktighetsregeln är betydelsebärande begränsningar. Texten kräver ett begrepp om Gud men ger inte tillåtelse att godtyckligt överföra alla skapade egenskaper till honom.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-XIII-K01",
+    "passage_id": "M1665-XIII",
+    "anchor": "sensus communis; Phantasiæ",
+    "text": "Det gemensamma sinnet är här en sinnesförmåga, inte sunt förnuft. Fantasin sammanfogar och skiljer enskilda föreställda ting men sägs inte därigenom bilda den gemensamma natur som förståndets abstraktion avser.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XIII-K02",
+    "passage_id": "M1665-XIII",
+    "anchor": "voluntatis aut appetitus sensitivi; ut sunt in nobis",
+    "text": "Kunskapsförmågor skiljs från begärsförmågor. Skillnaden mellan sakerna i sig själva och i oss gäller här deras förhållande till begär och uppfattning; den översätts inte till en senare filosofisk lära om ett principiellt oåtkomligt ting i sig.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-XIII-K03",
+    "passage_id": "M1665-XIII",
+    "anchor": "intellectualis defæcatio; species intelligibilis",
+    "text": "Rening i förståndet bevarar defæcatios bildspråk. Det som frambringas är en intelligibel föreställningsform, medan saken själv inte frambringas. Gudsexemplet gör denna skillnad uttrycklig.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XIII-K04",
+    "passage_id": "M1665-XIII",
+    "anchor": "Formalis rei ratio",
+    "text": "Formell bestämning återger ratio formalis. Det är enligt texten något inneboende i saken, till skillnad från abstraktionen som en verksamhet hos förståndet.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XIV-K01",
+    "passage_id": "M1665-XIV",
+    "anchor": "externum … indicium; causa formalis",
+    "text": "Yttre kännetecken hålls skilt från formell orsak. Ett sätt att finna eller urskilja ett föremål är enligt argumentet inte detsamma som det som konstituerar dess väsen. A posteriori och a priori bevaras i detta sammanhang utan att få en senare filosofis hela terminologiska innebörd.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XIV-K02",
+    "passage_id": "M1665-XIV",
+    "anchor": "secundum indifferentiam",
+    "text": "Med avseende på indifferens är en teknisk formulering, inte känslomässig likgiltighet. I § XVIII förklaras att de avsedda begreppen är gemensamma för ting med materia och ting utan materia.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XIV-K03",
+    "passage_id": "M1665-XIV",
+    "anchor": "subjecta; materiale & formale",
+    "text": "Subjecta blir ämnen: det som vetenskaperna behandlar. Den materiella och formella sidan är två aspekter som texten begär att man skiljer åt; materiell betyder här inte automatiskt att vetenskapens föremål måste vara kroppsligt.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XIV-K04",
+    "passage_id": "M1665-XIV",
+    "anchor": "risibilitas & loquela",
+    "text": "Risibilitas blir förmågan att skratta, inte exempelvis humor. Människoexemplet illustrerar skillnaden mellan ett särskiljande kännetecken och något som konstituerar väsendet. Textens egen indelning av människan och det förnuftslösa djuret är bevarad.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-XV-K01",
+    "passage_id": "M1665-XV",
+    "anchor": "secundum indifferentiam",
+    "text": "Med avseende på indifferens är en teknisk formulering. I den fortsatta förklaringen gäller den begrepp som kan vara gemensamma för materiella och immateriella ting; den betyder inte känslomässig likgiltighet.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XV-K02",
+    "passage_id": "M1665-XV",
+    "anchor": "secundum rem; secundum rationem",
+    "text": "I sak och i tänkandet hålls konsekvent isär. Den närmare skillnaden definieras i XVI. Ratio översätts här efter den distinktionen, inte med förnuft eller orsak.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XV-K03",
+    "passage_id": "M1665-XV",
+    "anchor": "pneumaticæ; materiâ signatâ; universale subjectum",
+    "text": "Pneumatik betecknar här läran om andliga väsen. Materia signata återges med individuellt bestämd materia. Subjectum i den etiska indelningen blir bärare; XXI förklarar hur man bortser från den enskilda person som bär en egenskap eller plikt.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XVI-K01",
+    "passage_id": "M1665-XVI",
+    "anchor": "conceptus rei objectivus",
+    "text": "Objektivt begrepp avser saken såsom föremål för tänkandet. Formuleringen betyder därför inte att en mental föreställning måste vara materiellt lokaliserad eller att objektivt här betyder opartiskt sant. Distinktionen utvecklas i XXVII–XXVIII.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XVI-K02",
+    "passage_id": "M1665-XVI",
+    "anchor": "in materiâ non inest; in materia non consideratur",
+    "text": "Skillnaden mellan att inte föreligga i materia och att inte betraktas med avseende på materia bär hela argumentet. Den första formuleringen utesluter materiellt vara; den andra avgränsar betraktelsesättet.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-XVI-K03",
+    "passage_id": "M1665-XVI",
+    "anchor": "mediam inter has duas species non dari",
+    "text": "Ingen mellanform återger textens uttryckliga slutsats. Med de angivna definitionerna behandlas sätten som ömsesidigt uteslutande, inte som två fritt kombinerbara perspektiv.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-XVII-K01",
+    "passage_id": "M1665-XVII",
+    "anchor": "Pneumatica; spiritus",
+    "text": "Pneumatik är här läran om andliga väsen. Orden ande och den oändliga anden bevarar textens metafysiska och teologiska förutsättningar; de har inte ersatts med mentala processer.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XVII-K02",
+    "passage_id": "M1665-XVII",
+    "anchor": "non saltem non supponentes, sed etiam planè respuentes",
+    "text": "Texten skiljer starkt mellan att inte förutsätta materia och att utesluta materia. Den senare bestämningen tillskrivs de pneumatiska begreppen.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-XVII-K03",
+    "passage_id": "M1665-XVII",
+    "anchor": "non Privativè ... Sed Negativè",
+    "text": "Privativt skulle innebära att något berövas materia som det har. Negativt betyder här att materia inte kan tillkomma saken över huvud taget. Det är därför inte fråga om att först anta en kropp och därefter fysiskt avlägsna den.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XVIII-K01",
+    "passage_id": "M1665-XVIII",
+    "anchor": "indifferentiam ... transcendentalem ... non prædicamentalem",
+    "text": "Indifferens innebär här att begreppet kan gälla både materiella och immateriella ting. Transcendental och predikamental bevaras som tekniska termer för den övergripande respektive kategoribundna bestämningen; läsningen utgår från textens eget exempel, det varande.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XVIII-K02",
+    "passage_id": "M1665-XVIII",
+    "anchor": "quidditatem; in inferioribus suis ... imbibitur",
+    "text": "Quidditas återges med väsensbestämning. Inferiora är här sådant som faller under det allmännare begreppet, inte sådant som värderas lägre. Att det objektiva begreppet ingår i dessa ting gäller deras bestämning såsom föremål, inte en mental bild som placeras i dem.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XVIII-K03",
+    "passage_id": "M1665-XVIII",
+    "anchor": "non repugnantia entis ed materiam",
+    "text": "Trycket har ed materiam, sannolikt ett tryckfel för ad materiam. Jag översätter den begripliga relationen som att det varande inte är oförenligt med materia och redovisar därmed uttryckligen det arbetsantagandet.",
+    "category": "textproblem"
+  },
+  {
+    "id": "M1665-XVIII-K04",
+    "passage_id": "M1665-XVIII",
+    "anchor": "Quod vero Thomas ... ridiculum putat Arnisæus",
+    "text": "Polemiken och omdömet löjligt tillhör den återgivna argumentationen. Thomas identifieras inte närmare i denna passage, och översättningen tillför ingen obelagd fullständig hänvisning eller bedömning av hans egen text.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-XIX-K01",
+    "passage_id": "M1665-XIX",
+    "anchor": "materiâ singulari seu signata",
+    "text": "Individuellt bestämd materia återger materia signata. Författaren förklarar själv termen genom sådant som bestämmer ett här, ett detta och en tidpunkt. Översättningen behandlar den därför inte som en särskild sorts fysiskt ämne.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XIX-K02",
+    "passage_id": "M1665-XIX",
+    "anchor": "non tamen individuantibus",
+    "text": "Formuleringen är elliptisk. Jag underförstår individuerande bestämningar eller villkor, i linje med conditionibus individuantibus i nästa mening. Detta är ett redovisat tolkningsval; individuantibus har inte tyst ändrats till ett annat latinskt ord.",
+    "category": "textproblem"
+  },
+  {
+    "id": "M1665-XIX-K03",
+    "passage_id": "M1665-XIX",
+    "anchor": "individuum ... scientificè tractari nequit",
+    "text": "Den starka formuleringen kan inte behandlas vetenskapligt har bevarats. Resonemanget gäller vilket slags allmän bestämning fysiken som vetande kan behandla; det ska inte utan vidare omskrivas till ett modernt förbud mot observation av enskilda föremål.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-XIX-K04",
+    "passage_id": "M1665-XIX",
+    "anchor": "esse specificum & numericum",
+    "text": "Art och numerisk individualitet skiljer det som gäller såsom art från detta enskilda fall. Numerisk betyder här inte att fysiken redan bestämmer en mätbar kvantitet.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XX-K01",
+    "passage_id": "M1665-XX",
+    "anchor": "solâ ratione; nunquam absq́; materiâ dari possit",
+    "text": "Endast i tänkandet bevarar att den matematiska abstraktionen inte sägs bevisa en från materia avskild existens. Påståendet att det matematiska föremålet aldrig kan finnas utan materia tillhör författarens egen framställning.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-XX-K02",
+    "passage_id": "M1665-XX",
+    "anchor": "figuram quatuor angulis comprehensam",
+    "text": "Fyra vinklar följer originalets formulering. Jag har inte ersatt detta med fyra sidor eller lagt till en modern geometrisk definition.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XX-K03",
+    "passage_id": "M1665-XX",
+    "anchor": "Res Metaphysica ... hæc ille",
+    "text": "Det långa stycket är Watsonius citerade ståndpunkt, som författaren introducerar med invändningen utan tydlig grund. Citatet ska därför inte läsas som att dissertationen utan förbehåll ansluter sig till att endast matematiken använder abstraktion.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-XX-K04",
+    "passage_id": "M1665-XX",
+    "anchor": "in materiâ motus aut generationis",
+    "text": "Rörelsens eller tillblivelsens materia bevarar den komprimerade formuleringen. Materia kan här behöva preciseras som det som rörelse och tillblivelse gäller; någon ytterligare fysikalisk förklaring har inte införts.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-XXI-K01",
+    "passage_id": "M1665-XXI",
+    "anchor": "â potissimo analogato; singulare ... subjectum, universali servato",
+    "text": "Bärare återger subjectum när en dygd eller plikt betraktas hos någon. Det etiska namnet knyts till ett främsta analogt tillämpningsfall; texten behandlar sedan också praktisk lära mer allmänt.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XXI-K02",
+    "passage_id": "M1665-XXI",
+    "anchor": "prout sunt in rerum natura; prout nostris substant conceptibus",
+    "text": "Svaret skiljer handlingen såsom enskild verklig handling från handlingen såsom uppfattad under ett begrepp. Det påstår inte att man utför en allmän handling skild från alla enskilda fall.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-XXI-K03",
+    "passage_id": "M1665-XXI",
+    "anchor": "⟦Geilf.?⟧; considerãtur; γνῶσιν non planè nullã",
+    "text": "Den osäkra författarförkortningen är bevarad. Förkortningarna considerãtur och nullã har lästs som considerantur och nullam. Det grekiska γνῶσιν återges med kunskap och behålls dessutom i löptexten.",
+    "category": "textproblem"
+  },
+  {
+    "id": "M1665-XXII-K01",
+    "passage_id": "M1665-XXII",
+    "anchor": "omnem scientiam; omnem ... veritatem",
+    "text": "Allt vetande och all sanning bevarar författarens starka anspråk. Här har scientia fått vetande, eftersom meningen gäller kunskapens möjlighet och inte bara en förteckning över discipliner.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XXII-K02",
+    "passage_id": "M1665-XXII",
+    "anchor": "peccatum, tanquam vitium accidentale; universalem vel eminentem",
+    "text": "Exemplet om synden och den mänskliga naturen är en del av textens teologiska argumentvärld. Upphöjt tillstånd anknyter till den överlägsenhet som tidigare tillskrivits det gudomliga; det beskriver inte ett psykologiskt sinnestillstånd.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-XXII-K03",
+    "passage_id": "M1665-XXII",
+    "anchor": "formale quatenus Ens",
+    "text": "Den formella bestämningen såsom varande är en arbetsöversättning av en komprimerad formulering. Jag underförstår ett formellt bestämningssätt hos metafysikens föremål; exakt hur det citerade uttrycket ska avgränsas bör granskas vidare.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-XXII-K04",
+    "passage_id": "M1665-XXII",
+    "anchor": "in statum objectivum provehit",
+    "text": "Objektivt tillstånd knyts här till att något blir föremål för ett bestämt betraktande. Uttrycket har inte ersatts med objektiv sanning, och abstraktionens tillskrivna verkan ska inte automatiskt läsas som en fysisk förändring av tingen.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XXIII-K01",
+    "passage_id": "M1665-XXIII",
+    "anchor": "de materiali rei vel termini ... in formale",
+    "text": "Materiell och formell sida är här led i en begreppslig distinktion. Materiell sida ska därför inte överallt ersättas med fysisk materia. Poängen är att sådant som följer med vissa förekomster inte utan vidare får göras till den formella bestämningen.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XXIII-K02",
+    "passage_id": "M1665-XXIII",
+    "anchor": "Esse Ad (Non Esse In); relatio ... prædicamentalis",
+    "text": "Vara till anger relationens hänvisning till ett annat led; vara i anger att finnas i en bärare. Texten använder skillnaden för att inte behöva göra varje relation till ett accidens. Hänvisningen till det gudomliga bevaras som en del av argumentets avsedda användning.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-XXIII-K03",
+    "passage_id": "M1665-XXIII",
+    "anchor": "generatio ... essentiæ communicationem ... effectio",
+    "text": "Generatio blir alstring, communicatio meddelelse och effectio frambringande. Meddelelse av väsendet betyder här inte överföring av ett språkligt meddelande. Texten skiljer uttryckligen den gudomliga alstringen från ett frambringande av samma slag som hos skapade väsen.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XXIII-K04",
+    "passage_id": "M1665-XXIII",
+    "anchor": "per se subsistere; substare ... Accidentibus",
+    "text": "Bestå i sig själv och vara bärare av accidenser hålls isär. Författaren gör det första till substansens formella bestämning, men begränsar det andra till skapad substans. Accidens betecknar en bestämning som inte själv är substansens väsen, inte en olyckshändelse.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XXIV-K01",
+    "passage_id": "M1665-XXIV",
+    "anchor": "sine discrimine ipsius rei",
+    "text": "Utan att göra våld på själva saken återger discrimen som risk eller fara för saken. Uttrycket har inte tolkats som att all åtskillnad mellan saker ska upphävas.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-XXIV-K02",
+    "passage_id": "M1665-XXIV",
+    "anchor": "sine illatione dependentiæ aut principiati",
+    "text": "Principiatum betecknar något som har sitt ursprung i eller härleds från en princip. Den ovanliga formuleringen bevaras med denna förklaring i löptexten; jag har inte ersatt aut, eller, med en annan relation mellan orden.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XXIV-K03",
+    "passage_id": "M1665-XXIV",
+    "anchor": "per prius & posterius; analogatum",
+    "text": "Primärt och sekundärt återger ett ordnat tillskrivande, inte nödvändigtvis en tidsföljd. Analogat avser här det som termen tillämpas på genom analogi; textens exempel skiljer Gud från skapade väsen.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XXIV-K04",
+    "passage_id": "M1665-XXIV",
+    "anchor": "eminenter; perfectionis eminens attributio",
+    "text": "Upphöjt markerar den överlägsna fullkomlighet som enligt texten ska tillskrivas Gud. Översättningen gör inte denna teologiska förutsättning till en allmän värdering av människors mentala tillstånd.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-XXV-K01",
+    "passage_id": "M1665-XXV",
+    "anchor": "intellectus & rei intelligibilis unio",
+    "text": "Förening är textens utgångspunkt för hur kunskap blir möjlig. Intelligibel betecknar här det som kan vara föremål för förståndet. Ingen särskild kroppslig eller teknisk mekanism har lagts till.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XXV-K02",
+    "passage_id": "M1665-XXV",
+    "anchor": "esse reale; esse intentionale",
+    "text": "Reellt och intentionellt vara hålls isär. Det senare avser sakens närvaro som föremål genom ett begrepp; intentionell betyder här inte att någon vill eller avser att utföra en handling.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XXV-K03",
+    "passage_id": "M1665-XXV",
+    "anchor": "intelligentes ustionem, ureremur",
+    "text": "Exemplet är en reductio av tanken att saken själv skulle inträda i förståndet med sitt reella vara: förståelse av brännande skulle då själv bränna. Översättningen bevarar argumentets konkreta bild.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-XXVI-K01",
+    "passage_id": "M1665-XXVI",
+    "anchor": "Conceptus dicitur â concipiendo",
+    "text": "Den etymologiska förklaringen gäller de latinska orden conceptus och concipere. Därför anger svenskan uttryckligen detta och tillskriver inte det svenska ordet begrepp samma språkliga härledning.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XXVI-K02",
+    "passage_id": "M1665-XXVI",
+    "anchor": "species intelligibilis; verbum mentis",
+    "text": "Intelligibel föreställningsform följer utgåvans termval för species. Själens ord bevarar uttrycket verbum mentis; inget i denna formulering kräver att det är ett hörbart ord eller en sats som uttalas inombords.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XXVI-K03",
+    "passage_id": "M1665-XXVI",
+    "anchor": "⟦fæminæ?⟧",
+    "text": "Transkriptionsosäkerheten gäller om den första ligaturen är æ eller œ. Båda läsningarna ger samma betydelse här, så kvinnans står utan semantisk osäkerhetsmarkering i svenskan medan läsproblemet redovisas i kommentaren.",
+    "category": "textproblem"
+  },
+  {
+    "id": "M1665-XXVII-K01",
+    "passage_id": "M1665-XXVII",
+    "anchor": "ille hujus est loci; Synonymus",
+    "text": "Det förra i punkt 1 syftar på det sanna begreppet. Synonymt i punkt 2 gäller gemensamt namn tillsammans med gemensam väsensbestämning, inte bara olika moderna ord med ungefär samma betydelse.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XXVII-K02",
+    "passage_id": "M1665-XXVII",
+    "anchor": "Formalis ... species ... ex phantasmate; objectivus ... ipsa res objecta",
+    "text": "Formellt begrepp är den föreställningsform som bildats i själen; objektivt begrepp är saken såsom föremål för kunskapsförmågan. Objektivt betyder därför inte i denna indelning att begreppet fått högre sanningshalt. Fantasibild återger phantasma.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XXVII-K03",
+    "passage_id": "M1665-XXVII",
+    "anchor": "movet & terminat intellectionem formalem; conceptus leo",
+    "text": "Sätter i gång och bestämmer återger movet och terminat. Det senare handlar om förståndsaktens föremålsbestämning, inte om att tänkandet tidsligt avbryts. Conceptus leo förstås med conceptus som particip: lejonet såsom uppfattat.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-XXVII-K04",
+    "passage_id": "M1665-XXVII",
+    "anchor": "⟦hac?⟧ species; donceptus",
+    "text": "Trycket har den osäkra formen hac eller hæc samt det sannolika tryckfelet donceptus. Svenskans denna föreställningsform respektive begrepp följer den tydliga avsedda meningen, med dessa ingrepp uttryckligen redovisade här.",
+    "category": "textproblem"
+  },
+  {
+    "id": "M1665-XXVIII-K01",
+    "passage_id": "M1665-XXVIII",
+    "anchor": "conceptus objectivus; res concepta, res intellecta",
+    "text": "Objektivt betyder här att saken är föremål för tänkandet. Det betyder inte opartiskt eller allmängiltigt. Den tänkta saken skiljs från det formella begreppet, som finns i själen.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XXVIII-K02",
+    "passage_id": "M1665-XXVIII",
+    "anchor": "denominatione extrinsecâ; Quamvis ne externam quidem",
+    "text": "Scharf och Bartholinus tillåter enligt texten att saken kallas begrepp genom en yttre benämning, alltså med hänsyn till dess relation till begreppet i själen. Heerebord invänder även mot detta namnbruk. Översättningen bevarar skillnaden mellan de återgivna ståndpunkterna.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-XXVIII-K03",
+    "passage_id": "M1665-XXVIII",
+    "anchor": "oratione obliquâ & παρωνύμως; oratione rectâ & συνωνύμως",
+    "text": "Jag återger skillnaden genom indirekt/härledd respektive direkt/med samma innebörd. Exemplet är klädesplagg och klädd: den härledda benämningen anger en relation utan att göra soldaten till själva plagget. Orden gäller här sättet att benämna och predicera, inte bara direkt och indirekt återgivning av tal.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XXVIII-K04",
+    "passage_id": "M1665-XXVIII",
+    "anchor": "processio â prototypo, quod conceptus vulgo dicitur objectivus",
+    "text": "Processio återges med att avbilden utgår från förebilden. Jag låter quod syfta på prototypo, förebilden: denna kallas objektivt begrepp. Den följande likheten förbinds med det formella begreppet. Förebild och avbild hålls därmed åtskilda.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-XXIX-K01",
+    "passage_id": "M1665-XXIX",
+    "anchor": "Νόημα; notio; imago; idolum; formalitas",
+    "text": "Texten räknar upp delvis överlappande namn. Jag ger svenska återgivningar men behåller de latinska orden, så att skillnaderna i ordval förblir synliga. Idolum återges som avbild; sammanhanget handlar inte om en gudabild.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XXIX-K02",
+    "passage_id": "M1665-XXIX",
+    "anchor": "intentio; mens … in rem quasi intendat",
+    "text": "Intentio betyder här själens riktning mot saken genom begreppet, inte en avsikt att utföra en handling. Denna riktning hör samman med textens intentionella sätt för föremålet att vara närvarande i förståndet.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XXIX-K03",
+    "passage_id": "M1665-XXIX",
+    "anchor": "sequitur Ratio Formalis",
+    "text": "Formell bestämning avser här den definition som följer i § XXX. Ratio betyder därför inte förnuftsförmåga eller en verkande orsak. Bro och färjkarl är däremot uttryckliga bilder för hur begreppet förmedlar tillgången till saken.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XXX-K01",
+    "passage_id": "M1665-XXX",
+    "anchor": "species ab intellectu formata",
+    "text": "Species betyder här föreställningsform. Det är den form genom vilken något återges i själen, inte art i en indelning av ett släkte.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XXX-K02",
+    "passage_id": "M1665-XXX",
+    "anchor": "scibilis … ut in se est distinctè cognoscendi",
+    "text": "Det vetbara återger scibile, det som kan vara föremål för vetande. Jag låter ut in se est gälla detta föremål: det ska bli känt sådant det är i sig självt. Ändamålsformuleringen förklaras också i nästa paragraf; definitionen utgör inte ensam ett belägg för att varje faktiskt begrepp uppnår detta mål.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-XXXI-K01",
+    "passage_id": "M1665-XXXI",
+    "anchor": "Vicem generis … species; differentia",
+    "text": "Species är fortfarande föreställningsform, men ges nu släktets roll i definitionen: termen omfattar flera slags former. Differentia är den bestämning som särskiljer just det definierade begreppet från andra medlemmar av detta släkte.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XXXI-K02",
+    "passage_id": "M1665-XXXI",
+    "anchor": "Subjecto; Formali; Causis",
+    "text": "Bärare, formell bestämning, verkande orsak och ändamål fyller olika roller. Det mottagande förståndet bär formen, det verksamma förståndet frambringar den, och distinkt kunskap anges som dess ändamål. Jag låter Formali stå som det formella eftersom något huvudord inte skrivs ut.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-XXXII-K01",
+    "passage_id": "M1665-XXXII",
+    "anchor": "sensus communis; sensus interni",
+    "text": "Det gemensamma sinnet är i texten en inre sinnesförmåga som tar emot och skiljer det som kommer från de yttre sinnena. Det betyder inte sunt förnuft. Beskrivningen återger författarens ordning mellan förmågorna, inklusive bilderna av portvakter, kung och tjänare.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XXXII-K02",
+    "passage_id": "M1665-XXXII",
+    "anchor": "easq̀; â se invicem & communibus distingvit",
+    "text": "Communibus står utan utskrivet huvudord. Det gemensamma är en avsiktligt försiktig återgivning som inte avgör exakt vilka gemensamma föremål eller föreställningsformer som avses. Den korta formuleringen förklaras inte närmare här.",
+    "category": "textproblem"
+  },
+  {
+    "id": "M1665-XXXII-K03",
+    "passage_id": "M1665-XXXII",
+    "anchor": "spiritualiores; ex eo non tanquam ex materia, sed ut ex ideâ & exemplari",
+    "text": "Mer andliga beskriver formernas ställning i denna lära om sinnen och förstånd; det gäller inte moralisk eller religiös förbättring. Fantasibilden sägs vara idé och förebild för den intelligibla formen, inte dess materia. Jag behåller denna uttryckliga begränsning.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-XXXII-K04",
+    "passage_id": "M1665-XXXII",
+    "anchor": "ex potentiâ intelligibilibus actu facit intelligibile",
+    "text": "Trycket har intelligibilibus, en grammatiskt oväntad form som transkriptionen bevarar. Översättningen återger den tydliga motsättningen mellan potentiellt och aktuellt intelligibelt, men gör därmed en försiktig grammatisk tolkning. Aktuellt betyder här förverkligat i den angivna ordningen, inte aktuellt i betydelsen nutida. Formen tas därefter emot av det mottagande förståndet.",
+    "category": "textproblem"
+  },
+  {
+    "id": "M1665-XXXIII-K01",
+    "passage_id": "M1665-XXXIII",
+    "anchor": "est accidens: intellectui enim inhæret",
+    "text": "Accidens är en bestämning som har något annat som bärare, här förståndet. Ordet betyder inte en tillfällig händelse. Att formen har förståndet som bärare skiljs från vad formen återger: dess föremål kan vara en substans.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XXXIII-K02",
+    "passage_id": "M1665-XXXIII",
+    "anchor": "Similitudo & expressio seu processio",
+    "text": "Expressio återges som avbildning och processio som att bilden utgår från förebilden. Den senare preciseringen anknyter till den uttryckliga formuleringen processio â prototypo i § XXVIII. Bilden ska enligt resonemanget både ha en relation av likhet och ha sitt ursprung i det avbildade.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-XXXIII-K03",
+    "passage_id": "M1665-XXXIII",
+    "anchor": "℞.; substania; cœsarem; Species … habet",
+    "text": "Svarsmarkören ℞. återges med Svar. Tryckets substania tolkas som substantia och cœsarem som Caesar. Den svenska slutmeningen uttrycker pluralen som anges av sensiles och intelligibiles, trots tryckets singulara habet. Dessa läsningar normaliseras inte i den latinska transkriptionen.",
+    "category": "textproblem"
+  },
+  {
+    "id": "M1665-XXXIV-K01",
+    "passage_id": "M1665-XXXIV",
+    "anchor": "exceptio Platonicorum",
+    "text": "Platonikerna är textens egen benämning på dem som tillskrivs dessa invändningar. Avsnittet identifierar inte närmare vilka personer eller verk som avses, och översättningen gör ingen sådan identifiering.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-XXXIV-K02",
+    "passage_id": "M1665-XXXIV",
+    "anchor": "similitudo secundum essentiam & naturam; similitudo repræsentationis",
+    "text": "Svaret skiljer likhet i vad något är från den likhet som gör att ett tecken återger något. Författaren anser att den senare räcker för kunskapsrelationen. Jag återger därför repræsentationis med i återgivningen.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XXXIV-K03",
+    "passage_id": "M1665-XXXIV",
+    "anchor": "nobiliores; incorporeum; substantiæ spirituales",
+    "text": "Ädlare och högre stående uttrycker här en rangordning mellan olika slags varande. Svaret hänvisar till att föreställningsformen är ett tecken och ett accidens; dess okroppslighet gör den enligt resonemanget inte till en andlig substans.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-XXXV-K01",
+    "passage_id": "M1665-XXXV",
+    "anchor": "de conceptu proprio, non communi",
+    "text": "Särskilt begrepp återger här ett begrepp som avser den enskilda saken särskilt, till skillnad från ett gemensamt begrepp. Kontexten talar för denna individorienterade läsning: frågan är om förståndet känner det enskilda som sådant. Jag låter därför inte proprio återge motsättningen mellan bokstavlig och metaforisk betydelse från §§ XXVI–XXVII.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-XXXV-K02",
+    "passage_id": "M1665-XXXV",
+    "anchor": "Deumq̀; qui singularissimus est",
+    "text": "Gud används som exempel på något i högsta grad enskilt. Singularissimus betyder här inte egendomlig eller märklig. Guds, änglarnas och den förnuftiga själens ställning i resonemanget återges som textens teologiska och metafysiska premisser.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XXXV-K03",
+    "passage_id": "M1665-XXXV",
+    "anchor": "in materiæ ⟦fæcem?⟧ demersa",
+    "text": "Jag återger den preliminära läsningen fæcem som drägg och bevarar därmed den värderande bilden. Osäkerheten i transkriptionen gäller främst om ligaturen är æ eller œ; den är inte undanröjd genom den svenska återgivningen.",
+    "category": "textproblem"
+  },
+  {
+    "id": "M1665-XXXV-K04",
+    "passage_id": "M1665-XXXV",
+    "anchor": "sine materia recipiuntur; exclusivè … inclusivè",
+    "text": "Att ta emot utan materia gäller enligt texten kunskapsrelationen, genom formerna. Den avslutande motsättningen betyder att sinnet endast uppfattar det enskilda, medan förståndets kunskap även omfattar det enskilda. Därför återger jag exklusivt/inklusivt med enbart/också.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-XXXVI-K01",
+    "passage_id": "M1665-XXXVI",
+    "anchor": "Primus; Secundus; notio prima; notio secunda",
+    "text": "Första och andra betecknar här en ordning mellan begrepp. Det första avser saken direkt; det andra tillkommer genom en förmedling, som när man använder släkte eller art. Jag behåller också notio prima och notio secunda för att synliggöra textens terminologi.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XXXVI-K02",
+    "passage_id": "M1665-XXXVI",
+    "anchor": "species illa; ut genus, species",
+    "text": "Species översätts först med föreställningsform i hundexemplet och därefter med art i den logiska indelningen släkte/art. Samma latinska ord har alltså olika uppgifter inom denna paragraf.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XXXVI-K03",
+    "passage_id": "M1665-XXXVI",
+    "anchor": "realiter … distinctus; idealitèr … fundamentalitèr",
+    "text": "Reellt åtskilt återger en skillnad mellan begreppet som bild i själen och den yttre saken. I slutcitatet skiljs deras sätt att finnas: begreppen finns som idéer i förståndet, medan tingen utanför själen anges som grund. Orden innebär inte här att den yttre saken bara skulle vara en idé.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-XXXVII-K01",
+    "passage_id": "M1665-XXXVII",
+    "anchor": "primam … secundam & tertiam operationem intellectus",
+    "text": "Operation betyder här förståndets verksamhet. Texten förbinder det enkla begreppet med den första operationen och det sammansatta med den andra och tredje, men utvecklar inte dessa operationers inbördes skillnad i detta avsnitt.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XXXVII-K02",
+    "passage_id": "M1665-XXXVII",
+    "anchor": "Univocus; analogus; inferioribus",
+    "text": "Univokt anger att namn och definition tillkommer det som faller under begreppet på samma sätt. Analogt anger här en olikhet i denna tillämpning. Inferiora är det begreppsligt underordnade, inte personer eller föremål med lägre värde.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XXXVIII-K01",
+    "passage_id": "M1665-XXXVIII",
+    "anchor": "perfectus seu distinctus; imperfectus seu confusus",
+    "text": "Distinkt och odistinkt är bundna till hur fullständigt föremålets väsen återges. Ett odistinkt begrepp behöver alltså inte vara helt falskt: exemplen naturkropp och substans kan vara riktiga men otillräckliga bestämningar av människan.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XXXVIII-K02",
+    "passage_id": "M1665-XXXVIII",
+    "anchor": "animal rationale; risibilis",
+    "text": "Animal rationale återges med förnuftigt djur, där djur är en klassificerande term. Risibilis betyder i detta sammanhang någon som har förmågan att skratta, inte någon som är löjlig. Skillnaden mellan väsensbestämning och en egenskap som följer av väsendet är avgörande för exemplet.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-XXXVIII-K03",
+    "passage_id": "M1665-XXXVIII",
+    "anchor": "adæquatum; inadæquatum; immediatè; mediatè",
+    "text": "Adekvat och inadekvat anger här hur väl begreppet motsvarar det fullständiga väsendet. Omedelbart respektive medelbart beskriver bestämningarnas plats i denna ordning, snarare än hur snabbt man uppfattar något.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XXXIX-K01",
+    "passage_id": "M1665-XXXIX",
+    "anchor": "Quidditativus; Quidditatis",
+    "text": "Båda uttrycken är bildade kring frågan vad något är, men texten skiljer dem uttryckligen åt: det quidditativa begreppet återger hela väsendet, medan begreppet om väsendet här bara återger vissa predikat. Jag behåller skillnaden i benämning för att inte få två likalydande svenska termer för olika definitioner.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XXXIX-K02",
+    "passage_id": "M1665-XXXIX",
+    "anchor": "Convenientiæ; distinctionis seu differentiæ",
+    "text": "Överensstämmelse gäller det gemensamma som fångas av ett vidare begrepp eller ett släkte. Skillnad gäller den snävare, särskiljande bestämningen. Detta knyter an till definitionens uppbyggnad av släkte och särskiljande bestämning, inte till överenskommelse mellan personer.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XL-K01",
+    "passage_id": "M1665-XL",
+    "anchor": "abstractio … amovet impedimentum; conceptus … formalem rationem",
+    "text": "Abstraktion och begrepp får olika uppgifter: abstraktionen undanröjer ett hinder, medan begreppet återger sakens formella bestämning. Ratio återges därför inte här med orsak eller förnuft.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-XL-K02",
+    "passage_id": "M1665-XL",
+    "anchor": "format abstrahendo; conformat concipiendo; verum possidet cognoscendo",
+    "text": "Jag bevarar stegen forma, bringa i överensstämmelse och äga det sanna. Författaren knyter sann kunskap till bilder som överensstämmer med tingen; kommentaren tillför inte någon metod som skulle säkerställa denna överensstämmelse.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-XL-K03",
+    "passage_id": "M1665-XL",
+    "anchor": "⟦δοξολογία?⟧; ⟦g?⟧loria Spiritui; TRIADI",
+    "text": "Det grekiska ordet återges som lovprisning och bevaras i parentes med transkriptionens osäkerhetsmarkering, som främst gäller accenten. Den skadade initialen i den andra versradens gloria hindrar inte den välstödda återgivningen ära, men den latinska läsningen förblir markerad. Doxologins Fader, Son, helige Ande och heliga Treenighet är återgivna i sin helhet.",
+    "category": "textproblem"
+  },
+  {
+    "id": "M1665-WEX-K01",
+    "passage_id": "M1665-WEX",
+    "anchor": "Humanitate; Philosophiæ Candidato; Vice·Secretario",
+    "text": "Humanitas återges som bildning i detta lärda hedersspråk. Kandidat betecknar här den som eftersträvar den angivna filosofiska värdigheten, inte en fastställd motsvarighet till en modern kandidatexamen. Vice sekreterare är en försiktig återgivning av den tryckta befattningen.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-WEX-K02",
+    "passage_id": "M1665-WEX",
+    "anchor": "PLATI- … (NE,",
+    "text": "Namnet är delat på ett ovanligt sätt i versens tryckta radslut. Översättningen läser tilltalet som Platine, alltså Platinus i vokativ. Den ursprungliga uppställningen finns oförändrad i den radtrogna transkriptionen.",
+    "category": "textproblem"
+  },
+  {
+    "id": "M1665-WEX-K03",
+    "passage_id": "M1665-WEX",
+    "anchor": "⟦Lamina?⟧ clara inter quì numerêre sophûm",
+    "text": "Transkriptionen har den osäkra läsningen Lamina. Svenskans markerade ljus bygger på det kontextuella alternativet lumina, som skulle ge en begriplig lovprisning. Det är ett tolkningsförslag och inte en säker avläsning av trycket. Lamina skulle bokstavligen snarare beteckna en skiva eller plåt och ger här en svårförståelig formulering. Denna versrad behöver kontrolleras särskilt.",
+    "category": "textproblem"
+  },
+  {
+    "id": "M1665-WEX-K04",
+    "passage_id": "M1665-WEX",
+    "anchor": "L. Mq̀;; J. U. D. & Prof.",
+    "text": "L. Mq̀. tolkas preliminärt som libens meritoque, med glädje och efter förtjänst. J. U. D. tolkas som juris utriusque doctor, doktor i båda rättsvetenskaperna. Båda är upplösningar av tryckta förkortningar; någon personhistorisk kontroll har inte gjorts.",
+    "category": "textproblem"
+  },
+  {
+    "id": "M1665-WEX-K05",
+    "passage_id": "M1665-WEX",
+    "anchor": "Versens form",
+    "text": "Versen återges som en innehållstrogen arbetsöversättning utan försök att återskapa latinets versmått. Den främsta öppna frågan gäller ordet Lamina/lumina, inte en önskan att göra lovprisningen mer elegant.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-BAAZ-K01",
+    "passage_id": "M1665-BAAZ",
+    "anchor": "Musis operari; almæ ad Auram ... Athenæ",
+    "text": "Muserna och Aten är textens lärda bilder. Athenæ är latinets plurala namn på Aten och behöver inte beteckna flera institutioner. Bilden av ett fostrande Aten vid Aura har därför behållits, utan att kompletteras med någon institutionell historik.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-BAAZ-K02",
+    "passage_id": "M1665-BAAZ",
+    "anchor": "Quoties publicam tuam vocem cum laude percepimus",
+    "text": "Den offentliga rösten bevarar textens beröm av framträdanden inför andra. Vilka tillfällen som avses anges inte, så de kallas inte föreläsningar eller särskilda disputationer i översättningen.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-BAAZ-K03",
+    "passage_id": "M1665-BAAZ",
+    "anchor": "molestiarum ... studijs excolendis sæpè accommodatiores",
+    "text": "Besvärligheterna sägs själva ofta ha varit gynnsamma för studiernas utveckling. Den något överraskande formuleringen har behållits; den har inte skrivits om till att motgångarna bara övervunnits trots att de hindrade studierna.",
+    "category": "tolkning"
+  },
+  {
+    "id": "M1665-BAAZ-K04",
+    "passage_id": "M1665-BAAZ",
+    "anchor": "Modum ... salutis partem; jura nostræ amicitiæ",
+    "text": "Modus återges som måttfullhet, och salus läses som hälsa i uppmaningen att begränsa studieivern. Jura blir vänskapens förpliktelser snarare än rättigheter i snäv juridisk mening. Den vänskapliga och religiösa tonen hör till lyckönskningen.",
+    "category": "terminologi"
+  },
+  {
+    "id": "M1665-BAAZ-K05",
+    "passage_id": "M1665-BAAZ",
+    "anchor": "magnorum tuorum donorum ... præsagia",
+    "text": "Genitiven läses här som det som gåvorna förebådar. Det passar sammanhangets redan tillskrivna förmågor bättre än förutsägelser om gåvor som ännu inte visat sig. Detta är ett kontextuellt översättningsval; formuleringen anger inget bestämt framtida ämbete eller verk.",
+    "category": "tolkning"
+  }
+]

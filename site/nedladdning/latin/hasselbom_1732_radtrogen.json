@@ -1,0 +1,1336 @@
+{
+  "metadata": {
+    "project": "Fria Klassiker",
+    "document_title": "De gradibus cognitionis humanæ",
+    "preses": "Nicolaus Hasselbom",
+    "respondent": "Johannes Lundmarck",
+    "imprint_as_printed": "ABOÆ, Exc. R. Ac. Typ. Joh. Kiämpe.",
+    "disputation_date_as_printed": "Ad d. 14. Junii Anni MDCCXXXII.",
+    "version": "0.1",
+    "transcription_date": "2026-12-20",
+    "language": "la",
+    "editorial_language": "sv",
+    "status": "AI-assisterad, visuellt bildkontrollerad arbetsversion; ingen fristående fackgranskning",
+    "source_file": "kalla/hasselbom1732_5.pdf",
+    "source_library_id": "libfile_746ce6622ee08191b896671f812f5ad1",
+    "source_sha256": "7ee152e33705008765833c80514db5f8142bf46ee42f5949ad1419cfa87d9c06",
+    "pdf_page_count": 14,
+    "transcribed_surfaces": 27,
+    "extent": "Titelblad, dedikation och textsidor [1]–25; avsnitt I–X.",
+    "editorial_note_count": 28,
+    "conventions": [
+      "Originalets stavning, böjningsformer, kapitalisering, æ/œ, & och växlingen mellan qv och qu har behållits. Tydligt läsbara men oväntade former har inte rättats tyst.",
+      "Långt s (ſ) återges som s. Typografiska ligaturer som st och ct skrivs med separata bokstäver. Överstreck för utelämnade bokstäver återges med tilde eller makron, exempelvis scũt, fundamẽtum och ctā. Förkortningen q́; har behållits; upplösningsförslag ges i läsnoterna.",
+      "⟦ord?⟧ anger en osäker läsning eller ett kontextstött förslag. Markeringen kan avse endast en bokstav eller ett skiljetecken. ⟦oläsligt⟧ anger att någon säker transkription inte har kunnat ges.",
+      "Word- och PDF-versionerna sammanför avstavade ord inom varje textsida. Vid originalets sidgränser behålls avbrutna ord, så att sidanknytningen inte flyttas. TXT- och JSON-versionerna bevarar originalets rader och radavstavningar.",
+      "Radavstavningar återges med vanliga bindestreck. Enstaka skymda avstavningsstreck har rekonstruerats där ordets fortsättning är tydlig. Ornament, linjefyllnader och variationer i stilgrad återges inte. Kursiveringar återges inte systematiskt; den längre kursiverade exempelpassagen på s. 10–13 har en särskild not.",
+      "Kustoder (ord eller stavelser som annonserar nästa sida) och arksignaturer anges separat och ingår inte en andra gång i brödtexten. Den onumrerade första textsidan betecknas [1].",
+      "Handskrivna anteckningar på titel- och dedikationsbladet redovisas separat. De är inte fullständigt uttydda. Den tryckta texten är transkriberad i sin helhet, med markerade osäkerheter."
+    ],
+    "review": "Samtliga uppslag har lästs visuellt. Sidövergångar och avsnitt har kontrollerats. Titelbladet och skymda ord i dedikationen har dessutom fått en andra bildläsning. Handskrifterna är endast partiellt registrerade."
+  },
+  "pages": [
+    {
+      "pdf_page": 1,
+      "side": "single",
+      "printed_page": null,
+      "label": "Titelblad",
+      "blocks": [
+        {
+          "type": "heading",
+          "lines": [
+            "D. F. F. Q. S."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "DISSERTATIO PHILOSOPHICA",
+            "De",
+            "GRADIBUS",
+            "COGNITIONIS",
+            "HUMANÆ,",
+            "Qvam",
+            "Consensu Ampliss. Facult. Philos. in Illustri",
+            "Academia Aboënsi",
+            "SUB PRÆSIDIO",
+            "VIRI Amplissimi",
+            "Mag. NICOLAI HAS-",
+            "SELBOM,",
+            "Mathem. Prof. Reg. & Ord:",
+            "PRO GRADU MAGISTERII",
+            "Ventilandam sistit",
+            "JOHANNES LUNDMARCK",
+            "Nericius.",
+            "Ad d. 14. Junii Anni MDCCXXXII.",
+            "loco & horis consuetis",
+            "ABOÆ, Exc. R. Ac. Typ. Joh. Kiämpe."
+          ]
+        }
+      ],
+      "catchword": "",
+      "signature": "",
+      "marginalia": [
+        {
+          "position": "Övre marginalen",
+          "text": "29.\n5",
+          "status": "Två handskrivna sifferanteckningar."
+        },
+        {
+          "position": "Nedre marginalen",
+          "text": "⟦oläsligt⟧",
+          "status": "Handskriven namn- eller ägaranteckning. Ingen säker sammanhängande läsning i denna arbetsversion."
+        }
+      ],
+      "notes": [
+        {
+          "id": "H1732-titel-01",
+          "anchor": "NICOLAI HAS- / SELBOM; JOHANNES LUNDMARCK",
+          "reason": "Titelbladet anger Nicolaus Hasselbom som preses och Johannes Lundmarck som respondent. Dessa roller återges utan att avgöra det historiska författarskapet."
+        }
+      ],
+      "source_id": "H1732-titel"
+    },
+    {
+      "pdf_page": 2,
+      "side": "left",
+      "printed_page": null,
+      "label": "Dedikation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "S:æ R:æ M:tis",
+            "Magnæ Fidei VIRO",
+            "Illustri ac Generoso Domino",
+            "Dn. GABRIELI",
+            "LAGERHIELM,",
+            "Ad Cohortem Regiam Pedestrem",
+            "Chiliarchæ locum Tenenti longe",
+            "Strenuissimo,",
+            "Mæcenati ac Patrono Optimo,"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "MUnus hocce chartaceum, ut ut ⟦le-?⟧",
+            "vissimum, in mentis submissæ, ⟦ve-?⟧",
+            "nerationis perpetuæ & piæ observanti⟦æ?⟧",
+            "indicium, cum salutis & incolumitati⟦s?⟧",
+            "perennis voto, summa animi reverentia of-",
+            "fert & dedicat."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "Illustris ac Generosi Nominis Tui",
+            "Cultor humillimus",
+            "Johannes Lundmarck"
+          ]
+        }
+      ],
+      "catchword": "",
+      "signature": "",
+      "marginalia": [
+        {
+          "position": "Nedre marginalen",
+          "text": "⟦oläsligt⟧",
+          "status": "Två handskrivna rader. Början kan möjligen läsas Opp: Carl … och et Mag. J: …; det skulle kunna röra sig om en anteckning om opponenter. Efternamn och helhetsläsning är inte säkert fastställda. Förslagen ingår inte i den transkriberade tryckta texten."
+        }
+      ],
+      "notes": [
+        {
+          "id": "H1732-ded-01",
+          "anchor": "⟦le-?⟧ / vissimum",
+          "reason": "Början av ordet ligger i bokfalsen. Den kontextstödda läsningen är levissimum; den ska kontrolleras mot en bättre bild."
+        },
+        {
+          "id": "H1732-ded-02",
+          "anchor": "⟦ve-?⟧ / nerationis; observanti⟦æ?⟧; incolumitati⟦s?⟧",
+          "reason": "Radslut är delvis skymda av bokfalsen. Förslagen venerationis, observantiæ och incolumitatis har markerats i stället för att tillföras tyst."
+        },
+        {
+          "id": "H1732-ded-03",
+          "anchor": "of- / fert",
+          "reason": "Ordet offert går att läsa men avstavningsstrecket ligger nära falsen. Bindestrecket återges som vanlig radavstavning."
+        }
+      ],
+      "source_id": "H1732-ded"
+    },
+    {
+      "pdf_page": 2,
+      "side": "right",
+      "printed_page": "[1]",
+      "label": "Trycksida [1]",
+      "blocks": [
+        {
+          "type": "heading",
+          "lines": [
+            "I. N. D. J."
+          ]
+        },
+        {
+          "type": "heading",
+          "lines": [
+            "§. I."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "INter maxima illa bonita-",
+            "tis Divinæ documenta,",
+            "qvibus genus humanum",
+            "exornare voluit summus re-",
+            "rum arbiter, ultimo neqva-",
+            "qvam loco habenda est exi-",
+            "mia veritatis cognitio. Tan-",
+            "ta enim est ejus dignitas, tan-",
+            "taqve jucunditas & utilitas,",
+            "ut hæc in omnibus nostris a-",
+            "ctionibus, qvæ ad vitam be-"
+          ]
+        }
+      ],
+      "catchword": "ne-",
+      "signature": "A",
+      "marginalia": [],
+      "notes": [
+        {
+          "id": "H1732-p01-01",
+          "anchor": "Trycksida [1]",
+          "reason": "Den första textsidan saknar synligt tryckt sidnummer. Siffran har tillförts inom hakparentes utifrån den följande numreringen 2–25."
+        }
+      ],
+      "source_id": "H1732-p01"
+    },
+    {
+      "pdf_page": 3,
+      "side": "left",
+      "printed_page": "2",
+      "label": "Trycksida 2",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "ne instituendam, felicita-",
+            "temqve in vita communi obti-",
+            "nendam faciunt, instar splen-",
+            "didissimæ facis præluceat; im-",
+            "mo sit, sine qva nulla omni-",
+            "no datur vitæ dirigendæ ra-",
+            "tio, nullusqve rerum geren-",
+            "darum ordo. Verum enim-",
+            "vero, cum non omnibus sit",
+            "eadem ingenii vis, eadem-",
+            "qve in indaganda veritate as-",
+            "siduitas, nec plerumqve ea-",
+            "dem facultas & occasio, va-",
+            "riæ oriuntur cognitionis hu-",
+            "manæ gradus. Alii enim in",
+            "nuda factorum seu phænome-",
+            "norum notitia subsistunt, nec",
+            "supra plebem sapiunt; alii ul-",
+            "terius progressi caussas & ra-",
+            "tiones phænomenorum felici"
+          ]
+        }
+      ],
+      "catchword": "etiam",
+      "signature": "",
+      "marginalia": [],
+      "notes": [
+        {
+          "id": "H1732-p02-01",
+          "anchor": "va- / riæ … gradus",
+          "reason": "Trycket läses variæ, trots att kongruensen med gradus skulle tala för varii. Formen har behållits utan grammatisk rättelse."
+        },
+        {
+          "id": "H1732-p02-02",
+          "anchor": "Radsluten mot bokfalsen",
+          "reason": "Flera avstavningsstreck ligger i falsen. Där bokstäverna är läsbara återges fortsatt ord med vanligt bindestreck; streckens exakta form kan inte alltid fastställas."
+        }
+      ],
+      "source_id": "H1732-p02"
+    },
+    {
+      "pdf_page": 3,
+      "side": "right",
+      "printed_page": "3",
+      "label": "Trycksida 3",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "etiam successu reddere conan-",
+            "tur; alii deniqve qvantitatem",
+            "& vires caussarum rimando,",
+            "metiendo & determinando cul-",
+            "men qvasi cognitionis huma-",
+            "næ ascendere sibi videntur.",
+            "Hinc triplex oritur cognitio",
+            "humana, Historica, Philoso-",
+            "phica & Mathematica; qva-",
+            "rum distinctas notiones, qvan-",
+            "tum nos scimus, primus evol-",
+            "vit celeb. Christ. Wolfius, ma-",
+            "ximumqve ejus & in philoso-",
+            "phia & in vita communi o-",
+            "stendit usum. Nos inpræsen-",
+            "tiarum eum seqvendo, distin-",
+            "ctos cognitionis humanæ gra-",
+            "dus breviter & strictim signi-",
+            "ficare conabimur. Interim",
+            "B. L. humanitati tuæ dabis,"
+          ]
+        }
+      ],
+      "catchword": "ut",
+      "signature": "A 2",
+      "marginalia": [],
+      "notes": [],
+      "source_id": "H1732-p03"
+    },
+    {
+      "pdf_page": 4,
+      "side": "left",
+      "printed_page": "4",
+      "label": "Trycksida 4",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "ut exiles hæ meditationes sal-",
+            "tem venia non habeantur in-",
+            "dignæ."
+          ]
+        },
+        {
+          "type": "heading",
+          "lines": [
+            "§. II."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "PRimus cognitionis huma-",
+            "næ gradus, qvem nos",
+            "cognitionem historicam dixi-",
+            "mus, nuda eorum notitia,",
+            "qvæ in mundo materiali, si-",
+            "ve in substantiis immateriali-",
+            "bus accidunt, absolvitur, so-",
+            "loqve sensuum externorum du-",
+            "ctu, vel levi ad nosmetipsos",
+            "facta attentione comparatur.",
+            "Infimus hic cognitionis huma-",
+            "næ gradus est, & coincidit",
+            "plerumqve cum vulgari seu",
+            "ea, qva in vita communi u-",
+            "timur, dum acqviescimus in",
+            "iis, qvæ sensuum beneficio"
+          ]
+        }
+      ],
+      "catchword": "pri-",
+      "signature": "",
+      "marginalia": [],
+      "notes": [],
+      "source_id": "H1732-p04"
+    },
+    {
+      "pdf_page": 4,
+      "side": "right",
+      "printed_page": "5",
+      "label": "Trycksida 5",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "primum nobis innotescunt. Li-",
+            "cet enim aliqvando rerum co-",
+            "gnoscamus caussas & ratio-",
+            "nes, eo qvod sensibus palam",
+            "offerantur, non tamen distin-",
+            "cte percipimus, qvomodo",
+            "hæc alterius caussa esse possit,",
+            "vel qvomodo & qva ratione",
+            "hoc vel illud fiat, E. G. Aqvam",
+            "igni impositam ebullire, omnes",
+            "novimus, sed rationem, cur",
+            "ebulliat aqva, plurimi igno-",
+            "rant, saltem plurimi de ea",
+            "ne qvidem cogitant. Licet i-",
+            "gitur calor ignis sit ebullitio-",
+            "nis istius caussa, vulgi tamen",
+            "cognitio non nisi historica est,",
+            "qvippe qvæ hoc solo contine-",
+            "tur, qvod ex conjunctione",
+            "harum rerum hic oriatur effe-"
+          ]
+        }
+      ],
+      "catchword": "ctus;",
+      "signature": "",
+      "marginalia": [],
+      "notes": [],
+      "source_id": "H1732-p05"
+    },
+    {
+      "pdf_page": 5,
+      "side": "left",
+      "printed_page": "6",
+      "label": "Trycksida 6",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "ctus; a distincta autem ex-",
+            "plicatione, qvomodo effectus",
+            "inde oriri possit, parum sol-",
+            "licitus, ut adeo ne minimum",
+            "qvidem cognitionis philoso-",
+            "phicæ de qva in seqventibus",
+            "agamus, subsit."
+          ]
+        },
+        {
+          "type": "heading",
+          "lines": [
+            "§. III."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "FActa naturæ, immo etiam",
+            "rationalis, diversa ratio-",
+            "ne cum nobis innotescant,",
+            "adeo ut alia sola adhibita at-",
+            "tentione patescant, alia vero",
+            "singularibus artificiis in apri-",
+            "cum producta cognoscantur;",
+            "oritur hinc distinctio in cogni-",
+            "tionem historicam communem,",
+            "qvæ consistit in cognitione",
+            "factorum naturæ, sensibus u-"
+          ]
+        }
+      ],
+      "catchword": "biqve",
+      "signature": "",
+      "marginalia": [],
+      "notes": [],
+      "source_id": "H1732-p06"
+    },
+    {
+      "pdf_page": 5,
+      "side": "right",
+      "printed_page": "7",
+      "label": "Trycksida 7",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "biqve patentium, & arcanam,",
+            "qvæ cognitione factorum na-",
+            "turæ nobis subinde latentium",
+            "absolvitur. Posse tamen hanc in",
+            "illam converti recte concludi-",
+            "mus, cum cognoscenti perin-",
+            "de sit sive natura sive ars sen-",
+            "sibus qvid offerat; sic ignis",
+            "proprietates & effectus latentes",
+            "arte fusoria, nec non caustico-",
+            "rum vitrorum ope, nobis innote-",
+            "scũt, perinde ac experimentis",
+            "ope Antliæ pneumaticæ insti-",
+            "tutis aëris latentis proprieta-",
+            "tes & effectus revelantur, &",
+            "in cognitionem historicam com-",
+            "munem convertuntur."
+          ]
+        },
+        {
+          "type": "heading",
+          "lines": [
+            "§. IV."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "TAntus plerumqve est nu-",
+            "merus caussarum, tam-"
+          ]
+        }
+      ],
+      "catchword": "qve",
+      "signature": "",
+      "marginalia": [],
+      "notes": [
+        {
+          "id": "H1732-p07-01",
+          "anchor": "innote- / scũt",
+          "reason": "Tryckets nasalabbreviation har bevarats. Tilden över u motsvarar ett utelämnat n; upplöst blir ordet innotescunt."
+        }
+      ],
+      "source_id": "H1732-p07"
+    },
+    {
+      "pdf_page": 6,
+      "side": "left",
+      "printed_page": "8",
+      "label": "Trycksida 8",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "qve implicata connexio ra-",
+            "tionum, unde deduci debet,",
+            "cur hoc vel illud sit fiatqve,",
+            "ut vix & ne vix qvidem ad",
+            "omnium rerum caussas ulti-",
+            "mas & mechanicas pertinge-",
+            "re qveamus. Interim non",
+            "facile dubitabit qvisqvam qvin",
+            "omnia, qvæ sunt aut fiunt,",
+            "sua gaudeant ratione, unde",
+            "intelligi possit cur sint, cur",
+            "hoc & non alio modo fiant.",
+            "Cognitio itaqve rationum &",
+            "caussarum eorum, qvæ sunt",
+            "vel fiunt, nobis philosophica",
+            "dicitur, & qvi hac cognitio-",
+            "ne pollet merito philosophus",
+            "salutatur. Hinc apparet, qvam",
+            "pauci sint, qvi alterum hunc",
+            "cognitionis humanæ gradum"
+          ]
+        }
+      ],
+      "catchword": "sibi",
+      "signature": "",
+      "marginalia": [],
+      "notes": [],
+      "source_id": "H1732-p08"
+    },
+    {
+      "pdf_page": 6,
+      "side": "right",
+      "printed_page": "9",
+      "label": "Trycksida 9",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "sibi polliceri qveant: & qvam",
+            "parum se nostra extendat co-",
+            "gnitio. Hoc tamen non im-",
+            "pedit, qvo minus cognitio-",
+            "nem abstracte consideratam",
+            "& qvalis in se spectata esse",
+            "debeat, significemus. Qvo",
+            "fit, ut nullas cognitionis ra-",
+            "tionum limites ponendo, in-",
+            "citemur potius ad rerum caus-",
+            "sas rimandas, qvam ab hoc",
+            "jucundo non minus, qvam",
+            "utili negotio deterreamur."
+          ]
+        },
+        {
+          "type": "heading",
+          "lines": [
+            "§. V."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "QVantum a se invicem di-",
+            "stant notiones rerum",
+            "confusæ & distinctæ, tanto",
+            "etiam intervallo a se discre-",
+            "pant cognitio historica & philo-"
+          ]
+        }
+      ],
+      "catchword": "sophica",
+      "signature": "",
+      "marginalia": [],
+      "notes": [
+        {
+          "id": "H1732-p09-01",
+          "anchor": "nullas cognitionis rationum limites",
+          "reason": "Trycket läses nullas. Formen bevaras även om nullos vore grammatiskt väntat med limites; ingen tyst rättelse har gjorts."
+        }
+      ],
+      "source_id": "H1732-p09"
+    },
+    {
+      "pdf_page": 7,
+      "side": "left",
+      "printed_page": "10",
+      "label": "Trycksida 10",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "sophica: Qvi enim historica",
+            "tantum modo gaudet cogni-",
+            "tione, in nuda factorum no-",
+            "titia subsistens, ex determi-",
+            "nationibus sub qvibus prædica-",
+            "tum tribuitur subjecto, ratio-",
+            "nem reddere neqvit ob qvam",
+            "prædicatum suo subjecto con-",
+            "veniat. Qvi vero philosophi-",
+            "ca pollet, facti rationem pa-",
+            "lam facit, ut intelligatur cur",
+            "istiusmodi qvid fieri possit,",
+            "& ex determinationibus cujus-",
+            "cunqve subjecti demonstrare",
+            "valet, qvod prædicatum ali-",
+            "qvod ex hac vel illa ratione",
+            "ei tribui debeat. Exempla",
+            "rem illustrant. Si quis novit",
+            "in triangulo angulos ideo esse",
+            "æquales, quia æqualia sunt la-"
+          ]
+        }
+      ],
+      "catchword": "tera,",
+      "signature": "",
+      "marginalia": [],
+      "notes": [
+        {
+          "id": "H1732-p10-01",
+          "anchor": "Si quis novit …; Qui experientia …",
+          "reason": "Exemplen på s. 10–13 är till stor del kursiverade i originalet. Mellan exemplen står Aliud etiam exemplum. i rak stil. Hänvisningen till Wolff står på s. 13. Denna utgåva återger inte kursiveringarna systematiskt; växlingen qu/qv bevaras."
+        }
+      ],
+      "source_id": "H1732-p10"
+    },
+    {
+      "pdf_page": 7,
+      "side": "right",
+      "printed_page": "11",
+      "label": "Trycksida 11",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "tera, etsi ex assumta laterum",
+            "æqualitate directæ consequentiæ",
+            "filo angulorum æqualitatem de-",
+            "ducere nequit, is rationem",
+            "non nisi confuse cognoscit, cur",
+            "in triangulo æquilatero æquales",
+            "sint anguli. Enim vero si ex",
+            "assumta laterum æqualitate an-",
+            "gulorum æqualitatem directe de-",
+            "monstret, quemadmodum in",
+            "Geometriæ Elementis fieri solet,",
+            "tum demum distincte cognoscit",
+            "rationem cur in triangulo æqui-",
+            "latero æquales sint anguli. A-",
+            "liud etiam exemplum. Qui",
+            "experientia magistra didicit, si",
+            "lapis, aut corpus aliud quod-",
+            "cunque grave, ex alto demitta-",
+            "tur, motum ejus continuo ac-",
+            "celerari, is rationem motus ac-"
+          ]
+        }
+      ],
+      "catchword": "cele-",
+      "signature": "",
+      "marginalia": [],
+      "notes": [],
+      "source_id": "H1732-p11"
+    },
+    {
+      "pdf_page": 8,
+      "side": "left",
+      "printed_page": "12",
+      "label": "Trycksida 12",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "celerati nonnisi confuse cogno-",
+            "scit. Quod si vero ex eo, quod",
+            "lapis aut corpus quodcunque",
+            "grave ex alto decidat, directe",
+            "demonstrat motum ejus conti-",
+            "nuo accelerari debere, tum de-",
+            "mum rationem distincte cogno-",
+            "scit atque clare perspicit, cur",
+            "motus continuo accelerari debe-",
+            "at. Similiter qui experientiæ",
+            "fide novit, si hominem, cujus",
+            "miseriam intuemur, amamus,",
+            "ad misericordiam nos permove-",
+            "ri; is rationem confuse cogno-",
+            "scit, cur misericordia ejus tan-",
+            "gamur, cujus miseriam contue-",
+            "mur. Qui vero demonstrat,",
+            "quomodo fiat, ut alterius mise-",
+            "ria moveamur, dum eam in-",
+            "tuemur, miserum vero ama-"
+          ]
+        }
+      ],
+      "catchword": "mus;",
+      "signature": "",
+      "marginalia": [],
+      "notes": [
+        {
+          "id": "H1732-p12-01",
+          "anchor": "conti- / cogno- / debe- / mise- / in-",
+          "reason": "Avstavningstecknen vid dessa radslut är svaga eller delvis skymda av falsen. Ordens fortsättning på nästa rad är tydlig. Avstavningsfunktionen återges med vanligt bindestreck."
+        },
+        {
+          "id": "H1732-p12-02",
+          "anchor": "Quod / quod / quodcunque / qui / Qui / quomodo",
+          "reason": "Den kursiverade passagen har qu-stavning, medan omgivande antikvatext ofta har qv. Skillnaden är bevarad. Passagen fortsätter från föregående sida och avslutas på s. 13."
+        }
+      ],
+      "source_id": "H1732-p12"
+    },
+    {
+      "pdf_page": 8,
+      "side": "right",
+      "printed_page": "13",
+      "label": "Trycksida 13",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "mus; is demum rationem di-",
+            "stincte cognoscit, cur fieri pos-",
+            "sit, ut ad misericordiam perdu-",
+            "camur, celeb. Wolff. hor. subs §. 7."
+          ]
+        },
+        {
+          "type": "heading",
+          "lines": [
+            "§. VI"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "QVamqvam historica & phi-",
+            "losophica cognitio, ut",
+            "in præcedenti § ostendimus, in-",
+            "ter se qvam plurimum diffe-",
+            "rant, illam tamen neqvaqvam",
+            "esse negligendam jam erimus",
+            "demonstraturi. Verissimum",
+            "enim est cognitionem histori-",
+            "cam, qvam qvis habet co-",
+            "gnitionis philosophicæ alterius,",
+            "scilicet cum noverit alium",
+            "philosophum ex his illisve ra-",
+            "tionibus, hos illosve effectus",
+            "deduxisse & demonstrasse,"
+          ]
+        }
+      ],
+      "catchword": "pro-",
+      "signature": "",
+      "marginalia": [],
+      "notes": [
+        {
+          "id": "H1732-p13-01",
+          "anchor": "celeb. Wolff. hor. subs §. 7.",
+          "reason": "Förkortningen efter hor. läses subs; någon punkt efter dess s kan inte säkert urskiljas. Hänvisningen lämnas outvecklad."
+        }
+      ],
+      "source_id": "H1732-p13"
+    },
+    {
+      "pdf_page": 9,
+      "side": "left",
+      "printed_page": "14",
+      "label": "Trycksida 14",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "proficuam esse manuductri-",
+            "cem ad easdem caussas riman-",
+            "das & distincte cognoscen-",
+            "das. Qvibus rite cognitis,",
+            "cognitio illius philosophica et-",
+            "iam mihi talis redditur, cum",
+            "idem iisdem rationibus demon-",
+            "strare valeam. In propatulo",
+            "porro est, cognitionem histo-",
+            "ricam sæpenumero fundamen-",
+            "tum præbere cognitioni phi-",
+            "losophicæ firmissimum, si per",
+            "experientiam stabiliuntur ea,",
+            "ex qvibus aliorum, qvæ fie-",
+            "ri possunt, ratio reddi potest.",
+            "Qvemadmodum qvis experi-",
+            "mentorum fide assumens, aë-",
+            "ri competere gravitatem &",
+            "elasticitatem, ignota licet caus-",
+            "sa, qvæ eum gravem &"
+          ]
+        }
+      ],
+      "catchword": "ela-",
+      "signature": "",
+      "marginalia": [],
+      "notes": [],
+      "source_id": "H1732-p14"
+    },
+    {
+      "pdf_page": 9,
+      "side": "right",
+      "printed_page": "15",
+      "label": "Trycksida 15",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "elasticum efficiat, inde deducit",
+            "rationes cur aqvæ in antliis",
+            "& fontibus qvibusdam artifi-",
+            "cialibus sursum adscendant,",
+            "is qvidem cognitione gravita-",
+            "tis & elasticitatis aëris non-",
+            "nisi historica pollet, nihilo-",
+            "minus tamen eidem philoso-",
+            "phicam aqvæ in antliis & fon-",
+            "tibus nonnullis artificialibus",
+            "salientis superstruit. Pariter",
+            "qvi ex vi inertiæ corporum",
+            "experientia tantum cognita",
+            "& confirmata deducit regulas",
+            "communicationis motus, is",
+            "historicæ cognitioni vis iner-",
+            "tiæ superstruit cognitionem",
+            "philosophicam regularum mo-",
+            "tus."
+          ]
+        }
+      ],
+      "catchword": "§. VII.",
+      "signature": "",
+      "marginalia": [],
+      "notes": [
+        {
+          "id": "H1732-p15-01",
+          "anchor": "§. VII.",
+          "reason": "Beteckningen står nederst till höger som kustod; avsnittsrubriken återkommer överst på s. 16. Den ingår därför inte en andra gång i löptexten."
+        }
+      ],
+      "source_id": "H1732-p15"
+    },
+    {
+      "pdf_page": 10,
+      "side": "left",
+      "printed_page": "16",
+      "label": "Trycksida 16",
+      "blocks": [
+        {
+          "type": "heading",
+          "lines": [
+            "§. VII."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "PHysica qvidem sunt, qvæ",
+            "dedimus exempla, in o-",
+            "mni tamen cognitionis gene-",
+            "re asserti veritas constabit, nec",
+            "qvicqvam nominaveris, ubi",
+            "non eximius ejus elucescat u-",
+            "sus, licet aliqvando difficul-",
+            "ter distinctam ejus exhauria-",
+            "mus ideam. Sacrum hinc ha-",
+            "betur per omnem philosophiæ",
+            "campum utriusqve connubi-",
+            "um. Qvemadmodum enim",
+            "in philosophia, uti vocatur ex-",
+            "perimentali, singula eo ordi-",
+            "ne exponuntur, ut pulcro sen-",
+            "suum & rationis connubio u-",
+            "num ex altero feliciter erui",
+            "possit, idqve eum in finem,",
+            "ut lectores sensim sensimqve"
+          ]
+        }
+      ],
+      "catchword": "ad",
+      "signature": "",
+      "marginalia": [],
+      "notes": [
+        {
+          "id": "H1732-p16-01",
+          "anchor": "in o- / mni",
+          "reason": "Avstavningstecknet efter o är svagt och ligger i falsen. Bokstaven o samt följande rads mni kan urskiljas."
+        }
+      ],
+      "source_id": "H1732-p16"
+    },
+    {
+      "pdf_page": 10,
+      "side": "right",
+      "printed_page": "17",
+      "label": "Trycksida 17",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "ad meditandum manuducan-",
+            "tur, illo tandem habitu po-",
+            "tituri, qvo propositiones de-",
+            "terminatæ a posteriori eruan-",
+            "tur, nexuqve experientiæ & ra-",
+            "tionis ex his principiis reliqva",
+            "demonstrentur: ita habitus iste",
+            "non modo medicos mirifice ju-",
+            "vat, qvos eodem modo ex ob-",
+            "servationibus sapere decet; sed",
+            "viris etiam politicis auxiliares",
+            "fert manus; immo singulis qvot-",
+            "qvot veritates morales & poli-",
+            "ticas ex ipsa experientia hauri-",
+            "unt, & in negotiis suis pruden-",
+            "ter gerendis ex alieno casu sa-",
+            "pere cupiunt. Cum itaq́; ex-",
+            "perientia, cujus nonnisi histo-",
+            "rica est cognitio, adeo firmum",
+            "& inconcussum suppeditet co-"
+          ]
+        }
+      ],
+      "catchword": "gni-",
+      "signature": "B",
+      "marginalia": [],
+      "notes": [
+        {
+          "id": "H1732-p17-01",
+          "anchor": "itaq́;",
+          "reason": "Tryckt förkortning med accentliknande tecken över q och semikolonliknande förkortningstecken. Kan upplösas itaque; återges här utan upplösning."
+        }
+      ],
+      "source_id": "H1732-p17"
+    },
+    {
+      "pdf_page": 11,
+      "side": "left",
+      "printed_page": "18",
+      "label": "Trycksida 18",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "gnitioni philosophicæ fundamẽ-",
+            "tum, crediderim neminem ne-",
+            "gaturum ad cognitionem phi-",
+            "losophicam adspirantem de",
+            "hoc fundamento laborare debe-",
+            "re, semperq́; præmittendam es-",
+            "se cognitioni philosophicæ co-",
+            "gnitionem historicam, constan-",
+            "terqve cum ista, ceu funda-",
+            "mento firmissimo conjungen-",
+            "dam."
+          ]
+        },
+        {
+          "type": "heading",
+          "lines": [
+            "§. VIII."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "POstulat jam instituti ratio",
+            "ut etiam de tertio seu su-",
+            "premo cognitionis humanæ gra-",
+            "du paucis agamus, qvi qvanti-",
+            "tatem rerum & caussarum me-",
+            "titur, nobisqve alias cognitio",
+            "mathematica audit. Qvatenus"
+          ]
+        }
+      ],
+      "catchword": "enim",
+      "signature": "",
+      "marginalia": [],
+      "notes": [
+        {
+          "id": "H1732-p18-01",
+          "anchor": "fundamẽ- / tum",
+          "reason": "Förkortningsstrecket över e återges med tilde. Upplöst läsning: fundamentum. Strecket och slutets avstavning ligger nära falsen."
+        },
+        {
+          "id": "H1732-p18-02",
+          "anchor": "semperq́;",
+          "reason": "Tryckt förkortning med accent över q; upplöst semperque. Behålls outvecklad."
+        }
+      ],
+      "source_id": "H1732-p18"
+    },
+    {
+      "pdf_page": 11,
+      "side": "right",
+      "printed_page": "19",
+      "label": "Trycksida 19",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "enim aliqvid finitum est, ea-",
+            "tenus & augeri & minui potest,",
+            "conseqventer certam & deter-",
+            "minatam agnoscit qvantitatem,",
+            "unde nihil rerum creatarum",
+            "sive materialium sive immate-",
+            "rialium datur, qvod non pro",
+            "objecto hujus cognitionis habe-",
+            "atur, ut aperte exemplis de-",
+            "monstrabitur: cum calor solis",
+            "meridianus in eodem loco non",
+            "eandem habeat calefaciendi",
+            "vim, sed modo augeatur, mo-",
+            "do minuatur, eidem determi-",
+            "natam competere unoqvoqve",
+            "die & loco qvantitatem in a-",
+            "prico est. Aqvam in alveo flu-",
+            "minis terminata gaudere cele-",
+            "ritatis qvantitate, nemo nega-"
+          ]
+        }
+      ],
+      "catchword": "bit,",
+      "signature": "",
+      "marginalia": [],
+      "notes": [],
+      "source_id": "H1732-p19"
+    },
+    {
+      "pdf_page": 12,
+      "side": "left",
+      "printed_page": "20",
+      "label": "Trycksida 20",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "bit, cũ palam est, eandem in",
+            "alveo artificiali minus proclivi",
+            "retardari, & in magis præci-",
+            "piti accelerari. Dari etiam ex-",
+            "tra Mathesin & philosophiam na-",
+            "turalem qvantitatis considera-",
+            "tionem, gradus virtutum & vi-",
+            "tiorum, saltem subjective con-",
+            "sideratorum, luculenter evin-",
+            "cunt. Datur etiam gradus pro-",
+            "babilitatis rerum contingen-",
+            "tium, qvemadmodum philoso-",
+            "phi in Logica probabiliũ seu ar-",
+            "te conjectandi demonstrare co-",
+            "nantur. Dantur etiam gradus",
+            "operationum & virium mentis",
+            "humanæ, uti cuilibet constat,",
+            "qvi in Psychologia tantisper ver-",
+            "satus noverit, mentis humanæ"
+          ]
+        }
+      ],
+      "catchword": "facul-",
+      "signature": "",
+      "marginalia": [],
+      "notes": [
+        {
+          "id": "H1732-p20-01",
+          "anchor": "cũ; probabiliũ",
+          "reason": "Tryckta förkortningstecken över u återges med tilde. Upplösningsförslag: cum respektive probabilium. Orden har inte skrivits ut i transkriptionen."
+        }
+      ],
+      "source_id": "H1732-p20"
+    },
+    {
+      "pdf_page": 12,
+      "side": "right",
+      "printed_page": "21",
+      "label": "Trycksida 21",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "facultatem percipiendi, res ad",
+            "se invicem componendi, vel se-",
+            "jungendi, ignota ab ignotis in-",
+            "ferendi, abstrahendi; immo at-",
+            "tentionis, profunditatis & acu-",
+            "minis, in diversis hominibus ut",
+            "plurimum differre. Unde nec",
+            "in rebus immaterialibus res se a-",
+            "liter habent, nec qvantitatis de-",
+            "terminatione destituuntur; li-",
+            "cet in his æqve ac in plurimis",
+            "aliis determinata illa rerum",
+            "qvantitas difficulter a nobis assi-",
+            "gnari qveat. Sufficit heic de-",
+            "monstrasse illam ubiq́; inveniri,",
+            "licet a nobis non semper sit as-",
+            "signabilis. Qvi hanc rerum",
+            "qvantitatem distincte evolvit, is",
+            "cognitione mathematica gau-"
+          ]
+        }
+      ],
+      "catchword": "det,",
+      "signature": "",
+      "marginalia": [],
+      "notes": [
+        {
+          "id": "H1732-p21-01",
+          "anchor": "ignota ab ignotis",
+          "reason": "Så läses trycket, även vid förstoring. Den sakligt oväntade upprepningen har inte ändrats till exempelvis ignota ab cognitis. Kontrollpunkt inför tolkning/översättning."
+        },
+        {
+          "id": "H1732-p21-02",
+          "anchor": "ubiq́;",
+          "reason": "Förkortningen består av q med en liten accent och semikolonliknande avslutning. Upplösningsförslag: ubique. Typen återges med q + kombinerande akut accent + semikolon."
+        }
+      ],
+      "source_id": "H1732-p21"
+    },
+    {
+      "pdf_page": 13,
+      "side": "left",
+      "printed_page": "22",
+      "label": "Trycksida 22",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "det, & qvo plurium rerum de-",
+            "terminatos gradus determinare",
+            "adnititur, eo majora ejus co-",
+            "gnitio incrementa capit, qvod",
+            "suo exemplo comprobarunt",
+            "præsentis & proxime præteriti",
+            "seculi philosophi, qvi qvantita-",
+            "tes rerum rimando & determi-",
+            "nando insignem sibi compara-",
+            "runt cognitionis ⟦mathematicæ?⟧",
+            "suppellectilem."
+          ]
+        },
+        {
+          "type": "heading",
+          "lines": [
+            "IX."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "QVæ §. V. de usu cognitionis",
+            "historicæ in philosophica",
+            "diximus, eadem heic de utra-",
+            "que repeti possunt. Insignis",
+            "enim utriusque est usus in",
+            "comparando supremo hoc",
+            "cognitionis gradu, & nos",
+            "qvasi manuducunt ad distin-"
+          ]
+        }
+      ],
+      "catchword": "ctā",
+      "signature": "",
+      "marginalia": [],
+      "notes": [
+        {
+          "id": "H1732-p22-01",
+          "anchor": "mathematicæ",
+          "reason": "Ordet står i kursiv nära bokryggen; framför allt slutlig æ är hoptryckt och läsningen är preliminär."
+        },
+        {
+          "id": "H1732-p22-02",
+          "anchor": "ctā (kustod)",
+          "reason": "Kustoden har ett förkortningstecken över a, här återgivet som makron. Den motsvarar ctam på nästa sida. Den skrivs inte in en andra gång i löptexten."
+        },
+        {
+          "id": "H1732-p22-03",
+          "anchor": "QVæ §. V. de usu cognitionis historicæ in philosophica diximus",
+          "reason": "Tryckets hänvisning lyder §. V. och har behållits. Kontrollera hänvisningen vid översättningen: den uttryckliga diskussionen om den historiska kunskapens nytta fortsätter i §§ VI–VII."
+        }
+      ],
+      "source_id": "H1732-p22"
+    },
+    {
+      "pdf_page": 13,
+      "side": "right",
+      "printed_page": "23",
+      "label": "Trycksida 23",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "ctam qvantitatis cognitionem.",
+            "Cognitio historica quanto usui",
+            "sit cognitioni mathematicæ suo",
+            "comprobant exemplo Astrono-",
+            "mi, qvi omnem motuum cœle-",
+            "stium cognitionem mathemati-",
+            "cam, ex fideliter institutis ob-",
+            "servationibus deducunt, parum",
+            "solliciti de caussis motuum phy-",
+            "sicis. Cognitio itaq́; mathema-",
+            "tica in cognitione historica fun-",
+            "datur & ex ea sua demonstrandi",
+            "principia mutuatur. Sic qvi ma-",
+            "thematicam Iridis desiderat co-",
+            "gnitionem, debet primo distin-",
+            "cte cognoscere caussas, qvibus",
+            "hoc phænomenon nobis his &",
+            "non aliis coloribus in conspe-",
+            "ctum sistitur. Qvibus ex fide-"
+          ]
+        }
+      ],
+      "catchword": "lissi-",
+      "signature": "",
+      "marginalia": [],
+      "notes": [
+        {
+          "id": "H1732-p23-01",
+          "anchor": "itaq́;",
+          "reason": "Samma förkortningstyp som ubiq́; på s. 21. Upplösningsförslag: itaque."
+        }
+      ],
+      "source_id": "H1732-p23"
+    },
+    {
+      "pdf_page": 14,
+      "side": "left",
+      "printed_page": "24",
+      "label": "Trycksida 24",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "lissima manuductrice cognitis⟦,?⟧",
+            "altitudinem arcus ejusq́; centri",
+            "locum, nec non altitudinem so-",
+            "lis supra horizontem ad illius",
+            "genesin reqvisitam metitur, &",
+            "qvantitatem anguli, sub qvo",
+            "radii guttulas pluviæ ingredi-",
+            "untur, ut refractione in co-",
+            "lores mutentur, determinat.",
+            "Idem pari successu demon-",
+            "strabitur in reliqvis philoso-",
+            "phiæ partibus, cum Logica",
+            "probabilium, qvæ adhuc de-",
+            "sideratur, luculenter fuerit",
+            "expolita."
+          ]
+        },
+        {
+          "type": "heading",
+          "lines": [
+            "X."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "ULtimo hoc addo, absqve",
+            "cognitione mathemati-",
+            "ca, omnimodam demonstra-"
+          ]
+        }
+      ],
+      "catchword": "tio⟦-?⟧",
+      "signature": "",
+      "marginalia": [],
+      "notes": [
+        {
+          "id": "H1732-p24-01",
+          "anchor": "cognitis⟦,?⟧",
+          "reason": "Skiljetecknet efter cognitis är svagt och nära bokryggen. Komma är föreslaget; semikolon kan inte helt uteslutas."
+        },
+        {
+          "id": "H1732-p24-02",
+          "anchor": "ejusq́;",
+          "reason": "Samma förkortningstyp som ubiq́; på s. 21. Upplösningsförslag: ejusque."
+        },
+        {
+          "id": "H1732-p24-03",
+          "anchor": "tio⟦-?⟧ (kustod)",
+          "reason": "Kustodens sista del ligger i falsen. tio syns; ett efterföljande avstavningstecken är osäkert. Nästa sida börjar tionum."
+        }
+      ],
+      "source_id": "H1732-p24"
+    },
+    {
+      "pdf_page": 14,
+      "side": "right",
+      "printed_page": "25",
+      "label": "Trycksida 25",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "tionum exactitudinem in phi-",
+            "losophia vix haberi; saltem",
+            "ex illa maximam fœneratur",
+            "lucem & certitudinem. Qvip-",
+            "pe qvi demonstrare potest",
+            "qvantitatem effectus non ex-",
+            "cedere vires caussæ, cui i-",
+            "dem tribuitur, certe cogni-",
+            "tioni suæ philosophicæ ex ma-",
+            "thematica certitudinem omni-",
+            "modam acqvirit. Hæc pau-",
+            "cissima sunt, qvæ de nobilis-",
+            "simo hocce argumento pro",
+            "temporis angustia adferre",
+            "potuimus: qvi uberiorem de-",
+            "siderat expositionem adeat Ce-",
+            "leb. Wolf. philos. rationalem."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "Interim sit"
+          ]
+        },
+        {
+          "type": "heading",
+          "lines": [
+            "SOLI DEO GLORIA."
+          ]
+        }
+      ],
+      "catchword": "",
+      "signature": "",
+      "marginalia": [],
+      "notes": [],
+      "source_id": "H1732-p25"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "project": "Fria Klassiker",
+  "document_title": "De abstractione et conceptu, eorumq; usu",
+  "preses_title_form": "DN. M. MARTINO MILTOPOEO",
+  "respondent_title_form": "PETRUS SVEN. PLATINUS, Smol.",
+  "filename_name_form": "Miltopaeus (efter källfilens namn)",
+  "imprint_as_printed": "ABOÆ, Excusa â PETRO HANSONIO Acad. Typ.",
+  "date_as_printed": "In Audit. Max. 14. Oct. 1665 horis ab 8. antemerid.",
+  "version": "0.1",
+  "transcription_date": "2026-12-20",
+  "languages": [
+    "la",
+    "grc"
+  ],
+  "editorial_language": "sv",
+  "status": "AI-assisterad, visuellt bildkontrollerad arbetsversion; ingen fristående fackgranskning",
+  "source_file": "kalla/miltopaeus1665_2.pdf",
+  "source_library_id": "libfile_5473ce8a31208191b80b416973c0999a",
+  "source_sha256": "54d6049e03fb529d5ea7d2a41793f160e0790fff2444c74424738e1ab9fa27cb",
+  "pdf_page_count": 14,
+  "surface_count": 26,
+  "surfaces_with_printed_text": 25,
+  "numbered_sections": "I–XL",
+  "chapter_map": [
+    {
+      "heading": "Προαύλιον.",
+      "source_page": "[1]",
+      "sections": "I–III"
+    },
+    {
+      "heading": "I: DE ABSTRACTIONE",
+      "source_page": "[3]",
+      "sections": "IV–XXIV"
+    },
+    {
+      "heading": "USUS:",
+      "source_page": "[14]",
+      "starts_at_section": "XXII"
+    },
+    {
+      "heading": "II. DE CONCEPTU.",
+      "source_page": "[16]",
+      "sections": "XXV–XL"
+    },
+    {
+      "heading": "USUS.",
+      "source_page": "[23]",
+      "starts_at_section": "XL"
+    }
+  ],
+  "pagination": "Saknar tryckt paginering. [1]–[24] är redaktionella löpnummer efter titelbladets baksida.",
+  "extent": "Titelblad, blank titelverso, avhandlingens textsidor [1]–[23] och avslutande lyckönskningar [24].",
+  "editorial_note_count": 50,
+  "conventions": [
+    "Trycket saknar sidnummer. Textsida [1]–[24] är redaktionella löpnummer, alltid inom hakparentes. Varje yta har också en hänvisning till PDF-sida och vänster/höger del av uppslaget. Titelbladets baksida saknar egen text; genomslaget från titelbladet återges inte på nytt.",
+    "Originalets stavning, böjningsformer, förkortningar, æ/œ, & och synliga diakritiska tecken har behållits. Oväntade men tydligt läsbara ordformer har inte rättats tyst. Kapitäler återges med versaler. Långt s (ſ) återges som s och rena typografiska ligaturer som st och ct med separata bokstäver.",
+    "Förkortningsstreck återges med makron eller tilde, exempelvis nō och considerãtur. Former som q;, q́;, q̀;, ꝰ och ℞. bevaras där de lästs i trycket. Läsnoterna anger möjliga upplösningar. Grekiska uttryck och indelningsbokstäver återges med grekiska tecken.",
+    "⟦ord?⟧ betyder osäker läsning eller preliminärt läsförslag; markeringen kan även avse en bokstav eller ett skiljetecken. ⟦oläsligt⟧ betyder att en säker transkription inte har kunnat ges. Handskrifter och stämplar redovisas separat från den tryckta texten.",
+    "Word- och PDF-versionerna sammanför prosans rader inom varje textsida. Vid originalets sidgränser behålls avbrutna ord. Titelblad och verser behåller sin radindelning. TXT och JSON bevarar originalets rader och radavstavningar; dokumenterade ordbrott utan bindestreck sammanförs endast i läsversionen.",
+    "Kustoder (ord eller stavelser som annonserar nästa sida) och arksignaturer anges separat. Ornament, linjefyllnader och variationer i stilgrad återges inte. Kursiv, antikva och fraktur skiljs inte systematiskt i transkriptionens typografi. Avstavning återges med vanligt bindestreck.",
+    "Den bifogade PDF:ens tryckta text är transkriberad till slutet, inklusive den avslutande lovprisningen och lyckönskningstexterna. De äldre bibliografiska hänvisningarna lämnas i sin tryckta form; deras källor har inte identifierats eller verifierats externt i denna arbetsversion."
+  ],
+  "review": "Samtliga uppslag har lästs visuellt, svåra ställen även i förstoring. Sidövergångarna har kontrollerats. Markerade läsningar kräver fortsatt kontroll."
+}

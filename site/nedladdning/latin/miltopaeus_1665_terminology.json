@@ -1,0 +1,657 @@
+[
+  {
+    "latin": "abstractio præcisiva",
+    "swedish": "avskiljande abstraktion",
+    "comment": "En avgränsning i förståndet; ingen nödvändig fysisk separation.",
+    "units": [
+      "M1665-VII",
+      "M1665-XI"
+    ]
+  },
+  {
+    "latin": "accidens",
+    "swedish": "accidens",
+    "comment": "En bestämning som inte själv utgör substansens väsen; inte en olyckshändelse. Något som har en bärare; formen räknas som accidens eftersom den finns i förståndet.",
+    "units": [
+      "M1665-XXII",
+      "M1665-XXIII",
+      "M1665-XXIV",
+      "M1665-XXXIII",
+      "M1665-XXXIV"
+    ]
+  },
+  {
+    "latin": "accidens / accidentalis",
+    "swedish": "accidens / accidentell",
+    "comment": "Bestämning som inte utgör substansens väsen; inte olyckshändelse.",
+    "units": [
+      "M1665-IX",
+      "M1665-XI"
+    ]
+  },
+  {
+    "latin": "analogatum",
+    "swedish": "analogat",
+    "comment": "Det som en term tillämpas på genom analogi; XXIV skiljer primärt från mindre primärt analogat.",
+    "units": [
+      "M1665-XXI",
+      "M1665-XXIV"
+    ]
+  },
+  {
+    "latin": "appetitus / voluntas",
+    "swedish": "begär / vilja",
+    "comment": "Skiljs i XIII från förståndets kunskapsbildande verksamhet.",
+    "units": [
+      "M1665-XIII"
+    ]
+  },
+  {
+    "latin": "causa formalis",
+    "swedish": "formell orsak",
+    "comment": "I XIV uttryckligen skild från ett yttre kännetecken.",
+    "units": [
+      "M1665-XIV"
+    ]
+  },
+  {
+    "latin": "cognitio",
+    "swedish": "kunskap",
+    "comment": "Avser kunskapen, medan cognoscere efter sammanhang blir lära känna, känna eller ha kunskap om.",
+    "units": [
+      "M1665-I",
+      "M1665-II",
+      "M1665-III",
+      "M1665-IV",
+      "M1665-VII",
+      "M1665-IX",
+      "M1665-X",
+      "M1665-XII",
+      "M1665-XIII"
+    ]
+  },
+  {
+    "latin": "conceptus",
+    "swedish": "begrepp",
+    "comment": "Kan i definitionsanalysen ha vidare eller snävare omfång.",
+    "units": [
+      "M1665-I",
+      "M1665-III",
+      "M1665-VII",
+      "M1665-X",
+      "M1665-XI",
+      "M1665-XII"
+    ]
+  },
+  {
+    "latin": "conceptus formalis",
+    "swedish": "formellt begrepp",
+    "comment": "Uttrycket behålls här; dess mer utförliga definition hör till senare avsnitt. Begreppet som föreställningsform i själen, åtskilt från saken utanför själen.",
+    "units": [
+      "M1665-VII",
+      "M1665-XXVIII",
+      "M1665-XXXVI"
+    ]
+  },
+  {
+    "latin": "conceptus formalis; conceptus objectivus",
+    "swedish": "formellt begrepp; objektivt begrepp",
+    "comment": "Formellt: föreställningsformen i själen. Objektivt: saken såsom föremål för tänkandet, inte modern objektiv sanningshalt.",
+    "units": [
+      "M1665-XVI",
+      "M1665-XVIII",
+      "M1665-XXVII"
+    ]
+  },
+  {
+    "latin": "conceptus objectivus",
+    "swedish": "objektivt begrepp",
+    "comment": "Själva saken såsom föremål för tänkandet; inte objektivitet i modern mening.",
+    "units": [
+      "M1665-XXVIII"
+    ]
+  },
+  {
+    "latin": "conceptus proprius; conceptus communis",
+    "swedish": "särskilt begrepp; gemensamt begrepp",
+    "comment": "I XXXV tolkas motsättningen som ett begrepp särskilt om det enskilda respektive ett gemensamt begrepp. Tolkningen är redovisad som en granskningspunkt.",
+    "units": [
+      "M1665-XXXV"
+    ]
+  },
+  {
+    "latin": "confusus / confuse",
+    "swedish": "odistinkt",
+    "comment": "Återger att flera moment ännu inte är urskilda; inte nödvändigtvis att något är falskt.",
+    "units": [
+      "M1665-III"
+    ]
+  },
+  {
+    "latin": "consequi / possidere veritatem",
+    "swedish": "nå / äga sanningen",
+    "comment": "Mottots skillnad mellan abstraktionens och begreppets uppgifter. Possidere återges med äga för att bilden ska förbli synlig.",
+    "units": [
+      "M1665-EPI"
+    ]
+  },
+  {
+    "latin": "distinctus / distincte",
+    "swedish": "distinkt",
+    "comment": "Bevaras som teknisk bestämning av kunskapens eller begreppets tydliga åtskillnad.",
+    "units": [
+      "M1665-I",
+      "M1665-III",
+      "M1665-VII",
+      "M1665-IX",
+      "M1665-X"
+    ]
+  },
+  {
+    "latin": "distinctus; confusus",
+    "swedish": "distinkt; odistinkt",
+    "comment": "I XXXVIII knutet till om föremålets väsen återges fullständigt; odistinkt behöver inte betyda falskt.",
+    "units": [
+      "M1665-XXX",
+      "M1665-XXXI",
+      "M1665-XXXII",
+      "M1665-XXXVIII"
+    ]
+  },
+  {
+    "latin": "ens",
+    "swedish": "det varande eller ett varande",
+    "comment": "Kan avse såväl det oskapade som skapade varanden; i X krävs en särskilt vid betydelse.",
+    "units": [
+      "M1665-I",
+      "M1665-VII",
+      "M1665-X",
+      "M1665-XI",
+      "M1665-XII"
+    ]
+  },
+  {
+    "latin": "esse reale; esse intentionale",
+    "swedish": "reellt vara; intentionellt vara",
+    "comment": "Det intentionella avser sakens närvaro som föremål genom begreppet, inte en vilja eller avsikt.",
+    "units": [
+      "M1665-XXV"
+    ]
+  },
+  {
+    "latin": "esse specificum; esse numericum",
+    "swedish": "varande enligt art; varande enligt numerisk individualitet",
+    "comment": "Skiljer artbestämningen från individen såsom just denna; numerisk är inte en matematisk mätning här.",
+    "units": [
+      "M1665-XIX"
+    ]
+  },
+  {
+    "latin": "essentia",
+    "swedish": "väsen",
+    "comment": "Hålls skilt från yttre kännetecken och från mentala operationer.",
+    "units": [
+      "M1665-X",
+      "M1665-XIV"
+    ]
+  },
+  {
+    "latin": "essentiæ communicatio",
+    "swedish": "meddelelse av väsendet",
+    "comment": "Teologisk och metafysisk formulering, inte kommunikation av ett språkligt meddelande.",
+    "units": [
+      "M1665-XXIII"
+    ]
+  },
+  {
+    "latin": "expressio; processio",
+    "swedish": "avbildning; att utgå från förebilden",
+    "comment": "Bevarar relationen till ett avbildat ursprung jämte den likhet som bilden sägs ha.",
+    "units": [
+      "M1665-XXVIII",
+      "M1665-XXXIII"
+    ]
+  },
+  {
+    "latin": "generatio; effectio",
+    "swedish": "alstring; frambringande",
+    "comment": "Skillnaden bevarar att gudomlig alstring enligt texten inte är förenad med samma frambringande som hos skapade väsen.",
+    "units": [
+      "M1665-XXIII"
+    ]
+  },
+  {
+    "latin": "humanitas",
+    "swedish": "bildning",
+    "comment": "Här i hederstilltalet till respondenten; ordet återges inte automatiskt med dagens humanitet.",
+    "units": [
+      "M1665-WEX"
+    ]
+  },
+  {
+    "latin": "idealiter; fundamentaliter",
+    "swedish": "som idéer; som grund",
+    "comment": "Begreppens sätt att finnas i förståndet skiljs från de yttre tingens ställning som grund.",
+    "units": [
+      "M1665-XXXVI"
+    ]
+  },
+  {
+    "latin": "intellectio",
+    "swedish": "förståelse; förståelseakt",
+    "comment": "Förståndets uppfattande av föremålet. Den beskrivna ordningen hålls skild från modern perceptionsteori.",
+    "units": [
+      "M1665-XXVIII",
+      "M1665-XXIX",
+      "M1665-XXXI",
+      "M1665-XXXII"
+    ]
+  },
+  {
+    "latin": "intellectus",
+    "swedish": "förstånd",
+    "comment": "Den bestämda förmåga som utför abstraktionen. Inte synonymt med alla själens förmågor.",
+    "units": [
+      "M1665-I",
+      "M1665-II",
+      "M1665-III",
+      "M1665-VII",
+      "M1665-IX",
+      "M1665-X",
+      "M1665-XI",
+      "M1665-XII",
+      "M1665-XIII"
+    ]
+  },
+  {
+    "latin": "intellectus agens; intellectus patiens",
+    "swedish": "det verksamma förståndet; det mottagande förståndet",
+    "comment": "Skilda roller i frambringandet respektive mottagandet och bedömningen av den intelligibla formen.",
+    "units": [
+      "M1665-XXXI",
+      "M1665-XXXII"
+    ]
+  },
+  {
+    "latin": "intentio",
+    "swedish": "riktning mot något",
+    "comment": "Själens riktning mot saken genom begreppet, inte en avsikt att handla.",
+    "units": [
+      "M1665-XXIX"
+    ]
+  },
+  {
+    "latin": "materia signata",
+    "swedish": "individuellt bestämd materia",
+    "comment": "Materia utpekad genom individuerande villkor såsom ett här, ett detta och en tidpunkt.",
+    "units": [
+      "M1665-XV",
+      "M1665-XIX"
+    ]
+  },
+  {
+    "latin": "mens / anima",
+    "swedish": "själ",
+    "comment": "Mens och anima återges båda med själ i denna arbetsversion; förstånd, sinnen, fantasi och vilja hålls åtskilda som förmågor.",
+    "units": [
+      "M1665-I",
+      "M1665-III",
+      "M1665-XIII",
+      "M1665-XIV"
+    ]
+  },
+  {
+    "latin": "mens; intellectus",
+    "swedish": "själ; förstånd",
+    "comment": "Förståndet är den särskilda kunskapsförmåga som behandlas; termerna har inte ersatts med en modern fysisk mekanism.",
+    "units": [
+      "M1665-XVI",
+      "M1665-XXIII",
+      "M1665-XXV",
+      "M1665-XXVI",
+      "M1665-XXVII"
+    ]
+  },
+  {
+    "latin": "mensura / mensurare",
+    "swedish": "mått / utgöra mått för",
+    "comment": "Kunskapens riktighet bestäms av föremålet enligt I–II.",
+    "units": [
+      "M1665-I",
+      "M1665-II"
+    ]
+  },
+  {
+    "latin": "multiplicabilitas",
+    "swedish": "förenlighet med mångfaldigande",
+    "comment": "Att något gemensamt kan förekomma i flera enskilda fall; inte fysisk tillverkning.",
+    "units": [
+      "M1665-XII"
+    ]
+  },
+  {
+    "latin": "notio prima; notio secunda",
+    "swedish": "första begrepp; andra begrepp",
+    "comment": "Det första återger saken direkt, det andra tillkommer förmedlat, såsom släkte och art.",
+    "units": [
+      "M1665-XXXVI"
+    ]
+  },
+  {
+    "latin": "objective / objectivus",
+    "swedish": "med avseende på föremålet",
+    "comment": "I II används tillstånd som föremål och beroende av föremålet; ordet betyder inte automatiskt opartiskhet.",
+    "units": [
+      "M1665-II"
+    ]
+  },
+  {
+    "latin": "per se subsistere; substare accidentibus",
+    "swedish": "bestå i sig själv; vara bärare av accidenser",
+    "comment": "Texten gör det första till substansens formella bestämning och det andra till ett särskilt villkor för skapad substans.",
+    "units": [
+      "M1665-XXIII"
+    ]
+  },
+  {
+    "latin": "phantasia",
+    "swedish": "fantasi",
+    "comment": "Den föreställningsförmåga som här sägs hålla sig till enskilda ting.",
+    "units": [
+      "M1665-XIII"
+    ]
+  },
+  {
+    "latin": "phantasma",
+    "swedish": "fantasibild",
+    "comment": "Den bild ur vilken förståndet enligt definitionen formar den föreställningsform som är det formella begreppet.",
+    "units": [
+      "M1665-XXVII"
+    ]
+  },
+  {
+    "latin": "phantasma; phantasia",
+    "swedish": "fantasibild; fantasi",
+    "comment": "Fantasibilden anges som förebild, inte materia, för den intelligibla formen.",
+    "units": [
+      "M1665-XXXII"
+    ]
+  },
+  {
+    "latin": "pneumatica",
+    "swedish": "pneumatik",
+    "comment": "Läran om andliga väsen i denna text.",
+    "units": [
+      "M1665-XV",
+      "M1665-XVII"
+    ]
+  },
+  {
+    "latin": "potentiâ; actu",
+    "swedish": "potentiellt; aktuellt",
+    "comment": "Möjlighet respektive förverkligande i den beskrivna ordningen. Tryckets intelligibilibus gör den latinska satsen grammatiskt ojämn.",
+    "units": [
+      "M1665-XXXII"
+    ]
+  },
+  {
+    "latin": "principiatum",
+    "swedish": "något som härleds från en princip",
+    "comment": "Termen behålls också på latin där det teologiska förbehållets exakta räckvidd kräver fortsatt kontroll.",
+    "units": [
+      "M1665-XXIV"
+    ]
+  },
+  {
+    "latin": "privatio",
+    "swedish": "privation",
+    "comment": "Avsaknad eller berövning som kan betraktas utan dess bärare.",
+    "units": [
+      "M1665-X"
+    ]
+  },
+  {
+    "latin": "privative; negative",
+    "swedish": "privativt; negativt",
+    "comment": "Berövande av något saken har skiljs från att detta är oförenligt med saken över huvud taget.",
+    "units": [
+      "M1665-XVII"
+    ]
+  },
+  {
+    "latin": "proportio",
+    "swedish": "motsvarighetsförhållande",
+    "comment": "I XI gäller en besläktning eller jämförbarhet; inget numeriskt mått anges.",
+    "units": [
+      "M1665-XI"
+    ]
+  },
+  {
+    "latin": "præcisio",
+    "swedish": "avskiljande",
+    "comment": "I VIII redovisas en invändning mot att termen är helt synonym med abstraktion.",
+    "units": [
+      "M1665-VIII"
+    ]
+  },
+  {
+    "latin": "quidditas",
+    "swedish": "väsensbestämning",
+    "comment": "Det som anger vad något är. Vad något är, i motsats till enbart dess numeriska individualitet.",
+    "units": [
+      "M1665-XI",
+      "M1665-XVIII"
+    ]
+  },
+  {
+    "latin": "quidditativus; quidditatis",
+    "swedish": "quidditativt; om väsendet",
+    "comment": "Textens egen skillnad mellan att återge hela väsendet och att återge endast vissa väsentliga predikat bevaras.",
+    "units": [
+      "M1665-XXXIX"
+    ]
+  },
+  {
+    "latin": "ratio formalis / formalis ratio",
+    "swedish": "formell bestämning",
+    "comment": "Den bestämning som anger vad något är; skiljs från den verksamhet genom vilken något blir känt. Det avgränsade innehåll som ett begrepp innebär i sig; ratio är inte här en orsak. Definitionens eller sakens formella innehåll; inte en verkande orsak.",
+    "units": [
+      "M1665-VIII",
+      "M1665-XII",
+      "M1665-XIII",
+      "M1665-XVIII",
+      "M1665-XXIII",
+      "M1665-XXIX",
+      "M1665-XL"
+    ]
+  },
+  {
+    "latin": "risibilis",
+    "swedish": "som kan skratta",
+    "comment": "Förmågan att skratta, inte löjlighet.",
+    "units": [
+      "M1665-XXXVIII"
+    ]
+  },
+  {
+    "latin": "scientia",
+    "swedish": "vetenskap; vetande när kunskapsformen avses",
+    "comment": "I V och XIV handlar det om vetenskaper eller discipliner, inte endast enskilda personers vetande. Vetenskap används om fysikens disciplinära status; allt vetande om det generella kunskapsanspråket i XXII.",
+    "units": [
+      "M1665-V",
+      "M1665-XIV",
+      "M1665-XIX",
+      "M1665-XXII"
+    ]
+  },
+  {
+    "latin": "secundum indifferentiam",
+    "swedish": "med avseende på indifferens",
+    "comment": "En begreppslig öppenhet för såväl materiella som immateriella ting; förklaras i XVIII. Gemensam tillämpning på materiella och immateriella ting; inte känslomässig likgiltighet.",
+    "units": [
+      "M1665-XIV",
+      "M1665-XV",
+      "M1665-XVIII",
+      "M1665-XXII"
+    ]
+  },
+  {
+    "latin": "secundum rationem",
+    "swedish": "i tänkandet",
+    "comment": "Materia lämnas obeaktad i betraktelsesättet utan att därmed uteslutas från föremålet.",
+    "units": [
+      "M1665-XV",
+      "M1665-XVI",
+      "M1665-XVII",
+      "M1665-XVIII",
+      "M1665-XX"
+    ]
+  },
+  {
+    "latin": "secundum rem",
+    "swedish": "i sak",
+    "comment": "Materia utesluts från föremålet självt i de fall som här definieras.",
+    "units": [
+      "M1665-XV",
+      "M1665-XVI",
+      "M1665-XVII",
+      "M1665-XVIII"
+    ]
+  },
+  {
+    "latin": "sensus communis",
+    "swedish": "det gemensamma sinnet",
+    "comment": "En sinnesförmåga, inte sunt förnuft; behandlas mer utförligt senare i texten. En inre sinnesförmåga som tar emot och skiljer de yttre sinnenas former; inte sunt förnuft.",
+    "units": [
+      "M1665-XIII",
+      "M1665-XXXII"
+    ]
+  },
+  {
+    "latin": "species",
+    "swedish": "föreställningsform; art i logisk indelning",
+    "comment": "I kognitionsteorin avses föreställningsform; i XIV:s egenskaper och arter avses art. Föreställningsform i läran om perception och förstånd, men art i indelningen släkte/art. Båda användningarna förekommer i XXXVI.",
+    "units": [
+      "M1665-I",
+      "M1665-VI",
+      "M1665-XIII",
+      "M1665-XIV",
+      "M1665-XXX",
+      "M1665-XXXI",
+      "M1665-XXXII",
+      "M1665-XXXIII",
+      "M1665-XXXIV",
+      "M1665-XXXVI"
+    ]
+  },
+  {
+    "latin": "species intelligibilis",
+    "swedish": "intelligibel föreställningsform",
+    "comment": "Skiljs uttryckligen från den sak som blir föremål för kunskap. Den kognitiva användningen av species skiljs från art i en logisk indelning.",
+    "units": [
+      "M1665-XIII",
+      "M1665-XXVI",
+      "M1665-XXVII"
+    ]
+  },
+  {
+    "latin": "species sensibilis",
+    "swedish": "sinnlig föreställningsform",
+    "comment": "Den form genom vilken ett sinnligt föremål uppfattas.",
+    "units": [
+      "M1665-VI"
+    ]
+  },
+  {
+    "latin": "status eminentiæ / eminens",
+    "swedish": "upphöjt tillstånd",
+    "comment": "Teologisk framställning av Gud genom frånkännande av ofullkomligheter och tillskrivande av fullkomligheter.",
+    "units": [
+      "M1665-IX",
+      "M1665-XII"
+    ]
+  },
+  {
+    "latin": "status universalis",
+    "swedish": "allmänt tillstånd",
+    "comment": "Ett tillstånd i förståndets framställning där det gemensamma avskilts från enskilda villkor.",
+    "units": [
+      "M1665-IX",
+      "M1665-XII"
+    ]
+  },
+  {
+    "latin": "status universalis; status eminentiæ",
+    "swedish": "allmänt tillstånd; upphöjt tillstånd",
+    "comment": "Det upphöjda anknyter här till gudomlig överlägsenhet och fullkomlighet.",
+    "units": [
+      "M1665-XXII"
+    ]
+  },
+  {
+    "latin": "subjectum",
+    "swedish": "bärare eller ämne efter sammanhang",
+    "comment": "Bärare av en form eller privation i V och X; en vetenskaps ämne i XIV. Används om det där egenskaper eller accidenser finns; i XXI gäller det också den enskilda eller allmänna bäraren av dygder och plikter.",
+    "units": [
+      "M1665-V",
+      "M1665-X",
+      "M1665-XIV",
+      "M1665-XV",
+      "M1665-XXI",
+      "M1665-XXIII"
+    ]
+  },
+  {
+    "latin": "universale / singulare",
+    "swedish": "det allmänna / det enskilda",
+    "comment": "Avser vad som kan vara gemensamt för flera respektive de enskilda fall som jämförs.",
+    "units": [
+      "M1665-III",
+      "M1665-IX",
+      "M1665-XI",
+      "M1665-XII",
+      "M1665-XIII"
+    ]
+  },
+  {
+    "latin": "univocus; analogus",
+    "swedish": "univokt; analogt",
+    "comment": "Namn och definition tillkommer det underordnade på samma sätt respektive på olikartat sätt.",
+    "units": [
+      "M1665-XXXVII"
+    ]
+  },
+  {
+    "latin": "usus",
+    "swedish": "användning",
+    "comment": "Rubriken samlar de följder och tillämpningar som författaren tillmäter abstraktion respektive begrepp.",
+    "units": [
+      "M1665-USUS1",
+      "M1665-USUS2"
+    ]
+  },
+  {
+    "latin": "verbum mentis",
+    "swedish": "själens ord",
+    "comment": "Benämning på den intelligibla föreställningsformen i Frommius-citatet.",
+    "units": [
+      "M1665-XXVI"
+    ]
+  },
+  {
+    "latin": "æquivocus; synonymus",
+    "swedish": "ekvivokt; synonymt",
+    "comment": "Här skiljs enbart namngemenskap från gemensamt namn och gemensam väsensbestämning.",
+    "units": [
+      "M1665-XXVII"
+    ]
+  },
+  {
+    "latin": "Προαύλιον",
+    "swedish": "inledning",
+    "comment": "Rubrikens bokstavliga bild är en förgård.",
+    "units": [
+      "M1665-PRO"
+    ]
+  }
+]

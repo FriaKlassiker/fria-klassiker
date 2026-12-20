@@ -1,0 +1,128 @@
+[
+  {
+    "id": "M1665-TIT-Q01",
+    "passage_id": "M1665-TIT",
+    "anchor": "Q. F. F. Q. S.; S. R. M. Stip.",
+    "issue": "Initialerna har upplösts i översättningen, men fullständiga former är inte utskrivna i originalet.",
+    "proposal": "Kontrollera formel- och titulaturupplösningarna vid den mänskliga slutgranskningen."
+  },
+  {
+    "id": "M1665-II-Q01",
+    "passage_id": "M1665-II",
+    "anchor": "prout … hic præscindit",
+    "issue": "Referensen för hic och den precisa innebörden av cognoscendi & normandi är inte helt säkra i den komprimerade satsen.",
+    "proposal": "Behåll den textnära arbetsöversättningen med dess not och granska senare Thuronius, comp. Met. p. 123, samt hänvisningen till Schrafius innan satsen preciseras ytterligare."
+  },
+  {
+    "id": "M1665-VI-Q01",
+    "passage_id": "M1665-VI",
+    "anchor": "abstracta naturarum … abstractis personæ",
+    "issue": "De avsedda teologiska abstrakta uttrycken specificeras inte.",
+    "proposal": "Behåll skillnaden mellan naturernas och personens abstrakta uttryck; precisera med exempel först efter kontroll av de citerade teologiska avsnitten."
+  },
+  {
+    "id": "M1665-XI-Q01",
+    "passage_id": "M1665-XI",
+    "anchor": "in latissimo (adæquato tamen) conceptu",
+    "issue": "Det är inte helt klart om den största vidden främst gäller det framtagna begreppet eller hur idé ska fattas som term i denna framställning.",
+    "proposal": "Behåll den nära återgivningen och undvik att göra detta till en självständig regel att varje adekvat begrepp alltid måste vara maximalt allmänt."
+  },
+  {
+    "id": "M1665-XI-Q02",
+    "passage_id": "M1665-XI",
+    "anchor": "ex Habitu primorum principiorum",
+    "issue": "Möjlig verktitel eller hänvisning till en kunskapsfärdighet.",
+    "proposal": "Kontrollera senare Gutkiushänvisningarna i §§ II och XII innan frasen översätts bort eller ges en utvecklad bibliografisk titel."
+  },
+  {
+    "id": "M1665-XII-Q01",
+    "passage_id": "M1665-XII",
+    "anchor": "ob defectum … conditionum singularium ex summâ simplicitate",
+    "issue": "Det komprimerade uttrycket anger inte exakt vilka enskildhetens villkor som avses.",
+    "proposal": "Behåll villkor som hör till enskilda ting och granska det anförda Caloviusstället före en mer specialiserad utläggning."
+  },
+  {
+    "id": "M1665-XII-Q02",
+    "passage_id": "M1665-XII",
+    "anchor": "signi formalis … formalitatem",
+    "issue": "Relationen mellan det formella tecknet och den gudomliga formella bestämningen beskrivs kortfattat.",
+    "proposal": "Behåll de två skilda uttrycken och ersätt dem inte med en modern teori om symbolspråk, representation eller mätning."
+  },
+  {
+    "id": "M1665-XVIII-Q01",
+    "passage_id": "M1665-XVIII",
+    "anchor": "quæ novum abstractionis modum non facit",
+    "issue": "Relativsatsens närmare syftning i parentesen är kompakt och kan behöva jämföras med Geilfusius-hänvisningen.",
+    "proposal": "Behåll den relativt textnära formuleringen i arbetsöversättningen; gör ingen ytterligare indelning på grundval av parentesen ensam."
+  },
+  {
+    "id": "M1665-XIX-Q01",
+    "passage_id": "M1665-XIX",
+    "anchor": "non tamen individuantibus",
+    "issue": "Det underförstådda substantivet framgår inte uttryckligen av frasen.",
+    "proposal": "Kontrollera konstruktionen i en senare filologisk genomgång. Behåll tills vidare individuerande bestämningar med den explicita kommentaren."
+  },
+  {
+    "id": "M1665-XX-Q01",
+    "passage_id": "M1665-XX",
+    "anchor": "in materiâ motus aut generationis",
+    "issue": "Den citerade satsens komprimerade användning av materia är inte helt genomskinlig.",
+    "proposal": "Behåll den relativt ordagranna arbetsöversättningen och jämför den längre citerade källpassagen om en senare utgåva behöver en säkrare precisering."
+  },
+  {
+    "id": "M1665-XXII-Q01",
+    "passage_id": "M1665-XXII",
+    "anchor": "formale quatenus Ens",
+    "issue": "Den citerade satsen lämnar det underförstådda ledet efter formale öppet.",
+    "proposal": "Behåll arbetsläsningen formell bestämning såsom varande med kommentar; precisera genom en senare granskning av hänvisningen comp. Met. p. 14."
+  },
+  {
+    "id": "M1665-XXIV-Q01",
+    "passage_id": "M1665-XXIV",
+    "anchor": "dependentiæ aut principiati",
+    "issue": "Den exakta begränsningen av vad ordet princip inte får medföra är komprimerad och kräver teologisk begreppsprecision.",
+    "proposal": "Behåll principiatum tillsammans med förklaringen i arbetsöversättningen och granska den angivna hänvisningen innan någon friare parafras görs."
+  },
+  {
+    "id": "M1665-XXXII-Q01",
+    "passage_id": "M1665-XXXII",
+    "anchor": "communibus",
+    "issue": "Det är oklart vilket huvudord som ska underförstås och exakt vad de mottagna formerna skiljs från.",
+    "proposal": "Behåll den försiktiga svenska återgivningen. Jämför vid en senare fördjupning de åberopade naturfilosofiska källornas behandling av det gemensamma sinnet."
+  },
+  {
+    "id": "M1665-XXXII-Q02",
+    "passage_id": "M1665-XXXII",
+    "anchor": "potentiâ intelligibilibus",
+    "issue": "Den tryckta böjningen ger inte en regelbunden grammatisk konstruktion.",
+    "proposal": "Behåll originalformen i latinet och den redovisade tolkningen i svenskan; inför inte en latinsk emendation utan ytterligare belägg."
+  },
+  {
+    "id": "M1665-XXXV-Q01",
+    "passage_id": "M1665-XXXV",
+    "anchor": "conceptu proprio, non communi",
+    "issue": "Den valda individorienterade läsningen är starkt motiverad av frågan om singularia, men termerna definieras inte på nytt i avsnittet.",
+    "proposal": "Behåll särskilt/gemensamt i första versionen och kontrollera vid en fördjupad utgåva uttrycket mot de anförda kunskapsteoretiska källorna."
+  },
+  {
+    "id": "M1665-XL-Q01",
+    "passage_id": "M1665-XL",
+    "anchor": "⟦δοξολογία?⟧; ⟦g?⟧loria",
+    "issue": "Transkriptionens accentläsning i det grekiska ordet och den skadade latinska initialen är ännu preliminära.",
+    "proposal": "Behåll markeringarna i latinet och den redovisade, sammanhangsstödda översättningen lovprisning respektive ära."
+  },
+  {
+    "id": "M1665-WEX-Q01",
+    "passage_id": "M1665-WEX",
+    "anchor": "⟦Lamina?⟧ / lumina",
+    "issue": "Svenskans ljus förutsätter en konjektur som avviker från transkriptionens preliminära Lamina.",
+    "proposal": "Bevara ⟦ljus?⟧ och noten; pröva ordet mot bättre bild eller annat exemplar före fastställande."
+  },
+  {
+    "id": "M1665-WEX-Q02",
+    "passage_id": "M1665-WEX",
+    "anchor": "L. Mq̀;",
+    "issue": "Förkortningsupplösningen är preliminär.",
+    "proposal": "Kontrollera mot formelbruk eller jämförbara tryck; behåll initialerna i läsningen tills dess."
+  }
+]

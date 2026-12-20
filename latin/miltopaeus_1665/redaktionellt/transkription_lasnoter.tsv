@@ -1,0 +1,51 @@
+not_id	kallid	redaktionell_sida	pdf_sida	del	ankare	kommentar
+M1665-titel-01	M1665-titel	Titelblad	1	single	MARTINO MILTOPOEO; PETRUS SVEN. PLATINUS	Titelbladet skiljer preses från respondent. Namnformen MILTOPOEO återges som tryckt; filnamnets Miltopaeus följer den bifogade källfilens benämning. Patronymikonförkortningen SVEN. lämnas outvecklad.
+M1665-titel-02	M1665-titel	Titelblad	1	single	Handskriven marginalanteckning	Läsningen Nec ad … Nominalium / vel Realium pertinet … är preliminär. Anteckningen är senare tillförd och hålls skild från avhandlingens tryckta text.
+M1665-p01-01	M1665-p01	[1]	2	right	Textsida [1]	Trycket saknar sidnummer. Nummer inom hakparentes är redaktionella löpnummer för textytorna efter titelbladets baksida; de är inte tryckta pagineringssiffror.
+M1665-p01-02	M1665-p01	[1]	2	right	Προαύλιον.	Den grekiska inledningsrubriken återges med grekiska bokstäver. Den har inte ersatts med en svensk rubrik.
+M1665-p01-03	M1665-p01	[1]	2	right	D. CALOV. GNOST. part. 1. c. 5. can. 2. p. m. 16.	Den tryckta källhänvisningen står före det inledande citatet. Förkortningarna lämnas outvecklade; hänvisningen är inte externt verifierad.
+M1665-p02-01	M1665-p02	[2]	3	left	nō tantū; cōstitui	Tryckta förkortningsstreck återges här med makron. Upplösningsförslag: non tantum; constitui. Upplösningarna har inte ersatt de förkortade formerna i transkriptionen.
+M1665-p02-02	M1665-p02	[2]	3	left	Schrafio	Så läses namnet i trycket, även i förstoring. Ingen normalisering till en annan namnform har gjorts.
+M1665-p02-03	M1665-p02	[2]	3	left	cum Philosopis loqui	Trycket läses Philosopis, utan h efter p. Formen har behållits som ett sannolikt tryckfel; ingen tyst rättelse till Philosophis har gjorts.
+M1665-p03-01	M1665-p03	[3]	3	right	B 2 (arksignatur)	Signaturen läses B 2. Den har inte justerats utifrån en förväntad signaturföljd. Det föregående uppslagets sista ord och denna sidas första ord ansluter till varandra.
+M1665-p03-02	M1665-p03	[3]	3	right	accōmodarent	Tryckt nasalstreck bevarat. Upplösningsförslag: accommodarent.
+M1665-p04-01	M1665-p04	[4]	4	left	dicitus aliàs prædicationis	Sista bokstaven i dicitus ser ut som s, inte r, i förstorad bild. Formen bevaras som ett sannolikt tryckfel för dicitur.
+M1665-p05-01	M1665-p05	[5]	4	right	apprehēdit; accidētalibus	Nasalstreck bevarade. Upplösningar: apprehendit respektive accidentalibus.
+M1665-p08-01	M1665-p08	[8]	6	left	cōmunis	Nasalstreck bevarat; upplöst communis.
+M1665-p09-01	M1665-p09	[9]	6	right	tamē	Nasalstreck bevarat; upplöst tamen.
+M1665-p09-02	M1665-p09	[9]	6	right	e / nim	Trycket bryter enim efter e utan synligt bindestreck. Den radtrogna texten bevarar detta; i löpande lästext kan ordet sammanföras till enim.
+M1665-p09-03	M1665-p09	[9]	6	right	excludi- / mꝰ	Upphöjt us-tecken återgivet med ꝰ (U+A770). Den upplösta ordformen är excludimus.
+M1665-p11-01	M1665-p11	[11]	7	right	accõmodatur; secũdum	Nasalabbreviationer bevarade; upplösningar accommodatur och secundum.
+M1665-p11-02	M1665-p11	[11]	7	right	ed materiam	Trycket läses ed, även efter förstoring. Bevarat som sannolikt tryckfel för ad.
+M1665-p12-01	M1665-p12	[12]	8	left	signaturq́; / absq́;	Förkortat -que återges med q́; där accent och det semikolonliknande förkortningstecknet syns. Ingen upplösning görs i transkriptionen.
+M1665-p12-02	M1665-p12	[12]	8	left	â materiâ / tantùm / accuratè	Tryckets synliga accenter är bevarade. Prepositionen a har här cirkumflex; den har inte normaliserats till à eller a.
+M1665-p13-01	M1665-p13	[13]	8	right	Gyllenstål- / pen	Namnet är satt i fraktur; läses Gyllenstålpen. Avstavningstecknet återges som vanligt bindestreck.
+M1665-p13-02	M1665-p13	[13]	8	right	⟦Geilf.?⟧ intell.	Författarförkortningen är osäker: Geilf. är föreslagen läsning; Geiss. är en möjlig alternativ läsning av de täta bokstäverna. Ingen bibliografisk identifikation har införts i texten. Jämförelse med tydliga Geilfusius-hänvisningar på [2] och [11] samt Ge-/ilf. på [6] stöder läsningen Geilf.; markeringen behålls för fortsatt bildkontroll.
+M1665-p13-03	M1665-p13	[13]	8	right	considerãtur / nullã / γνῶσιν	Nasalstreck återges med tilde. Föreslagna upplösningar är considerantur och nullam. Den grekiska termen läses γνῶσιν.
+M1665-p13-04	M1665-p13	[13]	8	right	paren / tum	Ordet parentum är brutet över två rader utan säkert synligt bindestreck. Radbrytningen bevaras; läsversionen kan sammanföra delarna.
+M1665-p14-01	M1665-p14	[14]	9	left	circumstantijs / adventitijs	Slutkombinationen ijs är bevarad såsom den läses i trycket; den har inte normaliserats till iis.
+M1665-p14-02	M1665-p14	[14]	9	left	Usum a.	Den tryckta förkortningen a. lämnas outvecklad.
+M1665-p15-01	M1665-p15	[15]	9	right	cõmunica- / nõ / cõmodissimè / tanquã / substãtiã	Nasalstreck återges med tilde utan upplösning. Föreslagna upplösta former: communica-, non, commodissimè, tanquam, substantiam.
+M1665-p15-02	M1665-p15	[15]	9	right	additq;	Tryckets förkortade -que återges med q;. Ingen säker accent ovanför q urskiljs här.
+M1665-p17-01	M1665-p17	[17]	10	right	⟦fæminæ?⟧	Den första kursiva ligaturen är svår att säkert skilja mellan æ och œ; fæminæ föreslås, fœminæ är en möjlig alternativ läsning. Ordet har inte normaliserats med stöd av modern stavning.
+M1665-p17-02	M1665-p17	[17]	10	right	Forma- / lis,	Sista ordet fortsätter på nästa textsida. Kustoden lis, ligger separat från huvudtexten och ska inte dubbleras i läsversionen.
+M1665-p18-01	M1665-p18	[18]	11	left	⟦hac?⟧ species	Den kursiva formen ser ut som hac. En tätt satt æ-ligatur (hæc) kan inte uteslutas; läsningen är markerad som preliminär.
+M1665-p18-02	M1665-p18	[18]	11	left	donceptus	Trycket har en uppåtgående stapel på första bokstaven och läses donceptus. Sannolikt tryckfel för conceptus; inte rättat i huvudtexten.
+M1665-p18-03	M1665-p18	[18]	11	left	Heerebord/	Namnet är satt i frakturstil och följs av ett snedstrecksliknande skiljetecken; detta återges som /.
+M1665-p18-04	M1665-p18	[18]	11	left	παρωνύμως; συνωνύμως; Νόημα	Grekiskan har transkriberats med grekiska tecken. Accenterna återges efter bilden; ingen latinsk translitterering har ersatt originalorden.
+M1665-p19-01	M1665-p19	[19]	11	right	perq̀;; easq̀;; novasq̀;	Tryckta q-förkortningar har ett litet accenttecken som här ser gravt ut och återges med kombinerande grav accent. Upplösning till -que har inte gjorts.
+M1665-p19-02	M1665-p19	[19]	11	right	â Subjecto; â se; â quibus; â sensu	Det fristående a har synligt cirkumflextecken i trycket. Det har bevarats som â och inte normaliserats till à.
+M1665-p20-01	M1665-p20	[20]	12	left	potentiâ intelligibilibus	Den oväntade böjningsformen intelligibilibus kan läsas i trycket och har inte normaliserats till intelligibile eller annan grammatisk form.
+M1665-p20-02	M1665-p20	[20]	12	left	℞.	Tryckets svarsmarkör är ett R-liknande tecken med genomgående snedstreck/x-lik fot. Här återges tecknet med Unicode ℞ och efterföljande punkt, utan utveckling till ordet respondeo.
+M1665-p20-03	M1665-p20	[20]	12	left	substania; cœsarem	Så läses de tryckta formerna. Substania saknar t före i; cœsarem har en œ-liknande ligatur. Ingen normalisering till substantia respektive cæsarem har gjorts.
+M1665-p20-04	M1665-p20	[20]	12	left	Species … habet	Singularformen habet står i trycket trots de föregående pluralformerna sensiles och intelligibiles; ingen tyst kongruensrättelse.
+M1665-p21-01	M1665-p21	[21]	12	right	⟦fæcem?⟧	Ordet är satt i kursiv. Ligaturen efter f är svår att skilja mellan æ och œ; fæcem är föreslaget men preliminärt.
+M1665-p21-02	M1665-p21	[21]	12	right	Primus α:	Grekisk alfa inleder indelningen. Följande textsidor har β, γ, δ, ε och ζ; bokstäverna är bevarade som grekiska tecken.
+M1665-p22-01	M1665-p22	[22]	13	left	aliás; aliàs; à re	De små accenttecknen i den kursiva texten har återgetts efter bilden. Riktningen på enskilda accenter är en detalj att kontrollera i en senare fintranskription.
+M1665-p23-01	M1665-p23	[23]	13	right	di / stinctionis	Ordet distinctionis är brutet över två rader utan synligt bindestreck. Radtrogen text bevarar brottet; läsversionen får sammanföra ordet.
+M1665-p23-02	M1665-p23	[23]	13	right	⟦δοξολογία?⟧	Det grekiska ordets bokstäver kan läsas som δοξολογια. Exakt accentplacering är svår att säkerställa i den använda bilden; den föreslagna accentuerade läsningen är därför markerad.
+M1665-p23-03	M1665-p23	[23]	13	right	⟦g?⟧loria Spiritui	Första bokstaven i andra versraden är skadad eller ofullständigt tryckt. Resterna och de följande bokstäverna stöder gloria; läsningen har ändå markerats.
+M1665-p24-01	M1665-p24	[24]	14	single	Viro-JUVENI; Vice·Secretario	Efter Viro finns ett kort horisontellt skiljetecken, här återgivet som bindestreck. Skiljetecknet mellan Vice och Secretario är punktliknande och återges som mittpunkt.
+M1665-p24-02	M1665-p24	[24]	14	single	PLATI- / … (NE,	Namnet är delat på ett ovanligt sätt i verssättningen: PLATI- står sist på första versraden, och (NE, står längst till höger på nästa rad, efter sophûm?. Tillsammans avses sannolikt PLATINE. Placeringen bevaras i den radtrogna texten.
+M1665-p24-03	M1665-p24	[24]	14	single	⟦Lamina?⟧ clara	Den kursiva formen läses preliminärt Lamina i bilden, men Lumina är ett möjligt alternativ och passar sammanhanget. Ingen tyst rättelse har gjorts.
+M1665-p24-04	M1665-p24	[24]	14	single	OLAUS WEXIONIUS; MAGNUS BAAZ.	Båda avslutande lyckönskningarna och deras underskrifter ingår. Genomslag från den motsatta sidan och avslutande ornament har inte behandlats som text.

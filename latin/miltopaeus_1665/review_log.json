@@ -1,0 +1,53 @@
+{
+  "work_id": "miltopaeus_platinus_1665",
+  "source_coverage": {
+    "passed": true,
+    "expected_blocks": 80,
+    "mapped_exactly_once": 80,
+    "note": "Strukturell täckning bevisar inte ord-för-ord-riktighet."
+  },
+  "stages": [
+    {
+      "stage": "transkription",
+      "status": "genomförd tidigare",
+      "method": "bildläsning med markerade osäkerheter"
+    },
+    {
+      "stage": "översättning",
+      "status": "genomförd",
+      "method": "avsnittsvis, med gemensamma termval"
+    },
+    {
+      "stage": "AI-granskning",
+      "status": "Samtliga förtexter och §§ I–XL AI-granskade mot den latinska transkriptionen; kvarstående tolkningsfrågor markerade",
+      "findings": [
+        "Grundöversättningen av samtliga fyrtio avsnitt, båda lyckönskningarna och hela doxologin har lästs mot latinet.",
+        "Förtexterna, §§ I–XIV och §§ XV–XXVII har dessutom genomgått separata AI-granskningar utan nya säkra materiella fel.",
+        "Formellt begrepp beskrivs som föreställningsform enligt §§ XXVII och XXX, utan att en allmän läroboksdefinition som tankeakt skrivs in.",
+        "Baaz præsagia läses som det som gåvorna förebådar; den kontextuella genitivtolkningen kommenteras.",
+        "Invändningar och svar samt citerade författares uppfattningar hålls isär, särskilt i XVII–XXI och XXVIII–XXXV.",
+        "Lamina/lumina, communibus, Habitu primorum principiorum och andra öppna uttryck förblir markerade för fortsatt granskning.",
+        "Tryckavvikelser som ed materiam, donceptus och intelligibilibus har explicita noter; latinets underlag är bevarat.",
+        "Indifferens, species, subjectum och ratio formalis samordnas efter funktion; ska används i den svenska löptexten."
+      ]
+    },
+    {
+      "stage": "mänsklig slutgranskning",
+      "status": "återstår",
+      "reviewer": null
+    },
+    {
+      "stage": "publicering",
+      "status": "inte utförd"
+    }
+  ],
+  "document_visual_review": {
+    "status": "genomförd",
+    "pages": 50,
+    "method": "Samtliga renderade dokumentsidor visuellt granskade av AI; inga blockerande layoutfel funna.",
+    "date": "2026-12-20",
+    "non_blocking_notes": [
+      "Rubrikblocket Begreppets användning avslutar sida 31 och § XL börjar på sida 32. Innehållet är komplett; ingen ändring av pagineringen gjord."
+    ]
+  }
+}

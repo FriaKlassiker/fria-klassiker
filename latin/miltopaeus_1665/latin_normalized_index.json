@@ -1,0 +1,1200 @@
+[
+  {
+    "id": "M1665-TIT",
+    "source_blocks": [
+      {
+        "page_index": 0,
+        "block_index": 0,
+        "source_id": "M1665-titel",
+        "pdf_page": 1,
+        "side": "single",
+        "page_label": "Titelblad",
+        "block_type": "heading"
+      },
+      {
+        "page_index": 0,
+        "block_index": 1,
+        "source_id": "M1665-titel",
+        "pdf_page": 1,
+        "side": "single",
+        "page_label": "Titelblad",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Titelblad"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-EPI",
+    "source_blocks": [
+      {
+        "page_index": 2,
+        "block_index": 0,
+        "source_id": "M1665-p01",
+        "pdf_page": 2,
+        "side": "right",
+        "page_label": "Textsida [1]",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 2,
+        "block_index": 1,
+        "source_id": "M1665-p01",
+        "pdf_page": 2,
+        "side": "right",
+        "page_label": "Textsida [1]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [1]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-PRO",
+    "source_blocks": [
+      {
+        "page_index": 2,
+        "block_index": 2,
+        "source_id": "M1665-p01",
+        "pdf_page": 2,
+        "side": "right",
+        "page_label": "Textsida [1]",
+        "block_type": "heading"
+      }
+    ],
+    "source_pages": [
+      "Textsida [1]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-I",
+    "source_blocks": [
+      {
+        "page_index": 2,
+        "block_index": 3,
+        "source_id": "M1665-p01",
+        "pdf_page": 2,
+        "side": "right",
+        "page_label": "Textsida [1]",
+        "block_type": "heading"
+      },
+      {
+        "page_index": 2,
+        "block_index": 4,
+        "source_id": "M1665-p01",
+        "pdf_page": 2,
+        "side": "right",
+        "page_label": "Textsida [1]",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 3,
+        "block_index": 0,
+        "source_id": "M1665-p02",
+        "pdf_page": 3,
+        "side": "left",
+        "page_label": "Textsida [2]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [1]",
+      "Textsida [2]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-II",
+    "source_blocks": [
+      {
+        "page_index": 3,
+        "block_index": 1,
+        "source_id": "M1665-p02",
+        "pdf_page": 3,
+        "side": "left",
+        "page_label": "Textsida [2]",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 4,
+        "block_index": 0,
+        "source_id": "M1665-p03",
+        "pdf_page": 3,
+        "side": "right",
+        "page_label": "Textsida [3]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [2]",
+      "Textsida [3]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-III",
+    "source_blocks": [
+      {
+        "page_index": 4,
+        "block_index": 1,
+        "source_id": "M1665-p03",
+        "pdf_page": 3,
+        "side": "right",
+        "page_label": "Textsida [3]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [3]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-DEL1",
+    "source_blocks": [
+      {
+        "page_index": 4,
+        "block_index": 2,
+        "source_id": "M1665-p03",
+        "pdf_page": 3,
+        "side": "right",
+        "page_label": "Textsida [3]",
+        "block_type": "heading"
+      }
+    ],
+    "source_pages": [
+      "Textsida [3]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-IV",
+    "source_blocks": [
+      {
+        "page_index": 4,
+        "block_index": 3,
+        "source_id": "M1665-p03",
+        "pdf_page": 3,
+        "side": "right",
+        "page_label": "Textsida [3]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [3]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-V",
+    "source_blocks": [
+      {
+        "page_index": 4,
+        "block_index": 4,
+        "source_id": "M1665-p03",
+        "pdf_page": 3,
+        "side": "right",
+        "page_label": "Textsida [3]",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 5,
+        "block_index": 0,
+        "source_id": "M1665-p04",
+        "pdf_page": 4,
+        "side": "left",
+        "page_label": "Textsida [4]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [3]",
+      "Textsida [4]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-VI",
+    "source_blocks": [
+      {
+        "page_index": 5,
+        "block_index": 1,
+        "source_id": "M1665-p04",
+        "pdf_page": 4,
+        "side": "left",
+        "page_label": "Textsida [4]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [4]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-VII",
+    "source_blocks": [
+      {
+        "page_index": 6,
+        "block_index": 0,
+        "source_id": "M1665-p05",
+        "pdf_page": 4,
+        "side": "right",
+        "page_label": "Textsida [5]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [5]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-VIII",
+    "source_blocks": [
+      {
+        "page_index": 6,
+        "block_index": 1,
+        "source_id": "M1665-p05",
+        "pdf_page": 4,
+        "side": "right",
+        "page_label": "Textsida [5]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [5]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-IX",
+    "source_blocks": [
+      {
+        "page_index": 6,
+        "block_index": 2,
+        "source_id": "M1665-p05",
+        "pdf_page": 4,
+        "side": "right",
+        "page_label": "Textsida [5]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [5]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-X",
+    "source_blocks": [
+      {
+        "page_index": 6,
+        "block_index": 3,
+        "source_id": "M1665-p05",
+        "pdf_page": 4,
+        "side": "right",
+        "page_label": "Textsida [5]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [5]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-XI",
+    "source_blocks": [
+      {
+        "page_index": 7,
+        "block_index": 0,
+        "source_id": "M1665-p06",
+        "pdf_page": 5,
+        "side": "left",
+        "page_label": "Textsida [6]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [6]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-XII",
+    "source_blocks": [
+      {
+        "page_index": 7,
+        "block_index": 1,
+        "source_id": "M1665-p06",
+        "pdf_page": 5,
+        "side": "left",
+        "page_label": "Textsida [6]",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 8,
+        "block_index": 0,
+        "source_id": "M1665-p07",
+        "pdf_page": 5,
+        "side": "right",
+        "page_label": "Textsida [7]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [6]",
+      "Textsida [7]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-XIII",
+    "source_blocks": [
+      {
+        "page_index": 8,
+        "block_index": 1,
+        "source_id": "M1665-p07",
+        "pdf_page": 5,
+        "side": "right",
+        "page_label": "Textsida [7]",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 9,
+        "block_index": 0,
+        "source_id": "M1665-p08",
+        "pdf_page": 6,
+        "side": "left",
+        "page_label": "Textsida [8]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [7]",
+      "Textsida [8]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-XIV",
+    "source_blocks": [
+      {
+        "page_index": 9,
+        "block_index": 1,
+        "source_id": "M1665-p08",
+        "pdf_page": 6,
+        "side": "left",
+        "page_label": "Textsida [8]",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 10,
+        "block_index": 0,
+        "source_id": "M1665-p09",
+        "pdf_page": 6,
+        "side": "right",
+        "page_label": "Textsida [9]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [8]",
+      "Textsida [9]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-XV",
+    "source_blocks": [
+      {
+        "page_index": 10,
+        "block_index": 1,
+        "source_id": "M1665-p09",
+        "pdf_page": 6,
+        "side": "right",
+        "page_label": "Textsida [9]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [9]"
+    ],
+    "normalization_notes": [
+      {
+        "type": "documented_line_join",
+        "from": "e nim",
+        "to": "enim"
+      }
+    ]
+  },
+  {
+    "id": "M1665-XVI",
+    "source_blocks": [
+      {
+        "page_index": 10,
+        "block_index": 2,
+        "source_id": "M1665-p09",
+        "pdf_page": 6,
+        "side": "right",
+        "page_label": "Textsida [9]",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 11,
+        "block_index": 0,
+        "source_id": "M1665-p10",
+        "pdf_page": 7,
+        "side": "left",
+        "page_label": "Textsida [10]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [9]",
+      "Textsida [10]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-XVII",
+    "source_blocks": [
+      {
+        "page_index": 11,
+        "block_index": 1,
+        "source_id": "M1665-p10",
+        "pdf_page": 7,
+        "side": "left",
+        "page_label": "Textsida [10]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [10]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-XVIII",
+    "source_blocks": [
+      {
+        "page_index": 12,
+        "block_index": 0,
+        "source_id": "M1665-p11",
+        "pdf_page": 7,
+        "side": "right",
+        "page_label": "Textsida [11]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [11]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-XIX",
+    "source_blocks": [
+      {
+        "page_index": 12,
+        "block_index": 1,
+        "source_id": "M1665-p11",
+        "pdf_page": 7,
+        "side": "right",
+        "page_label": "Textsida [11]",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 13,
+        "block_index": 0,
+        "source_id": "M1665-p12",
+        "pdf_page": 8,
+        "side": "left",
+        "page_label": "Textsida [12]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [11]",
+      "Textsida [12]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-XX",
+    "source_blocks": [
+      {
+        "page_index": 13,
+        "block_index": 1,
+        "source_id": "M1665-p12",
+        "pdf_page": 8,
+        "side": "left",
+        "page_label": "Textsida [12]",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 14,
+        "block_index": 0,
+        "source_id": "M1665-p13",
+        "pdf_page": 8,
+        "side": "right",
+        "page_label": "Textsida [13]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [12]",
+      "Textsida [13]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-XXI",
+    "source_blocks": [
+      {
+        "page_index": 14,
+        "block_index": 1,
+        "source_id": "M1665-p13",
+        "pdf_page": 8,
+        "side": "right",
+        "page_label": "Textsida [13]",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 15,
+        "block_index": 0,
+        "source_id": "M1665-p14",
+        "pdf_page": 9,
+        "side": "left",
+        "page_label": "Textsida [14]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [13]",
+      "Textsida [14]"
+    ],
+    "normalization_notes": [
+      {
+        "type": "documented_line_join",
+        "from": "paren tum",
+        "to": "parentum"
+      }
+    ]
+  },
+  {
+    "id": "M1665-USUS1",
+    "source_blocks": [
+      {
+        "page_index": 15,
+        "block_index": 1,
+        "source_id": "M1665-p14",
+        "pdf_page": 9,
+        "side": "left",
+        "page_label": "Textsida [14]",
+        "block_type": "heading"
+      }
+    ],
+    "source_pages": [
+      "Textsida [14]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-XXII",
+    "source_blocks": [
+      {
+        "page_index": 15,
+        "block_index": 2,
+        "source_id": "M1665-p14",
+        "pdf_page": 9,
+        "side": "left",
+        "page_label": "Textsida [14]",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 16,
+        "block_index": 0,
+        "source_id": "M1665-p15",
+        "pdf_page": 9,
+        "side": "right",
+        "page_label": "Textsida [15]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [14]",
+      "Textsida [15]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-XXIII",
+    "source_blocks": [
+      {
+        "page_index": 16,
+        "block_index": 1,
+        "source_id": "M1665-p15",
+        "pdf_page": 9,
+        "side": "right",
+        "page_label": "Textsida [15]",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 17,
+        "block_index": 0,
+        "source_id": "M1665-p16",
+        "pdf_page": 10,
+        "side": "left",
+        "page_label": "Textsida [16]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [15]",
+      "Textsida [16]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-XXIV",
+    "source_blocks": [
+      {
+        "page_index": 17,
+        "block_index": 1,
+        "source_id": "M1665-p16",
+        "pdf_page": 10,
+        "side": "left",
+        "page_label": "Textsida [16]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [16]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-DEL2",
+    "source_blocks": [
+      {
+        "page_index": 17,
+        "block_index": 2,
+        "source_id": "M1665-p16",
+        "pdf_page": 10,
+        "side": "left",
+        "page_label": "Textsida [16]",
+        "block_type": "heading"
+      }
+    ],
+    "source_pages": [
+      "Textsida [16]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-XXV",
+    "source_blocks": [
+      {
+        "page_index": 17,
+        "block_index": 3,
+        "source_id": "M1665-p16",
+        "pdf_page": 10,
+        "side": "left",
+        "page_label": "Textsida [16]",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 18,
+        "block_index": 0,
+        "source_id": "M1665-p17",
+        "pdf_page": 10,
+        "side": "right",
+        "page_label": "Textsida [17]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [16]",
+      "Textsida [17]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-XXVI",
+    "source_blocks": [
+      {
+        "page_index": 18,
+        "block_index": 1,
+        "source_id": "M1665-p17",
+        "pdf_page": 10,
+        "side": "right",
+        "page_label": "Textsida [17]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [17]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-XXVII",
+    "source_blocks": [
+      {
+        "page_index": 18,
+        "block_index": 2,
+        "source_id": "M1665-p17",
+        "pdf_page": 10,
+        "side": "right",
+        "page_label": "Textsida [17]",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 19,
+        "block_index": 0,
+        "source_id": "M1665-p18",
+        "pdf_page": 11,
+        "side": "left",
+        "page_label": "Textsida [18]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [17]",
+      "Textsida [18]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-XXVIII",
+    "source_blocks": [
+      {
+        "page_index": 19,
+        "block_index": 1,
+        "source_id": "M1665-p18",
+        "pdf_page": 11,
+        "side": "left",
+        "page_label": "Textsida [18]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [18]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-XXIX",
+    "source_blocks": [
+      {
+        "page_index": 19,
+        "block_index": 2,
+        "source_id": "M1665-p18",
+        "pdf_page": 11,
+        "side": "left",
+        "page_label": "Textsida [18]",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 20,
+        "block_index": 0,
+        "source_id": "M1665-p19",
+        "pdf_page": 11,
+        "side": "right",
+        "page_label": "Textsida [19]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [18]",
+      "Textsida [19]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-XXX",
+    "source_blocks": [
+      {
+        "page_index": 20,
+        "block_index": 1,
+        "source_id": "M1665-p19",
+        "pdf_page": 11,
+        "side": "right",
+        "page_label": "Textsida [19]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [19]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-XXXI",
+    "source_blocks": [
+      {
+        "page_index": 20,
+        "block_index": 2,
+        "source_id": "M1665-p19",
+        "pdf_page": 11,
+        "side": "right",
+        "page_label": "Textsida [19]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [19]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-XXXII",
+    "source_blocks": [
+      {
+        "page_index": 20,
+        "block_index": 3,
+        "source_id": "M1665-p19",
+        "pdf_page": 11,
+        "side": "right",
+        "page_label": "Textsida [19]",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 21,
+        "block_index": 0,
+        "source_id": "M1665-p20",
+        "pdf_page": 12,
+        "side": "left",
+        "page_label": "Textsida [20]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [19]",
+      "Textsida [20]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-XXXIII",
+    "source_blocks": [
+      {
+        "page_index": 21,
+        "block_index": 1,
+        "source_id": "M1665-p20",
+        "pdf_page": 12,
+        "side": "left",
+        "page_label": "Textsida [20]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [20]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-XXXIV",
+    "source_blocks": [
+      {
+        "page_index": 21,
+        "block_index": 2,
+        "source_id": "M1665-p20",
+        "pdf_page": 12,
+        "side": "left",
+        "page_label": "Textsida [20]",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 22,
+        "block_index": 0,
+        "source_id": "M1665-p21",
+        "pdf_page": 12,
+        "side": "right",
+        "page_label": "Textsida [21]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [20]",
+      "Textsida [21]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-XXXV",
+    "source_blocks": [
+      {
+        "page_index": 22,
+        "block_index": 1,
+        "source_id": "M1665-p21",
+        "pdf_page": 12,
+        "side": "right",
+        "page_label": "Textsida [21]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [21]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-XXXVI",
+    "source_blocks": [
+      {
+        "page_index": 22,
+        "block_index": 2,
+        "source_id": "M1665-p21",
+        "pdf_page": 12,
+        "side": "right",
+        "page_label": "Textsida [21]",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 23,
+        "block_index": 0,
+        "source_id": "M1665-p22",
+        "pdf_page": 13,
+        "side": "left",
+        "page_label": "Textsida [22]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [21]",
+      "Textsida [22]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-XXXVII",
+    "source_blocks": [
+      {
+        "page_index": 23,
+        "block_index": 1,
+        "source_id": "M1665-p22",
+        "pdf_page": 13,
+        "side": "left",
+        "page_label": "Textsida [22]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [22]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-XXXVIII",
+    "source_blocks": [
+      {
+        "page_index": 23,
+        "block_index": 2,
+        "source_id": "M1665-p22",
+        "pdf_page": 13,
+        "side": "left",
+        "page_label": "Textsida [22]",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 24,
+        "block_index": 0,
+        "source_id": "M1665-p23",
+        "pdf_page": 13,
+        "side": "right",
+        "page_label": "Textsida [23]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [22]",
+      "Textsida [23]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-XXXIX",
+    "source_blocks": [
+      {
+        "page_index": 24,
+        "block_index": 1,
+        "source_id": "M1665-p23",
+        "pdf_page": 13,
+        "side": "right",
+        "page_label": "Textsida [23]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [23]"
+    ],
+    "normalization_notes": [
+      {
+        "type": "documented_line_join",
+        "from": "di stinctionis",
+        "to": "distinctionis"
+      }
+    ]
+  },
+  {
+    "id": "M1665-USUS2",
+    "source_blocks": [
+      {
+        "page_index": 24,
+        "block_index": 2,
+        "source_id": "M1665-p23",
+        "pdf_page": 13,
+        "side": "right",
+        "page_label": "Textsida [23]",
+        "block_type": "heading"
+      }
+    ],
+    "source_pages": [
+      "Textsida [23]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-XL",
+    "source_blocks": [
+      {
+        "page_index": 24,
+        "block_index": 3,
+        "source_id": "M1665-p23",
+        "pdf_page": 13,
+        "side": "right",
+        "page_label": "Textsida [23]",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 24,
+        "block_index": 4,
+        "source_id": "M1665-p23",
+        "pdf_page": 13,
+        "side": "right",
+        "page_label": "Textsida [23]",
+        "block_type": "verse"
+      }
+    ],
+    "source_pages": [
+      "Textsida [23]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-WEX",
+    "source_blocks": [
+      {
+        "page_index": 25,
+        "block_index": 0,
+        "source_id": "M1665-p24",
+        "pdf_page": 14,
+        "side": "single",
+        "page_label": "Textsida [24]",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 25,
+        "block_index": 1,
+        "source_id": "M1665-p24",
+        "pdf_page": 14,
+        "side": "single",
+        "page_label": "Textsida [24]",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 25,
+        "block_index": 2,
+        "source_id": "M1665-p24",
+        "pdf_page": 14,
+        "side": "single",
+        "page_label": "Textsida [24]",
+        "block_type": "verse"
+      },
+      {
+        "page_index": 25,
+        "block_index": 3,
+        "source_id": "M1665-p24",
+        "pdf_page": 14,
+        "side": "single",
+        "page_label": "Textsida [24]",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 25,
+        "block_index": 4,
+        "source_id": "M1665-p24",
+        "pdf_page": 14,
+        "side": "single",
+        "page_label": "Textsida [24]",
+        "block_type": "heading"
+      },
+      {
+        "page_index": 25,
+        "block_index": 5,
+        "source_id": "M1665-p24",
+        "pdf_page": 14,
+        "side": "single",
+        "page_label": "Textsida [24]",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Textsida [24]"
+    ],
+    "normalization_notes": []
+  },
+  {
+    "id": "M1665-BAAZ",
+    "source_blocks": [
+      {
+        "page_index": 25,
+        "block_index": 6,
+        "source_id": "M1665-p24",
+        "pdf_page": 14,
+        "side": "single",
+        "page_label": "Textsida [24]",
+        "block_type": "heading"
+      },
+      {
+        "page_index": 25,
+        "block_index": 7,
+        "source_id": "M1665-p24",
+        "pdf_page": 14,
+        "side": "single",
+        "page_label": "Textsida [24]",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 25,
+        "block_index": 8,
+        "source_id": "M1665-p24",
+        "pdf_page": 14,
+        "side": "single",
+        "page_label": "Textsida [24]",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 25,
+        "block_index": 9,
+        "source_id": "M1665-p24",
+        "pdf_page": 14,
+        "side": "single",
+        "page_label": "Textsida [24]",
+        "block_type": "heading"
+      }
+    ],
+    "source_pages": [
+      "Textsida [24]"
+    ],
+    "normalization_notes": []
+  }
+]

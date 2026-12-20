@@ -1,0 +1,30 @@
+{
+  "project": "Fria Klassiker",
+  "document_title": "De gradibus cognitionis humanæ",
+  "preses": "Nicolaus Hasselbom",
+  "respondent": "Johannes Lundmarck",
+  "imprint_as_printed": "ABOÆ, Exc. R. Ac. Typ. Joh. Kiämpe.",
+  "disputation_date_as_printed": "Ad d. 14. Junii Anni MDCCXXXII.",
+  "version": "0.1",
+  "transcription_date": "2026-12-20",
+  "language": "la",
+  "editorial_language": "sv",
+  "status": "AI-assisterad, visuellt bildkontrollerad arbetsversion; ingen fristående fackgranskning",
+  "source_file": "kalla/hasselbom1732_5.pdf",
+  "source_library_id": "libfile_746ce6622ee08191b896671f812f5ad1",
+  "source_sha256": "7ee152e33705008765833c80514db5f8142bf46ee42f5949ad1419cfa87d9c06",
+  "pdf_page_count": 14,
+  "transcribed_surfaces": 27,
+  "extent": "Titelblad, dedikation och textsidor [1]–25; avsnitt I–X.",
+  "editorial_note_count": 28,
+  "conventions": [
+    "Originalets stavning, böjningsformer, kapitalisering, æ/œ, & och växlingen mellan qv och qu har behållits. Tydligt läsbara men oväntade former har inte rättats tyst.",
+    "Långt s (ſ) återges som s. Typografiska ligaturer som st och ct skrivs med separata bokstäver. Överstreck för utelämnade bokstäver återges med tilde eller makron, exempelvis scũt, fundamẽtum och ctā. Förkortningen q́; har behållits; upplösningsförslag ges i läsnoterna.",
+    "⟦ord?⟧ anger en osäker läsning eller ett kontextstött förslag. Markeringen kan avse endast en bokstav eller ett skiljetecken. ⟦oläsligt⟧ anger att någon säker transkription inte har kunnat ges.",
+    "Word- och PDF-versionerna sammanför avstavade ord inom varje textsida. Vid originalets sidgränser behålls avbrutna ord, så att sidanknytningen inte flyttas. TXT- och JSON-versionerna bevarar originalets rader och radavstavningar.",
+    "Radavstavningar återges med vanliga bindestreck. Enstaka skymda avstavningsstreck har rekonstruerats där ordets fortsättning är tydlig. Ornament, linjefyllnader och variationer i stilgrad återges inte. Kursiveringar återges inte systematiskt; den längre kursiverade exempelpassagen på s. 10–13 har en särskild not.",
+    "Kustoder (ord eller stavelser som annonserar nästa sida) och arksignaturer anges separat och ingår inte en andra gång i brödtexten. Den onumrerade första textsidan betecknas [1].",
+    "Handskrivna anteckningar på titel- och dedikationsbladet redovisas separat. De är inte fullständigt uttydda. Den tryckta texten är transkriberad i sin helhet, med markerade osäkerheter."
+  ],
+  "review": "Samtliga uppslag har lästs visuellt. Sidövergångar och avsnitt har kontrollerats. Titelbladet och skymda ord i dedikationen har dessutom fått en andra bildläsning. Handskrifterna är endast partiellt registrerade."
+}

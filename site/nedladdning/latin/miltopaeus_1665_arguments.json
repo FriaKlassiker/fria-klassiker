@@ -1,0 +1,318 @@
+[
+  {
+    "id": "M1665-I-ARG",
+    "passage_id": "M1665-I",
+    "status": "Redaktionell argumentrekonstruktion, inte del av originalet",
+    "summary": "Förståndets kunskap förutsätter enligt avsnittet både en förmåga hos själen och en kunskapsbarhet hos sakerna själva.",
+    "premises": [
+      "Själen antas kunna förstå och nå distinkt kunskap.",
+      "Kunskap om det oskapade varandet anförs genom hedningarnas utsagor; erfarenheten åberopas för kunskap om skapade varanden.",
+      "Att känna en sak innebär inte att förståndet materiellt blir saken, utan att det tar emot föreställningsformer av den."
+    ],
+    "conclusion": "Sakerna kan bli föremål för förståndets kunskap och utgör dess mått; förståndets likhet med dem är en likhet i idéernas form.",
+    "assessment": "Den universella kunskapsbarheten är en utgångspunkt som stöds med allmänna hänvisningar, inte en genomgång av varje tänkbart fall. Textens stenexempel avvisar en materiell förvandling men bevisar inte ensamt den positiva förklaringen med föreställningsformer."
+  },
+  {
+    "id": "M1665-II-ARG",
+    "passage_id": "M1665-II",
+    "status": "Redaktionell argumentrekonstruktion, inte del av originalet",
+    "summary": "Tre invändningar riktas mot att göra det mänskliga förståndet till mått för kunskapens sanning.",
+    "premises": [
+      "Det mänskliga förståndet kan ta miste, medan måttet enligt argumentet måste vara ofelbart.",
+      "Den intelligibla idén är beroende av föremålet, medan föremålet inte på motsvarande sätt får sitt vara från vårt förstånd.",
+      "Om sakerna rättade sig efter vårt sätt att fatta dem skulle deras beskaffenhet förändras med detta, vilket texten avvisar som orimligt."
+    ],
+    "conclusion": "Det mänskliga förståndets sanning ska bestämmas genom dess överensstämmelse med saken, inte saken genom överensstämmelse med vårt förstånd.",
+    "assessment": "Argumentet förutsätter både ett ofelbarhetskrav på måttet och den angivna beroenderiktningen. Att någon kan ta miste avgör inte ensamt hur överensstämmelsen kan prövas; någon fullständig prövningsmetod ges inte här."
+  },
+  {
+    "id": "M1665-III-ARG",
+    "passage_id": "M1665-III",
+    "status": "Redaktionell argumentrekonstruktion, inte del av originalet",
+    "summary": "Människans begränsning inför mängden enskilda och sammansatta ting motiverar användningen av abstraktion och begrepp.",
+    "premises": [
+      "Alla enskilda ting kan inte räknas upp och kännas av vårt förstånd.",
+      "Sammansatta ting förenar många moment och visar sig därför odistinkt.",
+      "Abstraktion avskiljer det som ska uppfattas; begreppet framställer det kunskapsbara i själen."
+    ],
+    "conclusion": "Abstraktion och begrepp behövs som hjälpmedel för distinkt kunskap och utgör därför undersökningens ämne.",
+    "assessment": "Behovet av att avgränsa och framställa något i tanken är begripligt utifrån de angivna begränsningarna. Däremot återstår att visa under vilka villkor en viss abstraktion verkligen bevarar sanningen."
+  },
+  {
+    "id": "M1665-V-ARG",
+    "passage_id": "M1665-V",
+    "status": "Redaktionell argumentrekonstruktion, inte del av originalet",
+    "summary": "Den grammatiska likställningen av abstrakta uttryck med substantiv och konkreta med adjektiv avvisas genom två konsekvenser.",
+    "premises": [
+      "Benämningarna på Kristus som återlösare och medlare räknas enligt de åberopade teologerna som konkreta trots att de inte är adjektiv.",
+      "Substansernas kategori skulle annars sakna konkreta uttryck, i strid med den anförda filosofiska uppfattningen."
+    ],
+    "conclusion": "Den angivna grammatiska användningen duger inte för den abstraktion som undersökningen avser; även den vanliga logiska predikationsanvändningen hålls utanför huvudämnet.",
+    "assessment": "Invändningen verkar inom de teologiska och filosofiska språkbruk som texten hänvisar till. Den ger inte någon oberoende undersökning av allt faktiskt språkbruk."
+  },
+  {
+    "id": "M1665-IX-ARG",
+    "passage_id": "M1665-IX",
+    "status": "Redaktionell argumentrekonstruktion, inte del av originalet",
+    "summary": "Definitionen samlar abstraktionens förståndsverksamhet, det som avskiljs och dess kunskapsmål.",
+    "premises": [
+      "Abstraktionen hör till förståndets verksamheter.",
+      "En sak avskiljs från individuerande villkor eller accidentella ofullkomligheter.",
+      "Avskiljandet ska möjliggöra ett allmänt eller upphöjt tillstånd och distinkt kunskap."
+    ],
+    "conclusion": "Abstraktion definieras genom denna förflyttning i förståndets framställning, med två alternativa resultat.",
+    "assessment": "Detta är en definitionsanalys, inte ett självständigt bevis för att operationen alltid lyckas. Den avgörande motiveringen till alternativet upphöjt ges först i § XII."
+  },
+  {
+    "id": "M1665-X-ARG",
+    "passage_id": "M1665-X",
+    "status": "Redaktionell argumentrekonstruktion, inte del av originalet",
+    "summary": "Definitionen analyseras som ett vidare verksamhetsbegrepp som avgränsas genom princip, föremål, verkan och mål.",
+    "premises": [
+      "Förståndsverksamhet tillkommer även annat än abstraktion.",
+      "Abstraktionens föremål måste fattas så brett att även privation kan behandlas.",
+      "Den snävare bestämningen hämtas från förståndet, föremålet, verkan och målet distinkt kunskap."
+    ],
+    "conclusion": "Förståndsverksamhet är definitionens vidare led, medan de övriga leden avgränsar den verksamhet som kallas abstraktion.",
+    "assessment": "Analysen förtydligar hur definitionen är uppbyggd. Den ger inte i sig en fullständig förklaring av hur en förståndsverksamhet åstadkommer varje angiven verkan."
+  },
+  {
+    "id": "M1665-XI-ARG",
+    "passage_id": "M1665-XI",
+    "status": "Redaktionell argumentrekonstruktion, inte del av originalet",
+    "summary": "En allmän idé bildas genom jämförelse och avskiljande av det gemensamma; detta förutsätter enligt texten verklig motsvarighet mellan tingen.",
+    "premises": [
+      "Flera enskilda ting kan jämföras och visa överensstämmelse eller besläktning.",
+      "Gemensamma naturer kan avskiljas från de skillnader som bestämmer dem till enskilda fall.",
+      "Gemensamma predikat används också som stöd för en viss motsvarighet mellan skaparen och det skapade, samtidigt som fullständig likhet förnekas."
+    ],
+    "conclusion": "Genom att abstrahera det gemensamma och lämna de övriga enskilda bestämningarna åt sidan får förståndet en gemensam natur att framställa i begreppet.",
+    "assessment": "Argumentet förutsätter att den upptäckta gemenskapen är välgrundad i tingen. Att samma predikat kan användas om flera ger inte ensamt svar på hur deras innebörd förhåller sig i varje fall. Skillnaden mellan det allmänna och den unika gudomliga framställningen blir därför viktig i nästa avsnitt."
+  },
+  {
+    "id": "M1665-XII-ARG",
+    "passage_id": "M1665-XII",
+    "status": "Redaktionell argumentrekonstruktion, inte del av originalet",
+    "summary": "Avsnittet motiverar varför abstraktionens definition måste omfatta både ett allmänt och ett upphöjt tillstånd.",
+    "premises": [
+      "Ett allmänt begrepp förutsätter att det gemensamma kan förekomma i flera enskilda fall.",
+      "Gud beskrivs som fullkomligt enkel, oändligt fullkomlig och oförenlig med sådan mångfald.",
+      "Gud ska ändå bli föremål för mänsklig kunskap så långt det är möjligt.",
+      "En sådan framställning måste frånkänna honom ofullkomligheter och tillskriva honom fullkomligheter på ett upphöjt sätt, genom analogi."
+    ],
+    "conclusion": "Abstraktion kan inte enbart definieras som allmänbegreppsbildning; framställningen av Gud kräver det alternativa upphöjda tillståndet.",
+    "assessment": "Slutledningen är begriplig inom de angivna teologiska premisserna, men dessa bevisas inte här. Avsnittet markerar dessutom självt en begränsning för mänsklig förståelse. Det är därför missvisande att göra upphöjandet till ett anspråk på uttömmande kunskap om Gud."
+  },
+  {
+    "id": "M1665-XIII-ARG",
+    "passage_id": "M1665-XIII",
+    "status": "Redaktionell argumentrekonstruktion, inte del av originalet",
+    "summary": "Abstraktionen avgränsas från andra förmågor, från frambringandet av föremålet och från dess inneboende formella bestämning.",
+    "premises": [
+      "Det gemensamma sinnet och fantasin utför enligt texten inte den angivna generaliseringen.",
+      "Viljan väljer och avvisar; den utför inte förståndets kunskapsbildande avskiljande.",
+      "Om abstraktionen frambringade själva saken skulle Gud frambringas när han blev känd, vilket texten avvisar.",
+      "Sakens formella bestämning är inneboende i saken, medan abstraktionen är en förståndsverksamhet."
+    ],
+    "conclusion": "Den undersökta abstraktionen hör till förståndets framställning av föremålet och får inte sammanblandas med föremålets existens, väsen eller andra själsförmågors verksamheter.",
+    "assessment": "Gudsexemplet fungerar som ett motsägelseargument inom den förutsatta teologin. De detaljerade gränserna mellan sinnen, fantasi, vilja och förstånd anges däremot huvudsakligen som led i den använda förmågeläran."
+  },
+  {
+    "id": "M1665-XIV-ARG",
+    "passage_id": "M1665-XIV",
+    "status": "Redaktionell argumentrekonstruktion, inte del av originalet",
+    "summary": "Att abstraktion kan skilja eller identifiera vetenskaper medför enligt avsnittet inte att den konstituerar deras föremål.",
+    "premises": [
+      "Abstraktion anges som ett yttre kännetecken och ett medel att få fram föremålet, inte dess inneboende formella orsak.",
+      "Samma sätt att abstrahera kan förekomma i flera vetenskaper, exempelvis inom matematiken.",
+      "Ett särskiljande kännetecken behöver inte konstituera det som det kännetecknar; förmågan att skratta och tala används som jämförelse."
+    ],
+    "conclusion": "Vetenskaperna ska i första hand skiljas efter sina ämnen och dessas formella sida, inte efter olika sätt att abstrahera.",
+    "assessment": "Argumentet skiljer metod att identifiera från konstitutiv grund. Det förutsätter dock den angivna skillnaden mellan väsen och kännetecken och specificerar inte här fullständigt varje vetenskaps formella föremål."
+  },
+  {
+    "id": "M1665-XVI-ARG",
+    "passage_id": "M1665-XVI",
+    "status": "Redaktionell argumentrekonstruktion, inte del av originalet",
+    "summary": "De två abstraktionssätten skiljs genom om materia utesluts från föremålet eller endast lämnas obeaktad.",
+    "premises": [
+      "Abstraktion i sak utesluter materia i varje tillstånd hos föremålet.",
+      "Abstraktion i tänkandet lämnar materien obeaktad utan att utesluta den från föremålet.",
+      "Att samtidigt utesluta och inte utesluta materia är motsägelsefullt."
+    ],
+    "conclusion": "En och samma abstraktion kan inte samtidigt ske i sak och i tänkandet.",
+    "assessment": "slutsatsen följer inom textens sätt att definiera alternativen. Den visar inte utan vidare att alla andra betydelser av ontologisk och begreppslig abstraktion måste stå i samma motsatsförhållande."
+  },
+  {
+    "id": "M1665-XVII-ARG",
+    "passage_id": "M1665-XVII",
+    "status": "Redaktionell argumentrekonstruktion, inte del av originalet",
+    "summary": "Pneumatikens begrepp sägs helt utesluta materia; uttrycket abstraktion från materia måste därför ges en negativ, inte berövande, betydelse.",
+    "premises": [
+      "Pneumatiken betraktar enligt texten endast andar.",
+      "Dess begrepp utesluter materia och kan därför inte samtidigt tillåtas gälla materiella ting.",
+      "Materia sägs varken finnas, ha funnits eller kunna förenas med den ande som avses."
+    ],
+    "conclusion": "Pneumatisk abstraktion kan inte samtidigt vara i sak och i tänkandet; om man talar om dess avskiljande från materia måste detta förstås negativt.",
+    "assessment": "resonemanget klargör ett terminologiskt problem inom den förutsatta läran om immateriella andar. Det är inte ett fristående bevis för att sådana väsen finns eller för deras egenskaper."
+  },
+  {
+    "id": "M1665-XVIII-ARG",
+    "passage_id": "M1665-XVIII",
+    "status": "Redaktionell argumentrekonstruktion, inte del av originalet",
+    "summary": "Ett begrepp som är gemensamt för materiella och immateriella ting kan inte utesluta materia från hela sitt område.",
+    "premises": [
+      "Det varande sägs gälla både immateriella och materiella ting.",
+      "Abstraktion i sak skulle helt utesluta materia.",
+      "Att en del av begreppets underordnade ting är immateriella räcker inte för att göra hela begreppet till ett begrepp som utesluter materia; motsvarande resonemang skulle annars göra det helt materiellt därför att andra underordnade ting är materiella."
+    ],
+    "conclusion": "Metafysikens abstraktion av det varande är inte en samtidig abstraktion i sak och i tänkandet.",
+    "assessment": "argumentet pekar på en tydlig skillnad mellan vad som gäller vissa underordnade fall och vad som ska gälla hela begreppets räckvidd. Det förutsätter samtidigt textens definitioner och dess gemensamma begrepp om det varande."
+  },
+  {
+    "id": "M1665-XIX-ARG",
+    "passage_id": "M1665-XIX",
+    "status": "Redaktionell argumentrekonstruktion, inte del av originalet",
+    "summary": "Fysikens begrepp sägs gälla materiella ting utan deras individuerande villkor och därmed avse arten snarare än varje enskild individ.",
+    "premises": [
+      "Fysisk abstraktion bortser från enskild materia men inte från materia över huvud taget.",
+      "Individer som just dessa individer bestäms av de villkor som abstraktionen avskiljer.",
+      "Författaren ställer alternativen att fysiken utan sådan abstraktion måste behandla alla individer, men med abstraktionen inga individer såsom individer."
+    ],
+    "conclusion": "Fysikens vetenskapliga behandling måste skilja artbestämning från numerisk individualitet.",
+    "assessment": "skillnaden mellan en generell bestämning och ett individuellt fall är tydlig. Däremot motiveras inte här varför det enda alternativet till abstraktion skulle vara att behandla samtliga individer; denna del av dilemmat förutsätts."
+  },
+  {
+    "id": "M1665-XX-ARG",
+    "passage_id": "M1665-XX",
+    "status": "Redaktionell argumentrekonstruktion, inte del av originalet",
+    "summary": "Matematisk abstraktion förklaras som ett betraktelsesätt som lämnar materien obeaktad, medan Watsonius citeras som förespråkare för en snävare användning av abstraktion över huvud taget.",
+    "premises": [
+      "Författaren antar att matematikens föremål inte kan finnas utan materia.",
+      "Matematikern kan ändå bestämma en figur utan att beakta eller nämna dess materia.",
+      "Watsonius åberopar andra discipliners föremål för att förneka att dessa behöver abstraktion."
+    ],
+    "conclusion": "Den matematiska abstraktionen sägs ske endast i tänkandet; Watsonius vidare begränsning av abstraktionen återges som en invändningsvärd ståndpunkt.",
+    "assessment": "exemplet klargör vad det innebär att inte beakta materia. Här ges däremot ingen utförlig vederläggning av hela Watsonius-citatet, och översättningen gör inte citatets premisser till etablerade sanningar."
+  },
+  {
+    "id": "M1665-XXI-ARG",
+    "passage_id": "M1665-XXI",
+    "status": "Redaktionell argumentrekonstruktion, inte del av originalet",
+    "summary": "En invändning mot etisk abstraktion besvaras genom att skilja handlingars enskilda verklighet från deras allmänna begreppsliga betraktande.",
+    "premises": [
+      "Invändningen säger att det praktiska målet nås genom handlingar som gäller enskilda fall.",
+      "Svaret medger att handlingarna i verkligheten är enskilda.",
+      "Samma handlingar och dygder kan betraktas under begrepp utan att en viss persons egenskaper står i centrum."
+    ],
+    "conclusion": "Att praktiska handlingar är enskilda utesluter inte abstraktion inom den praktiska läran.",
+    "assessment": "svaret visar varför invändningen inte direkt utesluter allmän begreppsbildning om handlingar. Det avgör inte ensamt hur sådan kunskap bör vägleda ett konkret handlingsbeslut."
+  },
+  {
+    "id": "M1665-XXIII-ARG",
+    "passage_id": "M1665-XXIII",
+    "status": "Redaktionell argumentrekonstruktion, inte del av originalet",
+    "summary": "Abstraktionen ska avskilja en formell bestämning från sådant som endast följer med vissa av dess förekomster.",
+    "premises": [
+      "Själen kan inte uppfatta samtliga individer och söker därför en gemensam formell bestämning.",
+      "Det som följer med en saks eller terms materiella sida får inte utan vidare föras in i den formella bestämningen.",
+      "Relation, alstring och substans ges exempel där ett vidare formellt innehåll skiljs från en mer begränsad förekomst hos skapade ting."
+    ],
+    "conclusion": "Korrekt abstraktion förhindrar att egenskaper hos vissa fall felaktigt görs till det allmänna begreppets bestämning.",
+    "assessment": "den metodiska skillnaden är begriplig, men de teologiska exemplen förutsätter bestämda läror om gudomlig relation och alstring. Dessa förutsättningar bevisas inte av den allmänna abstraktionsprincipen ensam."
+  },
+  {
+    "id": "M1665-XXV-ARG",
+    "passage_id": "M1665-XXV",
+    "status": "Redaktionell argumentrekonstruktion, inte del av originalet",
+    "summary": "Kunskapens förening med saken kan inte vara sakens bokstavliga inträde i förståndet och måste enligt texten därför vara intentionell genom begreppet.",
+    "premises": [
+      "Kunskap förutsätter en förening mellan förståndet och dess föremål.",
+      "Om saken förenades med förståndet enligt sitt reella vara skulle förståelse av brännande bränna oss, och förståndet behöva rymma ting större än det självt.",
+      "Dessa följder bedöms som orimliga."
+    ],
+    "conclusion": "Saken görs närvarande för förståndet enligt ett intentionellt vara genom begreppet.",
+    "assessment": "argumentet avvisar en bokstavlig införsel av saken med dess reella egenskaper. Det utvecklar ännu inte i detalj varför just den fortsatta teorin om begreppets form och uppkomst är den enda möjliga förklaringen."
+  },
+  {
+    "id": "M1665-XXVIII-ARG",
+    "passage_id": "M1665-XXVIII",
+    "status": "Redaktionell argumentrekonstruktion, inte del av originalet",
+    "summary": "Avsnittet skiljer föremålet från begreppet och återger en oenighet om huruvida föremålet alls bör kallas begrepp.",
+    "premises": [
+      "Scharf och Bartholinus menar enligt framställningen att det objektiva begreppet egentligen är själva den tänkta saken och bara får namnet begrepp genom sin relation till tänkandet.",
+      "Heerebord menar att en sådan relation bör uttryckas genom en härledd benämning: saken är tänkt, liksom soldaten är klädd.",
+      "Ett begrepp förutsätter enligt texten både föremålet och begreppsbildningen; relationen beskrivs med förebild och avbild."
+    ],
+    "conclusion": "Den tänkta saken ska skiljas från begreppet i själen; Heerebord föredrar därför benämningen den tänkta saken framför begrepp.",
+    "assessment": "Exemplet stöder en språklig och begreppslig åtskillnad. Den avslutande avbildsmodellen utvecklar relationen, men bevisar inte i sig att begreppet liknar sitt föremål på ett tillförlitligt sätt."
+  },
+  {
+    "id": "M1665-XXXII-ARG",
+    "passage_id": "M1665-XXXII",
+    "status": "Redaktionell argumentrekonstruktion, inte del av originalet",
+    "summary": "Framställningen låter sinnlig uppfattning övergå i förståndets förståelse genom en följd av mottagande, bearbetning och bedömning av föreställningsformer.",
+    "premises": [
+      "Det sinnliga föremålet antas sprida föreställningsformer som tas emot av yttre och sedan inre sinnen.",
+      "Det gemensamma sinnet skiljer det mottagna, medan fantasin behåller och bearbetar det; detta är ännu bara sinnlig uppfattning.",
+      "Det verksamma förståndet frambringar en intelligibel form med fantasibilden som förebild.",
+      "Det mottagande förståndet tar emot, överväger och bedömer den intelligibla formen."
+    ],
+    "conclusion": "Först genom förståndets tillkommande verksamhet fullbordas den process som ska ge distinkt och fullkomlig förståelse.",
+    "assessment": "Detta är främst en framställning av en antagen kunskapsmodell. Avsnittet visar inte här att de beskrivna föreställningsformerna existerar eller att processen i varje fall ger en korrekt uppfattning av föremålet."
+  },
+  {
+    "id": "M1665-XXXIII-ARG",
+    "passage_id": "M1665-XXXIII",
+    "status": "Redaktionell argumentrekonstruktion, inte del av originalet",
+    "summary": "Att föreställningsformen är ett accidens hindrar enligt texten inte att den ger kunskap om en substans.",
+    "premises": [
+      "Föreställningsformen har förståndet som bärare och räknas därför som ett accidens.",
+      "En bild kan ge kunskap om något annat, såsom en bild av Caesar kan ge kunskap om Caesar.",
+      "Formen ska betraktas som ett särskilt slags accidens, en idé eller avbild, inte bara som accidens i allmänhet."
+    ],
+    "conclusion": "En föreställningsform kan återge en substans trots att formen och substansen tillhör olika kategorier.",
+    "assessment": "Bildexemplet gör den avsedda relationen begriplig. Det avgör inte ensamt vilka egenskaper som gör en viss föreställningsform till en korrekt avbild, eller hur dess härkomst från föremålet ska fastställas."
+  },
+  {
+    "id": "M1665-XXXIV-ARG",
+    "passage_id": "M1665-XXXIV",
+    "status": "Redaktionell argumentrekonstruktion, inte del av originalet",
+    "summary": "Invändningarna besvaras genom att skilja avbildningens likhet från likhet i natur, och föreställningsformens funktion som tecken från en andlig substans.",
+    "premises": [
+      "För att något ska återge ett föremål krävs enligt svaret inte samma väsen eller natur som föremålets, utan tillräcklig likhet i återgivningen.",
+      "Föreställningsformerna räknas som tecken och accidenser, inte som andliga substanser.",
+      "Ett tecken är enligt den anförda premissen inte ädlare än det betecknade."
+    ],
+    "conclusion": "Skillnaden i natur utesluter inte att formerna återger sina föremål, och deras okroppslighet visar inte att de är högre stående än föremålen.",
+    "assessment": "Den första distinktionen bemöter kravet på likhet i väsen. Den andra delen bygger dessutom på en allmän premiss om tecknets rang i förhållande till det betecknade; den premissen försvaras inte närmare här."
+  },
+  {
+    "id": "M1665-XXXV-ARG",
+    "passage_id": "M1665-XXXV",
+    "status": "Redaktionell argumentrekonstruktion, inte del av originalet",
+    "summary": "Författaren försvarar att förståndet kan ha särskilda begrepp om enskilda ting, samtidigt som dess kunskap också omfattar det allmänna.",
+    "premises": [
+      "Förståndet sägs abstrahera det allmänna från det enskilda och skilja enskilda ting från varandra och från det allmänna.",
+      "Förståndet sägs känna Gud, som används som exempel på något i högsta grad enskilt.",
+      "Vi älskar enskilda ting, och texten förutsätter att ingenting kan vara föremål för viljan utan att först vara känt.",
+      "Skillnad i materiell natur anses inte utesluta kunskap, och alla enskilda varanden är dessutom inte materiella.",
+      "Att förståndet känner det enskilda gör det inte liktydigt med sinnet, eftersom förståndet också känner det allmänna."
+    ],
+    "conclusion": "Förståndet kan enligt dessa skäl känna det enskilda särskilt, utan att dess vidare förmåga att känna det allmänna försvinner.",
+    "assessment": "Avsnittet anför flera skäl och motinvändningar. De teologiska exemplen, maximen om vilja och föregående kunskap samt mottagandet utan materia används som premisser; de bevisas inte här. Slutsatsens räckvidd beror också på hur det särskilda begreppet avgränsas från det gemensamma."
+  },
+  {
+    "id": "M1665-XL-ARG",
+    "passage_id": "M1665-XL",
+    "status": "Redaktionell argumentrekonstruktion, inte del av originalet",
+    "summary": "Begreppets nödvändighet motiveras med att kunskap förutsätter idéer om tingen; dess särskilda uppgift är att återge sakens formella bestämning.",
+    "premises": [
+      "Utan tingens idéer skulle förståndet enligt texten vara tomt och sakna all kunskap.",
+      "Abstraktionen undanröjer hindret för kunskap.",
+      "Begreppsbildningen sägs bringa själens bilder i överensstämmelse med tingen själva."
+    ],
+    "conclusion": "Begreppet är nödvändigt och nyttigt för den kunskap genom vilken själen kommer i besittning av det sanna.",
+    "assessment": "Nödvändighetsargumentet vilar på premissen att kunskap kräver idéer om tingen. Att begreppsbildningen bringar bilderna i överensstämmelse med föremålen sägs uttryckligen, men avsnittet anger inte ett självständigt kriterium för att kontrollera denna överensstämmelse."
+  }
+]

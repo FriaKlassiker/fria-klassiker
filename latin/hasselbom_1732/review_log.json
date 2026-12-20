@@ -1,0 +1,48 @@
+{
+  "work_id": "hasselbom_lundmarck_1732",
+  "source_coverage": {
+    "passed": true,
+    "expected_blocks": 51,
+    "mapped_exactly_once": 51,
+    "note": "Strukturell täckning bevisar inte ord-för-ord-riktighet."
+  },
+  "stages": [
+    {
+      "stage": "transkription",
+      "status": "genomförd tidigare",
+      "method": "bildläsning med markerade osäkerheter"
+    },
+    {
+      "stage": "översättning",
+      "status": "genomförd",
+      "method": "avsnittsvis, med gemensamma termval"
+    },
+    {
+      "stage": "AI-granskning",
+      "status": "Samtliga förtexter och §§ I–X AI-granskade mot den latinska transkriptionen; materiella korrigeringar införda",
+      "findings": [
+        "D.F.F.Q.S. behålls utan obelagd upplösning.",
+        "Cohors återges försiktigt med infanteriförband, inte ett identifierat regementsnamn.",
+        "VIII:s argumentbedömning skiljer bestämd kvantitet från möjligheten att ange ett mått.",
+        "X:s argumentrekonstruktion bevarar villkoret om någon kan bevisa.",
+        "Firmissimum återges som en mycket fast grund; ska används konsekvent.",
+        "Inga materiella bortfall funna i §§ I–V; tryckets ignota ab ignotis och §V-hänvisningen är bevarade."
+      ]
+    },
+    {
+      "stage": "mänsklig slutgranskning",
+      "status": "återstår",
+      "reviewer": null
+    },
+    {
+      "stage": "publicering",
+      "status": "inte utförd"
+    }
+  ],
+  "document_visual_review": {
+    "status": "genomförd",
+    "pages": 25,
+    "method": "Samtliga renderade dokumentsidor visuellt granskade av AI; inga blockerande layoutfel funna.",
+    "date": "2026-12-20"
+  }
+}

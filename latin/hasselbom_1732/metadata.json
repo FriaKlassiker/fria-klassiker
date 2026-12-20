@@ -1,0 +1,47 @@
+{
+  "id": "hasselbom_lundmarck_1732",
+  "pilot_id": "003",
+  "version": "0.1",
+  "date": "2026-12-20",
+  "title_latin": "De gradibus cognitionis humanæ",
+  "title_swedish": "Om den mänskliga kunskapens grader",
+  "roles_as_printed": "Nicolaus Hasselbom, preses; Johannes Lundmarck, respondent",
+  "date_as_printed": "14 juni 1732",
+  "language_original": [
+    "la"
+  ],
+  "language_translation": "sv",
+  "source_files": [
+    {
+      "path": "sources/hasselbom1732_5.pdf",
+      "sha256": "7ee152e33705008765833c80514db5f8142bf46ee42f5949ad1419cfa87d9c06",
+      "library_file_id": "libfile_746ce6622ee08191b896671f812f5ad1"
+    }
+  ],
+  "source_locator": "Titelblad, dedikation och trycksidor [1]–25 i den bifogade PDF-filen, PDF-sidor 1–14",
+  "source_kind": "Bifogad skannad PDF och tidigare AI-assisterad bildkontrollerad transkription v0.1",
+  "transcription_verification": "Visuellt AI-kontrollerad mot samtliga uppslag; markerade osäkerheter kvarstår",
+  "translation_verification": "Q0: arbetsöversättning med AI-granskning; ingen dokumenterad mänsklig slutgranskning",
+  "status": "Arbetsmaterial för Fria Klassiker; inte publicerat på webbplatsen",
+  "normalization": "Ord som avstavats över rader eller sidor sammanförs inom varje passage. Stavning, förkortningar och osäkerhetsmarkeringar i transkriptionen bevaras. Förkortningar kan upplösas vid svensk översättning med kommentar.",
+  "reading_edition": "Samma svenska grundtext utan huvuddelen av kommentarsapparaten; inte en självständig andra översättning",
+  "source_index": "Nollbaserat page_index och block_index i medföljande latin_radtrogen.json. Varje tryckt textblock förekommer i exakt en passage; marginalanteckningar hålls separat.",
+  "counts": {
+    "translation_passages": 13,
+    "source_blocks_covered": 51,
+    "translation_commentaries": 75,
+    "argument_records": 10,
+    "terminology_records": 43,
+    "open_readings": 20,
+    "swedish_translation_words": 2541
+  },
+  "bibliographic_verification": "Uppgifter från titelblad och originaltext; citerade externa verk ej separat verifierade",
+  "editorial_conventions": [
+    "Översättningen är fullständig och textnära, med modern svensk meningsbyggnad där latinets långa perioder behöver delas. Textnära översättning, läsutgåva och kommenterad utgåva bygger på samma svenska grundtext; de är inte tre oberoende översättningar.",
+    "Historisk kunskap behålls som term och förklaras som faktakännedom. Ratio återges efter funktion med grund eller förklaringsgrund, och med förnuft när en förmåga avses; causa återges med orsak. Distinkt och odistinkt behålls där textens begreppsliga åtskillnad annars riskerar att försvinna.",
+    "Numrerade avsnitt följer originalet. Svenska innehållsrubriker, förklaringar inom hakparentes, kommentarer och argumentanalyser är redaktionella tillägg. Ursprungliga hänvisningar och religiösa formuleringar återges i översättningen.",
+    "Tryckets ovanliga ord och hänvisningar rättas inte tyst. Särskilt uttrycket ignota ab ignotis i § VIII och hänvisningen till § V i § IX är bevarade och kommenterade. En osäker latinsk läsning som påverkar svenskan anges i kommentar eller direkt vid ordet.",
+    "Sidhänvisningar avser tryckets sidor, inte detta dokuments sidnummer. Första textsidan är onumrerad och betecknas därför [1]. Passage-ID:n binder samman svensk text, exakt latinsk transkription, källsida och redaktionell analys.",
+    "Handskrivna ägar- och marginalanteckningar hålls skilda från den tryckta avhandlingen. Den tidigare transkriptionens läsnoter följer med paketet; tydligt markerade luckor har inte fyllts med påhittad text."
+  ]
+}

@@ -1,0 +1,29 @@
+not_id	kallid	trycksida	pdf_sida	sida_i_uppslag	ankare	kommentar
+H1732-titel-01	H1732-titel	Titelblad	1	single	NICOLAI HAS- / SELBOM; JOHANNES LUNDMARCK	Titelbladet anger Nicolaus Hasselbom som preses och Johannes Lundmarck som respondent. Dessa roller återges utan att avgöra det historiska författarskapet.
+H1732-ded-01	H1732-ded	Dedikation	2	left	⟦le-?⟧ / vissimum	Början av ordet ligger i bokfalsen. Den kontextstödda läsningen är levissimum; den ska kontrolleras mot en bättre bild.
+H1732-ded-02	H1732-ded	Dedikation	2	left	⟦ve-?⟧ / nerationis; observanti⟦æ?⟧; incolumitati⟦s?⟧	Radslut är delvis skymda av bokfalsen. Förslagen venerationis, observantiæ och incolumitatis har markerats i stället för att tillföras tyst.
+H1732-ded-03	H1732-ded	Dedikation	2	left	of- / fert	Ordet offert går att läsa men avstavningsstrecket ligger nära falsen. Bindestrecket återges som vanlig radavstavning.
+H1732-p01-01	H1732-p01	[1]	2	right	Trycksida [1]	Den första textsidan saknar synligt tryckt sidnummer. Siffran har tillförts inom hakparentes utifrån den följande numreringen 2–25.
+H1732-p02-01	H1732-p02	2	3	left	va- / riæ … gradus	Trycket läses variæ, trots att kongruensen med gradus skulle tala för varii. Formen har behållits utan grammatisk rättelse.
+H1732-p02-02	H1732-p02	2	3	left	Radsluten mot bokfalsen	Flera avstavningsstreck ligger i falsen. Där bokstäverna är läsbara återges fortsatt ord med vanligt bindestreck; streckens exakta form kan inte alltid fastställas.
+H1732-p07-01	H1732-p07	7	5	right	innote- / scũt	Tryckets nasalabbreviation har bevarats. Tilden över u motsvarar ett utelämnat n; upplöst blir ordet innotescunt.
+H1732-p09-01	H1732-p09	9	6	right	nullas cognitionis rationum limites	Trycket läses nullas. Formen bevaras även om nullos vore grammatiskt väntat med limites; ingen tyst rättelse har gjorts.
+H1732-p10-01	H1732-p10	10	7	left	Si quis novit …; Qui experientia …	Exemplen på s. 10–13 är till stor del kursiverade i originalet. Mellan exemplen står Aliud etiam exemplum. i rak stil. Hänvisningen till Wolff står på s. 13. Denna utgåva återger inte kursiveringarna systematiskt; växlingen qu/qv bevaras.
+H1732-p12-01	H1732-p12	12	8	left	conti- / cogno- / debe- / mise- / in-	Avstavningstecknen vid dessa radslut är svaga eller delvis skymda av falsen. Ordens fortsättning på nästa rad är tydlig. Avstavningsfunktionen återges med vanligt bindestreck.
+H1732-p12-02	H1732-p12	12	8	left	Quod / quod / quodcunque / qui / Qui / quomodo	Den kursiverade passagen har qu-stavning, medan omgivande antikvatext ofta har qv. Skillnaden är bevarad. Passagen fortsätter från föregående sida och avslutas på s. 13.
+H1732-p13-01	H1732-p13	13	8	right	celeb. Wolff. hor. subs §. 7.	Förkortningen efter hor. läses subs; någon punkt efter dess s kan inte säkert urskiljas. Hänvisningen lämnas outvecklad.
+H1732-p15-01	H1732-p15	15	9	right	§. VII.	Beteckningen står nederst till höger som kustod; avsnittsrubriken återkommer överst på s. 16. Den ingår därför inte en andra gång i löptexten.
+H1732-p16-01	H1732-p16	16	10	left	in o- / mni	Avstavningstecknet efter o är svagt och ligger i falsen. Bokstaven o samt följande rads mni kan urskiljas.
+H1732-p17-01	H1732-p17	17	10	right	itaq́;	Tryckt förkortning med accentliknande tecken över q och semikolonliknande förkortningstecken. Kan upplösas itaque; återges här utan upplösning.
+H1732-p18-01	H1732-p18	18	11	left	fundamẽ- / tum	Förkortningsstrecket över e återges med tilde. Upplöst läsning: fundamentum. Strecket och slutets avstavning ligger nära falsen.
+H1732-p18-02	H1732-p18	18	11	left	semperq́;	Tryckt förkortning med accent över q; upplöst semperque. Behålls outvecklad.
+H1732-p20-01	H1732-p20	20	12	left	cũ; probabiliũ	Tryckta förkortningstecken över u återges med tilde. Upplösningsförslag: cum respektive probabilium. Orden har inte skrivits ut i transkriptionen.
+H1732-p21-01	H1732-p21	21	12	right	ignota ab ignotis	Så läses trycket, även vid förstoring. Den sakligt oväntade upprepningen har inte ändrats till exempelvis ignota ab cognitis. Kontrollpunkt inför tolkning/översättning.
+H1732-p21-02	H1732-p21	21	12	right	ubiq́;	Förkortningen består av q med en liten accent och semikolonliknande avslutning. Upplösningsförslag: ubique. Typen återges med q + kombinerande akut accent + semikolon.
+H1732-p22-01	H1732-p22	22	13	left	mathematicæ	Ordet står i kursiv nära bokryggen; framför allt slutlig æ är hoptryckt och läsningen är preliminär.
+H1732-p22-02	H1732-p22	22	13	left	ctā (kustod)	Kustoden har ett förkortningstecken över a, här återgivet som makron. Den motsvarar ctam på nästa sida. Den skrivs inte in en andra gång i löptexten.
+H1732-p22-03	H1732-p22	22	13	left	QVæ §. V. de usu cognitionis historicæ in philosophica diximus	Tryckets hänvisning lyder §. V. och har behållits. Kontrollera hänvisningen vid översättningen: den uttryckliga diskussionen om den historiska kunskapens nytta fortsätter i §§ VI–VII.
+H1732-p23-01	H1732-p23	23	13	right	itaq́;	Samma förkortningstyp som ubiq́; på s. 21. Upplösningsförslag: itaque.
+H1732-p24-01	H1732-p24	24	14	left	cognitis⟦,?⟧	Skiljetecknet efter cognitis är svagt och nära bokryggen. Komma är föreslaget; semikolon kan inte helt uteslutas.
+H1732-p24-02	H1732-p24	24	14	left	ejusq́;	Samma förkortningstyp som ubiq́; på s. 21. Upplösningsförslag: ejusque.
+H1732-p24-03	H1732-p24	24	14	left	tio⟦-?⟧ (kustod)	Kustodens sista del ligger i falsen. tio syns; ett efterföljande avstavningstecken är osäkert. Nästa sida börjar tionum.

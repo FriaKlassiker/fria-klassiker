@@ -1,0 +1,1335 @@
+[
+  {
+    "id": "H1732-TIT",
+    "section": "Titelblad",
+    "source_blocks": [
+      {
+        "page_index": 0,
+        "block_index": 0,
+        "source_id": "H1732-titel",
+        "pdf_page": 1,
+        "side": "single",
+        "page_label": "Titelblad",
+        "block_type": "heading",
+        "lines": [
+          "D. F. F. Q. S."
+        ]
+      },
+      {
+        "page_index": 0,
+        "block_index": 1,
+        "source_id": "H1732-titel",
+        "pdf_page": 1,
+        "side": "single",
+        "page_label": "Titelblad",
+        "block_type": "paragraph",
+        "lines": [
+          "DISSERTATIO PHILOSOPHICA",
+          "De",
+          "GRADIBUS",
+          "COGNITIONIS",
+          "HUMANÆ,",
+          "Qvam",
+          "Consensu Ampliss. Facult. Philos. in Illustri",
+          "Academia Aboënsi",
+          "SUB PRÆSIDIO",
+          "VIRI Amplissimi",
+          "Mag. NICOLAI HAS-",
+          "SELBOM,",
+          "Mathem. Prof. Reg. & Ord:",
+          "PRO GRADU MAGISTERII",
+          "Ventilandam sistit",
+          "JOHANNES LUNDMARCK",
+          "Nericius.",
+          "Ad d. 14. Junii Anni MDCCXXXII.",
+          "loco & horis consuetis",
+          "ABOÆ, Exc. R. Ac. Typ. Joh. Kiämpe."
+        ]
+      }
+    ],
+    "source_pages": [
+      "Titelblad"
+    ],
+    "latin_original": "D. F. F. Q. S.\n\nDISSERTATIO PHILOSOPHICA\nDe\nGRADIBUS\nCOGNITIONIS\nHUMANÆ,\nQvam\nConsensu Ampliss. Facult. Philos. in Illustri\nAcademia Aboënsi\nSUB PRÆSIDIO\nVIRI Amplissimi\nMag. NICOLAI HAS-\nSELBOM,\nMathem. Prof. Reg. & Ord:\nPRO GRADU MAGISTERII\nVentilandam sistit\nJOHANNES LUNDMARCK\nNericius.\nAd d. 14. Junii Anni MDCCXXXII.\nloco & horis consuetis\nABOÆ, Exc. R. Ac. Typ. Joh. Kiämpe.",
+    "latin_normalized": "D. F. F. Q. S. DISSERTATIO PHILOSOPHICA De GRADIBUS COGNITIONIS HUMANÆ, Qvam Consensu Ampliss. Facult. Philos. in Illustri Academia Aboënsi SUB PRÆSIDIO VIRI Amplissimi Mag. NICOLAI HASSELBOM, Mathem. Prof. Reg. & Ord: PRO GRADU MAGISTERII Ventilandam sistit JOHANNES LUNDMARCK Nericius. Ad d. 14. Junii Anni MDCCXXXII. loco & horis consuetis ABOÆ, Exc. R. Ac. Typ. Joh. Kiämpe.",
+    "translation": [
+      "D. F. F. Q. S. [Inledande latinsk önskeformel; se kommentaren.]",
+      "Filosofisk avhandling om den mänskliga kunskapens grader.",
+      "Med samtycke av den högt ansedda filosofiska fakulteten vid den berömda akademien i Åbo, under ledning av den högt ansedde mannen magister Nicolaus Hasselbom, kunglig och ordinarie professor i matematik, framlägger Johannes Lundmarck, från Närke, denna avhandling till disputation för vinnande av magistergraden.",
+      "Den 14 juni år 1732, på sedvanlig plats och vid sedvanliga tider.",
+      "Åbo, tryckt hos kungliga akademiens boktryckare Johan Kiämpe."
+    ],
+    "status": "AI-granskad arbetsöversättning; mänsklig slutgranskning återstår"
+  },
+  {
+    "id": "H1732-DED",
+    "section": "Dedikation",
+    "source_blocks": [
+      {
+        "page_index": 1,
+        "block_index": 0,
+        "source_id": "H1732-ded",
+        "pdf_page": 2,
+        "side": "left",
+        "page_label": "Dedikation",
+        "block_type": "paragraph",
+        "lines": [
+          "S:æ R:æ M:tis",
+          "Magnæ Fidei VIRO",
+          "Illustri ac Generoso Domino",
+          "Dn. GABRIELI",
+          "LAGERHIELM,",
+          "Ad Cohortem Regiam Pedestrem",
+          "Chiliarchæ locum Tenenti longe",
+          "Strenuissimo,",
+          "Mæcenati ac Patrono Optimo,"
+        ]
+      },
+      {
+        "page_index": 1,
+        "block_index": 1,
+        "source_id": "H1732-ded",
+        "pdf_page": 2,
+        "side": "left",
+        "page_label": "Dedikation",
+        "block_type": "paragraph",
+        "lines": [
+          "MUnus hocce chartaceum, ut ut ⟦le-?⟧",
+          "vissimum, in mentis submissæ, ⟦ve-?⟧",
+          "nerationis perpetuæ & piæ observanti⟦æ?⟧",
+          "indicium, cum salutis & incolumitati⟦s?⟧",
+          "perennis voto, summa animi reverentia of-",
+          "fert & dedicat."
+        ]
+      },
+      {
+        "page_index": 1,
+        "block_index": 2,
+        "source_id": "H1732-ded",
+        "pdf_page": 2,
+        "side": "left",
+        "page_label": "Dedikation",
+        "block_type": "paragraph",
+        "lines": [
+          "Illustris ac Generosi Nominis Tui",
+          "Cultor humillimus",
+          "Johannes Lundmarck"
+        ]
+      }
+    ],
+    "source_pages": [
+      "Dedikation"
+    ],
+    "latin_original": "S:æ R:æ M:tis\nMagnæ Fidei VIRO\nIllustri ac Generoso Domino\nDn. GABRIELI\nLAGERHIELM,\nAd Cohortem Regiam Pedestrem\nChiliarchæ locum Tenenti longe\nStrenuissimo,\nMæcenati ac Patrono Optimo,\n\nMUnus hocce chartaceum, ut ut ⟦le-?⟧\nvissimum, in mentis submissæ, ⟦ve-?⟧\nnerationis perpetuæ & piæ observanti⟦æ?⟧\nindicium, cum salutis & incolumitati⟦s?⟧\nperennis voto, summa animi reverentia of-\nfert & dedicat.\n\nIllustris ac Generosi Nominis Tui\nCultor humillimus\nJohannes Lundmarck",
+    "latin_normalized": "S:æ R:æ M:tis Magnæ Fidei VIRO Illustri ac Generoso Domino Dn. GABRIELI LAGERHIELM, Ad Cohortem Regiam Pedestrem Chiliarchæ locum Tenenti longe Strenuissimo, Mæcenati ac Patrono Optimo, MUnus hocce chartaceum, ut ut ⟦le-?⟧ vissimum, in mentis submissæ, ⟦ve-?⟧ nerationis perpetuæ & piæ observanti⟦æ?⟧ indicium, cum salutis & incolumitati⟦s?⟧ perennis voto, summa animi reverentia offert & dedicat. Illustris ac Generosi Nominis Tui Cultor humillimus Johannes Lundmarck",
+    "translation": [
+      "Till Hans Kungliga Majestäts högt betrodde man, den frejdade och ädle herr Gabriel Lagerhielm, den synnerligen tappre överstelöjtnanten vid det kungliga infanteriförbandet, min bäste mecenat och beskyddare.",
+      "Denna gåva av papper, hur obetydlig den än må vara, frambär och tillägnar jag Er med den djupaste vördnad, som ett tecken på mitt ödmjuka sinnelag, min beständiga vördnad och min hängivna aktning, tillsammans med en önskan om varaktig hälsa och välgång.",
+      "Ert frejdade och ädla namns allra ödmjukaste vördnadsfulle tjänare,\nJohannes Lundmarck."
+    ],
+    "status": "AI-granskad arbetsöversättning; mänsklig slutgranskning återstår"
+  },
+  {
+    "id": "H1732-INV",
+    "section": "Åkallan",
+    "source_blocks": [
+      {
+        "page_index": 2,
+        "block_index": 0,
+        "source_id": "H1732-p01",
+        "pdf_page": 2,
+        "side": "right",
+        "page_label": "Trycksida [1]",
+        "block_type": "heading",
+        "lines": [
+          "I. N. D. J."
+        ]
+      }
+    ],
+    "source_pages": [
+      "Trycksida [1]"
+    ],
+    "latin_original": "I. N. D. J.",
+    "latin_normalized": "I. N. D. J.",
+    "translation": [
+      "I Herren Jesu namn. [I. N. D. J.; sannolik upplösning av förkortningen.]"
+    ],
+    "status": "AI-granskad arbetsöversättning; mänsklig slutgranskning återstår"
+  },
+  {
+    "id": "H1732-I",
+    "section": "I",
+    "source_blocks": [
+      {
+        "page_index": 2,
+        "block_index": 1,
+        "source_id": "H1732-p01",
+        "pdf_page": 2,
+        "side": "right",
+        "page_label": "Trycksida [1]",
+        "block_type": "heading",
+        "lines": [
+          "§. I."
+        ]
+      },
+      {
+        "page_index": 2,
+        "block_index": 2,
+        "source_id": "H1732-p01",
+        "pdf_page": 2,
+        "side": "right",
+        "page_label": "Trycksida [1]",
+        "block_type": "paragraph",
+        "lines": [
+          "INter maxima illa bonita-",
+          "tis Divinæ documenta,",
+          "qvibus genus humanum",
+          "exornare voluit summus re-",
+          "rum arbiter, ultimo neqva-",
+          "qvam loco habenda est exi-",
+          "mia veritatis cognitio. Tan-",
+          "ta enim est ejus dignitas, tan-",
+          "taqve jucunditas & utilitas,",
+          "ut hæc in omnibus nostris a-",
+          "ctionibus, qvæ ad vitam be-"
+        ]
+      },
+      {
+        "page_index": 3,
+        "block_index": 0,
+        "source_id": "H1732-p02",
+        "pdf_page": 3,
+        "side": "left",
+        "page_label": "Trycksida 2",
+        "block_type": "paragraph",
+        "lines": [
+          "ne instituendam, felicita-",
+          "temqve in vita communi obti-",
+          "nendam faciunt, instar splen-",
+          "didissimæ facis præluceat; im-",
+          "mo sit, sine qva nulla omni-",
+          "no datur vitæ dirigendæ ra-",
+          "tio, nullusqve rerum geren-",
+          "darum ordo. Verum enim-",
+          "vero, cum non omnibus sit",
+          "eadem ingenii vis, eadem-",
+          "qve in indaganda veritate as-",
+          "siduitas, nec plerumqve ea-",
+          "dem facultas & occasio, va-",
+          "riæ oriuntur cognitionis hu-",
+          "manæ gradus. Alii enim in",
+          "nuda factorum seu phænome-",
+          "norum notitia subsistunt, nec",
+          "supra plebem sapiunt; alii ul-",
+          "terius progressi caussas & ra-",
+          "tiones phænomenorum felici"
+        ]
+      },
+      {
+        "page_index": 4,
+        "block_index": 0,
+        "source_id": "H1732-p03",
+        "pdf_page": 3,
+        "side": "right",
+        "page_label": "Trycksida 3",
+        "block_type": "paragraph",
+        "lines": [
+          "etiam successu reddere conan-",
+          "tur; alii deniqve qvantitatem",
+          "& vires caussarum rimando,",
+          "metiendo & determinando cul-",
+          "men qvasi cognitionis huma-",
+          "næ ascendere sibi videntur.",
+          "Hinc triplex oritur cognitio",
+          "humana, Historica, Philoso-",
+          "phica & Mathematica; qva-",
+          "rum distinctas notiones, qvan-",
+          "tum nos scimus, primus evol-",
+          "vit celeb. Christ. Wolfius, ma-",
+          "ximumqve ejus & in philoso-",
+          "phia & in vita communi o-",
+          "stendit usum. Nos inpræsen-",
+          "tiarum eum seqvendo, distin-",
+          "ctos cognitionis humanæ gra-",
+          "dus breviter & strictim signi-",
+          "ficare conabimur. Interim",
+          "B. L. humanitati tuæ dabis,"
+        ]
+      },
+      {
+        "page_index": 5,
+        "block_index": 0,
+        "source_id": "H1732-p04",
+        "pdf_page": 4,
+        "side": "left",
+        "page_label": "Trycksida 4",
+        "block_type": "paragraph",
+        "lines": [
+          "ut exiles hæ meditationes sal-",
+          "tem venia non habeantur in-",
+          "dignæ."
+        ]
+      }
+    ],
+    "source_pages": [
+      "Trycksida [1]",
+      "Trycksida 2",
+      "Trycksida 3",
+      "Trycksida 4"
+    ],
+    "latin_original": "§. I.\n\nINter maxima illa bonita-\ntis Divinæ documenta,\nqvibus genus humanum\nexornare voluit summus re-\nrum arbiter, ultimo neqva-\nqvam loco habenda est exi-\nmia veritatis cognitio. Tan-\nta enim est ejus dignitas, tan-\ntaqve jucunditas & utilitas,\nut hæc in omnibus nostris a-\nctionibus, qvæ ad vitam be-\n\nne instituendam, felicita-\ntemqve in vita communi obti-\nnendam faciunt, instar splen-\ndidissimæ facis præluceat; im-\nmo sit, sine qva nulla omni-\nno datur vitæ dirigendæ ra-\ntio, nullusqve rerum geren-\ndarum ordo. Verum enim-\nvero, cum non omnibus sit\neadem ingenii vis, eadem-\nqve in indaganda veritate as-\nsiduitas, nec plerumqve ea-\ndem facultas & occasio, va-\nriæ oriuntur cognitionis hu-\nmanæ gradus. Alii enim in\nnuda factorum seu phænome-\nnorum notitia subsistunt, nec\nsupra plebem sapiunt; alii ul-\nterius progressi caussas & ra-\ntiones phænomenorum felici\n\netiam successu reddere conan-\ntur; alii deniqve qvantitatem\n& vires caussarum rimando,\nmetiendo & determinando cul-\nmen qvasi cognitionis huma-\nnæ ascendere sibi videntur.\nHinc triplex oritur cognitio\nhumana, Historica, Philoso-\nphica & Mathematica; qva-\nrum distinctas notiones, qvan-\ntum nos scimus, primus evol-\nvit celeb. Christ. Wolfius, ma-\nximumqve ejus & in philoso-\nphia & in vita communi o-\nstendit usum. Nos inpræsen-\ntiarum eum seqvendo, distin-\nctos cognitionis humanæ gra-\ndus breviter & strictim signi-\nficare conabimur. Interim\nB. L. humanitati tuæ dabis,\n\nut exiles hæ meditationes sal-\ntem venia non habeantur in-\ndignæ.",
+    "latin_normalized": "§. I. INter maxima illa bonitatis Divinæ documenta, qvibus genus humanum exornare voluit summus rerum arbiter, ultimo neqvaqvam loco habenda est eximia veritatis cognitio. Tanta enim est ejus dignitas, tantaqve jucunditas & utilitas, ut hæc in omnibus nostris actionibus, qvæ ad vitam bene instituendam, felicitatemqve in vita communi obtinendam faciunt, instar splendidissimæ facis præluceat; immo sit, sine qva nulla omnino datur vitæ dirigendæ ratio, nullusqve rerum gerendarum ordo. Verum enimvero, cum non omnibus sit eadem ingenii vis, eademqve in indaganda veritate assiduitas, nec plerumqve eadem facultas & occasio, variæ oriuntur cognitionis humanæ gradus. Alii enim in nuda factorum seu phænomenorum notitia subsistunt, nec supra plebem sapiunt; alii ulterius progressi caussas & rationes phænomenorum felici etiam successu reddere conantur; alii deniqve qvantitatem & vires caussarum rimando, metiendo & determinando culmen qvasi cognitionis humanæ ascendere sibi videntur. Hinc triplex oritur cognitio humana, Historica, Philosophica & Mathematica; qvarum distinctas notiones, qvantum nos scimus, primus evolvit celeb. Christ. Wolfius, maximumqve ejus & in philosophia & in vita communi ostendit usum. Nos inpræsentiarum eum seqvendo, distinctos cognitionis humanæ gradus breviter & strictim significare conabimur. Interim B. L. humanitati tuæ dabis, ut exiles hæ meditationes saltem venia non habeantur indignæ.",
+    "translation": [
+      "Bland de största vittnesbörden om Guds godhet, med vilka alltings högste härskare har velat berika människosläktet, bör den förnämliga kunskapen om sanningen ingalunda räknas sist. Så stor är dess värdighet, och så stor den glädje och nytta den skänker, att den som en strålande fackla lyser oss före i alla våra handlingar som bidrar till att ordna livet väl och vinna lycka i vardagslivet. Ja, utan den finns över huvud taget inget sätt att styra livet och ingen ordning för hur våra angelägenheter ska skötas.",
+      "Emellertid har inte alla samma intellektuella begåvning eller samma ihärdighet i sökandet efter sanningen; vanligen har de inte heller samma möjligheter och tillfällen. Därför uppstår olika grader av mänsklig kunskap.",
+      "Somliga stannar vid blotta kännedomen om fakta eller företeelser och vet inte mer än gemene man. Andra går vidare och söker, också med gott resultat, ange företeelsernas orsaker och förklaringsgrunder. Andra åter anser sig genom att undersöka, mäta och bestämma orsakernas storlek och krafter så att säga bestiga den mänskliga kunskapens topp.",
+      "Så uppstår en tredelning av den mänskliga kunskapen: historisk, filosofisk och matematisk kunskap. Såvitt vi vet var den berömde Christian Wolff den förste att utveckla distinkta begrepp om dessa och visa hur stor nyttan av detta är både i filosofin och i vardagslivet. Vi ska nu följa honom och försöka kortfattat och i huvuddrag ange den mänskliga kunskapens skilda grader.",
+      "Visa då, välvillige läsare, så mycken välvilja att dessa anspråkslösa betraktelser åtminstone inte anses ovärdiga ditt överseende."
+    ],
+    "status": "AI-granskad arbetsöversättning; mänsklig slutgranskning återstår"
+  },
+  {
+    "id": "H1732-II",
+    "section": "II",
+    "source_blocks": [
+      {
+        "page_index": 5,
+        "block_index": 1,
+        "source_id": "H1732-p04",
+        "pdf_page": 4,
+        "side": "left",
+        "page_label": "Trycksida 4",
+        "block_type": "heading",
+        "lines": [
+          "§. II."
+        ]
+      },
+      {
+        "page_index": 5,
+        "block_index": 2,
+        "source_id": "H1732-p04",
+        "pdf_page": 4,
+        "side": "left",
+        "page_label": "Trycksida 4",
+        "block_type": "paragraph",
+        "lines": [
+          "PRimus cognitionis huma-",
+          "næ gradus, qvem nos",
+          "cognitionem historicam dixi-",
+          "mus, nuda eorum notitia,",
+          "qvæ in mundo materiali, si-",
+          "ve in substantiis immateriali-",
+          "bus accidunt, absolvitur, so-",
+          "loqve sensuum externorum du-",
+          "ctu, vel levi ad nosmetipsos",
+          "facta attentione comparatur.",
+          "Infimus hic cognitionis huma-",
+          "næ gradus est, & coincidit",
+          "plerumqve cum vulgari seu",
+          "ea, qva in vita communi u-",
+          "timur, dum acqviescimus in",
+          "iis, qvæ sensuum beneficio"
+        ]
+      },
+      {
+        "page_index": 6,
+        "block_index": 0,
+        "source_id": "H1732-p05",
+        "pdf_page": 4,
+        "side": "right",
+        "page_label": "Trycksida 5",
+        "block_type": "paragraph",
+        "lines": [
+          "primum nobis innotescunt. Li-",
+          "cet enim aliqvando rerum co-",
+          "gnoscamus caussas & ratio-",
+          "nes, eo qvod sensibus palam",
+          "offerantur, non tamen distin-",
+          "cte percipimus, qvomodo",
+          "hæc alterius caussa esse possit,",
+          "vel qvomodo & qva ratione",
+          "hoc vel illud fiat, E. G. Aqvam",
+          "igni impositam ebullire, omnes",
+          "novimus, sed rationem, cur",
+          "ebulliat aqva, plurimi igno-",
+          "rant, saltem plurimi de ea",
+          "ne qvidem cogitant. Licet i-",
+          "gitur calor ignis sit ebullitio-",
+          "nis istius caussa, vulgi tamen",
+          "cognitio non nisi historica est,",
+          "qvippe qvæ hoc solo contine-",
+          "tur, qvod ex conjunctione",
+          "harum rerum hic oriatur effe-"
+        ]
+      },
+      {
+        "page_index": 7,
+        "block_index": 0,
+        "source_id": "H1732-p06",
+        "pdf_page": 5,
+        "side": "left",
+        "page_label": "Trycksida 6",
+        "block_type": "paragraph",
+        "lines": [
+          "ctus; a distincta autem ex-",
+          "plicatione, qvomodo effectus",
+          "inde oriri possit, parum sol-",
+          "licitus, ut adeo ne minimum",
+          "qvidem cognitionis philoso-",
+          "phicæ de qva in seqventibus",
+          "agamus, subsit."
+        ]
+      }
+    ],
+    "source_pages": [
+      "Trycksida 4",
+      "Trycksida 5",
+      "Trycksida 6"
+    ],
+    "latin_original": "§. II.\n\nPRimus cognitionis huma-\nnæ gradus, qvem nos\ncognitionem historicam dixi-\nmus, nuda eorum notitia,\nqvæ in mundo materiali, si-\nve in substantiis immateriali-\nbus accidunt, absolvitur, so-\nloqve sensuum externorum du-\nctu, vel levi ad nosmetipsos\nfacta attentione comparatur.\nInfimus hic cognitionis huma-\nnæ gradus est, & coincidit\nplerumqve cum vulgari seu\nea, qva in vita communi u-\ntimur, dum acqviescimus in\niis, qvæ sensuum beneficio\n\nprimum nobis innotescunt. Li-\ncet enim aliqvando rerum co-\ngnoscamus caussas & ratio-\nnes, eo qvod sensibus palam\nofferantur, non tamen distin-\ncte percipimus, qvomodo\nhæc alterius caussa esse possit,\nvel qvomodo & qva ratione\nhoc vel illud fiat, E. G. Aqvam\nigni impositam ebullire, omnes\nnovimus, sed rationem, cur\nebulliat aqva, plurimi igno-\nrant, saltem plurimi de ea\nne qvidem cogitant. Licet i-\ngitur calor ignis sit ebullitio-\nnis istius caussa, vulgi tamen\ncognitio non nisi historica est,\nqvippe qvæ hoc solo contine-\ntur, qvod ex conjunctione\nharum rerum hic oriatur effe-\n\nctus; a distincta autem ex-\nplicatione, qvomodo effectus\ninde oriri possit, parum sol-\nlicitus, ut adeo ne minimum\nqvidem cognitionis philoso-\nphicæ de qva in seqventibus\nagamus, subsit.",
+    "latin_normalized": "§. II. PRimus cognitionis humanæ gradus, qvem nos cognitionem historicam diximus, nuda eorum notitia, qvæ in mundo materiali, sive in substantiis immaterialibus accidunt, absolvitur, soloqve sensuum externorum ductu, vel levi ad nosmetipsos facta attentione comparatur. Infimus hic cognitionis humanæ gradus est, & coincidit plerumqve cum vulgari seu ea, qva in vita communi utimur, dum acqviescimus in iis, qvæ sensuum beneficio primum nobis innotescunt. Licet enim aliqvando rerum cognoscamus caussas & rationes, eo qvod sensibus palam offerantur, non tamen distincte percipimus, qvomodo hæc alterius caussa esse possit, vel qvomodo & qva ratione hoc vel illud fiat, E. G. Aqvam igni impositam ebullire, omnes novimus, sed rationem, cur ebulliat aqva, plurimi ignorant, saltem plurimi de ea ne qvidem cogitant. Licet igitur calor ignis sit ebullitionis istius caussa, vulgi tamen cognitio non nisi historica est, qvippe qvæ hoc solo continetur, qvod ex conjunctione harum rerum hic oriatur effectus; a distincta autem explicatione, qvomodo effectus inde oriri possit, parum sollicitus, ut adeo ne minimum qvidem cognitionis philosophicæ de qva in seqventibus agamus, subsit.",
+    "translation": [
+      "Den första graden av mänsklig kunskap, som vi har kallat historisk kunskap, består helt och hållet i blotta kännedomen om det som sker i den materiella världen eller i immateriella substanser. Den förvärvas enbart under de yttre sinnenas ledning eller genom att vi riktar en smula uppmärksamhet mot oss själva.",
+      "Detta är den lägsta graden av mänsklig kunskap. Den sammanfaller oftast med den vardagliga kunskapen, alltså den som vi använder i det vanliga livet, när vi nöjer oss med det som först blir känt för oss genom sinnena.",
+      "Även om vi ibland känner tingens orsaker och förklaringsgrunder därför att de öppet framträder för sinnena, uppfattar vi ändå inte distinkt hur den ena saken kan vara orsak till den andra, eller hur och på vilken grund det ena eller det andra sker. Alla vet exempelvis att vatten som sätts över eld kokar upp. Men de flesta känner inte grunden till att vattnet kokar; åtminstone tänker de flesta inte ens på saken.",
+      "Även om eldens värme alltså är orsaken till kokningen, är gemene mans kunskap ändå endast historisk: den inskränker sig till att denna verkan uppstår när dessa saker förenas. Den som stannar där bekymrar sig emellertid föga om en distinkt förklaring till hur verkan kan uppstå ur detta. Därför finns inte ens det minsta inslag av den filosofiska kunskap som vi ska behandla längre fram."
+    ],
+    "status": "AI-granskad arbetsöversättning; mänsklig slutgranskning återstår"
+  },
+  {
+    "id": "H1732-III",
+    "section": "III",
+    "source_blocks": [
+      {
+        "page_index": 7,
+        "block_index": 1,
+        "source_id": "H1732-p06",
+        "pdf_page": 5,
+        "side": "left",
+        "page_label": "Trycksida 6",
+        "block_type": "heading",
+        "lines": [
+          "§. III."
+        ]
+      },
+      {
+        "page_index": 7,
+        "block_index": 2,
+        "source_id": "H1732-p06",
+        "pdf_page": 5,
+        "side": "left",
+        "page_label": "Trycksida 6",
+        "block_type": "paragraph",
+        "lines": [
+          "FActa naturæ, immo etiam",
+          "rationalis, diversa ratio-",
+          "ne cum nobis innotescant,",
+          "adeo ut alia sola adhibita at-",
+          "tentione patescant, alia vero",
+          "singularibus artificiis in apri-",
+          "cum producta cognoscantur;",
+          "oritur hinc distinctio in cogni-",
+          "tionem historicam communem,",
+          "qvæ consistit in cognitione",
+          "factorum naturæ, sensibus u-"
+        ]
+      },
+      {
+        "page_index": 8,
+        "block_index": 0,
+        "source_id": "H1732-p07",
+        "pdf_page": 5,
+        "side": "right",
+        "page_label": "Trycksida 7",
+        "block_type": "paragraph",
+        "lines": [
+          "biqve patentium, & arcanam,",
+          "qvæ cognitione factorum na-",
+          "turæ nobis subinde latentium",
+          "absolvitur. Posse tamen hanc in",
+          "illam converti recte concludi-",
+          "mus, cum cognoscenti perin-",
+          "de sit sive natura sive ars sen-",
+          "sibus qvid offerat; sic ignis",
+          "proprietates & effectus latentes",
+          "arte fusoria, nec non caustico-",
+          "rum vitrorum ope, nobis innote-",
+          "scũt, perinde ac experimentis",
+          "ope Antliæ pneumaticæ insti-",
+          "tutis aëris latentis proprieta-",
+          "tes & effectus revelantur, &",
+          "in cognitionem historicam com-",
+          "munem convertuntur."
+        ]
+      }
+    ],
+    "source_pages": [
+      "Trycksida 6",
+      "Trycksida 7"
+    ],
+    "latin_original": "§. III.\n\nFActa naturæ, immo etiam\nrationalis, diversa ratio-\nne cum nobis innotescant,\nadeo ut alia sola adhibita at-\ntentione patescant, alia vero\nsingularibus artificiis in apri-\ncum producta cognoscantur;\noritur hinc distinctio in cogni-\ntionem historicam communem,\nqvæ consistit in cognitione\nfactorum naturæ, sensibus u-\n\nbiqve patentium, & arcanam,\nqvæ cognitione factorum na-\nturæ nobis subinde latentium\nabsolvitur. Posse tamen hanc in\nillam converti recte concludi-\nmus, cum cognoscenti perin-\nde sit sive natura sive ars sen-\nsibus qvid offerat; sic ignis\nproprietates & effectus latentes\narte fusoria, nec non caustico-\nrum vitrorum ope, nobis innote-\nscũt, perinde ac experimentis\nope Antliæ pneumaticæ insti-\ntutis aëris latentis proprieta-\ntes & effectus revelantur, &\nin cognitionem historicam com-\nmunem convertuntur.",
+    "latin_normalized": "§. III. FActa naturæ, immo etiam rationalis, diversa ratione cum nobis innotescant, adeo ut alia sola adhibita attentione patescant, alia vero singularibus artificiis in apricum producta cognoscantur; oritur hinc distinctio in cognitionem historicam communem, qvæ consistit in cognitione factorum naturæ, sensibus ubiqve patentium, & arcanam, qvæ cognitione factorum naturæ nobis subinde latentium absolvitur. Posse tamen hanc in illam converti recte concludimus, cum cognoscenti perinde sit sive natura sive ars sensibus qvid offerat; sic ignis proprietates & effectus latentes arte fusoria, nec non causticorum vitrorum ope, nobis innotescũt, perinde ac experimentis ope Antliæ pneumaticæ institutis aëris latentis proprietates & effectus revelantur, & in cognitionem historicam communem convertuntur.",
+    "translation": [
+      "Det som sker i naturen, ja även i den förnuftiga naturen, blir känt för oss på olika sätt. Somligt blir uppenbart redan genom att vi riktar uppmärksamheten mot det; annat blir känt först när det med särskilda hjälpmedel bringas i dagen. Härav uppkommer en åtskillnad mellan allmän historisk kunskap, som består i kännedom om sådant i naturen som överallt ligger öppet för sinnena, och historisk kunskap om det fördolda, som består i kännedom om sådant i naturen som ibland är dolt för oss.",
+      "Vi kan emellertid med rätta dra slutsatsen att den senare kan omvandlas till den förra, eftersom det för den som vinner kunskap är likgiltigt om det är naturen eller människans konstfärdighet som framlägger något för sinnena. Så blir eldens fördolda egenskaper och verkningar kända för oss genom gjutkonsten och även med hjälp av brännglas. På motsvarande sätt avslöjas, genom experiment som utförs med hjälp av en luftpump, egenskaper och verkningar hos den för oss dolda luften; de förs därmed över till den allmänna historiska kunskapen."
+    ],
+    "status": "AI-granskad arbetsöversättning; mänsklig slutgranskning återstår"
+  },
+  {
+    "id": "H1732-IV",
+    "section": "IV",
+    "source_blocks": [
+      {
+        "page_index": 8,
+        "block_index": 1,
+        "source_id": "H1732-p07",
+        "pdf_page": 5,
+        "side": "right",
+        "page_label": "Trycksida 7",
+        "block_type": "heading",
+        "lines": [
+          "§. IV."
+        ]
+      },
+      {
+        "page_index": 8,
+        "block_index": 2,
+        "source_id": "H1732-p07",
+        "pdf_page": 5,
+        "side": "right",
+        "page_label": "Trycksida 7",
+        "block_type": "paragraph",
+        "lines": [
+          "TAntus plerumqve est nu-",
+          "merus caussarum, tam-"
+        ]
+      },
+      {
+        "page_index": 9,
+        "block_index": 0,
+        "source_id": "H1732-p08",
+        "pdf_page": 6,
+        "side": "left",
+        "page_label": "Trycksida 8",
+        "block_type": "paragraph",
+        "lines": [
+          "qve implicata connexio ra-",
+          "tionum, unde deduci debet,",
+          "cur hoc vel illud sit fiatqve,",
+          "ut vix & ne vix qvidem ad",
+          "omnium rerum caussas ulti-",
+          "mas & mechanicas pertinge-",
+          "re qveamus. Interim non",
+          "facile dubitabit qvisqvam qvin",
+          "omnia, qvæ sunt aut fiunt,",
+          "sua gaudeant ratione, unde",
+          "intelligi possit cur sint, cur",
+          "hoc & non alio modo fiant.",
+          "Cognitio itaqve rationum &",
+          "caussarum eorum, qvæ sunt",
+          "vel fiunt, nobis philosophica",
+          "dicitur, & qvi hac cognitio-",
+          "ne pollet merito philosophus",
+          "salutatur. Hinc apparet, qvam",
+          "pauci sint, qvi alterum hunc",
+          "cognitionis humanæ gradum"
+        ]
+      },
+      {
+        "page_index": 10,
+        "block_index": 0,
+        "source_id": "H1732-p09",
+        "pdf_page": 6,
+        "side": "right",
+        "page_label": "Trycksida 9",
+        "block_type": "paragraph",
+        "lines": [
+          "sibi polliceri qveant: & qvam",
+          "parum se nostra extendat co-",
+          "gnitio. Hoc tamen non im-",
+          "pedit, qvo minus cognitio-",
+          "nem abstracte consideratam",
+          "& qvalis in se spectata esse",
+          "debeat, significemus. Qvo",
+          "fit, ut nullas cognitionis ra-",
+          "tionum limites ponendo, in-",
+          "citemur potius ad rerum caus-",
+          "sas rimandas, qvam ab hoc",
+          "jucundo non minus, qvam",
+          "utili negotio deterreamur."
+        ]
+      }
+    ],
+    "source_pages": [
+      "Trycksida 7",
+      "Trycksida 8",
+      "Trycksida 9"
+    ],
+    "latin_original": "§. IV.\n\nTAntus plerumqve est nu-\nmerus caussarum, tam-\n\nqve implicata connexio ra-\ntionum, unde deduci debet,\ncur hoc vel illud sit fiatqve,\nut vix & ne vix qvidem ad\nomnium rerum caussas ulti-\nmas & mechanicas pertinge-\nre qveamus. Interim non\nfacile dubitabit qvisqvam qvin\nomnia, qvæ sunt aut fiunt,\nsua gaudeant ratione, unde\nintelligi possit cur sint, cur\nhoc & non alio modo fiant.\nCognitio itaqve rationum &\ncaussarum eorum, qvæ sunt\nvel fiunt, nobis philosophica\ndicitur, & qvi hac cognitio-\nne pollet merito philosophus\nsalutatur. Hinc apparet, qvam\npauci sint, qvi alterum hunc\ncognitionis humanæ gradum\n\nsibi polliceri qveant: & qvam\nparum se nostra extendat co-\ngnitio. Hoc tamen non im-\npedit, qvo minus cognitio-\nnem abstracte consideratam\n& qvalis in se spectata esse\ndebeat, significemus. Qvo\nfit, ut nullas cognitionis ra-\ntionum limites ponendo, in-\ncitemur potius ad rerum caus-\nsas rimandas, qvam ab hoc\njucundo non minus, qvam\nutili negotio deterreamur.",
+    "latin_normalized": "§. IV. TAntus plerumqve est numerus caussarum, tamqve implicata connexio rationum, unde deduci debet, cur hoc vel illud sit fiatqve, ut vix & ne vix qvidem ad omnium rerum caussas ultimas & mechanicas pertingere qveamus. Interim non facile dubitabit qvisqvam qvin omnia, qvæ sunt aut fiunt, sua gaudeant ratione, unde intelligi possit cur sint, cur hoc & non alio modo fiant. Cognitio itaqve rationum & caussarum eorum, qvæ sunt vel fiunt, nobis philosophica dicitur, & qvi hac cognitione pollet merito philosophus salutatur. Hinc apparet, qvam pauci sint, qvi alterum hunc cognitionis humanæ gradum sibi polliceri qveant: & qvam parum se nostra extendat cognitio. Hoc tamen non impedit, qvo minus cognitionem abstracte consideratam & qvalis in se spectata esse debeat, significemus. Qvo fit, ut nullas cognitionis rationum limites ponendo, incitemur potius ad rerum caussas rimandas, qvam ab hoc jucundo non minus, qvam utili negotio deterreamur.",
+    "translation": [
+      "Orsakernas antal är oftast så stort och sambandet mellan de förklaringsgrunder ur vilka det ska härledas varför det ena eller det andra finns och sker så invecklat, att vi knappast, om ens alls, kan nå fram till alla tings yttersta och mekaniska orsaker. Ändå lär knappast någon tvivla på att allt som finns eller sker har sin egen förklaringsgrund, genom vilken man kan förstå varför det finns och varför det sker på just detta sätt och inte på något annat.",
+      "Kunskap om förklaringsgrunderna och orsakerna till det som finns eller sker kallar vi därför filosofisk kunskap. Den som besitter denna kunskap förtjänar att kallas filosof. Härav framgår hur få som kan göra anspråk på att ha denna andra grad av mänsklig kunskap, och hur begränsad vår kunskap är.",
+      "Detta hindrar oss emellertid inte från att karakterisera kunskapen, betraktad abstrakt och sådan som den i sig själv bör vara. Genom att inte sätta några gränser för kunskapen om förklaringsgrunderna sporras vi alltså att undersöka tingens orsaker, i stället för att avskräckas från denna verksamhet, som är lika angenäm som nyttig."
+    ],
+    "status": "AI-granskad arbetsöversättning; mänsklig slutgranskning återstår"
+  },
+  {
+    "id": "H1732-V",
+    "section": "V",
+    "source_blocks": [
+      {
+        "page_index": 10,
+        "block_index": 1,
+        "source_id": "H1732-p09",
+        "pdf_page": 6,
+        "side": "right",
+        "page_label": "Trycksida 9",
+        "block_type": "heading",
+        "lines": [
+          "§. V."
+        ]
+      },
+      {
+        "page_index": 10,
+        "block_index": 2,
+        "source_id": "H1732-p09",
+        "pdf_page": 6,
+        "side": "right",
+        "page_label": "Trycksida 9",
+        "block_type": "paragraph",
+        "lines": [
+          "QVantum a se invicem di-",
+          "stant notiones rerum",
+          "confusæ & distinctæ, tanto",
+          "etiam intervallo a se discre-",
+          "pant cognitio historica & philo-"
+        ]
+      },
+      {
+        "page_index": 11,
+        "block_index": 0,
+        "source_id": "H1732-p10",
+        "pdf_page": 7,
+        "side": "left",
+        "page_label": "Trycksida 10",
+        "block_type": "paragraph",
+        "lines": [
+          "sophica: Qvi enim historica",
+          "tantum modo gaudet cogni-",
+          "tione, in nuda factorum no-",
+          "titia subsistens, ex determi-",
+          "nationibus sub qvibus prædica-",
+          "tum tribuitur subjecto, ratio-",
+          "nem reddere neqvit ob qvam",
+          "prædicatum suo subjecto con-",
+          "veniat. Qvi vero philosophi-",
+          "ca pollet, facti rationem pa-",
+          "lam facit, ut intelligatur cur",
+          "istiusmodi qvid fieri possit,",
+          "& ex determinationibus cujus-",
+          "cunqve subjecti demonstrare",
+          "valet, qvod prædicatum ali-",
+          "qvod ex hac vel illa ratione",
+          "ei tribui debeat. Exempla",
+          "rem illustrant. Si quis novit",
+          "in triangulo angulos ideo esse",
+          "æquales, quia æqualia sunt la-"
+        ]
+      },
+      {
+        "page_index": 12,
+        "block_index": 0,
+        "source_id": "H1732-p11",
+        "pdf_page": 7,
+        "side": "right",
+        "page_label": "Trycksida 11",
+        "block_type": "paragraph",
+        "lines": [
+          "tera, etsi ex assumta laterum",
+          "æqualitate directæ consequentiæ",
+          "filo angulorum æqualitatem de-",
+          "ducere nequit, is rationem",
+          "non nisi confuse cognoscit, cur",
+          "in triangulo æquilatero æquales",
+          "sint anguli. Enim vero si ex",
+          "assumta laterum æqualitate an-",
+          "gulorum æqualitatem directe de-",
+          "monstret, quemadmodum in",
+          "Geometriæ Elementis fieri solet,",
+          "tum demum distincte cognoscit",
+          "rationem cur in triangulo æqui-",
+          "latero æquales sint anguli. A-",
+          "liud etiam exemplum. Qui",
+          "experientia magistra didicit, si",
+          "lapis, aut corpus aliud quod-",
+          "cunque grave, ex alto demitta-",
+          "tur, motum ejus continuo ac-",
+          "celerari, is rationem motus ac-"
+        ]
+      },
+      {
+        "page_index": 13,
+        "block_index": 0,
+        "source_id": "H1732-p12",
+        "pdf_page": 8,
+        "side": "left",
+        "page_label": "Trycksida 12",
+        "block_type": "paragraph",
+        "lines": [
+          "celerati nonnisi confuse cogno-",
+          "scit. Quod si vero ex eo, quod",
+          "lapis aut corpus quodcunque",
+          "grave ex alto decidat, directe",
+          "demonstrat motum ejus conti-",
+          "nuo accelerari debere, tum de-",
+          "mum rationem distincte cogno-",
+          "scit atque clare perspicit, cur",
+          "motus continuo accelerari debe-",
+          "at. Similiter qui experientiæ",
+          "fide novit, si hominem, cujus",
+          "miseriam intuemur, amamus,",
+          "ad misericordiam nos permove-",
+          "ri; is rationem confuse cogno-",
+          "scit, cur misericordia ejus tan-",
+          "gamur, cujus miseriam contue-",
+          "mur. Qui vero demonstrat,",
+          "quomodo fiat, ut alterius mise-",
+          "ria moveamur, dum eam in-",
+          "tuemur, miserum vero ama-"
+        ]
+      },
+      {
+        "page_index": 14,
+        "block_index": 0,
+        "source_id": "H1732-p13",
+        "pdf_page": 8,
+        "side": "right",
+        "page_label": "Trycksida 13",
+        "block_type": "paragraph",
+        "lines": [
+          "mus; is demum rationem di-",
+          "stincte cognoscit, cur fieri pos-",
+          "sit, ut ad misericordiam perdu-",
+          "camur, celeb. Wolff. hor. subs §. 7."
+        ]
+      }
+    ],
+    "source_pages": [
+      "Trycksida 9",
+      "Trycksida 10",
+      "Trycksida 11",
+      "Trycksida 12",
+      "Trycksida 13"
+    ],
+    "latin_original": "§. V.\n\nQVantum a se invicem di-\nstant notiones rerum\nconfusæ & distinctæ, tanto\netiam intervallo a se discre-\npant cognitio historica & philo-\n\nsophica: Qvi enim historica\ntantum modo gaudet cogni-\ntione, in nuda factorum no-\ntitia subsistens, ex determi-\nnationibus sub qvibus prædica-\ntum tribuitur subjecto, ratio-\nnem reddere neqvit ob qvam\nprædicatum suo subjecto con-\nveniat. Qvi vero philosophi-\nca pollet, facti rationem pa-\nlam facit, ut intelligatur cur\nistiusmodi qvid fieri possit,\n& ex determinationibus cujus-\ncunqve subjecti demonstrare\nvalet, qvod prædicatum ali-\nqvod ex hac vel illa ratione\nei tribui debeat. Exempla\nrem illustrant. Si quis novit\nin triangulo angulos ideo esse\næquales, quia æqualia sunt la-\n\ntera, etsi ex assumta laterum\næqualitate directæ consequentiæ\nfilo angulorum æqualitatem de-\nducere nequit, is rationem\nnon nisi confuse cognoscit, cur\nin triangulo æquilatero æquales\nsint anguli. Enim vero si ex\nassumta laterum æqualitate an-\ngulorum æqualitatem directe de-\nmonstret, quemadmodum in\nGeometriæ Elementis fieri solet,\ntum demum distincte cognoscit\nrationem cur in triangulo æqui-\nlatero æquales sint anguli. A-\nliud etiam exemplum. Qui\nexperientia magistra didicit, si\nlapis, aut corpus aliud quod-\ncunque grave, ex alto demitta-\ntur, motum ejus continuo ac-\ncelerari, is rationem motus ac-\n\ncelerati nonnisi confuse cogno-\nscit. Quod si vero ex eo, quod\nlapis aut corpus quodcunque\ngrave ex alto decidat, directe\ndemonstrat motum ejus conti-\nnuo accelerari debere, tum de-\nmum rationem distincte cogno-\nscit atque clare perspicit, cur\nmotus continuo accelerari debe-\nat. Similiter qui experientiæ\nfide novit, si hominem, cujus\nmiseriam intuemur, amamus,\nad misericordiam nos permove-\nri; is rationem confuse cogno-\nscit, cur misericordia ejus tan-\ngamur, cujus miseriam contue-\nmur. Qui vero demonstrat,\nquomodo fiat, ut alterius mise-\nria moveamur, dum eam in-\ntuemur, miserum vero ama-\n\nmus; is demum rationem di-\nstincte cognoscit, cur fieri pos-\nsit, ut ad misericordiam perdu-\ncamur, celeb. Wolff. hor. subs §. 7.",
+    "latin_normalized": "§. V. QVantum a se invicem distant notiones rerum confusæ & distinctæ, tanto etiam intervallo a se discrepant cognitio historica & philosophica: Qvi enim historica tantum modo gaudet cognitione, in nuda factorum notitia subsistens, ex determinationibus sub qvibus prædicatum tribuitur subjecto, rationem reddere neqvit ob qvam prædicatum suo subjecto conveniat. Qvi vero philosophica pollet, facti rationem palam facit, ut intelligatur cur istiusmodi qvid fieri possit, & ex determinationibus cujuscunqve subjecti demonstrare valet, qvod prædicatum aliqvod ex hac vel illa ratione ei tribui debeat. Exempla rem illustrant. Si quis novit in triangulo angulos ideo esse æquales, quia æqualia sunt latera, etsi ex assumta laterum æqualitate directæ consequentiæ filo angulorum æqualitatem deducere nequit, is rationem non nisi confuse cognoscit, cur in triangulo æquilatero æquales sint anguli. Enim vero si ex assumta laterum æqualitate angulorum æqualitatem directe demonstret, quemadmodum in Geometriæ Elementis fieri solet, tum demum distincte cognoscit rationem cur in triangulo æquilatero æquales sint anguli. Aliud etiam exemplum. Qui experientia magistra didicit, si lapis, aut corpus aliud quodcunque grave, ex alto demittatur, motum ejus continuo accelerari, is rationem motus accelerati nonnisi confuse cognoscit. Quod si vero ex eo, quod lapis aut corpus quodcunque grave ex alto decidat, directe demonstrat motum ejus continuo accelerari debere, tum demum rationem distincte cognoscit atque clare perspicit, cur motus continuo accelerari debeat. Similiter qui experientiæ fide novit, si hominem, cujus miseriam intuemur, amamus, ad misericordiam nos permoveri; is rationem confuse cognoscit, cur misericordia ejus tangamur, cujus miseriam contuemur. Qui vero demonstrat, quomodo fiat, ut alterius miseria moveamur, dum eam intuemur, miserum vero amamus; is demum rationem distincte cognoscit, cur fieri possit, ut ad misericordiam perducamur, celeb. Wolff. hor. subs §. 7.",
+    "translation": [
+      "Lika stor som skillnaden mellan odistinkta och distinkta begrepp om tingen är också skillnaden mellan historisk och filosofisk kunskap.",
+      "Den som endast besitter historisk kunskap stannar vid blotta kännedomen om fakta. Utifrån de bestämningar under vilka ett predikat tillskrivs ett subjekt förmår han inte ange grunden till att predikatet tillkommer sitt subjekt. Den som däremot besitter filosofisk kunskap gör grunden till faktumet klar, så att man förstår varför något sådant kan ske. Utifrån ett subjekts bestämningar, vilket subjekt det än gäller, kan han bevisa att ett visst predikat av den ena eller den andra grunden måste tillskrivas det.",
+      "Exempel gör saken tydligare. Om någon vet att vinklarna i en triangel är lika därför att sidorna är lika, men inte förmår härleda vinklarnas likhet ur den antagna likheten mellan sidorna genom en sammanhängande följd av direkta slutsatser, känner han endast på ett odistinkt sätt grunden till att vinklarna i en liksidig triangel är lika. Men om han direkt bevisar vinklarnas likhet utifrån den antagna likheten mellan sidorna, så som man brukar göra i geometrins grundläggande framställningar, först då känner han distinkt grunden till att vinklarna i en liksidig triangel är lika.",
+      "Ännu ett exempel. Den som med erfarenheten som läromästare har lärt sig att en sten eller vilken annan tung kropp som helst får en allt snabbare rörelse när den släpps från en höjd känner grunden till den accelererade rörelsen endast på ett odistinkt sätt. Men om han utifrån att stenen eller vilken annan tung kropp som helst faller från en höjd direkt bevisar att dess rörelse måste bli allt snabbare, då känner han först grunden distinkt och inser klart varför rörelsen måste fortsätta att tillta i hastighet.",
+      "På samma sätt känner den som på erfarenhetens vittnesbörd vet att vi rörs till medlidande om vi älskar den människa vars lidande vi betraktar, endast odistinkt grunden till att vi grips av medlidande med den vars lidande vi ser. Den som däremot bevisar hur det kommer sig att vi berörs av en annans lidande när vi betraktar det och älskar den som lider, först han känner distinkt grunden till att vi kan gripas av medlidande. (Den berömde Wolff, hor. subs, § 7.)"
+    ],
+    "status": "AI-granskad arbetsöversättning; mänsklig slutgranskning återstår"
+  },
+  {
+    "id": "H1732-VI",
+    "section": "VI",
+    "source_blocks": [
+      {
+        "page_index": 14,
+        "block_index": 1,
+        "source_id": "H1732-p13",
+        "pdf_page": 8,
+        "side": "right",
+        "page_label": "Trycksida 13",
+        "block_type": "heading",
+        "lines": [
+          "§. VI"
+        ]
+      },
+      {
+        "page_index": 14,
+        "block_index": 2,
+        "source_id": "H1732-p13",
+        "pdf_page": 8,
+        "side": "right",
+        "page_label": "Trycksida 13",
+        "block_type": "paragraph",
+        "lines": [
+          "QVamqvam historica & phi-",
+          "losophica cognitio, ut",
+          "in præcedenti § ostendimus, in-",
+          "ter se qvam plurimum diffe-",
+          "rant, illam tamen neqvaqvam",
+          "esse negligendam jam erimus",
+          "demonstraturi. Verissimum",
+          "enim est cognitionem histori-",
+          "cam, qvam qvis habet co-",
+          "gnitionis philosophicæ alterius,",
+          "scilicet cum noverit alium",
+          "philosophum ex his illisve ra-",
+          "tionibus, hos illosve effectus",
+          "deduxisse & demonstrasse,"
+        ]
+      },
+      {
+        "page_index": 15,
+        "block_index": 0,
+        "source_id": "H1732-p14",
+        "pdf_page": 9,
+        "side": "left",
+        "page_label": "Trycksida 14",
+        "block_type": "paragraph",
+        "lines": [
+          "proficuam esse manuductri-",
+          "cem ad easdem caussas riman-",
+          "das & distincte cognoscen-",
+          "das. Qvibus rite cognitis,",
+          "cognitio illius philosophica et-",
+          "iam mihi talis redditur, cum",
+          "idem iisdem rationibus demon-",
+          "strare valeam. In propatulo",
+          "porro est, cognitionem histo-",
+          "ricam sæpenumero fundamen-",
+          "tum præbere cognitioni phi-",
+          "losophicæ firmissimum, si per",
+          "experientiam stabiliuntur ea,",
+          "ex qvibus aliorum, qvæ fie-",
+          "ri possunt, ratio reddi potest.",
+          "Qvemadmodum qvis experi-",
+          "mentorum fide assumens, aë-",
+          "ri competere gravitatem &",
+          "elasticitatem, ignota licet caus-",
+          "sa, qvæ eum gravem &"
+        ]
+      },
+      {
+        "page_index": 16,
+        "block_index": 0,
+        "source_id": "H1732-p15",
+        "pdf_page": 9,
+        "side": "right",
+        "page_label": "Trycksida 15",
+        "block_type": "paragraph",
+        "lines": [
+          "elasticum efficiat, inde deducit",
+          "rationes cur aqvæ in antliis",
+          "& fontibus qvibusdam artifi-",
+          "cialibus sursum adscendant,",
+          "is qvidem cognitione gravita-",
+          "tis & elasticitatis aëris non-",
+          "nisi historica pollet, nihilo-",
+          "minus tamen eidem philoso-",
+          "phicam aqvæ in antliis & fon-",
+          "tibus nonnullis artificialibus",
+          "salientis superstruit. Pariter",
+          "qvi ex vi inertiæ corporum",
+          "experientia tantum cognita",
+          "& confirmata deducit regulas",
+          "communicationis motus, is",
+          "historicæ cognitioni vis iner-",
+          "tiæ superstruit cognitionem",
+          "philosophicam regularum mo-",
+          "tus."
+        ]
+      }
+    ],
+    "source_pages": [
+      "Trycksida 13",
+      "Trycksida 14",
+      "Trycksida 15"
+    ],
+    "latin_original": "§. VI\n\nQVamqvam historica & phi-\nlosophica cognitio, ut\nin præcedenti § ostendimus, in-\nter se qvam plurimum diffe-\nrant, illam tamen neqvaqvam\nesse negligendam jam erimus\ndemonstraturi. Verissimum\nenim est cognitionem histori-\ncam, qvam qvis habet co-\ngnitionis philosophicæ alterius,\nscilicet cum noverit alium\nphilosophum ex his illisve ra-\ntionibus, hos illosve effectus\ndeduxisse & demonstrasse,\n\nproficuam esse manuductri-\ncem ad easdem caussas riman-\ndas & distincte cognoscen-\ndas. Qvibus rite cognitis,\ncognitio illius philosophica et-\niam mihi talis redditur, cum\nidem iisdem rationibus demon-\nstrare valeam. In propatulo\nporro est, cognitionem histo-\nricam sæpenumero fundamen-\ntum præbere cognitioni phi-\nlosophicæ firmissimum, si per\nexperientiam stabiliuntur ea,\nex qvibus aliorum, qvæ fie-\nri possunt, ratio reddi potest.\nQvemadmodum qvis experi-\nmentorum fide assumens, aë-\nri competere gravitatem &\nelasticitatem, ignota licet caus-\nsa, qvæ eum gravem &\n\nelasticum efficiat, inde deducit\nrationes cur aqvæ in antliis\n& fontibus qvibusdam artifi-\ncialibus sursum adscendant,\nis qvidem cognitione gravita-\ntis & elasticitatis aëris non-\nnisi historica pollet, nihilo-\nminus tamen eidem philoso-\nphicam aqvæ in antliis & fon-\ntibus nonnullis artificialibus\nsalientis superstruit. Pariter\nqvi ex vi inertiæ corporum\nexperientia tantum cognita\n& confirmata deducit regulas\ncommunicationis motus, is\nhistoricæ cognitioni vis iner-\ntiæ superstruit cognitionem\nphilosophicam regularum mo-\ntus.",
+    "latin_normalized": "§. VI QVamqvam historica & philosophica cognitio, ut in præcedenti § ostendimus, inter se qvam plurimum differant, illam tamen neqvaqvam esse negligendam jam erimus demonstraturi. Verissimum enim est cognitionem historicam, qvam qvis habet cognitionis philosophicæ alterius, scilicet cum noverit alium philosophum ex his illisve rationibus, hos illosve effectus deduxisse & demonstrasse, proficuam esse manuductricem ad easdem caussas rimandas & distincte cognoscendas. Qvibus rite cognitis, cognitio illius philosophica etiam mihi talis redditur, cum idem iisdem rationibus demonstrare valeam. In propatulo porro est, cognitionem historicam sæpenumero fundamentum præbere cognitioni philosophicæ firmissimum, si per experientiam stabiliuntur ea, ex qvibus aliorum, qvæ fieri possunt, ratio reddi potest. Qvemadmodum qvis experimentorum fide assumens, aëri competere gravitatem & elasticitatem, ignota licet caussa, qvæ eum gravem & elasticum efficiat, inde deducit rationes cur aqvæ in antliis & fontibus qvibusdam artificialibus sursum adscendant, is qvidem cognitione gravitatis & elasticitatis aëris nonnisi historica pollet, nihilominus tamen eidem philosophicam aqvæ in antliis & fontibus nonnullis artificialibus salientis superstruit. Pariter qvi ex vi inertiæ corporum experientia tantum cognita & confirmata deducit regulas communicationis motus, is historicæ cognitioni vis inertiæ superstruit cognitionem philosophicam regularum motus.",
+    "translation": [
+      "Även om historisk och filosofisk kunskap, som vi visade i föregående paragraf, skiljer sig mycket från varandra, ska vi nu visa att den förra ingalunda bör försummas. Det är nämligen alldeles riktigt att den historiska kunskap någon har om en annans filosofiska kunskap — alltså när han känner till att en annan filosof ur den ena eller andra förklaringsgrunden har härlett och bevisat vissa verkningar — är en nyttig vägvisare till att undersöka och distinkt lära känna samma orsaker. När jag väl har lärt känna dessa orsaker på rätt sätt, blir den andres filosofiska kunskap filosofisk också för mig, eftersom jag då kan bevisa samma sak med samma grunder.",
+      "Det ligger vidare i öppen dag att historisk kunskap ofta ger den filosofiska kunskapen en mycket fast grund, när det genom erfarenheten fastställs sådant utifrån vilket en förklaringsgrund kan ges för annat som kan ske. Antag exempelvis att någon, i tillit till experiment, utgår från att luften har tyngd och elasticitet. Även om han inte känner den orsak som gör den tung och elastisk, härleder han utifrån detta grunderna till att vatten stiger i pumpar och vissa konstgjorda fontäner. Då har han visserligen enbart historisk kunskap om luftens tyngd och elasticitet. Ändå bygger han på denna en filosofisk kunskap om vattnets uppstigande i pumpar och vissa konstgjorda fontäner.",
+      "På samma sätt bygger den som ur kropparnas tröghetskraft, känd och bekräftad endast genom erfarenheten, härleder reglerna för rörelsens överföring, en filosofisk kunskap om rörelsens regler på en historisk kunskap om tröghetskraften."
+    ],
+    "status": "AI-granskad arbetsöversättning; mänsklig slutgranskning återstår"
+  },
+  {
+    "id": "H1732-VII",
+    "section": "VII",
+    "source_blocks": [
+      {
+        "page_index": 17,
+        "block_index": 0,
+        "source_id": "H1732-p16",
+        "pdf_page": 10,
+        "side": "left",
+        "page_label": "Trycksida 16",
+        "block_type": "heading",
+        "lines": [
+          "§. VII."
+        ]
+      },
+      {
+        "page_index": 17,
+        "block_index": 1,
+        "source_id": "H1732-p16",
+        "pdf_page": 10,
+        "side": "left",
+        "page_label": "Trycksida 16",
+        "block_type": "paragraph",
+        "lines": [
+          "PHysica qvidem sunt, qvæ",
+          "dedimus exempla, in o-",
+          "mni tamen cognitionis gene-",
+          "re asserti veritas constabit, nec",
+          "qvicqvam nominaveris, ubi",
+          "non eximius ejus elucescat u-",
+          "sus, licet aliqvando difficul-",
+          "ter distinctam ejus exhauria-",
+          "mus ideam. Sacrum hinc ha-",
+          "betur per omnem philosophiæ",
+          "campum utriusqve connubi-",
+          "um. Qvemadmodum enim",
+          "in philosophia, uti vocatur ex-",
+          "perimentali, singula eo ordi-",
+          "ne exponuntur, ut pulcro sen-",
+          "suum & rationis connubio u-",
+          "num ex altero feliciter erui",
+          "possit, idqve eum in finem,",
+          "ut lectores sensim sensimqve"
+        ]
+      },
+      {
+        "page_index": 18,
+        "block_index": 0,
+        "source_id": "H1732-p17",
+        "pdf_page": 10,
+        "side": "right",
+        "page_label": "Trycksida 17",
+        "block_type": "paragraph",
+        "lines": [
+          "ad meditandum manuducan-",
+          "tur, illo tandem habitu po-",
+          "tituri, qvo propositiones de-",
+          "terminatæ a posteriori eruan-",
+          "tur, nexuqve experientiæ & ra-",
+          "tionis ex his principiis reliqva",
+          "demonstrentur: ita habitus iste",
+          "non modo medicos mirifice ju-",
+          "vat, qvos eodem modo ex ob-",
+          "servationibus sapere decet; sed",
+          "viris etiam politicis auxiliares",
+          "fert manus; immo singulis qvot-",
+          "qvot veritates morales & poli-",
+          "ticas ex ipsa experientia hauri-",
+          "unt, & in negotiis suis pruden-",
+          "ter gerendis ex alieno casu sa-",
+          "pere cupiunt. Cum itaq́; ex-",
+          "perientia, cujus nonnisi histo-",
+          "rica est cognitio, adeo firmum",
+          "& inconcussum suppeditet co-"
+        ]
+      },
+      {
+        "page_index": 19,
+        "block_index": 0,
+        "source_id": "H1732-p18",
+        "pdf_page": 11,
+        "side": "left",
+        "page_label": "Trycksida 18",
+        "block_type": "paragraph",
+        "lines": [
+          "gnitioni philosophicæ fundamẽ-",
+          "tum, crediderim neminem ne-",
+          "gaturum ad cognitionem phi-",
+          "losophicam adspirantem de",
+          "hoc fundamento laborare debe-",
+          "re, semperq́; præmittendam es-",
+          "se cognitioni philosophicæ co-",
+          "gnitionem historicam, constan-",
+          "terqve cum ista, ceu funda-",
+          "mento firmissimo conjungen-",
+          "dam."
+        ]
+      }
+    ],
+    "source_pages": [
+      "Trycksida 16",
+      "Trycksida 17",
+      "Trycksida 18"
+    ],
+    "latin_original": "§. VII.\n\nPHysica qvidem sunt, qvæ\ndedimus exempla, in o-\nmni tamen cognitionis gene-\nre asserti veritas constabit, nec\nqvicqvam nominaveris, ubi\nnon eximius ejus elucescat u-\nsus, licet aliqvando difficul-\nter distinctam ejus exhauria-\nmus ideam. Sacrum hinc ha-\nbetur per omnem philosophiæ\ncampum utriusqve connubi-\num. Qvemadmodum enim\nin philosophia, uti vocatur ex-\nperimentali, singula eo ordi-\nne exponuntur, ut pulcro sen-\nsuum & rationis connubio u-\nnum ex altero feliciter erui\npossit, idqve eum in finem,\nut lectores sensim sensimqve\n\nad meditandum manuducan-\ntur, illo tandem habitu po-\ntituri, qvo propositiones de-\nterminatæ a posteriori eruan-\ntur, nexuqve experientiæ & ra-\ntionis ex his principiis reliqva\ndemonstrentur: ita habitus iste\nnon modo medicos mirifice ju-\nvat, qvos eodem modo ex ob-\nservationibus sapere decet; sed\nviris etiam politicis auxiliares\nfert manus; immo singulis qvot-\nqvot veritates morales & poli-\nticas ex ipsa experientia hauri-\nunt, & in negotiis suis pruden-\nter gerendis ex alieno casu sa-\npere cupiunt. Cum itaq́; ex-\nperientia, cujus nonnisi histo-\nrica est cognitio, adeo firmum\n& inconcussum suppeditet co-\n\ngnitioni philosophicæ fundamẽ-\ntum, crediderim neminem ne-\ngaturum ad cognitionem phi-\nlosophicam adspirantem de\nhoc fundamento laborare debe-\nre, semperq́; præmittendam es-\nse cognitioni philosophicæ co-\ngnitionem historicam, constan-\nterqve cum ista, ceu funda-\nmento firmissimo conjungen-\ndam.",
+    "latin_normalized": "§. VII. PHysica qvidem sunt, qvæ dedimus exempla, in omni tamen cognitionis genere asserti veritas constabit, nec qvicqvam nominaveris, ubi non eximius ejus elucescat usus, licet aliqvando difficulter distinctam ejus exhauriamus ideam. Sacrum hinc habetur per omnem philosophiæ campum utriusqve connubium. Qvemadmodum enim in philosophia, uti vocatur experimentali, singula eo ordine exponuntur, ut pulcro sensuum & rationis connubio unum ex altero feliciter erui possit, idqve eum in finem, ut lectores sensim sensimqve ad meditandum manuducantur, illo tandem habitu potituri, qvo propositiones determinatæ a posteriori eruantur, nexuqve experientiæ & rationis ex his principiis reliqva demonstrentur: ita habitus iste non modo medicos mirifice juvat, qvos eodem modo ex observationibus sapere decet; sed viris etiam politicis auxiliares fert manus; immo singulis qvotqvot veritates morales & politicas ex ipsa experientia hauriunt, & in negotiis suis prudenter gerendis ex alieno casu sapere cupiunt. Cum itaq́; experientia, cujus nonnisi historica est cognitio, adeo firmum & inconcussum suppeditet cognitioni philosophicæ fundamẽtum, crediderim neminem negaturum ad cognitionem philosophicam adspirantem de hoc fundamento laborare debere, semperq́; præmittendam esse cognitioni philosophicæ cognitionem historicam, constanterqve cum ista, ceu fundamento firmissimo conjungendam.",
+    "translation": [
+      "Exemplen vi har gett hör visserligen till fysiken, men påståendets sanning ska visa sig inom varje slag av kunskap. Du kan inte nämna något där dess stora nytta inte framträder, även om vi ibland endast med svårighet kan utveckla en uttömmande, distinkt föreställning om den. Därför betraktas föreningen mellan de båda som helig inom hela filosofins område.",
+      "I den så kallade experimentella filosofin framställs nämligen de enskilda delarna i sådan ordning att man, genom sinnenas och förnuftets sköna förening, med framgång kan härleda det ena ur det andra. Syftet är att läsarna steg för steg ska ledas till eftertanke och till sist tillägna sig den färdighet genom vilken bestämda satser kan vinnas a posteriori och det övriga bevisas ur dessa principer genom att erfarenheten och förnuftet förbinds. Denna färdighet är på samma sätt till utomordentlig hjälp inte bara för läkare, som bör hämta sin insikt ur observationer på detta sätt, utan räcker också statsmän en hjälpande hand. Ja, den hjälper alla dem som hämtar moraliska och politiska sanningar ur erfarenheten själv och vill bli visa av vad som har hänt andra, för att kunna sköta sina egna angelägenheter klokt.",
+      "Eftersom erfarenheten — om vilken vår kunskap endast är historisk — alltså ger den filosofiska kunskapen en så fast och orubblig grund, tror jag att ingen kommer att förneka att den som eftersträvar filosofisk kunskap måste arbeta med denna grund. Historisk kunskap måste alltid föregå filosofisk kunskap, och den senare måste ständigt hållas förenad med den förra såsom med en mycket fast grund."
+    ],
+    "status": "AI-granskad arbetsöversättning; mänsklig slutgranskning återstår"
+  },
+  {
+    "id": "H1732-VIII",
+    "section": "VIII",
+    "source_blocks": [
+      {
+        "page_index": 19,
+        "block_index": 1,
+        "source_id": "H1732-p18",
+        "pdf_page": 11,
+        "side": "left",
+        "page_label": "Trycksida 18",
+        "block_type": "heading",
+        "lines": [
+          "§. VIII."
+        ]
+      },
+      {
+        "page_index": 19,
+        "block_index": 2,
+        "source_id": "H1732-p18",
+        "pdf_page": 11,
+        "side": "left",
+        "page_label": "Trycksida 18",
+        "block_type": "paragraph",
+        "lines": [
+          "POstulat jam instituti ratio",
+          "ut etiam de tertio seu su-",
+          "premo cognitionis humanæ gra-",
+          "du paucis agamus, qvi qvanti-",
+          "tatem rerum & caussarum me-",
+          "titur, nobisqve alias cognitio",
+          "mathematica audit. Qvatenus"
+        ]
+      },
+      {
+        "page_index": 20,
+        "block_index": 0,
+        "source_id": "H1732-p19",
+        "pdf_page": 11,
+        "side": "right",
+        "page_label": "Trycksida 19",
+        "block_type": "paragraph",
+        "lines": [
+          "enim aliqvid finitum est, ea-",
+          "tenus & augeri & minui potest,",
+          "conseqventer certam & deter-",
+          "minatam agnoscit qvantitatem,",
+          "unde nihil rerum creatarum",
+          "sive materialium sive immate-",
+          "rialium datur, qvod non pro",
+          "objecto hujus cognitionis habe-",
+          "atur, ut aperte exemplis de-",
+          "monstrabitur: cum calor solis",
+          "meridianus in eodem loco non",
+          "eandem habeat calefaciendi",
+          "vim, sed modo augeatur, mo-",
+          "do minuatur, eidem determi-",
+          "natam competere unoqvoqve",
+          "die & loco qvantitatem in a-",
+          "prico est. Aqvam in alveo flu-",
+          "minis terminata gaudere cele-",
+          "ritatis qvantitate, nemo nega-"
+        ]
+      },
+      {
+        "page_index": 21,
+        "block_index": 0,
+        "source_id": "H1732-p20",
+        "pdf_page": 12,
+        "side": "left",
+        "page_label": "Trycksida 20",
+        "block_type": "paragraph",
+        "lines": [
+          "bit, cũ palam est, eandem in",
+          "alveo artificiali minus proclivi",
+          "retardari, & in magis præci-",
+          "piti accelerari. Dari etiam ex-",
+          "tra Mathesin & philosophiam na-",
+          "turalem qvantitatis considera-",
+          "tionem, gradus virtutum & vi-",
+          "tiorum, saltem subjective con-",
+          "sideratorum, luculenter evin-",
+          "cunt. Datur etiam gradus pro-",
+          "babilitatis rerum contingen-",
+          "tium, qvemadmodum philoso-",
+          "phi in Logica probabiliũ seu ar-",
+          "te conjectandi demonstrare co-",
+          "nantur. Dantur etiam gradus",
+          "operationum & virium mentis",
+          "humanæ, uti cuilibet constat,",
+          "qvi in Psychologia tantisper ver-",
+          "satus noverit, mentis humanæ"
+        ]
+      },
+      {
+        "page_index": 22,
+        "block_index": 0,
+        "source_id": "H1732-p21",
+        "pdf_page": 12,
+        "side": "right",
+        "page_label": "Trycksida 21",
+        "block_type": "paragraph",
+        "lines": [
+          "facultatem percipiendi, res ad",
+          "se invicem componendi, vel se-",
+          "jungendi, ignota ab ignotis in-",
+          "ferendi, abstrahendi; immo at-",
+          "tentionis, profunditatis & acu-",
+          "minis, in diversis hominibus ut",
+          "plurimum differre. Unde nec",
+          "in rebus immaterialibus res se a-",
+          "liter habent, nec qvantitatis de-",
+          "terminatione destituuntur; li-",
+          "cet in his æqve ac in plurimis",
+          "aliis determinata illa rerum",
+          "qvantitas difficulter a nobis assi-",
+          "gnari qveat. Sufficit heic de-",
+          "monstrasse illam ubiq́; inveniri,",
+          "licet a nobis non semper sit as-",
+          "signabilis. Qvi hanc rerum",
+          "qvantitatem distincte evolvit, is",
+          "cognitione mathematica gau-"
+        ]
+      },
+      {
+        "page_index": 23,
+        "block_index": 0,
+        "source_id": "H1732-p22",
+        "pdf_page": 13,
+        "side": "left",
+        "page_label": "Trycksida 22",
+        "block_type": "paragraph",
+        "lines": [
+          "det, & qvo plurium rerum de-",
+          "terminatos gradus determinare",
+          "adnititur, eo majora ejus co-",
+          "gnitio incrementa capit, qvod",
+          "suo exemplo comprobarunt",
+          "præsentis & proxime præteriti",
+          "seculi philosophi, qvi qvantita-",
+          "tes rerum rimando & determi-",
+          "nando insignem sibi compara-",
+          "runt cognitionis ⟦mathematicæ?⟧",
+          "suppellectilem."
+        ]
+      }
+    ],
+    "source_pages": [
+      "Trycksida 18",
+      "Trycksida 19",
+      "Trycksida 20",
+      "Trycksida 21",
+      "Trycksida 22"
+    ],
+    "latin_original": "§. VIII.\n\nPOstulat jam instituti ratio\nut etiam de tertio seu su-\npremo cognitionis humanæ gra-\ndu paucis agamus, qvi qvanti-\ntatem rerum & caussarum me-\ntitur, nobisqve alias cognitio\nmathematica audit. Qvatenus\n\nenim aliqvid finitum est, ea-\ntenus & augeri & minui potest,\nconseqventer certam & deter-\nminatam agnoscit qvantitatem,\nunde nihil rerum creatarum\nsive materialium sive immate-\nrialium datur, qvod non pro\nobjecto hujus cognitionis habe-\natur, ut aperte exemplis de-\nmonstrabitur: cum calor solis\nmeridianus in eodem loco non\neandem habeat calefaciendi\nvim, sed modo augeatur, mo-\ndo minuatur, eidem determi-\nnatam competere unoqvoqve\ndie & loco qvantitatem in a-\nprico est. Aqvam in alveo flu-\nminis terminata gaudere cele-\nritatis qvantitate, nemo nega-\n\nbit, cũ palam est, eandem in\nalveo artificiali minus proclivi\nretardari, & in magis præci-\npiti accelerari. Dari etiam ex-\ntra Mathesin & philosophiam na-\nturalem qvantitatis considera-\ntionem, gradus virtutum & vi-\ntiorum, saltem subjective con-\nsideratorum, luculenter evin-\ncunt. Datur etiam gradus pro-\nbabilitatis rerum contingen-\ntium, qvemadmodum philoso-\nphi in Logica probabiliũ seu ar-\nte conjectandi demonstrare co-\nnantur. Dantur etiam gradus\noperationum & virium mentis\nhumanæ, uti cuilibet constat,\nqvi in Psychologia tantisper ver-\nsatus noverit, mentis humanæ\n\nfacultatem percipiendi, res ad\nse invicem componendi, vel se-\njungendi, ignota ab ignotis in-\nferendi, abstrahendi; immo at-\ntentionis, profunditatis & acu-\nminis, in diversis hominibus ut\nplurimum differre. Unde nec\nin rebus immaterialibus res se a-\nliter habent, nec qvantitatis de-\nterminatione destituuntur; li-\ncet in his æqve ac in plurimis\naliis determinata illa rerum\nqvantitas difficulter a nobis assi-\ngnari qveat. Sufficit heic de-\nmonstrasse illam ubiq́; inveniri,\nlicet a nobis non semper sit as-\nsignabilis. Qvi hanc rerum\nqvantitatem distincte evolvit, is\ncognitione mathematica gau-\n\ndet, & qvo plurium rerum de-\nterminatos gradus determinare\nadnititur, eo majora ejus co-\ngnitio incrementa capit, qvod\nsuo exemplo comprobarunt\npræsentis & proxime præteriti\nseculi philosophi, qvi qvantita-\ntes rerum rimando & determi-\nnando insignem sibi compara-\nrunt cognitionis ⟦mathematicæ?⟧\nsuppellectilem.",
+    "latin_normalized": "§. VIII. POstulat jam instituti ratio ut etiam de tertio seu supremo cognitionis humanæ gradu paucis agamus, qvi qvantitatem rerum & caussarum metitur, nobisqve alias cognitio mathematica audit. Qvatenus enim aliqvid finitum est, eatenus & augeri & minui potest, conseqventer certam & determinatam agnoscit qvantitatem, unde nihil rerum creatarum sive materialium sive immaterialium datur, qvod non pro objecto hujus cognitionis habeatur, ut aperte exemplis demonstrabitur: cum calor solis meridianus in eodem loco non eandem habeat calefaciendi vim, sed modo augeatur, modo minuatur, eidem determinatam competere unoqvoqve die & loco qvantitatem in aprico est. Aqvam in alveo fluminis terminata gaudere celeritatis qvantitate, nemo negabit, cũ palam est, eandem in alveo artificiali minus proclivi retardari, & in magis præcipiti accelerari. Dari etiam extra Mathesin & philosophiam naturalem qvantitatis considerationem, gradus virtutum & vitiorum, saltem subjective consideratorum, luculenter evincunt. Datur etiam gradus probabilitatis rerum contingentium, qvemadmodum philosophi in Logica probabiliũ seu arte conjectandi demonstrare conantur. Dantur etiam gradus operationum & virium mentis humanæ, uti cuilibet constat, qvi in Psychologia tantisper versatus noverit, mentis humanæ facultatem percipiendi, res ad se invicem componendi, vel sejungendi, ignota ab ignotis inferendi, abstrahendi; immo attentionis, profunditatis & acuminis, in diversis hominibus ut plurimum differre. Unde nec in rebus immaterialibus res se aliter habent, nec qvantitatis determinatione destituuntur; licet in his æqve ac in plurimis aliis determinata illa rerum qvantitas difficulter a nobis assignari qveat. Sufficit heic demonstrasse illam ubiq́; inveniri, licet a nobis non semper sit assignabilis. Qvi hanc rerum qvantitatem distincte evolvit, is cognitione mathematica gaudet, & qvo plurium rerum determinatos gradus determinare adnititur, eo majora ejus cognitio incrementa capit, qvod suo exemplo comprobarunt præsentis & proxime præteriti seculi philosophi, qvi qvantitates rerum rimando & determinando insignem sibi compararunt cognitionis ⟦mathematicæ?⟧ suppellectilem.",
+    "translation": [
+      "Planen för vår framställning kräver nu att vi också säger några ord om den tredje, eller högsta, graden av mänsklig kunskap. Den mäter tingens och orsakernas kvantitet och benämns av oss också matematisk kunskap. I den mån något är ändligt kan det nämligen både ökas och minskas, och har följaktligen en viss och bestämd kvantitet. Därför finns det inget bland de skapade tingen, vare sig materiella eller immateriella, som inte kan räknas som föremål för denna kunskap. Detta ska klart bevisas genom exempel.",
+      "Eftersom solens värme vid middagstid på samma plats inte har samma uppvärmande kraft, utan än ökar och än minskar, är det uppenbart att den har en bestämd kvantitet för varje dag och plats. Ingen kommer att förneka att vattnet i en flodfåra har en hastighet av bestämd storlek, eftersom det är uppenbart att samma vatten saktar in i en konstgjord fåra med mindre lutning och ökar farten i en brantare.",
+      "Att kvantitet kan betraktas också utanför matematiken och naturfilosofin visar tydligt dygdernas och lasternas grader, åtminstone betraktade hos sina bärare. Det finns också en grad av sannolikhet hos kontingenta förhållanden, såsom filosoferna försöker bevisa i logiken för det sannolika, eller konsten att göra förmodanden.",
+      "Det finns likaså grader i den mänskliga själens verksamheter och krafter. Det är uppenbart för var och en som har ägnat sig något åt psykologin och vet att den mänskliga själens förmåga att uppfatta, att förena ting med varandra eller skilja dem åt, att sluta från obekanta till obekanta [så i trycket] och att abstrahera — ja, också förmågan till uppmärksamhet, tankedjup och skarpsinne — för det mesta är olika hos olika människor.",
+      "Alltså förhåller det sig inte annorlunda heller med immateriella ting; inte heller de saknar bestämd kvantitet. Denna bestämda kvantitet kan dock, såväl hos dem som hos mycket annat, vara svår för oss att ange. Här räcker det att ha bevisat att kvantitet finns överallt, även om vi inte alltid kan ange den. Den som distinkt klarlägger tingens kvantitet har matematisk kunskap. Ju fler tings bestämda grader han bemödar sig om att fastställa, desto mer växer hans kunskap. Detta har filosoferna under det innevarande och närmast föregående århundradet bekräftat genom sitt exempel: genom att undersöka och bestämma tingens kvantiteter har de skaffat sig ett ansenligt förråd av ⟦matematisk?⟧ kunskap."
+    ],
+    "status": "AI-granskad arbetsöversättning; mänsklig slutgranskning återstår"
+  },
+  {
+    "id": "H1732-IX",
+    "section": "IX",
+    "source_blocks": [
+      {
+        "page_index": 23,
+        "block_index": 1,
+        "source_id": "H1732-p22",
+        "pdf_page": 13,
+        "side": "left",
+        "page_label": "Trycksida 22",
+        "block_type": "heading",
+        "lines": [
+          "IX."
+        ]
+      },
+      {
+        "page_index": 23,
+        "block_index": 2,
+        "source_id": "H1732-p22",
+        "pdf_page": 13,
+        "side": "left",
+        "page_label": "Trycksida 22",
+        "block_type": "paragraph",
+        "lines": [
+          "QVæ §. V. de usu cognitionis",
+          "historicæ in philosophica",
+          "diximus, eadem heic de utra-",
+          "que repeti possunt. Insignis",
+          "enim utriusque est usus in",
+          "comparando supremo hoc",
+          "cognitionis gradu, & nos",
+          "qvasi manuducunt ad distin-"
+        ]
+      },
+      {
+        "page_index": 24,
+        "block_index": 0,
+        "source_id": "H1732-p23",
+        "pdf_page": 13,
+        "side": "right",
+        "page_label": "Trycksida 23",
+        "block_type": "paragraph",
+        "lines": [
+          "ctam qvantitatis cognitionem.",
+          "Cognitio historica quanto usui",
+          "sit cognitioni mathematicæ suo",
+          "comprobant exemplo Astrono-",
+          "mi, qvi omnem motuum cœle-",
+          "stium cognitionem mathemati-",
+          "cam, ex fideliter institutis ob-",
+          "servationibus deducunt, parum",
+          "solliciti de caussis motuum phy-",
+          "sicis. Cognitio itaq́; mathema-",
+          "tica in cognitione historica fun-",
+          "datur & ex ea sua demonstrandi",
+          "principia mutuatur. Sic qvi ma-",
+          "thematicam Iridis desiderat co-",
+          "gnitionem, debet primo distin-",
+          "cte cognoscere caussas, qvibus",
+          "hoc phænomenon nobis his &",
+          "non aliis coloribus in conspe-",
+          "ctum sistitur. Qvibus ex fide-"
+        ]
+      },
+      {
+        "page_index": 25,
+        "block_index": 0,
+        "source_id": "H1732-p24",
+        "pdf_page": 14,
+        "side": "left",
+        "page_label": "Trycksida 24",
+        "block_type": "paragraph",
+        "lines": [
+          "lissima manuductrice cognitis⟦,?⟧",
+          "altitudinem arcus ejusq́; centri",
+          "locum, nec non altitudinem so-",
+          "lis supra horizontem ad illius",
+          "genesin reqvisitam metitur, &",
+          "qvantitatem anguli, sub qvo",
+          "radii guttulas pluviæ ingredi-",
+          "untur, ut refractione in co-",
+          "lores mutentur, determinat.",
+          "Idem pari successu demon-",
+          "strabitur in reliqvis philoso-",
+          "phiæ partibus, cum Logica",
+          "probabilium, qvæ adhuc de-",
+          "sideratur, luculenter fuerit",
+          "expolita."
+        ]
+      }
+    ],
+    "source_pages": [
+      "Trycksida 22",
+      "Trycksida 23",
+      "Trycksida 24"
+    ],
+    "latin_original": "IX.\n\nQVæ §. V. de usu cognitionis\nhistoricæ in philosophica\ndiximus, eadem heic de utra-\nque repeti possunt. Insignis\nenim utriusque est usus in\ncomparando supremo hoc\ncognitionis gradu, & nos\nqvasi manuducunt ad distin-\n\nctam qvantitatis cognitionem.\nCognitio historica quanto usui\nsit cognitioni mathematicæ suo\ncomprobant exemplo Astrono-\nmi, qvi omnem motuum cœle-\nstium cognitionem mathemati-\ncam, ex fideliter institutis ob-\nservationibus deducunt, parum\nsolliciti de caussis motuum phy-\nsicis. Cognitio itaq́; mathema-\ntica in cognitione historica fun-\ndatur & ex ea sua demonstrandi\nprincipia mutuatur. Sic qvi ma-\nthematicam Iridis desiderat co-\ngnitionem, debet primo distin-\ncte cognoscere caussas, qvibus\nhoc phænomenon nobis his &\nnon aliis coloribus in conspe-\nctum sistitur. Qvibus ex fide-\n\nlissima manuductrice cognitis⟦,?⟧\naltitudinem arcus ejusq́; centri\nlocum, nec non altitudinem so-\nlis supra horizontem ad illius\ngenesin reqvisitam metitur, &\nqvantitatem anguli, sub qvo\nradii guttulas pluviæ ingredi-\nuntur, ut refractione in co-\nlores mutentur, determinat.\nIdem pari successu demon-\nstrabitur in reliqvis philoso-\nphiæ partibus, cum Logica\nprobabilium, qvæ adhuc de-\nsideratur, luculenter fuerit\nexpolita.",
+    "latin_normalized": "IX. QVæ §. V. de usu cognitionis historicæ in philosophica diximus, eadem heic de utraque repeti possunt. Insignis enim utriusque est usus in comparando supremo hoc cognitionis gradu, & nos qvasi manuducunt ad distinctam qvantitatis cognitionem. Cognitio historica quanto usui sit cognitioni mathematicæ suo comprobant exemplo Astronomi, qvi omnem motuum cœlestium cognitionem mathematicam, ex fideliter institutis observationibus deducunt, parum solliciti de caussis motuum physicis. Cognitio itaq́; mathematica in cognitione historica fundatur & ex ea sua demonstrandi principia mutuatur. Sic qvi mathematicam Iridis desiderat cognitionem, debet primo distincte cognoscere caussas, qvibus hoc phænomenon nobis his & non aliis coloribus in conspectum sistitur. Qvibus ex fidelissima manuductrice cognitis⟦,?⟧ altitudinem arcus ejusq́; centri locum, nec non altitudinem solis supra horizontem ad illius genesin reqvisitam metitur, & qvantitatem anguli, sub qvo radii guttulas pluviæ ingrediuntur, ut refractione in colores mutentur, determinat. Idem pari successu demonstrabitur in reliqvis philosophiæ partibus, cum Logica probabilium, qvæ adhuc desideratur, luculenter fuerit expolita.",
+    "translation": [
+      "Det vi i § V sade om den historiska kunskapens nytta för den filosofiska kan här upprepas om dem båda. De båda är nämligen till stor nytta när denna högsta kunskapsgrad ska förvärvas, och de leder oss liksom vid handen till en distinkt kunskap om kvantitet.",
+      "Astronomerna visar genom sitt exempel hur stor nytta den historiska kunskapen gör för den matematiska. De härleder hela sin matematiska kunskap om himlakropparnas rörelser ur noggrant utförda observationer, utan att bekymra sig särskilt mycket om rörelsernas fysiska orsaker. Den matematiska kunskapen grundas således i den historiska och lånar från den sina principer för bevisföringen.",
+      "Den som önskar matematisk kunskap om regnbågen måste på samma sätt först distinkt lära känna de orsaker genom vilka detta fenomen visar sig för oss med just dessa färger och inte andra. När han genom den allra tillförlitligaste vägvisaren har lärt känna dessa orsaker, mäter han bågens höjd och bestämmer dess centrums läge, liksom den höjd över horisonten som solen måste ha för att bågen ska uppstå. Han bestämmer också storleken på den vinkel under vilken strålarna går in i regndropparna, så att de genom brytning omvandlas till färger. Samma sak kommer att bevisas med lika stor framgång inom filosofins övriga delar, när den logik för det sannolika som ännu efterlyses har blivit grundligt utarbetad."
+    ],
+    "status": "AI-granskad arbetsöversättning; mänsklig slutgranskning återstår"
+  },
+  {
+    "id": "H1732-X",
+    "section": "X",
+    "source_blocks": [
+      {
+        "page_index": 25,
+        "block_index": 1,
+        "source_id": "H1732-p24",
+        "pdf_page": 14,
+        "side": "left",
+        "page_label": "Trycksida 24",
+        "block_type": "heading",
+        "lines": [
+          "X."
+        ]
+      },
+      {
+        "page_index": 25,
+        "block_index": 2,
+        "source_id": "H1732-p24",
+        "pdf_page": 14,
+        "side": "left",
+        "page_label": "Trycksida 24",
+        "block_type": "paragraph",
+        "lines": [
+          "ULtimo hoc addo, absqve",
+          "cognitione mathemati-",
+          "ca, omnimodam demonstra-"
+        ]
+      },
+      {
+        "page_index": 26,
+        "block_index": 0,
+        "source_id": "H1732-p25",
+        "pdf_page": 14,
+        "side": "right",
+        "page_label": "Trycksida 25",
+        "block_type": "paragraph",
+        "lines": [
+          "tionum exactitudinem in phi-",
+          "losophia vix haberi; saltem",
+          "ex illa maximam fœneratur",
+          "lucem & certitudinem. Qvip-",
+          "pe qvi demonstrare potest",
+          "qvantitatem effectus non ex-",
+          "cedere vires caussæ, cui i-",
+          "dem tribuitur, certe cogni-",
+          "tioni suæ philosophicæ ex ma-",
+          "thematica certitudinem omni-",
+          "modam acqvirit. Hæc pau-",
+          "cissima sunt, qvæ de nobilis-",
+          "simo hocce argumento pro",
+          "temporis angustia adferre",
+          "potuimus: qvi uberiorem de-",
+          "siderat expositionem adeat Ce-",
+          "leb. Wolf. philos. rationalem."
+        ]
+      },
+      {
+        "page_index": 26,
+        "block_index": 1,
+        "source_id": "H1732-p25",
+        "pdf_page": 14,
+        "side": "right",
+        "page_label": "Trycksida 25",
+        "block_type": "paragraph",
+        "lines": [
+          "Interim sit"
+        ]
+      },
+      {
+        "page_index": 26,
+        "block_index": 2,
+        "source_id": "H1732-p25",
+        "pdf_page": 14,
+        "side": "right",
+        "page_label": "Trycksida 25",
+        "block_type": "heading",
+        "lines": [
+          "SOLI DEO GLORIA."
+        ]
+      }
+    ],
+    "source_pages": [
+      "Trycksida 24",
+      "Trycksida 25"
+    ],
+    "latin_original": "X.\n\nULtimo hoc addo, absqve\ncognitione mathemati-\nca, omnimodam demonstra-\n\ntionum exactitudinem in phi-\nlosophia vix haberi; saltem\nex illa maximam fœneratur\nlucem & certitudinem. Qvip-\npe qvi demonstrare potest\nqvantitatem effectus non ex-\ncedere vires caussæ, cui i-\ndem tribuitur, certe cogni-\ntioni suæ philosophicæ ex ma-\nthematica certitudinem omni-\nmodam acqvirit. Hæc pau-\ncissima sunt, qvæ de nobilis-\nsimo hocce argumento pro\ntemporis angustia adferre\npotuimus: qvi uberiorem de-\nsiderat expositionem adeat Ce-\nleb. Wolf. philos. rationalem.\n\nInterim sit\n\nSOLI DEO GLORIA.",
+    "latin_normalized": "X. ULtimo hoc addo, absqve cognitione mathematica, omnimodam demonstrationum exactitudinem in philosophia vix haberi; saltem ex illa maximam fœneratur lucem & certitudinem. Qvippe qvi demonstrare potest qvantitatem effectus non excedere vires caussæ, cui idem tribuitur, certe cognitioni suæ philosophicæ ex mathematica certitudinem omnimodam acqvirit. Hæc paucissima sunt, qvæ de nobilissimo hocce argumento pro temporis angustia adferre potuimus: qvi uberiorem desiderat expositionem adeat Celeb. Wolf. philos. rationalem. Interim sit SOLI DEO GLORIA.",
+    "translation": [
+      "Till sist tillägger jag detta: utan matematisk kunskap kan man knappast uppnå fullständig exakthet i filosofins bevis; åtminstone hämtar filosofin ur denna kunskap den största klarhet och visshet.",
+      "Den som kan bevisa att en verknings kvantitet inte överstiger krafterna hos den orsak som denna verkan tillskrivs, förvärvar nämligen helt visst, ur den matematiska kunskapen, fullständig visshet för sin filosofiska kunskap.",
+      "Detta är det mycket lilla vi, på grund av den knappa tiden, har kunnat anföra om detta synnerligen förnämliga ämne. Den som önskar en utförligare framställning må vända sig till den berömde Wolff, philos. rationalem.",
+      "Under tiden: Gud allena vare äran."
+    ],
+    "status": "AI-granskad arbetsöversättning; mänsklig slutgranskning återstår"
+  }
+]

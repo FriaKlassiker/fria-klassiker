@@ -44,4 +44,34 @@
       nightButton.textContent = enabled ? 'Ljust läsläge' : 'Mörkt läsläge';
     });
   }
+  /* Interactive text-layer tabs (L1–L4, parallel, terminology, arguments). */
+  const tabBar = document.querySelector('.layer-tabs');
+  if (tabBar) {
+    const tabs = [...tabBar.querySelectorAll('.layer-tab')];
+    const panels = [...document.querySelectorAll('.layer-panel')];
+    tabs.forEach(tab => tab.addEventListener('click', () => {
+      const target = tab.dataset.tab;
+      tabs.forEach(t => t.setAttribute('aria-selected', String(t === tab)));
+      panels.forEach(p => { p.hidden = p.dataset.panel !== target; });
+    }));
+  }
+  /* Live filters for terminology tables and argument cards. */
+  document.querySelectorAll('.table-filter').forEach(input => {
+    const wrap = document.querySelector(input.dataset.target);
+    if (!wrap) return;
+    const rows = [...wrap.querySelectorAll('tbody tr')];
+    input.addEventListener('input', () => {
+      const q = input.value.trim().toLocaleLowerCase('sv-SE');
+      rows.forEach(r => { r.hidden = q !== '' && !(r.dataset.search || '').includes(q); });
+    });
+  });
+  document.querySelectorAll('.card-filter').forEach(input => {
+    const wrap = document.querySelector(input.dataset.target);
+    if (!wrap) return;
+    const cards = [...wrap.querySelectorAll('.arg-card')];
+    input.addEventListener('input', () => {
+      const q = input.value.trim().toLocaleLowerCase('sv-SE');
+      cards.forEach(c => { c.hidden = q !== '' && !(c.dataset.search || '').includes(q); });
+    });
+  });
 })();

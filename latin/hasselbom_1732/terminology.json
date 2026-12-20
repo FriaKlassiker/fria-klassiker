@@ -1,0 +1,401 @@
+[
+  {
+    "latin": "antlia pneumatica",
+    "swedish": "luftpump",
+    "comment": "Den uttryckligt nämnda apparaten i experimentexemplet.",
+    "units": [
+      "H1732-III"
+    ]
+  },
+  {
+    "latin": "ars conjectandi",
+    "swedish": "konsten att göra förmodanden",
+    "comment": "Bevarar anknytningen till förmodanden utan att identifiera uttrycket med en bestämd metod.",
+    "units": [
+      "H1732-VIII"
+    ]
+  },
+  {
+    "latin": "ars fusoria",
+    "swedish": "gjutkonsten",
+    "comment": "Smältkonsten är ett möjligt alternativ att kontrollera senare.",
+    "units": [
+      "H1732-III"
+    ]
+  },
+  {
+    "latin": "ars; artificia",
+    "swedish": "konstfärdighet; hjälpmedel",
+    "comment": "Här människans förfaranden för att göra företeelser tillgängliga för sinnena.",
+    "units": [
+      "H1732-III"
+    ]
+  },
+  {
+    "latin": "causa / caussa",
+    "swedish": "orsak",
+    "comment": "Hålls skilt från ratio även när texten använder orden tillsammans. Hålls språkligt isär från ratio, även när båda förekommer nära varandra.",
+    "units": [
+      "H1732-I",
+      "H1732-II",
+      "H1732-IV",
+      "H1732-VI",
+      "H1732-VIII",
+      "H1732-IX",
+      "H1732-X"
+    ]
+  },
+  {
+    "latin": "certitudo",
+    "swedish": "visshet",
+    "comment": "Omnimoda certitudo återges med fullständig visshet, vilket bevarar styrkan i slutsatsen.",
+    "units": [
+      "H1732-X"
+    ]
+  },
+  {
+    "latin": "cognitio",
+    "swedish": "kunskap",
+    "comment": "Betecknar både kunskapsinnehåll och det sätt på vilket någon känner något.",
+    "units": [
+      "H1732-I",
+      "H1732-II",
+      "H1732-III",
+      "H1732-IV",
+      "H1732-V"
+    ]
+  },
+  {
+    "latin": "cognitio historica",
+    "swedish": "historisk kunskap",
+    "comment": "Faktakännedom; termen avser här inte historieämnet. Faktakännedom, även om andras resonemang; termen avser inte historieämnet.",
+    "units": [
+      "H1732-I",
+      "H1732-II",
+      "H1732-III",
+      "H1732-V",
+      "H1732-VI",
+      "H1732-VII",
+      "H1732-IX"
+    ]
+  },
+  {
+    "latin": "cognitio historica arcana",
+    "swedish": "historisk kunskap om det fördolda",
+    "comment": "Avser tillgänglighet för kunskap, inte automatiskt en ockult eller hemlig lära.",
+    "units": [
+      "H1732-III"
+    ]
+  },
+  {
+    "latin": "cognitio historica communis",
+    "swedish": "allmän historisk kunskap",
+    "comment": "Det som är eller har gjorts tillgängligt för sinnena.",
+    "units": [
+      "H1732-III"
+    ]
+  },
+  {
+    "latin": "cognitio mathematica",
+    "swedish": "matematisk kunskap",
+    "comment": "Introduceras i I som kunskapsgraden som undersöker, mäter och bestämmer storlek och krafter. Kunskap som enligt texten distinkt klarlägger och bestämmer kvantiteter; räckvidden omfattar även författarens tes om immateriella grader.",
+    "units": [
+      "H1732-I",
+      "H1732-VIII",
+      "H1732-IX",
+      "H1732-X"
+    ]
+  },
+  {
+    "latin": "cognitio philosophica",
+    "swedish": "filosofisk kunskap",
+    "comment": "Kunskap om grunder och orsaker; inte enbart kunskap om filosofiska läror. Kunskap om grunder och orsaker, där man själv kan genomföra förklaringen eller beviset.",
+    "units": [
+      "H1732-I",
+      "H1732-II",
+      "H1732-IV",
+      "H1732-V",
+      "H1732-VI",
+      "H1732-VII",
+      "H1732-IX",
+      "H1732-X"
+    ]
+  },
+  {
+    "latin": "communicatio motus",
+    "swedish": "rörelsens överföring",
+    "comment": "Ingen specifik modern lag för överföringen förutsätts av översättningen.",
+    "units": [
+      "H1732-VI"
+    ]
+  },
+  {
+    "latin": "confusus; confuse",
+    "swedish": "odistinkt; odistinkt",
+    "comment": "Betyder här inte nödvändigtvis falsk eller psykologiskt förvirrad.",
+    "units": [
+      "H1732-V"
+    ]
+  },
+  {
+    "latin": "connubium",
+    "swedish": "förening",
+    "comment": "Originalet använder en äktenskapsbild; dess starka värdering sacrum återges med helig.",
+    "units": [
+      "H1732-VII"
+    ]
+  },
+  {
+    "latin": "demonstrare",
+    "swedish": "bevisa",
+    "comment": "Markerar textens krav på härledning, inte bara på att visa ett exempel. Bevarar textens bevisanspråk, även där en redaktionell bedömning ifrågasätter om argumentet räcker.",
+    "units": [
+      "H1732-V",
+      "H1732-VI",
+      "H1732-VII",
+      "H1732-VIII",
+      "H1732-IX",
+      "H1732-X"
+    ]
+  },
+  {
+    "latin": "determinationes",
+    "swedish": "bestämningar",
+    "comment": "De närmare bestämningar under vilka en utsaga gäller och ur vilka dess grund ska kunna redovisas.",
+    "units": [
+      "H1732-V"
+    ]
+  },
+  {
+    "latin": "distinctus / distincte",
+    "swedish": "distinkt",
+    "comment": "Teknisk bestämning av hur grunden är urskild och tillgänglig för redovisning. Den tekniska termen bevaras i stället för att genomgående ersättas med enbart tydlig.",
+    "units": [
+      "H1732-I",
+      "H1732-II",
+      "H1732-IV",
+      "H1732-V",
+      "H1732-VI",
+      "H1732-VII",
+      "H1732-VIII",
+      "H1732-IX"
+    ]
+  },
+  {
+    "latin": "effectus",
+    "swedish": "verkan; verkningar",
+    "comment": "Kausala följder, inte en oberoende teori om mekanismen.",
+    "units": [
+      "H1732-II",
+      "H1732-III"
+    ]
+  },
+  {
+    "latin": "exactitudo",
+    "swedish": "exakthet",
+    "comment": "I X gäller termen bevisens exakthet och hålls skild från visshet.",
+    "units": [
+      "H1732-X"
+    ]
+  },
+  {
+    "latin": "experientia",
+    "swedish": "erfarenhet",
+    "comment": "Skiljs från experimenta, avsiktligt utförda försök.",
+    "units": [
+      "H1732-V"
+    ]
+  },
+  {
+    "latin": "experimentum",
+    "swedish": "experiment",
+    "comment": "Används i III om försök utförda med luftpump.",
+    "units": [
+      "H1732-III"
+    ]
+  },
+  {
+    "latin": "facta; phænomena",
+    "swedish": "fakta; företeelser",
+    "comment": "Det som föreligger eller sker; ingen modern teori om fakta förutsätts.",
+    "units": [
+      "H1732-I",
+      "H1732-II",
+      "H1732-III",
+      "H1732-V"
+    ]
+  },
+  {
+    "latin": "gradus cognitionis",
+    "swedish": "kunskapens grader",
+    "comment": "En hierarki av kunskapsformer eller nivåer; inte utan vidare grader av subjektiv övertygelse.",
+    "units": [
+      "H1732-TIT",
+      "H1732-I"
+    ]
+  },
+  {
+    "latin": "habitus",
+    "swedish": "färdighet",
+    "comment": "En förvärvad förmåga att arbeta med erfarenhetsgrundade satser och vidare bevisföring.",
+    "units": [
+      "H1732-VII"
+    ]
+  },
+  {
+    "latin": "Logica probabilium",
+    "swedish": "logiken för det sannolika",
+    "comment": "I VIII nämns försök inom området; i IX efterlyses dess grundliga utarbetning.",
+    "units": [
+      "H1732-VIII",
+      "H1732-IX"
+    ]
+  },
+  {
+    "latin": "manuductrix",
+    "swedish": "vägvisare",
+    "comment": "Bokstavligen den som leder vid handen. I IX lämnas vägvisarens närmare identitet öppen.",
+    "units": [
+      "H1732-VI",
+      "H1732-IX"
+    ]
+  },
+  {
+    "latin": "mens",
+    "swedish": "själ",
+    "comment": "I VIII avses uttryckligen mentala verksamheter och förmågor såsom uppfattning, abstraktion, uppmärksamhet och skarpsinne.",
+    "units": [
+      "H1732-VIII"
+    ]
+  },
+  {
+    "latin": "misericordia",
+    "swedish": "medlidande",
+    "comment": "Det känslotillstånd som behandlas i det tredje exemplet i V.",
+    "units": [
+      "H1732-V"
+    ]
+  },
+  {
+    "latin": "natura rationalis",
+    "swedish": "den förnuftiga naturen",
+    "comment": "Rationalis hör till naturæ; termen har inte gjorts till rationell vetenskap.",
+    "units": [
+      "H1732-III"
+    ]
+  },
+  {
+    "latin": "notio",
+    "swedish": "begrepp",
+    "comment": "Skiljs från cognitio, kunskap.",
+    "units": [
+      "H1732-I",
+      "H1732-V"
+    ]
+  },
+  {
+    "latin": "notitia; nuda notitia",
+    "swedish": "kännedom; blotta kännedomen",
+    "comment": "Markerar den faktakännedom som avgränsas från grundförståelse.",
+    "units": [
+      "H1732-I",
+      "H1732-II",
+      "H1732-V"
+    ]
+  },
+  {
+    "latin": "probabilitas",
+    "swedish": "sannolikhet",
+    "comment": "Texten anger grader men ingen bestämd statistisk eller numerisk tolkning.",
+    "units": [
+      "H1732-VIII"
+    ]
+  },
+  {
+    "latin": "præses / respondent",
+    "swedish": "preses / respondent",
+    "comment": "Roller vid disputationen. Rollangivelserna används inte som ett självständigt bevis för författarskap.",
+    "units": [
+      "H1732-TIT"
+    ]
+  },
+  {
+    "latin": "qvantitas / quantitas",
+    "swedish": "kvantitet; storlek i vissa konkreta uttryck",
+    "comment": "Kvantitet är bärande term. Storlek används exempelvis om hastighet och vinkel. Förekomsten av en bestämd kvantitet hålls isär från möjligheten att ange den.",
+    "units": [
+      "H1732-VIII",
+      "H1732-IX",
+      "H1732-X"
+    ]
+  },
+  {
+    "latin": "ratio / rationes",
+    "swedish": "grund eller förklaringsgrund; förnuft när en förmåga avses",
+    "comment": "Används om det som gör varför-frågan begriplig. Den praktiska frasen vitæ dirigendæ ratio i I återges särskilt som ett sätt att styra livet. I VI gäller rationes grunder för härledning. I VII:s sensuum et rationis avses förnuftet som samverkar med sinnena.",
+    "units": [
+      "H1732-I",
+      "H1732-II",
+      "H1732-IV",
+      "H1732-V",
+      "H1732-VI",
+      "H1732-VII"
+    ]
+  },
+  {
+    "latin": "res contingentes",
+    "swedish": "kontingenta förhållanden",
+    "comment": "Förhållanden som inte framställs som nödvändiga; uttrycket har inte ersatts med slumpmässiga händelser.",
+    "units": [
+      "H1732-VIII"
+    ]
+  },
+  {
+    "latin": "sensus externi",
+    "swedish": "de yttre sinnena",
+    "comment": "Skiljs från uppmärksamhet på oss själva i II.",
+    "units": [
+      "H1732-II"
+    ]
+  },
+  {
+    "latin": "subjective consideratorum",
+    "swedish": "betraktade hos sina bärare",
+    "comment": "Preliminär läsning med avseende på det subjekt där dygden eller lasten finns; inte subjektivt värderade i modern mening.",
+    "units": [
+      "H1732-VIII"
+    ]
+  },
+  {
+    "latin": "subjectum; prædicatum",
+    "swedish": "subjekt; predikat",
+    "comment": "Logiska termer för det som något utsägs om och det som utsägs.",
+    "units": [
+      "H1732-V"
+    ]
+  },
+  {
+    "latin": "substantia immaterialis",
+    "swedish": "immateriell substans",
+    "comment": "Originalets ontologiska kategori bevaras.",
+    "units": [
+      "H1732-II"
+    ]
+  },
+  {
+    "latin": "vis inertiæ",
+    "swedish": "tröghetskraft",
+    "comment": "Vis bevaras som kraft; någon ytterligare teknisk bestämning läggs inte till.",
+    "units": [
+      "H1732-VI"
+    ]
+  },
+  {
+    "latin": "vitra caustica",
+    "swedish": "brännglas",
+    "comment": "Källans benämning på ett hjälpmedel; ingen apparatmodell tillförs.",
+    "units": [
+      "H1732-III"
+    ]
+  }
+]

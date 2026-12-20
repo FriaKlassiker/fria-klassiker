@@ -1,0 +1,431 @@
+[
+  {
+    "latin": "cognitio",
+    "svenska": "kunskap",
+    "alternatives": [
+      "kognition",
+      "kunskapsverksamhet"
+    ],
+    "locations": "INTRO; VIII; XII",
+    "comment": "Omfattar mer än en modern propositionell kunskapsdefinition.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "cogitatio",
+    "svenska": "tänkande",
+    "alternatives": [
+      "tankeaktivitet"
+    ],
+    "locations": "INTRO; I; VIII",
+    "comment": "Skild från kunskapens innehåll.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "mens",
+    "svenska": "sinne",
+    "alternatives": [
+      "själ",
+      "medvetandets bärare"
+    ],
+    "locations": "I; V–XII",
+    "comment": "Hålls isär från conscientia.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "animus",
+    "svenska": "sinne",
+    "alternatives": [
+      "själ",
+      "själsliv"
+    ],
+    "locations": "II; VII",
+    "comment": "Kontextuell översättning; inte systematiskt skild från mens här.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "conscientia",
+    "svenska": "medvetande",
+    "alternatives": [
+      "medvetenhet"
+    ],
+    "locations": "I; VII–XII",
+    "comment": "Inte moraliskt samvete; ibland medvetenhet om närvaro.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "sibi consciendi",
+    "svenska": "att vara medveten om",
+    "alternatives": [
+      "att vara sig medveten om"
+    ],
+    "locations": "VIII–XII",
+    "comment": "Reflexiv förmåga; inte automatiskt en modern högre ordningens teori.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "idea",
+    "svenska": "föreställning",
+    "alternatives": [
+      "idé"
+    ],
+    "locations": "I; V; VIII–XII",
+    "comment": "Mentalt innehåll; inte enbart abstrakt idé.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "notio",
+    "svenska": "begrepp",
+    "alternatives": [
+      "föreställning"
+    ],
+    "locations": "III; V; VIII–IX",
+    "comment": "Skiljs preliminärt från idea.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "repraesentatio",
+    "svenska": "representation",
+    "alternatives": [
+      "föreställning"
+    ],
+    "locations": "VIII; XII",
+    "comment": "Företrädande mentalt innehåll.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "species",
+    "svenska": "åskådlig gestalt",
+    "alternatives": [
+      "form",
+      "sinnesbild"
+    ],
+    "locations": "VIII",
+    "comment": "Osäker historisk term.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "apprehensio",
+    "svenska": "uppfattning",
+    "alternatives": [
+      "fattande",
+      "gripande"
+    ],
+    "locations": "VIII; IX; XI–XII",
+    "comment": "Medvetandets omedelbara uppfattning.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "perceptio",
+    "svenska": "förnimmelse",
+    "alternatives": [
+      "perception",
+      "uppfattning"
+    ],
+    "locations": "VIII–IX",
+    "comment": "Ingen modern sensorisk/icke-sensorisk avgränsning förutsätts.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "sensus; sentire",
+    "svenska": "förnimmelse; förnimma",
+    "alternatives": [
+      "känsla",
+      "känna",
+      "uppfatta"
+    ],
+    "locations": "VIII–IX",
+    "comment": "Inte alltid yttre sinnesperception.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "conspectus mentis",
+    "svenska": "sinnets blick",
+    "alternatives": [
+      "sinnets synfält"
+    ],
+    "locations": "VIII–X",
+    "comment": "Metafor för närvarande mentalt innehåll.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "facultas",
+    "svenska": "förmåga",
+    "alternatives": [
+      "kapacitet"
+    ],
+    "locations": "V–XII",
+    "comment": "Nödvändigt villkor i § VIII.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "libera tractatio",
+    "svenska": "fri bearbetning",
+    "alternatives": [
+      "fri hantering"
+    ],
+    "locations": "VIII",
+    "comment": "Fotnot f knyter den till egen vilja.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "judicium",
+    "svenska": "omdöme",
+    "alternatives": [
+      "bedömning"
+    ],
+    "locations": "I–XII",
+    "comment": "Skilt från språklig utsaga.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "enunciatio",
+    "svenska": "påstående",
+    "alternatives": [
+      "utsaga"
+    ],
+    "locations": "I; IX",
+    "comment": "Uttryck i ord.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "axioma",
+    "svenska": "axiom",
+    "alternatives": [
+      "grundsats"
+    ],
+    "locations": "hela texten",
+    "comment": "Nödvändig allmängiltig princip, inte modern godtycklig axiomatisering.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "principium",
+    "svenska": "princip",
+    "alternatives": [
+      "grundsats"
+    ],
+    "locations": "hela texten",
+    "comment": "Både källprincip och regel/omdöme beroende på kontext.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "demonstratio",
+    "svenska": "bevisföring",
+    "alternatives": [
+      "bevis",
+      "demonstration"
+    ],
+    "locations": "INTRO; I; VI; VII; XII",
+    "comment": "Omfattar enligt introduktionen tysta slutledningar.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "ratiocinatio",
+    "svenska": "resonemang",
+    "alternatives": [
+      "slutledningsverksamhet"
+    ],
+    "locations": "I; II; IV",
+    "comment": "Skiljs från cogitatio.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "ratio",
+    "svenska": "förnuft",
+    "alternatives": [
+      "resonemang",
+      "grund"
+    ],
+    "locations": "III–XIII",
+    "comment": "I fotnot k.8 en slutledande förmåga; andra bruk kontextberoende.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "intellectus",
+    "svenska": "förstånd",
+    "alternatives": [
+      "intellekt"
+    ],
+    "locations": "XII, k.8",
+    "comment": "Insikt i vad det givna innehåller.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "persuasio",
+    "svenska": "övertygelse",
+    "alternatives": [
+      "förvissning"
+    ],
+    "locations": "INTRO; IX",
+    "comment": "Skild från certitudo.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "certitudo",
+    "svenska": "visshet",
+    "alternatives": [
+      "säkerhet"
+    ],
+    "locations": "I; III; IX; XII",
+    "comment": "§ IX anger även absolut allmängiltighet och nödvändighet.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "evidentia",
+    "svenska": "evidens",
+    "alternatives": [
+      "självuppenbarhet",
+      "uppenbarhet"
+    ],
+    "locations": "IV",
+    "comment": "Inte samma som modern empirisk evidens.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "veritas",
+    "svenska": "sanning",
+    "alternatives": [
+      "giltighet"
+    ],
+    "locations": "hela texten",
+    "comment": "Subjektiv/objektiv distinktion i § XII.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "pretium",
+    "svenska": "värde",
+    "alternatives": [
+      "giltighet",
+      "beviskraft"
+    ],
+    "locations": "INTRO; I; VI; IX; XII",
+    "comment": "Epistemiskt och kontextuellt, inte ekonomiskt.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "argumentum",
+    "svenska": "innehåll",
+    "alternatives": [
+      "materia",
+      "ämne"
+    ],
+    "locations": "VIII–IX",
+    "comment": "Inte logiskt argument i dessa passager.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "qualitas",
+    "svenska": "beskaffenhet",
+    "alternatives": [
+      "kvalitet",
+      "egenskap"
+    ],
+    "locations": "VIII–IX",
+    "comment": "Skiljs från existentia.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "exsistentia",
+    "svenska": "existens",
+    "alternatives": [
+      "varande"
+    ],
+    "locations": "VIII–XII",
+    "comment": "I flera passager existens i sinnet, inte yttre existens.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "principium contradictionis",
+    "svenska": "motsägelseprincipen",
+    "alternatives": [
+      "principen om icke-motsägelse"
+    ],
+    "locations": "I; IX; XII",
+    "comment": "Hartman formulerar själv vara och inte vara samtidigt.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "caussa materialis",
+    "svenska": "materiell orsak",
+    "alternatives": [
+      "materialorsak"
+    ],
+    "locations": "IX",
+    "comment": "Skiljs från verkande orsak.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "caussa efficiens",
+    "svenska": "verkande orsak",
+    "alternatives": [
+      "verkorsak"
+    ],
+    "locations": "I; IX",
+    "comment": "Orsak genom vilken något uppkommer.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "caussa sufficiens",
+    "svenska": "tillräcklig orsak",
+    "alternatives": [
+      "tillräcklig grund"
+    ],
+    "locations": "IX",
+    "comment": "Grund skulle kunna föra in en annan teoretisk tradition.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "aequalis; similis",
+    "svenska": "lika; likartad",
+    "alternatives": [
+      "jämlik",
+      "liknande"
+    ],
+    "locations": "IX",
+    "comment": "Storlekslikhet respektive likhet i fotnot h.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "spiritus; ens spirituale",
+    "svenska": "andligt väsen",
+    "alternatives": [
+      "ande",
+      "själsligt väsen"
+    ],
+    "locations": "VI–XII",
+    "comment": "Historisk ontologisk terminologi.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "felicitas",
+    "svenska": "lycksalighet",
+    "alternatives": [
+      "lycka",
+      "välbefinnande"
+    ],
+    "locations": "VIII",
+    "comment": "Historisk term med moralfilosofisk kontext.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "regulativus; constitutivus",
+    "svenska": "regulativ; konstitutiv",
+    "alternatives": [
+      "reglerande",
+      "konstituerande"
+    ],
+    "locations": "XII",
+    "comment": "Avser principernas status i kunskapen.",
+    "status": "provisional_Q0"
+  },
+  {
+    "latin": "a priori; a posteriori",
+    "svenska": "a priori; a posteriori",
+    "alternatives": [
+      "före/oberoende av erfarenhet",
+      "efter/ur erfarenhet"
+    ],
+    "locations": "II–IX",
+    "comment": "Temporal och epistemisk mening måste hållas isär.",
+    "status": "provisional_Q0"
+  }
+]

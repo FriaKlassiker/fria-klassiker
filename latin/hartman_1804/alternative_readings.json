@@ -1,0 +1,1033 @@
+[
+  {
+    "id": "H1804-ALT-001",
+    "source_paragraphs": [
+      {
+        "part": "I",
+        "source_file": "taafha1_0.docx",
+        "paragraphs": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "printed_pages": [
+          "i"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-FRONT-F01"
+    ],
+    "source_location": "del I, s. i",
+    "source_reading": "AUCTOR; Respondentibus; ADOLHO",
+    "proposed_reading": "auctor; Adolf/Adolph",
+    "translation": "Hartman som författare och fyra respondenter",
+    "comment": "Personnamn och akademiska ämbetstitlar återges med svenska former; verifiera mot katalog och faksimil.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-002",
+    "source_paragraphs": [
+      {
+        "part": "I",
+        "source_file": "taafha1_0.docx",
+        "paragraphs": [
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          38,
+          40,
+          41
+        ],
+        "printed_pages": [
+          "iii"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-FRONT-F02"
+    ],
+    "source_location": "del I, s. iii",
+    "source_reading": "REGIAE ANTEHAC EDUCATIONIS GUBERNATORI VICARIO",
+    "proposed_reading": "ingen emendation",
+    "translation": "tidigare ställföreträdande ledare för den kungliga uppfostran",
+    "comment": "Exakt historisk svensk ämbetstitel behöver verifieras.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-003",
+    "source_paragraphs": [
+      {
+        "part": "I",
+        "source_file": "taafha1_0.docx",
+        "paragraphs": [
+          75,
+          76
+        ],
+        "printed_pages": [
+          "1"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-INTRO-P01"
+    ],
+    "source_location": "del I, s. 1",
+    "source_reading": "Hanc veniam petimusque damusque vicissim",
+    "proposed_reading": "ingen emendation",
+    "translation": "Denna frihet begär vi och medger vi i vår tur",
+    "comment": "Veniam kan vara tillåtelse, överseende eller frihet; Horatius citatets sammanhang ej kollationerat.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-004",
+    "source_paragraphs": [
+      {
+        "part": "I",
+        "source_file": "taafha1_0.docx",
+        "paragraphs": [
+          80
+        ],
+        "printed_pages": [
+          "1"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-INTRO-P03"
+    ],
+    "source_location": "del I, s. 1",
+    "source_reading": "consudisse [confudisse]",
+    "proposed_reading": "confudisse",
+    "translation": "sammanblandat",
+    "comment": "Transkriptionens förslag är semantiskt starkt; kontrollera trycket.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-005",
+    "source_paragraphs": [
+      {
+        "part": "I",
+        "source_file": "taafha1_0.docx",
+        "paragraphs": [
+          122
+        ],
+        "printed_pages": [
+          "5"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-2.I-N01"
+    ],
+    "source_location": "del I, s. 5",
+    "source_reading": "to Scire (eidein [epizasqai])",
+    "proposed_reading": "grekiska: sannolikt epistasthai",
+    "translation": "att veta (grekiskt ord korrigerat i rättelselistan)",
+    "comment": "Grekiska former återgivna med translitteration, sannolik läsning ἐπίστασθαι; kontrollera trycket och rättelsen s. 51.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-006",
+    "source_paragraphs": [
+      {
+        "part": "I",
+        "source_file": "taafha1_0.docx",
+        "paragraphs": [
+          122
+        ],
+        "printed_pages": [
+          "5"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-2.I-N01"
+    ],
+    "source_location": "del I, s. 5",
+    "source_reading": "Heic [Haec] vero quaestio",
+    "proposed_reading": "Heic eller Hic snarare än Haec?",
+    "translation": "Här är emellertid frågan inte om ...",
+    "comment": "Transkriptionens föreslagna Haec ger svår konstruktion; översättningen följer betydelsen här, ingen ändring av källtext.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-007",
+    "source_paragraphs": [
+      {
+        "part": "I",
+        "source_file": "taafha1_0.docx",
+        "paragraphs": [
+          130
+        ],
+        "printed_pages": [
+          "6"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-2.I-N03"
+    ],
+    "source_location": "del I, s. 6",
+    "source_reading": "skal never ... Percetion",
+    "proposed_reading": "shall never; Perception",
+    "translation": "skall kanske aldrig ... uppfattandet",
+    "comment": "Felstavningar i engelskt citat återges efter betydelsen, inte som en verifierad Locke-utgåva.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-008",
+    "source_paragraphs": [
+      {
+        "part": "I",
+        "source_file": "taafha1_0.docx",
+        "paragraphs": [
+          152
+        ],
+        "printed_pages": [
+          "9"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-2.I-N05"
+    ],
+    "source_location": "del I, s. 9",
+    "source_reading": "veluti in somnio",
+    "proposed_reading": "somnio",
+    "translation": "såsom i sömnen",
+    "comment": "Somnium kan betyda dröm; sammanhanget är tänkande utan medvetande, därför sömn. Noten växlar senare till somno.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-009",
+    "source_paragraphs": [
+      {
+        "part": "I",
+        "source_file": "taafha1_0.docx",
+        "paragraphs": [
+          156
+        ],
+        "printed_pages": [
+          "10"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-2.I-N05"
+    ],
+    "source_location": "del I, s. 10",
+    "source_reading": "tont [to ut]",
+    "proposed_reading": "tout",
+    "translation": "allt det som",
+    "comment": "Sannolikt tout ce que i franska citatet; Hartmans rättelselista och transkription behöver kontrolleras.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-010",
+    "source_paragraphs": [
+      {
+        "part": "I",
+        "source_file": "taafha1_0.docx",
+        "paragraphs": [
+          162,
+          166
+        ],
+        "printed_pages": [
+          "11",
+          "12"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-2.I-N07"
+    ],
+    "source_location": "del I, s. 11–12",
+    "source_reading": "Definit. CXXV; Denken ist das Erkenntniss",
+    "proposed_reading": "ingen emendation",
+    "translation": "Tänkande är kunskap genom begrepp",
+    "comment": "Källhänvisningar och citerad tyska är Hartmans, inte en oberoende kritisk utgåva.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-011",
+    "source_paragraphs": [
+      {
+        "part": "I",
+        "source_file": "taafha1_0.docx",
+        "paragraphs": [
+          158
+        ],
+        "printed_pages": [
+          "10"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-2.I-N06"
+    ],
+    "source_location": "del I, s. 10",
+    "source_reading": "Das Gewahrnehmen",
+    "proposed_reading": "ingen emendation",
+    "translation": "Varseblivningen",
+    "comment": "Kan också återges med att bli varse; inte identiskt med Hartmans alla bruk av conscientia.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-012",
+    "source_paragraphs": [
+      {
+        "part": "I",
+        "source_file": "taafha1_0.docx",
+        "paragraphs": [
+          168
+        ],
+        "printed_pages": [
+          "12"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-2.I-N08"
+    ],
+    "source_location": "del I, s. 12",
+    "source_reading": "tractare ... Svethice ... behandla",
+    "proposed_reading": "ingen emendation",
+    "translation": "behandla",
+    "comment": "Författarens egen svenska glossa prioriteras framför moderniseringen bearbeta.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-013",
+    "source_paragraphs": [
+      {
+        "part": "I",
+        "source_file": "taafha1_0.docx",
+        "paragraphs": [
+          182,
+          186
+        ],
+        "printed_pages": [
+          "13",
+          "14"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-2.II-P02"
+    ],
+    "source_location": "del I, s. 13–14",
+    "source_reading": "viginti quinque litteras ... octoginta millibus",
+    "proposed_reading": "ingen emendation",
+    "translation": "omkring tjugofem bokstäver ... åttio tusen tecken",
+    "comment": "Historiska påståenden om ljud och kinesisk skrift återges utan att normaliseras till dagens lingvistik.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-014",
+    "source_paragraphs": [
+      {
+        "part": "I",
+        "source_file": "taafha1_0.docx",
+        "paragraphs": [
+          188
+        ],
+        "printed_pages": [
+          "14"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-2.II-N01"
+    ],
+    "source_location": "del I, s. 14",
+    "source_reading": "ducenta octoginta octo ... tredecim millia ... octingenta octoginta octo",
+    "proposed_reading": "ingen emendation",
+    "translation": "288 ... 13 888",
+    "comment": "Räkneexemplet återges som angivet. Under den moderna, enkla tolkningen minst en av 9 vokaler och minst en av 16 konsonanter blir 3-bokstavsantalet 10 800. Hartmans räkneregler/trycket behöver undersökas, inte tyst korrigeras.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-015",
+    "source_paragraphs": [
+      {
+        "part": "I",
+        "source_file": "taafha1_0.docx",
+        "paragraphs": [
+          208
+        ],
+        "printed_pages": [
+          "16"
+        ]
+      },
+      {
+        "part": "II",
+        "source_file": "taafha1_1.docx",
+        "paragraphs": [
+          26
+        ],
+        "printed_pages": [
+          "17"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-2.II-P05"
+    ],
+    "source_location": "del I, s. 16; del II, s. 17",
+    "source_reading": "nomine universalium insigniri",
+    "proposed_reading": "ingen emendation",
+    "translation": "betecknas med namnet allmänna",
+    "comment": "Meningen löper över två disputationsdelar; sammanfogad i översättningen.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-016",
+    "source_paragraphs": [
+      {
+        "part": "II",
+        "source_file": "taafha1_1.docx",
+        "paragraphs": [
+          26
+        ],
+        "printed_pages": [
+          "17"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-2.II-P05"
+    ],
+    "source_location": "del II, s. 17",
+    "source_reading": "sonus tî A",
+    "proposed_reading": "ingen emendation",
+    "translation": "ljudet A",
+    "comment": "Teckenföljden tî är sannolikt återgivning av grekisk artikel. Kontrollera faksimilet.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-017",
+    "source_paragraphs": [
+      {
+        "part": "II",
+        "source_file": "taafha1_1.docx",
+        "paragraphs": [
+          36,
+          40
+        ],
+        "printed_pages": [
+          "18",
+          "19"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-2.II-N07"
+    ],
+    "source_location": "del II, s. 18–19",
+    "source_reading": "Ciceronis ... Academ. Quaest. L. IV. C. 7",
+    "proposed_reading": "ingen emendation",
+    "translation": "Cicero, Academicae quaestiones, bok IV, kap. 7",
+    "comment": "Historisk bokindelning; källhänvisning bevaras som Hartman angivit.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-018",
+    "source_paragraphs": [
+      {
+        "part": "II",
+        "source_file": "taafha1_1.docx",
+        "paragraphs": [
+          44
+        ],
+        "printed_pages": [
+          "20"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-2.II-N07"
+    ],
+    "source_location": "del II, s. 20",
+    "source_reading": "liber de Intell. Hum.; LOCKE B. III Ch. 2 § 7",
+    "proposed_reading": "ingen emendation",
+    "translation": "Lockes Essay ... bok III kap. 2 § 7",
+    "comment": "Hänvisningen kan behöva korrigeras i en modern kritisk apparat; här bevaras originalets uppgift.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-019",
+    "source_paragraphs": [
+      {
+        "part": "II",
+        "source_file": "taafha1_1.docx",
+        "paragraphs": [
+          48
+        ],
+        "printed_pages": [
+          "21"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-2.II-N07"
+    ],
+    "source_location": "del II, s. 21",
+    "source_reading": "idea quaecunque fit instrumentalis ... ad illam referimus objecta",
+    "proposed_reading": "ingen emendation",
+    "translation": "varje föreställning blir instrumentell när vi hänför objekt till den",
+    "comment": "Riktningen för referens är viktig: objekt hänförs till representationen, real föreställning hänförs till bestämt objekt.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-020",
+    "source_paragraphs": [
+      {
+        "part": "II",
+        "source_file": "taafha1_1.docx",
+        "paragraphs": [
+          62,
+          66
+        ],
+        "printed_pages": [
+          "23",
+          "24"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-2.II-N08"
+    ],
+    "source_location": "del II, s. 23–24",
+    "source_reading": "non aliter formata, sed alia tantum",
+    "proposed_reading": "ingen emendation",
+    "translation": "inte annorlunda beskaffat, utan endast ett annat",
+    "comment": "Distinktionen mellan numerisk identitet och likhet kan läsas på flera sätt; behåll ordalydelsen.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-021",
+    "source_paragraphs": [
+      {
+        "part": "II",
+        "source_file": "taafha1_1.docx",
+        "paragraphs": [
+          72
+        ],
+        "printed_pages": [
+          "24"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-2.II-N11"
+    ],
+    "source_location": "del II, s. 24",
+    "source_reading": "occupatione quadam retentus hebesceret",
+    "proposed_reading": "ingen emendation",
+    "translation": "om sorgen på grund av en sysselsättning hade försvagats",
+    "comment": "Syntaxen knyter sannolikt retentus till dolor; kontrollera texten och översätt vid behov alternativt.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-022",
+    "source_paragraphs": [
+      {
+        "part": "II",
+        "source_file": "taafha1_1.docx",
+        "paragraphs": [
+          76,
+          80
+        ],
+        "printed_pages": [
+          "24",
+          "25"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-2.II-P09"
+    ],
+    "source_location": "del II, s. 24–25",
+    "source_reading": "simplex littera ... si (conjunct.) aut i ... o",
+    "proposed_reading": "ingen emendation",
+    "translation": "en enkel bokstav ... si, i, o",
+    "comment": "Si har två bokstäver; källans tryckexempel kan avse en enda typ/ligatur. Inte rättat i översättningen.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-023",
+    "source_paragraphs": [
+      {
+        "part": "II",
+        "source_file": "taafha1_1.docx",
+        "paragraphs": [
+          82
+        ],
+        "printed_pages": [
+          "25"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-2.II-P10"
+    ],
+    "source_location": "del II, s. 25",
+    "source_reading": "rectanguli ... 3 ulnas",
+    "proposed_reading": "ingen emendation",
+    "translation": "rektangel ... tre alnar",
+    "comment": "Historisk längdenhet bibehålls, ingen omräkning till SI; kvadraten konstrueras med likhet som tillägg.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-024",
+    "source_paragraphs": [
+      {
+        "part": "II",
+        "source_file": "taafha1_1.docx",
+        "paragraphs": [
+          92
+        ],
+        "printed_pages": [
+          "26"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-2.III-P02"
+    ],
+    "source_location": "del II, s. 26",
+    "source_reading": "ideam hanc intus exstructim",
+    "proposed_reading": "exstructam?",
+    "translation": "har denna föreställning uppbyggd inåt",
+    "comment": "Sannolikt skriv- eller transkriptionsfel; arbetsöversättningen följer meningen.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-025",
+    "source_paragraphs": [
+      {
+        "part": "II",
+        "source_file": "taafha1_1.docx",
+        "paragraphs": [
+          124,
+          126
+        ],
+        "printed_pages": [
+          "29"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-2.VI-P01"
+    ],
+    "source_location": "del II, s. 29",
+    "source_reading": "Idea eadem ... similem",
+    "proposed_reading": "ingen emendation",
+    "translation": "samma ... lik",
+    "comment": "Spänning mellan identitet och likhet bevaras, inte harmoniserad.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-026",
+    "source_paragraphs": [
+      {
+        "part": "II",
+        "source_file": "taafha1_1.docx",
+        "paragraphs": [
+          138
+        ],
+        "printed_pages": [
+          "31"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-2.VI-P03"
+    ],
+    "source_location": "del II, s. 31",
+    "source_reading": "inter<?>entia cogitantia",
+    "proposed_reading": "inter entia cogitantia",
+    "translation": "mellan tänkande väsen",
+    "comment": "Osäker teckenmarkör kvar i original och normalisering.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-027",
+    "source_paragraphs": [
+      {
+        "part": "II",
+        "source_file": "taafha1_1.docx",
+        "paragraphs": [
+          151
+        ],
+        "printed_pages": [
+          "31"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-3-P01"
+    ],
+    "source_location": "del II, s. 31",
+    "source_reading": "Notionibus instrumentalibus instrumentalibus",
+    "proposed_reading": "Notionibus instrumentalibus",
+    "translation": "instrumentella begrepp",
+    "comment": "Upprepning i transkription, endast en gång i svensk text.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-028",
+    "source_paragraphs": [
+      {
+        "part": "III",
+        "source_file": "faafha1.docx",
+        "paragraphs": [
+          2
+        ],
+        "printed_pages": [
+          "i"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-FRONT-F05"
+    ],
+    "source_location": "del III, s. i",
+    "source_reading": "instrumentalius",
+    "proposed_reading": "instrumentalium",
+    "translation": "instrumentella",
+    "comment": "Del III:s avvikande form är inte översatt annorlunda; kontrollera titelblad.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-029",
+    "source_paragraphs": [
+      {
+        "part": "III",
+        "source_file": "faafha1.docx",
+        "paragraphs": [
+          26
+        ],
+        "printed_pages": [
+          "33"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-3-P04"
+    ],
+    "source_location": "del III, s. 33",
+    "source_reading": "sci<?>mus",
+    "proposed_reading": "sciamus",
+    "translation": "vi redan vet",
+    "comment": "Osäker läsning i transkription, grammatiskt sannolik form.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-030",
+    "source_paragraphs": [
+      {
+        "part": "III",
+        "source_file": "faafha1.docx",
+        "paragraphs": [
+          53
+        ],
+        "printed_pages": [
+          "36"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-4-P02"
+    ],
+    "source_location": "del III, s. 36",
+    "source_reading": "ejusdem ideae paris signo; porpositionibus",
+    "proposed_reading": "partis; propositionibus",
+    "translation": "tecken för den del av samma föreställning; propositionerna",
+    "comment": "Kontextuell tolkning. Originaltryck behöver kontrolleras.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-031",
+    "source_paragraphs": [
+      {
+        "part": "III",
+        "source_file": "faafha1.docx",
+        "paragraphs": [
+          63
+        ],
+        "printed_pages": [
+          "37"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-4-P05"
+    ],
+    "source_location": "del III, s. 37",
+    "source_reading": "aequale quadratis ceterorum laterum",
+    "proposed_reading": "ingen emendation",
+    "translation": "lika med kvadraterna på de övriga sidorna",
+    "comment": "Matematiskt avses deras summa i Pythagoras sats. Svenskan ligger nära originalet; detta är en implicit summering.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-032",
+    "source_paragraphs": [
+      {
+        "part": "III",
+        "source_file": "faafha1.docx",
+        "paragraphs": [
+          77
+        ],
+        "printed_pages": [
+          "39"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-4-P09"
+    ],
+    "source_location": "del III, s. 39",
+    "source_reading": "Nam pone quod datum est in re",
+    "proposed_reading": "pone som bortom",
+    "translation": "bortom det som är givet i tinget",
+    "comment": "Alternativt krävs annan läsning. Meningen anknyter till begränsning av slutsatser utöver givna föreställningar.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-033",
+    "source_paragraphs": [
+      {
+        "part": "III",
+        "source_file": "faafha1.docx",
+        "paragraphs": [
+          95
+        ],
+        "printed_pages": [
+          "41"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-5-P02"
+    ],
+    "source_location": "del III, s. 41",
+    "source_reading": "ut sine totius operis",
+    "proposed_reading": "ut fine totius operis?",
+    "translation": "såsom hela verkets ändamål",
+    "comment": "Möjlig sammanblandning av s och f i transkriptionen. Läsningen är provisorisk.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-034",
+    "source_paragraphs": [
+      {
+        "part": "III",
+        "source_file": "faafha1.docx",
+        "paragraphs": [
+          97,
+          101
+        ],
+        "printed_pages": [
+          "41",
+          "42"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-5-P03"
+    ],
+    "source_location": "del III, s. 41–42",
+    "source_reading": "exclamaret ... Epicuri",
+    "proposed_reading": "exclamaret; Epicurus?",
+    "translation": "prisade den ... Epikuros",
+    "comment": "Grammatiskt ojämn text; bevara argumentets huvudsakliga innebörd och kontrollera faksimilet.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-035",
+    "source_paragraphs": [
+      {
+        "part": "III",
+        "source_file": "faafha1.docx",
+        "paragraphs": [
+          105
+        ],
+        "printed_pages": [
+          "42"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-5-N03"
+    ],
+    "source_location": "del III, s. 42",
+    "source_reading": "b [z]); æj tÝpw",
+    "proposed_reading": "z); grekisk fras ungefär ὡς τύπῳ",
+    "translation": "z); i stora drag",
+    "comment": "Notens markör rättad enligt originalets errata. Grekisk fras osäker.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-036",
+    "source_paragraphs": [
+      {
+        "part": "IV",
+        "source_file": "taafha2.docx",
+        "paragraphs": [
+          38
+        ],
+        "printed_pages": [
+          "44"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-5-P08"
+    ],
+    "source_location": "del IV, s. 44",
+    "source_reading": "En nubem p<r>o Ju<n>one",
+    "proposed_reading": "En nubem pro Junone",
+    "translation": "Se där ett moln i stället för Juno",
+    "comment": "Allusion på förväxling av skenbild med sökt sak; ordformen stöds av transkriptionsmarkörer.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-037",
+    "source_paragraphs": [
+      {
+        "part": "IV",
+        "source_file": "taafha2.docx",
+        "paragraphs": [
+          52,
+          56
+        ],
+        "printed_pages": [
+          "45",
+          "46"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-6-P01"
+    ],
+    "source_location": "del IV, s. 45–46",
+    "source_reading": "Hoc loco vero exponere possum, nec ... nec",
+    "proposed_reading": "[non] possum?",
+    "translation": "Här kan jag emellertid inte framställa vare sig ...",
+    "comment": "Den negativa koordineringen och satsen nec est hic necessarium talar för negativ läsning; markera för kontroll.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-038",
+    "source_paragraphs": [
+      {
+        "part": "IV",
+        "source_file": "taafha2.docx",
+        "paragraphs": [
+          84
+        ],
+        "printed_pages": [
+          "50"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-7-N03"
+    ],
+    "source_location": "del IV, s. 50",
+    "source_reading": "betrachtele ... l. c.",
+    "proposed_reading": "betrachtete ... loco citato",
+    "translation": "betraktade ... anförda ställe",
+    "comment": "Citatet översätts som det återges av Hartman; exakt tysk ordalydelse ej verifierad.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-039",
+    "source_paragraphs": [
+      {
+        "part": "IV",
+        "source_file": "taafha2.docx",
+        "paragraphs": [
+          86,
+          90
+        ],
+        "printed_pages": [
+          "50",
+          "51"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-7-N04"
+    ],
+    "source_location": "del IV, s. 50–51",
+    "source_reading": "§. 3<7>6; objectiv inhärirte",
+    "proposed_reading": "§ 376",
+    "translation": "§ 376; objektivt skulle vara inneboende",
+    "comment": "Tysk citatkontroll kvarstår.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-040",
+    "source_paragraphs": [
+      {
+        "part": "IV",
+        "source_file": "taafha2.docx",
+        "paragraphs": [
+          94
+        ],
+        "printed_pages": [
+          "51"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-ERRATA-E01"
+    ],
+    "source_location": "del IV, s. 51",
+    "source_reading": "ähnlich, leg. ähnlich",
+    "proposed_reading": "ingen synlig skillnad",
+    "translation": "ähnlich skall läsas ähnlich",
+    "comment": "Rättelselistan återger identiska former i Word-transkriptionen; möjlig förlorad typografisk skillnad.",
+    "status": "open_Q0"
+  },
+  {
+    "id": "H1804-ALT-041",
+    "source_paragraphs": [
+      {
+        "part": "IV",
+        "source_file": "taafha2.docx",
+        "paragraphs": [
+          94
+        ],
+        "printed_pages": [
+          "51"
+        ]
+      }
+    ],
+    "passage_ids": [
+      "H1804-ERRATA-E01"
+    ],
+    "source_location": "del IV, s. 51",
+    "source_reading": "Pag. 24 ipse numerus paginae falso est 32",
+    "proposed_reading": "32 [24]",
+    "translation": "s. 24, felaktigt 32",
+    "comment": "Hänvisningar använder 24, originalmarkören finns kvar.",
+    "status": "open_Q0"
+  }
+]

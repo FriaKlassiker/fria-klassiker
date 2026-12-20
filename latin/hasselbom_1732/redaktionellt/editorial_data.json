@@ -1,0 +1,70 @@
+{
+  "work_id": "hasselbom_lundmarck_1732",
+  "pilot_id": "003",
+  "stem": "Hasselbom_Lundmarck_1732",
+  "title_latin": "De gradibus cognitionis humanæ",
+  "title_swedish": "Om den mänskliga kunskapens grader",
+  "source_file": "hasselbom1732_5.pdf",
+  "source_library_id": "libfile_746ce6622ee08191b896671f812f5ad1",
+  "transcription_directory": "/workspace/scratch/1c7106723a80/tmp/hasselbom/package/Hasselbom_Lundmarck_1732_transkription_v0.1",
+  "roles": "Nicolaus Hasselbom, preses; Johannes Lundmarck, respondent",
+  "date_printed": "14 juni 1732",
+  "source_locator": "Titelblad, dedikation och trycksidor [1]–25 i den bifogade PDF-filen, PDF-sidor 1–14",
+  "introduction": [
+    "Denna arbetsöversättning gör hela den tryckta skriften tillgänglig på svenska: titelblad, dedikation och avhandlingens tio avsnitt. Den följer den bildkontrollerade transkriptionen v0.1. Texten är en första läsning för Fria Klassiker; redaktionella kommentarer och argumentrekonstruktioner är tydligt skilda från översättningen.",
+    "Avhandlingen skiljer mellan historisk, filosofisk och matematisk kunskap. Historisk kunskap innebär här att känna till vad som faktiskt förekommer; filosofisk kunskap innebär att förstå orsaker och grunder; matematisk kunskap bestämmer storheter och grader. Texten säger i § I att den följer Christian Wolff. Beskrivningen av dessa nivåer och deras inbördes förhållanden är därför utgåvans utgångspunkt, utan att förutsätta att orden har samma innebörd som i dagens ämnesindelning.",
+    "En bärande tanke är att högre kunskapsnivåer behöver de lägre. Kunskap om fakta kan ge ett fast underlag för förklaringar även när faktauppgifternas egna orsaker ännu är okända (§§ VI–VII). Matematisk bestämning ska i sin tur öka förklaringens precision och säkerhet (§§ IX–X). Samtidigt gör texten ett långtgående anspråk på att också immateriella förmågor har bestämda grader (§ VIII); detta anspråk återges och granskas som en del av argumentet.",
+    "Titelbladet anger Hasselbom som preses och Lundmarck som respondent. De två rollerna återges som källuppgifter och avgör inte ensamma frågan om textens historiska författarskap. Bibliografiska uppgifter och hänvisningar till andra verk följer den bifogade skriften; de citerade verken har inte kollationerats separat."
+  ],
+  "conventions": [
+    "Översättningen är fullständig och textnära, med modern svensk meningsbyggnad där latinets långa perioder behöver delas. Textnära översättning, läsutgåva och kommenterad utgåva bygger på samma svenska grundtext; de är inte tre oberoende översättningar.",
+    "Historisk kunskap behålls som term och förklaras som faktakännedom. Ratio återges efter funktion med grund eller förklaringsgrund, och med förnuft när en förmåga avses; causa återges med orsak. Distinkt och odistinkt behålls där textens begreppsliga åtskillnad annars riskerar att försvinna.",
+    "Numrerade avsnitt följer originalet. Svenska innehållsrubriker, förklaringar inom hakparentes, kommentarer och argumentanalyser är redaktionella tillägg. Ursprungliga hänvisningar och religiösa formuleringar återges i översättningen.",
+    "Tryckets ovanliga ord och hänvisningar rättas inte tyst. Särskilt uttrycket ignota ab ignotis i § VIII och hänvisningen till § V i § IX är bevarade och kommenterade. En osäker latinsk läsning som påverkar svenskan anges i kommentar eller direkt vid ordet.",
+    "Sidhänvisningar avser tryckets sidor, inte detta dokuments sidnummer. Första textsidan är onumrerad och betecknas därför [1]. Passage-ID:n binder samman svensk text, exakt latinsk transkription, källsida och redaktionell analys.",
+    "Handskrivna ägar- och marginalanteckningar hålls skilda från den tryckta avhandlingen. Den tidigare transkriptionens läsnoter följer med paketet; tydligt markerade luckor har inte fyllts med påhittad text."
+  ],
+  "overview": [
+    {
+      "sections": "I–III",
+      "topic": "Kunskapsgraderna och faktakännedomen",
+      "claim": "Texten introducerar tre grader och visar hur observation och experiment kan göra även dolda förhållanden tillgängliga för faktakännedom."
+    },
+    {
+      "sections": "IV–V",
+      "topic": "Att känna grunden för ett förhållande",
+      "claim": "Filosofisk kunskap kräver en förklaring eller härledning; att bara känna till att ett förhållande gäller räcker inte."
+    },
+    {
+      "sections": "VI–VII",
+      "topic": "Erfarenhet som grund för förklaringar",
+      "claim": "En förklaring kan byggas på empiriskt kända egenskaper även när deras egna orsaker ännu är okända."
+    },
+    {
+      "sections": "VIII–X",
+      "topic": "Matematisk bestämning och säkerhet",
+      "claim": "Bestämda storheter sägs finnas också hos immateriella företeelser; matematisk kunskap ska precisera och stärka filosofiska förklaringar."
+    }
+  ],
+  "process_observations": [
+    "Kunskapsorden behöver en gemensam termlista innan olika avsnitt översätts. Historica skulle annars lätt få en missvisande modern betydelse.",
+    "Kontinuerliga resonemang måste sammanföras över originalets sidgränser innan översättning. Den radtrogna texten behålls samtidigt för kontroll.",
+    "Två av tryckets egenheter visar varför språkmodellens förbättringsförslag inte automatiskt bör införas: ignota ab ignotis och hänvisningen § V.",
+    "Kritisk analys måste hållas i ett separat fält. Författarens anspråk på immateriella storheter får varken göras till ett nutida faktapåstående eller tas bort ur översättningen.",
+    "Flera AI-läsningar ger användbara jämförelser men är inte oberoende mänsklig fackgranskning. Ingen träffsäkerhetssiffra för automatiserad översättning kan räknas fram från denna pilot utan ett separat granskat jämförelsematerial."
+  ],
+  "translation_parts": [
+    "translation_hasselbom_front.json",
+    "translation_hasselbom_I_V.json",
+    "translation_hasselbom_VI_X.json"
+  ],
+  "review_status": "Samtliga förtexter och §§ I–X AI-granskade mot den latinska transkriptionen; materiella korrigeringar införda",
+  "review_findings": [
+    "D.F.F.Q.S. behålls utan obelagd upplösning.",
+    "Cohors återges försiktigt med infanteriförband, inte ett identifierat regementsnamn.",
+    "VIII:s argumentbedömning skiljer bestämd kvantitet från möjligheten att ange ett mått.",
+    "X:s argumentrekonstruktion bevarar villkoret om någon kan bevisa.",
+    "Firmissimum återges som en mycket fast grund; ska används konsekvent.",
+    "Inga materiella bortfall funna i §§ I–V; tryckets ignota ab ignotis och §V-hänvisningen är bevarade."
+  ]
+}

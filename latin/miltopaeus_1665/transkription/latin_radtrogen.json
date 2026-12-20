@@ -1,0 +1,1893 @@
+{
+  "metadata": {
+    "project": "Fria Klassiker",
+    "document_title": "De abstractione et conceptu, eorumq; usu",
+    "preses_title_form": "DN. M. MARTINO MILTOPOEO",
+    "respondent_title_form": "PETRUS SVEN. PLATINUS, Smol.",
+    "filename_name_form": "Miltopaeus (efter källfilens namn)",
+    "imprint_as_printed": "ABOÆ, Excusa â PETRO HANSONIO Acad. Typ.",
+    "date_as_printed": "In Audit. Max. 14. Oct. 1665 horis ab 8. antemerid.",
+    "version": "0.1",
+    "transcription_date": "2026-12-20",
+    "languages": [
+      "la",
+      "grc"
+    ],
+    "editorial_language": "sv",
+    "status": "AI-assisterad, visuellt bildkontrollerad arbetsversion; ingen fristående fackgranskning",
+    "source_file": "kalla/miltopaeus1665_2.pdf",
+    "source_library_id": "libfile_5473ce8a31208191b80b416973c0999a",
+    "source_sha256": "54d6049e03fb529d5ea7d2a41793f160e0790fff2444c74424738e1ab9fa27cb",
+    "pdf_page_count": 14,
+    "surface_count": 26,
+    "surfaces_with_printed_text": 25,
+    "numbered_sections": "I–XL",
+    "chapter_map": [
+      {
+        "heading": "Προαύλιον.",
+        "source_page": "[1]",
+        "sections": "I–III"
+      },
+      {
+        "heading": "I: DE ABSTRACTIONE",
+        "source_page": "[3]",
+        "sections": "IV–XXIV"
+      },
+      {
+        "heading": "USUS:",
+        "source_page": "[14]",
+        "starts_at_section": "XXII"
+      },
+      {
+        "heading": "II. DE CONCEPTU.",
+        "source_page": "[16]",
+        "sections": "XXV–XL"
+      },
+      {
+        "heading": "USUS.",
+        "source_page": "[23]",
+        "starts_at_section": "XL"
+      }
+    ],
+    "pagination": "Saknar tryckt paginering. [1]–[24] är redaktionella löpnummer efter titelbladets baksida.",
+    "extent": "Titelblad, blank titelverso, avhandlingens textsidor [1]–[23] och avslutande lyckönskningar [24].",
+    "editorial_note_count": 50,
+    "conventions": [
+      "Trycket saknar sidnummer. Textsida [1]–[24] är redaktionella löpnummer, alltid inom hakparentes. Varje yta har också en hänvisning till PDF-sida och vänster/höger del av uppslaget. Titelbladets baksida saknar egen text; genomslaget från titelbladet återges inte på nytt.",
+      "Originalets stavning, böjningsformer, förkortningar, æ/œ, & och synliga diakritiska tecken har behållits. Oväntade men tydligt läsbara ordformer har inte rättats tyst. Kapitäler återges med versaler. Långt s (ſ) återges som s och rena typografiska ligaturer som st och ct med separata bokstäver.",
+      "Förkortningsstreck återges med makron eller tilde, exempelvis nō och considerãtur. Former som q;, q́;, q̀;, ꝰ och ℞. bevaras där de lästs i trycket. Läsnoterna anger möjliga upplösningar. Grekiska uttryck och indelningsbokstäver återges med grekiska tecken.",
+      "⟦ord?⟧ betyder osäker läsning eller preliminärt läsförslag; markeringen kan även avse en bokstav eller ett skiljetecken. ⟦oläsligt⟧ betyder att en säker transkription inte har kunnat ges. Handskrifter och stämplar redovisas separat från den tryckta texten.",
+      "Word- och PDF-versionerna sammanför prosans rader inom varje textsida. Vid originalets sidgränser behålls avbrutna ord. Titelblad och verser behåller sin radindelning. TXT och JSON bevarar originalets rader och radavstavningar; dokumenterade ordbrott utan bindestreck sammanförs endast i läsversionen.",
+      "Kustoder (ord eller stavelser som annonserar nästa sida) och arksignaturer anges separat. Ornament, linjefyllnader och variationer i stilgrad återges inte. Kursiv, antikva och fraktur skiljs inte systematiskt i transkriptionens typografi. Avstavning återges med vanligt bindestreck.",
+      "Den bifogade PDF:ens tryckta text är transkriberad till slutet, inklusive den avslutande lovprisningen och lyckönskningstexterna. De äldre bibliografiska hänvisningarna lämnas i sin tryckta form; deras källor har inte identifierats eller verifierats externt i denna arbetsversion."
+    ],
+    "review": "Samtliga uppslag har lästs visuellt, svåra ställen även i förstoring. Sidövergångarna har kontrollerats. Markerade läsningar kräver fortsatt kontroll."
+  },
+  "pages": [
+    {
+      "pdf_page": 1,
+      "side": "single",
+      "printed_page": null,
+      "label": "Titelblad",
+      "blocks": [
+        {
+          "type": "heading",
+          "lines": [
+            "Q. F. F. Q. S."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "DISSERTATIO PHILOSOPHICA",
+            "De",
+            "ABSTRACTIONE",
+            "ET CONCEPTU,",
+            "EORUMq; USU,",
+            "Quam",
+            "Consensu & adprobatione Amplissimæ Facult.",
+            "Phil. in Reg. Acad. Aboënsi;",
+            "PRÆSIDE",
+            "VIRO Præclarissimo",
+            "DN. M. MARTINO MILTOPOEO,",
+            "Eloq. Prof. Ordinario, fautore & promotore",
+            "suo ætatem colendo;",
+            "Ad publicum Examen defert, MAGISTERII PHILOSOPHICI",
+            "honores aditurus",
+            "PETRUS SVEN. PLATINUS, Smol.",
+            "S. R. M. Stip.",
+            "In Audit. Max. 14. Oct. 1665 horis ab 8. antemerid.",
+            "ABOÆ,",
+            "Excusa â PETRO HANSONIO Acad. Typ."
+          ]
+        }
+      ],
+      "catchword": "",
+      "signature": "",
+      "marginalia": [
+        {
+          "kind": "stamp",
+          "position": "Övre vänstra hörnet",
+          "text": "Upsala U.",
+          "status": "Stämpel, inte en del av den ursprungliga titeltexten."
+        },
+        {
+          "kind": "handwritten",
+          "position": "Övre högra hörnet",
+          "text": "⟦Cf.?⟧ Nec ad ⟦partem?⟧ Nominalium\nvel Realium pertinet ⟦oläsligt⟧.",
+          "status": "Preliminär deltranskription av handskriven marginalanteckning. Inledningen, ordet efter ad och sluttecknet är osäkra."
+        },
+        {
+          "kind": "handwritten",
+          "position": "Övriga ställen på titelbladet",
+          "text": "1; ⟦oläsligt⟧",
+          "status": "Svaga blyertsanteckningar finns under stämpeln och i nedre högra hörnet; därutöver en sned streckmarkering. De har inte kunnat läsas säkert i sin helhet."
+        }
+      ],
+      "notes": [
+        {
+          "id": "M1665-titel-01",
+          "anchor": "MARTINO MILTOPOEO; PETRUS SVEN. PLATINUS",
+          "reason": "Titelbladet skiljer preses från respondent. Namnformen MILTOPOEO återges som tryckt; filnamnets Miltopaeus följer den bifogade källfilens benämning. Patronymikonförkortningen SVEN. lämnas outvecklad."
+        },
+        {
+          "id": "M1665-titel-02",
+          "anchor": "Handskriven marginalanteckning",
+          "reason": "Läsningen Nec ad … Nominalium / vel Realium pertinet … är preliminär. Anteckningen är senare tillförd och hålls skild från avhandlingens tryckta text."
+        }
+      ],
+      "source_id": "M1665-titel"
+    },
+    {
+      "pdf_page": 2,
+      "side": "left",
+      "printed_page": null,
+      "label": "Titelbladets baksida",
+      "blocks": [],
+      "catchword": "",
+      "signature": "",
+      "marginalia": [],
+      "notes": [],
+      "surface_note": "Ingen egen tryckt text. Spegelvänt genomslag av titelbladets tryck syns i skanningen; detta har inte transkriberats en andra gång.",
+      "source_id": "M1665-titelverso"
+    },
+    {
+      "pdf_page": 2,
+      "side": "right",
+      "printed_page": "[1]",
+      "label": "Textsida [1]",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "D. CALOV. GNOST. part. 1. c. 5. can.",
+            "2. p. m. 16."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "Abstractione consequimur ve-",
+            "ritatem: conceptu posside-",
+            "mus eandem."
+          ]
+        },
+        {
+          "type": "heading",
+          "lines": [
+            "Προαύλιον."
+          ]
+        },
+        {
+          "type": "heading",
+          "lines": [
+            "§",
+            "I."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "DE Abstractione & conceptu,",
+            "ex verbis supra citatis occasione",
+            "sumptâ, acturus; animam no-",
+            "stram vi intelligendi gaudere, &",
+            "multa distinctè cognoscere pos-",
+            "se cum Philosophis facilè sup-",
+            "pono: de eo nec dubitans quin",
+            "in rebus ipsis detur aptitudo quædam, qua res sub con-",
+            "ceptu proprio intellectui nostro repræsentari, eumq́; in",
+            "cognitione mensurare, aptæ natæ sunt. Si quis enim",
+            "res omnes in naturâ existentes mentis examinet truti-",
+            "nâ, cognoscibiles eas deprehendet singulas. Datur e-",
+            "nim ens increatum, sed eius quoq; cognoscibilitas,",
+            "quod â posteriori ex actuali Gentilium cognitione & tot",
+            "eorum de Deo rebusq́; divinis, effatis, ut alia mittam, sa-",
+            "tis liquet. dantur quoq́; entia creata, sed non nisi cogno-"
+          ]
+        }
+      ],
+      "catchword": "scibilia",
+      "signature": "A",
+      "marginalia": [],
+      "notes": [
+        {
+          "id": "M1665-p01-01",
+          "anchor": "Textsida [1]",
+          "reason": "Trycket saknar sidnummer. Nummer inom hakparentes är redaktionella löpnummer för textytorna efter titelbladets baksida; de är inte tryckta pagineringssiffror."
+        },
+        {
+          "id": "M1665-p01-02",
+          "anchor": "Προαύλιον.",
+          "reason": "Den grekiska inledningsrubriken återges med grekiska bokstäver. Den har inte ersatts med en svensk rubrik."
+        },
+        {
+          "id": "M1665-p01-03",
+          "anchor": "D. CALOV. GNOST. part. 1. c. 5. can. 2. p. m. 16.",
+          "reason": "Den tryckta källhänvisningen står före det inledande citatet. Förkortningarna lämnas outvecklade; hänvisningen är inte externt verifierad."
+        }
+      ],
+      "source_id": "M1665-p01"
+    },
+    {
+      "pdf_page": 3,
+      "side": "left",
+      "printed_page": "[2]",
+      "label": "Textsida [2]",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "scibilia, quod experientia ipsa satis comprobat. undè e-",
+            "tiam est quod intellectus dicitur intelligendo omnia fieri,",
+            "non quidem essentialiter & secundum esse reale, quasi res",
+            "ipsa materialitèr accepta in intellectum mutaretur, ita",
+            "namq́; intellectus intelligendo lapidem, fieret lapideus;",
+            "sed idealitèr & per modum, ut loquitur B. Sperlingius,",
+            "Syn Anthrop. p. m. 38: similitudinis & receptionis specierum,",
+            "quia species spiritales, entia extra mentem repræsen-",
+            "tantes, recipit."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "II: Res a. nō tantū cognoscibiles sunt, sed etiam intel-",
+            "lectum nostrum in cognitione sui, ut supra dictum est,",
+            "mensurant. Quod mensuræ genus Gutkius hab. princ.",
+            "primor. p. 1. c. 4. th. 1. Geilfusius intell. pag. m. 53.",
+            "fundamentale vocant. Transcendentalitèr quidem",
+            "res (quo etiam intellectus entitativè, liceat nobis Philoso-",
+            "phica tractantibus cum Philosopis loqui, consideratus spectat)",
+            "veræ sunt, quando congruunt cum intellectu & quidem",
+            "divino, prout nempè hic præscindit ab istis modis deter-",
+            "minationibus cognoscendi & normandi: ut ex Schrafio",
+            "loquitur Exc. Thuronius, comp. Met. p. 123. intellectus",
+            "verò humanus in cognoscendo verus est, quando ipsi",
+            "rei conformatur; quod tum contingit, quando intel-",
+            "lectus rem intra se concipit idealitèr, pro ut realitèr",
+            "in se est & statu suo objectivo. intellectus proindè hu-",
+            "manus veritatis in cognoscendo mensura cōstitui nequit,",
+            "quia 1. falli potest; at mensura erit infallibilis, alias ab",
+            "errore id non erit immune, quod ex eâ tanquam princi-",
+            "pio educitur. imo 2. intellectus seu potius idea intel-",
+            "ligibilis esse suum habet â re, dependentiâ scilicet obje-",
+            "ctiva, non verò res ab intellectu. Rectè enim Philo-",
+            "sophus: Non propterea quod nos putamus te album esse, tu al-",
+            "bus es, sed propterea quod tu albus es, nos qui dicimus, verum"
+          ]
+        }
+      ],
+      "catchword": "dicimus",
+      "signature": "",
+      "marginalia": [],
+      "notes": [
+        {
+          "id": "M1665-p02-01",
+          "anchor": "nō tantū; cōstitui",
+          "reason": "Tryckta förkortningsstreck återges här med makron. Upplösningsförslag: non tantum; constitui. Upplösningarna har inte ersatt de förkortade formerna i transkriptionen."
+        },
+        {
+          "id": "M1665-p02-02",
+          "anchor": "Schrafio",
+          "reason": "Så läses namnet i trycket, även i förstoring. Ingen normalisering till en annan namnform har gjorts."
+        },
+        {
+          "id": "M1665-p02-03",
+          "anchor": "cum Philosopis loqui",
+          "reason": "Trycket läses Philosopis, utan h efter p. Formen har behållits som ett sannolikt tryckfel; ingen tyst rättelse till Philosophis har gjorts."
+        }
+      ],
+      "source_id": "M1665-p02"
+    },
+    {
+      "pdf_page": 3,
+      "side": "right",
+      "printed_page": "[3]",
+      "label": "Textsida [3]",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "dicimus. 3: res fierent mutabiles & ad nostrum concipi-",
+            "endi modum sese accōmodarent: quod absurdum. sed",
+            "ad institutum propius."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "III: Cum verò intellectus noster res omnes in individuis",
+            "cognoscere nequeat, partim quod hæc respectu nostri in-",
+            "finita sint, nemo enim fuit, qui omnia individua enume-",
+            "rare potuit, nec erit: partim quod pleraq; concreta &",
+            "composita sint, ubi uni plurima coniunguntur: undè e-",
+            "tiam multiplices variosq́; involvunt conceptus, & men-",
+            "ti nostræ confusè se offerunt: distinctè proindè ut con-",
+            "cipiantur, in subsidium vocandæ sunt intellectus no-",
+            "stri operationes, ABSTRACTIO scilicet, quâ rem â",
+            "re præcisam dum apprehendimus, veritatem, ut supra D.",
+            "Calovius, consequimur; & CONCEPTUS, quo dum",
+            "scibile in mente (cum hæc, res ipsas intuendo, nec",
+            "penetret, nec easdem cognoscendo sibi immittat) repræ-",
+            "sentatur, veritatem possidemus. Hanc ergò de Abstra-",
+            "ctione & conceptu materiam loco speciminis publici ad",
+            "mandatum Amplissimæ Facultatis Philosophicæ, sub incu-",
+            "dem disputationis revocare animus mihi est. Sit itaq;",
+            "BONO cum DEO"
+          ]
+        },
+        {
+          "type": "heading",
+          "lines": [
+            "I: DE ABSTRACTIONE"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "IV: Abstractio dicitur ab abstrahendo: abstrahere ve-",
+            "rò generatim, secundum Scheiblerum op. Log., p. m.",
+            "25. est nihil aliud quam apprehendere vel cognoscere unum sine",
+            "alio. vel secundum Red. Baranzanum: part. 1. sum.",
+            "phil. disp. 3. q. 3. Abstrahere est terminare cognitionem ad",
+            "unum, non cognitis his, quæ cum eo sunt coniuncta."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "V: Abstractio, de quâ hic primariò agendum;",
+            "non est 1: Grammatica, secundum quam ex quorun-",
+            "dam opinione abstractum dicitur esse nomen substan-",
+            "tivum; concretum verò adjectivum. Hanc acceptio-"
+          ]
+        }
+      ],
+      "catchword": "nem",
+      "signature": "B 2",
+      "marginalia": [],
+      "notes": [
+        {
+          "id": "M1665-p03-01",
+          "anchor": "B 2 (arksignatur)",
+          "reason": "Signaturen läses B 2. Den har inte justerats utifrån en förväntad signaturföljd. Det föregående uppslagets sista ord och denna sidas första ord ansluter till varandra."
+        },
+        {
+          "id": "M1665-p03-02",
+          "anchor": "accōmodarent",
+          "reason": "Tryckt nasalstreck bevarat. Upplösningsförslag: accommodarent."
+        }
+      ],
+      "source_id": "M1665-p03"
+    },
+    {
+      "pdf_page": 4,
+      "side": "left",
+      "printed_page": "[4]",
+      "label": "Textsida [4]",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "nem falsam, impertinentem & ab usu remotam judicat",
+            "B. Meisnerus phil. sob. p. I. s. 4. c. 5. p. m. 1069. partim",
+            "propterea, quod vocabulum Christi redemptoris, me-",
+            "diatoris &c. ex eorum opinione non sit concretum,",
+            "cum adjectivum non sit, contra Theologorum placita:",
+            "partim etiam hoc nomine, quod in categoriâ substan-",
+            "tiarum nulla darentur concreta, sed mera abstracta, con-",
+            "tra communem Philosophorum sententiam. Nec 2:",
+            "Logica, prout scilicet in scholis communitèr tradi so-",
+            "let, quâ abstractum formam simplicem absq́; connota-",
+            "tione subjecti significat, ut temperantia &c. cui oppo-",
+            "nitur concretum, quod formam cum subjecto conno-",
+            "tat. Estq́; interdum substantivum, ut homo: inter-",
+            "dum adjectivum ut doctus, albus &c. Hæc abstractio",
+            "dicitus aliàs prædicationis, v. G. fortitudo est virtus,",
+            "Physica est scientia, &c. quæ propositiones dicuntur lo-",
+            "gicis prædicationes in abstracto."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "VI: Nec 3. Physica, quæ est distractio & realis quæ-",
+            "dam separatio (ab illâ abstractione, cujus mentio §.",
+            "XIX fit, distincta) quâ V. G. anima â corpore separata,",
+            "ramus ab arbore dissectus &c. dicuntur abstracta. Nec",
+            "4. Theologica, (quam Mejerus Gnost. p. m. 144. Scho-",
+            "lasticam dicere mavult, etsi B. Meisnerus Ph. sob. p.",
+            "m. 1078. quem Valentinus Frommius Gnost. p. 41. se-",
+            "quitur, inter has duas abstractiones distingvat) quâ",
+            "Theologi abstracta naturarum ab abstractis personæ in",
+            "loco de filio Dei distingvunt. Nec 5: Sensualis, speciei",
+            "scilicet sensibilis ab objecto sensitivo, quâ sensus suum",
+            "apprehendunt objectum, cœteris, quæ ei adhærent,",
+            "dimissis, sic v. g. oculus colorem pomi ab ejusdem o-",
+            "dore & sapore abstrahit, quia his minimè perceptis sen-",
+            "tit illum; odoratus vice versâ â reliquis abstrahit odo-",
+            "rem, quem percipit tantum."
+          ]
+        }
+      ],
+      "catchword": "VII:",
+      "signature": "",
+      "marginalia": [],
+      "notes": [
+        {
+          "id": "M1665-p04-01",
+          "anchor": "dicitus aliàs prædicationis",
+          "reason": "Sista bokstaven i dicitus ser ut som s, inte r, i förstorad bild. Formen bevaras som ett sannolikt tryckfel för dicitur."
+        }
+      ],
+      "source_id": "M1665-p04"
+    },
+    {
+      "pdf_page": 4,
+      "side": "right",
+      "printed_page": "[5]",
+      "label": "Textsida [5]",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "VII: Sed 6. intellectualis, non tam Negativa, per quam",
+            "cognoscimus rem remotione eorum, quæ non insunt",
+            "eidem, ut: arbor non est leo. Quæ indagandi conceptum",
+            "formalem ratio cum primis locum habet in ente perfectissimo,",
+            "nec non entibus infimæ conditionis, quando facilius est dicere,",
+            "ut loquitur D. Calovius Gnost. p. m. 14. quid non sint,",
+            "quam statuere quid sint; Quam Præcisiva, quâ intellectus",
+            "ex duobus vel pluribus sive conjuncta sint, sive non,",
+            "alterum distinctæ cognitionis gratiâ tantùm apprehēdit."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "VIII: Abstractionis hujus Synonyma sunt: Abstractum",
+            "sed nominalitèr acceptum; Separatio, terminus in foro",
+            "Philosophico non adeò usitatus; addunt alij præcisionem,",
+            "quod tamen M. Mejerio Gnost. p. m. 147. placet mi-",
+            "nus: abstractionem enim præcisione latiorem dicit. se-",
+            "quitur abstractionis ratio formalis:"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "IX: Abstractio est operatio intellectus, quâ",
+            "res â re præcisa liberatur â conditionibus indi-",
+            "viduantibus vel imperfectionibus accidētalibus,",
+            "& ê statu singulari in universalem vel eminen-",
+            "tem deducitur, ut distinctè cognoscatur."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "X: Conceptus in datâ definitione latior est operatio in-",
+            "tellectus. Hæc enim non tantum de essentiâ, ut ex",
+            "effectu patet, abstractionis est, sed etiam eâ latior, plu-",
+            "ribusq́; quam abstractioni, utpotè apprehensioni rei-",
+            "scibilis conveniens. Conceptus verò Strictior desumitur",
+            "α. â principio, quod est intellectus. β. ab objecto, quod ens",
+            "est, sed generalissimè accipiendum; per abstractionem e-",
+            "nim considero privationem non considerato subjecto.",
+            "γ: ab Effectu, qui est vel immediatus vel mediatus; uterq́;",
+            "in definitione exprimitur. δ. â Fine, distinctâ scilicet di-",
+            "stinctorum cognitione. confer Mejerum in Gnost. p.",
+            "147. hæc fusius persequentem."
+          ]
+        }
+      ],
+      "catchword": "XI:",
+      "signature": "",
+      "marginalia": [],
+      "notes": [
+        {
+          "id": "M1665-p05-01",
+          "anchor": "apprehēdit; accidētalibus",
+          "reason": "Nasalstreck bevarade. Upplösningar: apprehendit respektive accidentalibus."
+        }
+      ],
+      "source_id": "M1665-p05"
+    },
+    {
+      "pdf_page": 5,
+      "side": "left",
+      "printed_page": "[6]",
+      "label": "Textsida [6]",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "XI. Hujus abstractionis beneficio ideam in latissimo",
+            "(adæquato tamen) conceptu eruimus, ut rem sub pro-",
+            "prio conceptu sistamus. idea autem h. l. nihil est aliud",
+            "quam ratio ab intellectu concepta, in intellectu quod-",
+            "dam multis commune exhibens: Et rem in ideâ consi-",
+            "derare est in universali & definitivè eandem expende-",
+            "re. Quod priusquam fieri possit, ab intellectu nostro",
+            "duo adhiberi debent media. 1: Comparatio multorum Sin-",
+            "gularium. 2: abstractio præcisiva naturæ communis à differen-",
+            "tijs contrahentibus. Notum namq́; est ex Habitu primo-",
+            "rum principiorum, rerum quandam proportionem,",
+            "quâ res propter summam affinitatem ad se invicem",
+            "referuntur, citra controversiam dari. de creaturarum",
+            "proportione non dubitatur, cum ad se invicem refe-",
+            "rantur tum ratione propriarum quidditatum, tum rati-",
+            "one quidditatum omnibus communium. Vide Ge-",
+            "ilf. intell. p. 17. & 18. Proportionem verò inter creato-",
+            "rem & creaturam arguunt communia prædicata, quæ",
+            "utriq́; insunt & attribuuntur, qualia sunt: Ens, u-",
+            "num, verum, bonum, causa, substantia, &c. Creatu-",
+            "ra enim creatori nec omninò dissimilis (sic enim non Ens",
+            "esset) nec eidem planè similis est. Hæc proportio oc-",
+            "casionem & fundamentum præbet illi comparationi,",
+            "quam intellectus noster inter singularia in formatione",
+            "universalis conceptus instituit; dum enim plura singu-",
+            "laria inter se confert, hæc in aliquo convenientiam",
+            "& affinitatem inter se habere animadvertit, quam dum",
+            "abstrahit, cœteris omnibus quæ in singularibus inveni-",
+            "untur, ut: materiâ, accidentibus, loco, tempore, &c.",
+            "prætermissis, naturam quandam communem habet.",
+            "Confer §. XXXII"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "XII: Sed res ad se invicem conferentes deprehendi-"
+          ]
+        }
+      ],
+      "catchword": "mus",
+      "signature": "",
+      "marginalia": [],
+      "notes": [],
+      "source_id": "M1665-p06"
+    },
+    {
+      "pdf_page": 5,
+      "side": "right",
+      "printed_page": "[7]",
+      "label": "Textsida [7]",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "mus â plerisq́; abstrahi posse universalem conceptum:",
+            "dari tamen rem maximè singularem animadvertimus",
+            "de quâ ideam aliquam universalem,(ad quam illæ res",
+            "tantum, ut ante dictum est, aptæ sunt, quibus non re-",
+            "pugnat multiplicabilitas) formare non possumus ob de-",
+            "fectum scilicet conditionum singularium ex summâ simplicitate:",
+            "ob negationem signi formalis entis infiniti formalitatem repræ-",
+            "sentantis sufficienter ex perfectione ab intellectu finito incompre-",
+            "hensibili: ob deniq́; repugnantiam communitatis ad multa & u-",
+            "niversales conceptus ex unitate simplicissimâ: vide D. Calovium",
+            "Gnost. p. 14. & Nol. p. 79. res hæc singularissima Deus",
+            "est, qui tamen conceptu aliquo est exprimendus, & â",
+            "nobis, quoad fieri potest, cognoscendus, non quidem",
+            "tantum, ut intellectus omnia scire desiderantis, satis-",
+            "fiat desiderio, sed etiam ut creatura creatorem suum",
+            "non ignoret. Quando verò hujus ideam menti sistere",
+            "intendimus, in statum eminentiæ eandem ratione re-",
+            "præsentationis intellectualis oportet evehamus, ut",
+            "nempè omnes ab eo imperfectiones removeamus, per-",
+            "fectiones verò eminentissimâ ratione ipsi adscribamus",
+            "& adsignemus. Rectè proindè definita est abstractio disjunctè,",
+            "quod sit rei singularis in statum universalem vel eminentem de-",
+            "ductio. Quam ob caussam D. calovius & Mejerus ide-",
+            "am distingvunt in universalem, quæ â singularibus, in",
+            "quibus multiplicatur, præscindit; & singularissimam, cum",
+            "repugnantiâ communitatis ad plura. quomodo v.",
+            "hæc de Deo idea per analogiam sc. conficienda sit, vi-",
+            "deantur Gutkius, hab. prim. princ. p. Gen. c. 4. Th.",
+            "4. Val. Frommius Gnost. p. 55. & Mejerus. Sed in his",
+            "& similibus caute & sobriè, monitore eodem Frommio,",
+            "versemur, ne quid rebus divinis & mysticis stolidè affingamus."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "XIII: Ex his, quæ adducta sunt, patet, abstractio-"
+          ]
+        }
+      ],
+      "catchword": "nem",
+      "signature": "",
+      "marginalia": [],
+      "notes": [],
+      "source_id": "M1665-p07"
+    },
+    {
+      "pdf_page": 6,
+      "side": "left",
+      "printed_page": "[8]",
+      "label": "Textsida [8]",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "nem, de quâ hic agimus, non esse 1: sensus cōmunis,",
+            "hic enim â differentijs singularibus naturam commu-",
+            "nem nunquam secernit, nec eandem in plures ejusdem",
+            "rationis multiplicat. Nec 2: Phantasiæ, cum hæc in",
+            "singularibus sempèr versetur, dum hoc cum illo com-",
+            "ponit, & hoc ex illo separari aut quasi nasci fingit. Nec",
+            "3: potentiarum appetentium, voluntatis aut appetitus sensitivi:",
+            "quia voluntas unum relicto altero non percipit cogno-",
+            "scendo per abstractionem, ut intellectus; sed appetit",
+            "tantum unum relicto altero per electionem & aversati-",
+            "onem. deindè appetimus res pro ut sunt in seipsis, ap-",
+            "prehendimus autem ut sunt in nobis. Nec 4: rei in-",
+            "telligibilis productio; nam abstractio, verba sunt Henrici",
+            "Nicolai, Tract. de cogn. hum. §. 8. cit. Mejero, est rei",
+            "cognoscendæ (non productio, sed) ab omni cognoscendi im-",
+            "pedimento intellectualis defæcatio; Et medium quoddam,",
+            "quo producitur species intelligibilis, non res ipsa; a-",
+            "liàs Deus E. G. produceretur, quando cognoscitur.",
+            "Quod absurdum. Nec 5: Formalis rei ratio; hæc enim",
+            "rei intrinseca; abstractio verò secus."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "XIV: Nec 6: Principium disciplinas constituens, & à se",
+            "invicem primariò distinguens: abstractio enim nihil est",
+            "aliud quam externum objecti formalis scientifici in-",
+            "dicium, quod â posteriori tantum illud limitat, non â",
+            "priori & formalitèr constituit. Rectè proindè Gut-",
+            "kius: hab. prim. prin. p. spec. c. 5. th. 2. & disp. 2. de",
+            "nat. objecti Ax. 3. Abstractio non est causa formalis objecti, sed",
+            "externum saltem indicium objecti constituti. Hæc enim, verba",
+            "sunt Geilfusij intell. p. 61. tanquam mentis functio pura non",
+            "constituit objectum, nec id ab affectionibus & speciebus distingvit",
+            "(objectum enim E. G. Metaphysicæ abstractum est se-",
+            "cundum indifferentiam, sed eodem modo adfectiones,"
+          ]
+        }
+      ],
+      "catchword": "unum",
+      "signature": "",
+      "marginalia": [],
+      "notes": [
+        {
+          "id": "M1665-p08-01",
+          "anchor": "cōmunis",
+          "reason": "Nasalstreck bevarat; upplöst communis."
+        }
+      ],
+      "source_id": "M1665-p08"
+    },
+    {
+      "pdf_page": 6,
+      "side": "right",
+      "printed_page": "[9]",
+      "label": "Textsida [9]",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "unum verum, bonum &c.) sed est medium, quo eruimus",
+            "objectum. Scientiæ ergo distinguendæ per subjecta sunt, ut ha-",
+            "bet B. Sperl. med. de subt. p. 67. non per diversos abstra-",
+            "hendi modos: subjecta ipsis dant essentiam, dant differentiam;",
+            "ubi spectanda duo, materiale & formale: hoc dat esse rei, dat",
+            "distingvi. imo: sub unâ abstractione multæ comprehen-",
+            "duntur scientiæ, (ut in Mathesi) quæ eundem habent",
+            "abstractionis modum. Et quamvis abstractio scientias",
+            "aliquo modo discernat, non tamē easdem propterea con-",
+            "stituit, nam risibilitas & loquela hominem â bruto di-",
+            "scernunt, non tamen hominem constituunt formalitèr."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "XV: Abstractio, quoad naturam objectorum, (aliàs e",
+            "nim, & fortè non incommodè, in eam quæ est rerum",
+            "vel disciplinarum cum Alstedio in genere dispesci pos-",
+            "set, conf. §. XXII) constitui solet quadruplex: vel e-",
+            "nim Abstrahit 1. secundum indifferentiam; estq́; Metaphysicæ:",
+            "vel 2. secundum essentiam; estq́; pneumaticæ: vel 3. â materi-",
+            "â signatâ seu singulari; estq́; Physicæ: vel 4. â materiâ singu-",
+            "lari simul & universali; estq́; Mathesios. alijs placet hæc",
+            "divisio: Abstractio alia est secundum rem seu essentiam,",
+            "ut Pneumatica: Alia secundum rationem, quæ iterum est",
+            "vel 1. secundum indifferentiam, ut Metaphysica: vel 2. â ma-",
+            "teriâ signatâ seu singulari ut Physica: vel 3. â materiâ sin-",
+            "gulari & universali, ut Mathematica: Addunt recentio-",
+            "res 4. eam, quæ secundum universale subjectum est, & di-",
+            "citur Ethica."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "XVI. Ut autem inoffenso hic progrediamur pede,",
+            "prænotandum est, quid sit secundum rem abstrahere,",
+            "& quid secundum rationem. Abstrahimus proindè se-",
+            "cundum rem, quando conceptus rei objectivus in ma-",
+            "teriâ non inest; id est: quando materiam planè excludi-",
+            "mꝰ, eamq́; in nullo objecti statu admittimus. Secundum"
+          ]
+        }
+      ],
+      "catchword": "ratio-",
+      "signature": "B",
+      "marginalia": [],
+      "notes": [
+        {
+          "id": "M1665-p09-01",
+          "anchor": "tamē",
+          "reason": "Nasalstreck bevarat; upplöst tamen."
+        },
+        {
+          "id": "M1665-p09-02",
+          "anchor": "e / nim",
+          "reason": "Trycket bryter enim efter e utan synligt bindestreck. Den radtrogna texten bevarar detta; i löpande lästext kan ordet sammanföras till enim."
+        },
+        {
+          "id": "M1665-p09-03",
+          "anchor": "excludi- / mꝰ",
+          "reason": "Upphöjt us-tecken återgivet med ꝰ (U+A770). Den upplösta ordformen är excludimus."
+        }
+      ],
+      "reading_join_overrides": [
+        {
+          "from": "e nim",
+          "to": "enim"
+        }
+      ],
+      "source_id": "M1665-p09"
+    },
+    {
+      "pdf_page": 7,
+      "side": "left",
+      "printed_page": "[10]",
+      "label": "Textsida [10]",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "rationem verò, quando conceptus rei objectivus in ma-",
+            "teria non consideratur. Undè patet mediam inter",
+            "has duas species non dari, nulla enim abstractio fit se-",
+            "cundum rem & rationem simul; hæc n. materiam &",
+            "prorsus excluderet, quia secundum rem esset; & non",
+            "excluderet, quia secundum rationem esset: quod con-",
+            "tradictionem infert."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "XVII: Abstractio Pneumatica (aliàs absoluta, secundum",
+            "rem seu essentiam) immateriales sibi tantum vendicat",
+            "conceptus, materiam non saltem non supponentes,",
+            "sed etiam planè respuentes. Et hâc ratione abstracta",
+            "dicuntur illa, quæ in naturâ suâ omnem materiam",
+            "planè respuunt, quo modo spiritus est abstractus.",
+            "Veritatis proindè punctum non attingunt illi, qui ab-",
+            "stractionem secundum rem & rationem simul Pneu-",
+            "maticæ assignant: præter enim id, quod talis ab-",
+            "strahendi modus non detur, ut § XVI evictum est:",
+            "contradictorium est considerare tantum spiritus, & ta-",
+            "men abstrahere secundum rationem â materiâ, id est:",
+            "admittere conceptus rebus materiatis convenientes:",
+            "Quomodo enim Pneumatica, quæ Spiritus tantum con-",
+            "siderat ab eo, quod sub objectum ejus non cadit, abstra-",
+            "here potest? imo; non desunt philosophi (inter quos",
+            "est etiam Paulus Voëtius) qui negant in Pneumaticis",
+            "dari abstractionem secundum essentiam â materiâ, ideò,",
+            "quia hæc in spiritu præsertim infinito, nec sit, nec fu-",
+            "erit, nec conjungi cum eo unquam possit. Si tamen",
+            "phrasis illa adhibebitur, accipi debet non Privativè, pro-",
+            "ut denotat rei â materiâ, quam habet, separationem;",
+            "Sed Negativè, prout designat separationem rei â mate-",
+            "riâ illi prorsus repugnante. ut in Theol. nat. habet",
+            "Mejerus Disp. 4: probl. 5."
+          ]
+        }
+      ],
+      "catchword": "XVIII",
+      "signature": "",
+      "marginalia": [],
+      "notes": [],
+      "source_id": "M1665-p10"
+    },
+    {
+      "pdf_page": 7,
+      "side": "right",
+      "printed_page": "[11]",
+      "label": "Textsida [11]",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "XVIII: Abstractio Metaphysica seu secundum indiffe-",
+            "rentiam (transcendentalem sc. non prædicamentalem, quæ",
+            "novum abstractionis modum non facit, ut loquitur",
+            "Geilfusius intell. p. m. 97.) tales sibi vendicat conce-",
+            "ptus, qui in formali suâ ratione materiam non invol-",
+            "vunt, sed indifferentèr communes sunt rebus materiâ",
+            "carentibus eâq́; præditis: ita Ens v. G. abstrahitur ple-",
+            "neq́; immune est conditionibus ad determinatam quid-",
+            "ditatem restringentibus, & sub notione generalissimâ",
+            "tantum concipitur, ut tamen & immateriatis, Spiriti-",
+            "bus scilicet & materiatis, utpotè homini, equo, cani",
+            "&c. conveniat. Conceptus proindè Entis non est ab-",
+            "stractus secundum rem & rationem simul, ut quidam",
+            "acritèr contendunt, obstat enim communitas illa entis, quâ",
+            "etiam ad ipsa materialia accõmodatur, ut loquitur B. Scharf.",
+            "Theor. Transc. p. m. 133. itemq́; illa non repugnantia entis",
+            "ed materiam. si enim metaphysica secundum rem â ma-",
+            "teriâ abstraheret, tum prorsus excluderet materiam, ut",
+            "ex supra positis patet; sed conceptus entis objectivus in",
+            "inferioribus suis, quorum plurima v. g. cœlum, homo,",
+            "bestia, &c. materiata sunt, intimè imbibitur; materia",
+            "proindè excludi nequaquam debet. conf. B. Sperling.",
+            "med. de subt: p. m. 67. Quod vero Thomas ens pro-",
+            "pterea dicit abstractum secũdum rem & rationem, quod",
+            "ab unâ parte abstractis essentijs insit, ridiculum putat",
+            "Arnisæus, Epit. met. p. m. 16. cum eâdem ratione",
+            "totum ens materiale dicere possemus, quia secundum",
+            "unam partem materiatis inest. rectè proindè B. Sper-",
+            "lingius Medit. 12. de subtil. p: m: 348. Metaphysicæ non",
+            "competit abstractio â materiâ secundum rem & rationem, essen-",
+            "tiam enim multorum entium materia ingreditur."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "XIX: Abstractio Physica, quæ â materiâ singulari seu"
+          ]
+        }
+      ],
+      "catchword": "signa-",
+      "signature": "B 2",
+      "marginalia": [],
+      "notes": [
+        {
+          "id": "M1665-p11-01",
+          "anchor": "accõmodatur; secũdum",
+          "reason": "Nasalabbreviationer bevarade; upplösningar accommodatur och secundum."
+        },
+        {
+          "id": "M1665-p11-02",
+          "anchor": "ed materiam",
+          "reason": "Trycket läses ed, även efter förstoring. Bevarat som sannolikt tryckfel för ad."
+        }
+      ],
+      "source_id": "M1665-p11"
+    },
+    {
+      "pdf_page": 8,
+      "side": "left",
+      "printed_page": "[12]",
+      "label": "Textsida [12]",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "signata (sic dicta, quia indicatur signaturq́; per conditi-",
+            "ones individuantes, veluti per esse hic & hoc, nunc",
+            "& tunc) tantùm abstrahit, tales format conceptus, qui",
+            "rebus quidem solum materiatis conveniunt, non tamen",
+            "individuantibus. sic Physicus ipsum corpus â materiâ ab-",
+            "strahit, non quidem omni, sed singulari tantum: co-",
+            "gnoscendo enim corpus, non cognoscit illud, implican-",
+            "do in cognitione suâ Petri vel Pauli materiam, sed ab",
+            "omnibus conditionibus individuantibus corpus abjun-",
+            "git. individuum ergò hoc vel illud in Physicis scien-",
+            "tificè tractari nequit; sic enim arguimus: Scientia Phy-",
+            "sica aut abstrahit â materiâ, aut non; si posterius; ergò",
+            "omnia individua in physicis tradenda sunt: si prius; Er-",
+            "gò nulla. Quidquid enim abstrahit â materiâ signatâ,",
+            "id singularia non considerat. undè B. Sperlingius Pro-",
+            "baturus Physicam esse scientiam inter esse specificum",
+            "& numericum accuratè distingvit. instit. Phys. p. m. 23.",
+            "conf. Exc. Thur. cont. Phys. inq. 3. p. 37. & seq."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "XX: Abstractio Mathematica res â materiâ non indivi-",
+            "dua tantum & singulari, sed etiam universali solâ rati-",
+            "one abstrahit. ita v. G. licet objectum Mathesios nun-",
+            "quam absq́; materiâ dari possit, in hâc tamen concre-",
+            "tione â Mathematico minimè spectatur: sic Mathema-",
+            "ticus considerat quadrangulum, non attendendo mate-",
+            "riam seu corpus, in quo existit, sed istius definit figu-",
+            "ram quatuor angulis comprehensam, nulla facta mate-",
+            "riæ mentione. Hanc abstractionem faciunt authores",
+            "duplicem Geometricam & Arithmeticam. Quam eti-",
+            "am Michaël Watsonius solam admittit in unione sap.",
+            "Sect. 3. part. 1. sed citra evidentem rationem. Adscri-",
+            "bam verba ejus, ut mens veri amans eò melius capiat,",
+            "veri quid subsit; ita n. loquitur L. c. pag. m. 130. Res"
+          ]
+        }
+      ],
+      "catchword": "Meta-",
+      "signature": "",
+      "marginalia": [],
+      "notes": [
+        {
+          "id": "M1665-p12-01",
+          "anchor": "signaturq́; / absq́;",
+          "reason": "Förkortat -que återges med q́; där accent och det semikolonliknande förkortningstecknet syns. Ingen upplösning görs i transkriptionen."
+        },
+        {
+          "id": "M1665-p12-02",
+          "anchor": "â materiâ / tantùm / accuratè",
+          "reason": "Tryckets synliga accenter är bevarade. Prepositionen a har här cirkumflex; den har inte normaliserats till à eller a."
+        }
+      ],
+      "source_id": "M1665-p12"
+    },
+    {
+      "pdf_page": 8,
+      "side": "right",
+      "printed_page": "[13]",
+      "label": "Textsida [13]",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "Metaphysica non indigent mentali abstractione, sunt in se extra",
+            "materiam posita, ut prima principia, substantia immobilis. Res",
+            "Physica non sunt Abstrahenda, sed contemplanda in materiâ",
+            "motus aut generationis. Objecta Phil. practicæ non sunt abstra-",
+            "henda ê civili & domesticâ societate, &c. Absurdum itaq́; &",
+            "vanum est in reliquis philosophiæ partibus, exceptâ solâ Mathema-",
+            "ticâ purâ, credere & indulgere abstractionibus. hæc ille."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "XXI: Abstractio Ethica, (â potissimo analogato sic",
+            "dicta) quæ secundum universale est subjectum, quâ sin-",
+            "gulare abstrahitur subjectum, universali servato. sic vir-",
+            "tutes morales, officia magistratus & subditorum, paren",
+            "tum liberorumq́;, non concretivè considerantur, prout",
+            "sunt in hoc vel illo subjecto, sed abstractè, quatenus ad o-",
+            "mnia individua indifferentèr se habent. Hanc abstra-",
+            "ctionem in dubium vocat Scheiblerus op. log. Petrum",
+            "Fonsecam sequutus, hâc potissimum ratiocinatione:",
+            "Quod practicarum disciplinarum finis est per actionem consequi",
+            "summum bonum; hoc verò in singularibus consistit, actionemq́;",
+            "circa singularia requirit. In practicis ergò disciplinis abstra-",
+            "ctio non videtur necessaria. verum hic dist. inter actiones",
+            "prout sunt in rerum natura, & ita singulares eas esse ul-",
+            "trò largimur: & inter actiones prout nostris substant",
+            "conceptibus, sic enim â singularibus abstrahuntur & in",
+            "communi considerãtur. conf. Nobiliss. Dn. Gyllenstål-",
+            "pen coll. Eth. p. m. 31 & 32. Exc. M. Thur. Tract. de",
+            "philosophia in genere. From. Gnost. p. 53. ⟦Geilf.?⟧ intell.",
+            "p. m. 21. Libenthal coll. Eth. p. 26. &c. Qui quidem",
+            "omnes concedunt in practicâ etiam aliquam abstracti-",
+            "onem (quatenus ibi non primariò de hujus vel illius",
+            "Temperantia, fortitudine, frugalitate, &c. agitur, sed",
+            "de his virtutibus & ceteris in genere & abstractè) lo-",
+            "cum habere, cum hæc etiam γνῶσιν non planè nullã"
+          ]
+        }
+      ],
+      "catchword": "habe-",
+      "signature": "B 3",
+      "marginalia": [],
+      "reading_join_overrides": [
+        {
+          "from": "paren tum",
+          "to": "parentum"
+        }
+      ],
+      "notes": [
+        {
+          "id": "M1665-p13-01",
+          "anchor": "Gyllenstål- / pen",
+          "reason": "Namnet är satt i fraktur; läses Gyllenstålpen. Avstavningstecknet återges som vanligt bindestreck."
+        },
+        {
+          "id": "M1665-p13-02",
+          "anchor": "⟦Geilf.?⟧ intell.",
+          "reason": "Författarförkortningen är osäker: Geilf. är föreslagen läsning; Geiss. är en möjlig alternativ läsning av de täta bokstäverna. Ingen bibliografisk identifikation har införts i texten. Jämförelse med tydliga Geilfusius-hänvisningar på [2] och [11] samt Ge-/ilf. på [6] stöder läsningen Geilf.; markeringen behålls för fortsatt bildkontroll."
+        },
+        {
+          "id": "M1665-p13-03",
+          "anchor": "considerãtur / nullã / γνῶσιν",
+          "reason": "Nasalstreck återges med tilde. Föreslagna upplösningar är considerantur och nullam. Den grekiska termen läses γνῶσιν."
+        },
+        {
+          "id": "M1665-p13-04",
+          "anchor": "paren / tum",
+          "reason": "Ordet parentum är brutet över två rader utan säkert synligt bindestreck. Radbrytningen bevaras; läsversionen kan sammanföra delarna."
+        }
+      ],
+      "source_id": "M1665-p13"
+    },
+    {
+      "pdf_page": 9,
+      "side": "left",
+      "printed_page": "[14]",
+      "label": "Textsida [14]",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "habeat. Sed quo nomine illa abstractio veniat, pau-",
+            "cissimi philosophi expressere: eo tamen, quod hic expri-",
+            "mitur, hâc vice contentus sum, meliora monenti pare-",
+            "re paratus. Et tantum de natura & constitutione ab-",
+            "stractionis, sequitur ejusdem"
+          ]
+        },
+        {
+          "type": "heading",
+          "lines": [
+            "USUS:"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "XXII: Abstractionis tanta est utilitas, ut omnem sci-",
+            "entiam tollat, qui hanc tollit; hæc enim medium il-",
+            "lud est quod in distinctam rei cognitionem nos dedu-",
+            "cit unicè: hæc est medium illud, quo omnem appre-",
+            "hendere veritatem possumus. Hæc abstrahit 1: sub-",
+            "stantialia ab accidentalibus: ut enim illa ab his reali-",
+            "ter distingvuntur, ita etiam distincto conceptu ex-",
+            "hibenda sunt. sic concipimus corpus non consideratâ",
+            "qualitate. 2. Essentialia â Circumstantialibus: sic conci-",
+            "pimus essentiam non conceptis circumstantijs loci",
+            "vel temporis &c. 3: Naturam â modis: sic conside-",
+            "ramus objecta disciplinarum, non consideratis adfecti-",
+            "onibus. 4: Essentiam ab adventitijs defectibus: sic pec-",
+            "catum, tanquam vitium accidentale, â naturâ hu-",
+            "manâ abstrahitur. 5: Generalia â singularibus conditio-",
+            "nibus, ut res in ideâ sisti possit & 6: ê statu singu-",
+            "laritatis in universalem vel eminentem deduci. &c. vi-",
+            "de §. XII: Usum a. abstractionis in specie circa li-",
+            "mitationem objectorum disciplinarium ostendit Exc.",
+            "Thur. comp. Met. p. 14. his verbis (quæ etiam",
+            "in ceteris disciplinis, adhibitâ tamen justâ discre-",
+            "tione, locum habere possunt) ut amplitudo objecti Meta-",
+            "physici exactè circumscribatur, utq́; expedita detur ratio, omnes",
+            "difficultates, quas formale quatenus Ens, tollere non potest, ritè",
+            "solvendi; abstractio primæ Philosophiæ diligenter est attendenda,"
+          ]
+        }
+      ],
+      "catchword": "quæ",
+      "signature": "",
+      "marginalia": [],
+      "notes": [
+        {
+          "id": "M1665-p14-01",
+          "anchor": "circumstantijs / adventitijs",
+          "reason": "Slutkombinationen ijs är bevarad såsom den läses i trycket; den har inte normaliserats till iis."
+        },
+        {
+          "id": "M1665-p14-02",
+          "anchor": "Usum a.",
+          "reason": "Den tryckta förkortningen a. lämnas outvecklad."
+        }
+      ],
+      "source_id": "M1665-p14"
+    },
+    {
+      "pdf_page": 9,
+      "side": "right",
+      "printed_page": "[15]",
+      "label": "Textsida [15]",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "quæ ceu medium quoddam ens in statum objectivum provehit,",
+            "additq; ipsi indifferentiam ad materiata & immateriata. Sum-",
+            "matim: abstractionis munere composita & concreta",
+            "quæ sunt, distinctè concipiuntur & apprehenduntur;",
+            "quæ sunt confusa & intricata, distinctè explicantur &",
+            "ordinè digeruntur."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "XXIII: Cum enim mens nostra omnia individua",
+            "apprehendere nequeat, opus est inquisitione formalis",
+            "rationis, in quâ omnia conveniant, quæq́; in omnibus",
+            "sit radicata, id quod præstat abstractio; hoc pacto:",
+            "quando scilicet intellectus noster non acquiescit in ijs,",
+            "quæ rebus seu conceptibus inesse deprehenduntur, pro-",
+            "ut in his vel illis subjectorum conditionibus existunt;",
+            "sed ulterius progrediendo, quid conceptus de se &",
+            "præcisè in suâ formali ratione formatus importet. Quod",
+            "enim de materiali rei vel termini est, id in formale",
+            "ejusdem non est inferendum, ut loquitur Exc. Thur.",
+            "comp. Met. p. 62. sic relatio in ultimâ abstracti-",
+            "one sumptâ dicit Esse Ad (Non Esse In) h. e. respe-",
+            "ctum ad alium terminum, quo illud esse relativum",
+            "terminetur. Non omnis proindè relatio accidens est,",
+            "sed tantum prædicamentalis. hæc usum habent in rela-",
+            "tione illâ mysticâ, quæ in divinis locum habet: de quâ",
+            "Rev. Theologi. sic generatio abstractè & formalitèr",
+            "infert essentiæ communicationem, sive illa cõmunica-",
+            "tio conjuncta sit cum effectione, ut in creaturis; sive",
+            "nõ conjuncta cum effectione, ut in generatione divinâ.",
+            "vide D. Calov. Syst. Theol. Tom. 3. p. m. 536. Sic de forma-",
+            "li substantiæ est per se subsistere (quod cõmodissimè ne-",
+            "gativè exponitur, ut idem sit ac nõ esse in alio tanquã in",
+            "subjecto; quod observâsse oportuisset illos, qui hominem",
+            "substãtiã esse sine judicio negant) substare verò Acciden-"
+          ]
+        }
+      ],
+      "catchword": "tibus",
+      "signature": "",
+      "marginalia": [],
+      "notes": [
+        {
+          "id": "M1665-p15-01",
+          "anchor": "cõmunica- / nõ / cõmodissimè / tanquã / substãtiã",
+          "reason": "Nasalstreck återges med tilde utan upplösning. Föreslagna upplösta former: communica-, non, commodissimè, tanquam, substantiam."
+        },
+        {
+          "id": "M1665-p15-02",
+          "anchor": "additq;",
+          "reason": "Tryckets förkortade -que återges med q;. Ingen säker accent ovanför q urskiljs här."
+        }
+      ],
+      "source_id": "M1665-p15"
+    },
+    {
+      "pdf_page": 10,
+      "side": "left",
+      "printed_page": "[16]",
+      "label": "Textsida [16]",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "tibus specialis est conditio substantiæ creatæ. Et ita",
+            "in sexcentis alijs. Hoc, si non modò in Philosophiâ, sed e-",
+            "tiam in omnibus penè disputationibus probè observaretur, non sa-",
+            "nè tot ancipites & maximam partem iniquæ passim audirentur",
+            "opiniones."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "XXIV: Huc faciunt etiam sequentia, in quibus",
+            "abstractionis non minimus usus, qualia sunt 1: Amplia-",
+            "tio termini, quæ tum instituitur, dum terminus simplex",
+            "datâ re aliquâ, cui non quadrat contractus, magis ma-",
+            "gisq́; extenditur atq́; ita abstrahitur, ut sine discrimi-",
+            "ne ipsius rei, ipsi appropriari possit. Sic vox E. G. prin-",
+            "cipij amplianda est ut sine illatione dependentiæ aut",
+            "principiati concipiatur, antequam tribuatur Patri in",
+            "divinis. Conf. Exc. M. Thur. comp. Met. pag. 209.",
+            "2: Analogia; quâ aliquid pluribus inæqualiter per prius",
+            "& posterius tribuitur. sic Deo E. G. & creaturis in",
+            "prima philosophiâ adfectiones entis tribuimus, ve-",
+            "rum diversissimâ ratione, illi enim per prius, his v.",
+            "per posterius competunt. 3: Liberatio termini ab omni",
+            "imperfectione; quâ omnis impuritas materiali termini",
+            "alicujus adhærens, quæ in analogato minus principali",
+            "occurrit, in elevatione ad analogatum primarium re-",
+            "movetur. Et 4: Perfectionis eminens attributio; quæ tum",
+            "contingit, quando perfectio in analogato minus prin-",
+            "cipali observata, principali eminentèr & perfectissi-",
+            "mo modo tribuitur. sic multa sunt prædicata creaturis",
+            "competentia, & in quibus sunt accidentia, quæ tamen",
+            "Deo competunt, sed cum remotione imperfectionis",
+            "& eminenter. Et tantum de abstractione (quâ veri-",
+            "tatem consequimur) ejusq́; usu, restat ut agamus"
+          ]
+        },
+        {
+          "type": "heading",
+          "lines": [
+            "II. DE CONCEPTU."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "XXV: Ut a. cognitio in mente nostrâ generetur,"
+          ]
+        }
+      ],
+      "catchword": "intelle-",
+      "signature": "",
+      "marginalia": [],
+      "notes": [],
+      "source_id": "M1665-p16"
+    },
+    {
+      "pdf_page": 10,
+      "side": "right",
+      "printed_page": "[17]",
+      "label": "Textsida [17]",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "intellectus & rei intelligibilis unio requiritur. Iam verò",
+            "nulla res â seipsâ exire, & eadem manens ad intellectum",
+            "penetrare potest, in quo figat sedem, ut rectè loquitur",
+            "Scaliger: Fieri hoc proindè non potest secundum esse re-",
+            "ale: aliàs intelligentes ustionem, ureremur; & intellectus",
+            "caperet plurima seipso majora; quod absurdum. Exi-",
+            "stimandum ergò est hoc fieri secundum esse intentionale,",
+            "beneficio Conceptus, per quem intellectui nostro sese si-",
+            "stit & præsens fit. hujus ergò naturam & usum brevi-",
+            "tèr considerabimus."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "XXVI: Conceptus dicitur â concipiendo: concipere",
+            "verò sumitur tum propriè, prout genitrici competit; tum",
+            "Metaphoricè, quatenus per quandam similitudinem adhi-",
+            "betur, & idem est, quod mente volvere seu agitare. Et hæc",
+            "acceptio hujus est loci. rationem verò denominationis",
+            "hanc dat Valentinus Frommius: Gnost. p. 61. Sicut ex",
+            "congressu maris & ⟦fæminæ?⟧ intra uterum fætus concipitur, qui",
+            "per nativitatem in lucem editur: ita ex concursu & unione ob-",
+            "jecti cum intellectu species intelligibilis, quam verbum mentis",
+            "vocant, concipitur, quâ mediante objectum ipsum in mente",
+            "repræsentatur,"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "XXVII: Ut a. concipere dupliciter accipitur, ita con-",
+            "ceptus Propriè & Metaphoricè sumitur. de hâc acceptio-",
+            "ne nobis hic cura erit. ad Homonymiam sequentes di-",
+            "stinctiones nominales referre solent authores, utpotè",
+            "quando conceptus est 1: Verus, qui rem extra intellectum",
+            "repræsentat, ut illi respondeat: vel Falsus, cum res per",
+            "ea quæ planè non habet, concipitur, ut cum Leonem per",
+            "arborem concipio. ille hujus est loci. 2: Æquivocus, qui",
+            "nudum nomen citra essentiæ identitatem repræsentat:",
+            "vel Synonymus, qui essentiæ rationem una cum nomine",
+            "inferioribus tribuit; qui etiam hìc attenditur. 3: Forma-"
+          ]
+        }
+      ],
+      "catchword": "lis,",
+      "signature": "C",
+      "marginalia": [],
+      "notes": [
+        {
+          "id": "M1665-p17-01",
+          "anchor": "⟦fæminæ?⟧",
+          "reason": "Den första kursiva ligaturen är svår att säkert skilja mellan æ och œ; fæminæ föreslås, fœminæ är en möjlig alternativ läsning. Ordet har inte normaliserats med stöd av modern stavning."
+        },
+        {
+          "id": "M1665-p17-02",
+          "anchor": "Forma- / lis,",
+          "reason": "Sista ordet fortsätter på nästa textsida. Kustoden lis, ligger separat från huvudtexten och ska inte dubbleras i läsversionen."
+        }
+      ],
+      "source_id": "M1665-p17"
+    },
+    {
+      "pdf_page": 11,
+      "side": "left",
+      "printed_page": "[18]",
+      "label": "Textsida [18]",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "lis, qui est species in mente ab intellectu ex phantasmate",
+            "formata, objectum repræsentans. de hoc hic sermo est.",
+            "vel objectivus, qui nihil est aliud quam ipsa res objecta,",
+            "prout ea in prospectu potentiæ cognoscentis est, simulq̀;",
+            "movet & terminat intellectionem formalem ipsius intel-",
+            "lectus contemplantis. Sic dum intueor leonem, in intellectu",
+            "formatur species leonem illum repræsentans, & ⟦hac?⟧ species di-",
+            "citur conceptus formalis, sicut ipse leo extra mentem, donceptus",
+            "objectivus, vel ut Planius loquamur, res ipsa intellectui objecta",
+            "& conceptus leo."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "XXVIII. Conceptus namq́; objectivus rectius vocatur,",
+            "verba sunt Scharfij, Met. Exempl. p. 19. res concepta, res",
+            "intellecta. Non enim propriè est conceptus mentis, sed saltèm",
+            "extrinsecè ita dicitur, quatenus ipsa res sit objectum intellecti-",
+            "onis & conceptionis. in eandem sententiam loquitur Casp.",
+            "Bartholinus: Ench. met. p. m. 4. conceptus objectivus denomi-",
+            "natione extrinsecâ ita dicitur; habito respectu ad conceptum for-",
+            "malem. conf. D. Calovium Gnost. p. m. 13. & Val Fromm.",
+            "Gnost. p. m. 62. Quamvis ne externam quidem híc",
+            "denominationem admittat Adrianus Heerebord/ melet.",
+            "ph. vol. 1. d. 49. Cum denominationes externæ dicantur",
+            "de rebus oratione obliquâ & παρωνύμως, non a. orati-",
+            "one rectâ & συνωνύμως, ut enim non dico: miles est ve-",
+            "stis, sed vestitus; ita eadem ratione res objecta non dici",
+            "potest conceptus, sed res concepta. duo enim ad con-",
+            "ceptum propriè requiruntur 1: ipsum objectum. 2: ipsa",
+            "conceptio. objectum a. se habet ad conceptum, ut pro-",
+            "totypon ad suam imaginem. Jam verò ad imaginem",
+            "requiritur tum processio â prototypo, quod conceptus",
+            "vulgo dicitur objectivus, tum similitudo seu conceptus",
+            "formalis."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "XXIX: Conceptus Synonyma sunt: Νόημα, latinis"
+          ]
+        }
+      ],
+      "catchword": "notio",
+      "signature": "",
+      "marginalia": [],
+      "notes": [
+        {
+          "id": "M1665-p18-01",
+          "anchor": "⟦hac?⟧ species",
+          "reason": "Den kursiva formen ser ut som hac. En tätt satt æ-ligatur (hæc) kan inte uteslutas; läsningen är markerad som preliminär."
+        },
+        {
+          "id": "M1665-p18-02",
+          "anchor": "donceptus",
+          "reason": "Trycket har en uppåtgående stapel på första bokstaven och läses donceptus. Sannolikt tryckfel för conceptus; inte rättat i huvudtexten."
+        },
+        {
+          "id": "M1665-p18-03",
+          "anchor": "Heerebord/",
+          "reason": "Namnet är satt i frakturstil och följs av ett snedstrecksliknande skiljetecken; detta återges som /."
+        },
+        {
+          "id": "M1665-p18-04",
+          "anchor": "παρωνύμως; συνωνύμως; Νόημα",
+          "reason": "Grekiskan har transkriberats med grekiska tecken. Accenterna återges efter bilden; ingen latinsk translitterering har ersatt originalorden."
+        }
+      ],
+      "source_id": "M1665-p18"
+    },
+    {
+      "pdf_page": 11,
+      "side": "right",
+      "printed_page": "[19]",
+      "label": "Textsida [19]",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "notio, latè sumpto hoc termino; quia mens per conce-",
+            "ptum aliquid cognoscit & apprehendit. item intentio,",
+            "quod mens per conceptum hunc in rem quasi intendat.",
+            "vocatur itidem imago, idolum, formalitas, Scaligero pons seu",
+            "portitor ex eo, quod per conceptum intellectus noster sese",
+            "inferat in rem, perq̀; eundem suam producat intellecti-",
+            "onem. item idea; voce græca, sed latinitate donata. se-",
+            "quitur Ratio Formalis:"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "XXX: Conceptus est species ab intellectu for-",
+            "mata, repræsentativa scibilis in mente, ut in se",
+            "est distinctè cognoscendi."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "XXXI: Vicem generis in datâ definitione subit spe-",
+            "cies; hæc enim pluribus speciei scilicet sensibili & phan-",
+            "tasticæ, de quâ Physici, competit. differentia verò su-",
+            "mitur 1: â Subjecto, intellectu scilicet patiente. 2: Forma-",
+            "li, ipsius objecti repræsentatione. 3: Causis, partim efficien-",
+            "te, quæ est intellectus agens, partim fine, qui est cognitio",
+            "distincta. vide Mejerum. hæc verò ut eò melius inno-",
+            "tescant, modum intellectionis brevissimè subjungam."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "XXXII: Intellectio fit hoc modo: omne sensile spar-",
+            "git & diffundit â se species sui in partes omnes, easq̀;",
+            "primò apprehendunt sensus externi; cum sint primi qua-",
+            "si janitores mentis nostræ: â quibus deindè deveniunt",
+            "ad sensus internos, nempè primum ad sensum communem,",
+            "qui regis instar & judicis in throno sedentis, ab externis",
+            "illis velut ministris fidelibus species accipit, easq̀; â se in-",
+            "vicem & communibus distingvit: ab hoc deferuntur ad",
+            "phantasiam, quæ species â sensu communi ad se delatas",
+            "diutius retinet, altius examinat, spiritualiores reddit, no-",
+            "vasq̀; indè elicit. Unde nil tam ineptum, inquit Sperl.",
+            "quod actu inter somnia non repræsentet. Et hactenus sensu-"
+          ]
+        }
+      ],
+      "catchword": "alis",
+      "signature": "C 2",
+      "marginalia": [],
+      "notes": [
+        {
+          "id": "M1665-p19-01",
+          "anchor": "perq̀;; easq̀;; novasq̀;",
+          "reason": "Tryckta q-förkortningar har ett litet accenttecken som här ser gravt ut och återges med kombinerande grav accent. Upplösning till -que har inte gjorts."
+        },
+        {
+          "id": "M1665-p19-02",
+          "anchor": "â Subjecto; â se; â quibus; â sensu",
+          "reason": "Det fristående a har synligt cirkumflextecken i trycket. Det har bevarats som â och inte normaliserats till à."
+        }
+      ],
+      "source_id": "M1665-p19"
+    },
+    {
+      "pdf_page": 12,
+      "side": "left",
+      "printed_page": "[20]",
+      "label": "Textsida [20]",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "alis tantum rei fit perceptio, quæ ut distincta & perfecta",
+            "reddatur, accedat necessum est intellectus agens (de hoc",
+            "ut & patiente videatur Sennertus Epit. nat. scientiæ p.",
+            "m. 562. & Sperl. Anthr. p. m. 135.) qui speciei sensibili",
+            "ad phantasiam delatæ junctus, phantasma fulgore suo il-",
+            "lustrat, & ex eo non tanquam ex materia, sed ut ex ideâ",
+            "& exemplari, speciem intelligibilem producit, & ex po-",
+            "tentiâ intelligibilibus actu facit intelligibile. Intellectus",
+            "verò patiens speciem hanc intelligibilem recipit, rece-",
+            "ptam ponderat dijudicatq̀;. Et sic tota absolvitur intel-",
+            "lectio. Confer Joh. Bayeri lucem mentium part. 1. c.",
+            "2. memb. 6. §. 3. pag. 114."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "XXXIII: De specie verò hâc intelligibili si quæras,",
+            "substantianè sit an accidens? ℞. est accidens: intellectui",
+            "enim inhæret, non secus ac sapientia, scientia &c. sed ex-",
+            "cipis: quomodo substania per accidens cognosci possit? ℞.",
+            "ut per ideam. si enim cœsarem ex imagine cognosco, cur",
+            "non ex specie & cum specie rem? Dicis, quomodò ac-",
+            "cidens simile erit substantiæ? ℞. Non iam accidens, ut",
+            "accidens; sed ut tale accidens spectandum, ut idea est,",
+            "ut imago est. In imagine verò duo notanda, Similitu-",
+            "do & expressio seu processio. Species verò tum sensiles,",
+            "tum intelligibiles & similitudinem habet & expressionem."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "XXXIV: Non valet ergò exceptio Platonicorum dicentium",
+            "1: inter speciem & objectum nullam esse similitudinem, cum diffe-",
+            "rant naturâ. 2: species objectis nobiliores esse; cum incorporeum",
+            "corporeo nobilius sit. Nam ℞. 1. distingvendo inter simili-",
+            "tudinem secundum essentiam & naturam: & inter simili-",
+            "tudinem repræsentationis, seu talem, quæ est inter si-",
+            "gnum & signatum: posterior hic locum habet & sufficiens",
+            "est. 2: Non sequitur species, quamvis incorporeæ sint,",
+            "objectis præstantiores esse; signum enim signato nobilius"
+          ]
+        }
+      ],
+      "catchword": "non",
+      "signature": "",
+      "marginalia": [],
+      "notes": [
+        {
+          "id": "M1665-p20-01",
+          "anchor": "potentiâ intelligibilibus",
+          "reason": "Den oväntade böjningsformen intelligibilibus kan läsas i trycket och har inte normaliserats till intelligibile eller annan grammatisk form."
+        },
+        {
+          "id": "M1665-p20-02",
+          "anchor": "℞.",
+          "reason": "Tryckets svarsmarkör är ett R-liknande tecken med genomgående snedstreck/x-lik fot. Här återges tecknet med Unicode ℞ och efterföljande punkt, utan utveckling till ordet respondeo."
+        },
+        {
+          "id": "M1665-p20-03",
+          "anchor": "substania; cœsarem",
+          "reason": "Så läses de tryckta formerna. Substania saknar t före i; cœsarem har en œ-liknande ligatur. Ingen normalisering till substantia respektive cæsarem har gjorts."
+        },
+        {
+          "id": "M1665-p20-04",
+          "anchor": "Species … habet",
+          "reason": "Singularformen habet står i trycket trots de föregående pluralformerna sensiles och intelligibiles; ingen tyst kongruensrättelse."
+        }
+      ],
+      "source_id": "M1665-p20"
+    },
+    {
+      "pdf_page": 12,
+      "side": "right",
+      "printed_page": "[21]",
+      "label": "Textsida [21]",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "non est; at species signa sunt, accidentia sunt: non res",
+            "signatæ seu substantiæ spirituales."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "XXXV: De conceptu verò inter Philosophos con-",
+            "troverti solet, an hic etiam singularium sit? quidam",
+            "affirmant, quidam negant. â partibus affirmantium",
+            "(supponentes tamen de conceptu proprio, non com-",
+            "muni, h. l. sermonem esse) stabimus, sequentibus ra-",
+            "tionibus moti. 1: quia intellectus universalia â singu-",
+            "laribus abstrahit; hæc â se invicem & ab universalibus",
+            "distingvit; Deumq̀; qui singularissimus est, cognoscit;",
+            "ergò singularia cognoscit. 2: amamus singularia; ergò",
+            "cognoscimus; quia nil volitum, nisi prius cognitum.",
+            "conf. Scal. exerc. 307. S. 16. Sperl. Anth. p. m. 127.",
+            "& Mejer. Gnost. p. 214. Nec obstat 1. quod intellectus sit",
+            "materiæ expers, singularia verò in materiæ ⟦fæcem?⟧ demersa.",
+            "Nam hic non urgenda similitudo naturæ, sic enim nul-",
+            "lum sensibile vel â Deo vel ab Angelo perciperetur,",
+            "sed iusta tantum convenientia, de quâ § XXXIV. egi-",
+            "mus. deindè nec omnia singularia materialia sunt, ut",
+            "Deus, Angeli, anima rationalis &c. hæc ergò ab intel-",
+            "lectu cognoscerentur. præterea entia materialia sine",
+            "materia recipiuntur â sensibus, ergò multo magis ab",
+            "intellectu. Nec 2. inter intellectum & sensum hac ratione di-",
+            "scrimen tollitur. Nam sensus circa sola singularia occu-",
+            "patur; non item intellectus, qui & singularia & univer-",
+            "salia cognoscit. Notantèr rem exprimit B. Sperlingius,",
+            "l. c. inquiens: Sensus singularia capit exclusivè, intellectus in-",
+            "clusivè. Conf. Theol. nat. Mejeri disp. 7. probl. 3. se-",
+            "quuntur divisiones conceptus:"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "XXXVI: Conceptuum divisiones cum Scholasticis",
+            "infinitas fingere nolumus, nec inanes aucupabimur",
+            "subtilitates. Conceptus est: Primus α: qui est conceptus"
+          ]
+        }
+      ],
+      "catchword": "ex re",
+      "signature": "C 3",
+      "marginalia": [],
+      "notes": [
+        {
+          "id": "M1665-p21-01",
+          "anchor": "⟦fæcem?⟧",
+          "reason": "Ordet är satt i kursiv. Ligaturen efter f är svår att skilja mellan æ och œ; fæcem är föreslaget men preliminärt."
+        },
+        {
+          "id": "M1665-p21-02",
+          "anchor": "Primus α:",
+          "reason": "Grekisk alfa inleder indelningen. Följande textsidor har β, γ, δ, ε och ζ; bokstäverna är bevarade som grekiska tecken."
+        }
+      ],
+      "source_id": "M1665-p21"
+    },
+    {
+      "pdf_page": 13,
+      "side": "left",
+      "printed_page": "[22]",
+      "label": "Textsida [22]",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "ex re ipsâ intellectâ formatus, rem ut in se est, directè",
+            "& immediatè repræsentans. dicitur alias notio prima.",
+            "sic cum canem concipimus, species illa, quam in men-",
+            "te concipiendo efficimus, est conceptus primus; vel Se-",
+            "cundus, qui est conceptus rei in mente mediatus, con-",
+            "ceptui primo superveniens: dicitur aliás notio secunda.",
+            "ut genus, species &c. Notio a. prima non est res ipsa extra",
+            "mentem posita, ut quidam opinantur: Aliud namq́; imago men-",
+            "te concepta, qualis imago notio prima est; vide Exc. Thur.",
+            "instit. log. p. 32. aliud res extra mentem posita: imo no-",
+            "tio prima dicitur aliàs conceptus formalis, qui à re extra mentem",
+            "realiter semper distinctus est. Egregiè Geilfusius: intell.",
+            "p. 137. Notiones primæ sunt in intellectu idealitèr, uti se ha-",
+            "bent res extra mentem fundamentalitèr."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "XXXVII: β. Simplex, qui est cognitionis simplicis",
+            "primam intellectus operationem constituentis, ut con-",
+            "ceptus solis, hominis &c. vel complexus, qui cognitio-",
+            "nis complexæ, secundam & tertiam operationem intel-",
+            "lectus constituentis, ut cum solem concipimus ut cor-",
+            "pus, hominem ut animal. γ: Univocus qui inferioribus",
+            "suis nomen & definitionem tribuit æqualitèr & unifor-",
+            "mitèr: vel analogus, qui nomen & definitionem inferi-",
+            "oribus inæqualitèr adsignat. hujus distinctionis, ut cete-",
+            "rarum in controversijs philosophicis multiplex usus est."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "XXXVIII: δ: Perfectus seu distinctus, quo objectum per-",
+            "fectè repræsentatur, per principia essentialia, è quibus",
+            "immediatè constat. sic cum hominem concipimus ut",
+            "animal rationale, adæquatum habemus conceptum: vel",
+            "imperfectus seu confusus, quo objectum imperfectè repræ-",
+            "sentatur, sive per ea ex quibus constituitur mediatè, sive",
+            "per alia, quæ essentiam constitutam insequuntur: sic",
+            "cum concipimus hominem ut corpus naturale est, ut"
+          ]
+        }
+      ],
+      "catchword": "sub",
+      "signature": "",
+      "marginalia": [],
+      "notes": [
+        {
+          "id": "M1665-p22-01",
+          "anchor": "aliás; aliàs; à re",
+          "reason": "De små accenttecknen i den kursiva texten har återgetts efter bilden. Riktningen på enskilda accenter är en detalj att kontrollera i en senare fintranskription."
+        }
+      ],
+      "source_id": "M1665-p22"
+    },
+    {
+      "pdf_page": 13,
+      "side": "right",
+      "printed_page": "[23]",
+      "label": "Textsida [23]",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "substantia est, ut risibilis est &c. conceptum habemus",
+            "inadæquatum. Et hinc cognitio est distincta vel con-",
+            "fusa. conf. Sperl. Anthr. p. 176. & Exc. Thur. comp.",
+            "Met. p. 65."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "XXXIX: ε. Quidditativus, qui totam rei essentiam",
+            "& omnia sistit prædicata essentialia usq̀; ad ultimam diffe-",
+            "rentiam: vel Quidditatis, qui non totam essentiam, sed",
+            "quædam tantùm prædicata repræsentat. ζ: Convenientiæ,",
+            "quando genus vel conceptus latior concipitur: vel di",
+            "stinctionis seu differentiæ, cum differentia vel conceptus",
+            "formatur strictior. hæc distinctio in definitionibus lo-",
+            "cum habet. Et tantum de naturâ conceptus, quo ve-",
+            "ritatem â nobis possideri supra dixit Calovius, addu-",
+            "ctum sit, sequitur eiusdem"
+          ]
+        },
+        {
+          "type": "heading",
+          "lines": [
+            "USUS."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "XL: Conceptus quanta sit necessitas & utilitas vel hinc,",
+            "ut alia mittamus, evidentèr patet, cum sine rerum i-",
+            "deis nil cognoscere possimus. his enim si intellectus no-",
+            "ster destitutus esset, inanis & omni cognitione vacuus",
+            "esset. abstractio quidem cognoscendi amovet impedi-",
+            "mentum; verum conceptus rei repræsentat formalem",
+            "rationem. Simulacra rerum mens format abstrahen-",
+            "do; ad res ipsas ea conformat concipiendo; & sic tan-",
+            "dèm verum possidet cognoscendo. confer §. XXV.",
+            "Horum, ut & ceterorum omnium, usus prolixè, si singulas di-",
+            "stinctiones hoc pacto percurrere animus esset, monstrari posset, sed",
+            "cum ex ijs, quæ adducta sunt, partim pateat, partim apud Phi-",
+            "losophos abundè prostet, hisce diutius non immorabor. disser-",
+            "tationem proindè hanc devotâ hâc ⟦δοξολογία?⟧ claudam:"
+          ]
+        },
+        {
+          "type": "verse",
+          "lines": [
+            "Gloria sit Patri, sit Nato gloria, Sancto",
+            "⟦g?⟧loria Spiritui, TRIADI sit gloria sacræ."
+          ]
+        }
+      ],
+      "catchword": "",
+      "signature": "",
+      "marginalia": [],
+      "notes": [
+        {
+          "id": "M1665-p23-01",
+          "anchor": "di / stinctionis",
+          "reason": "Ordet distinctionis är brutet över två rader utan synligt bindestreck. Radtrogen text bevarar brottet; läsversionen får sammanföra ordet."
+        },
+        {
+          "id": "M1665-p23-02",
+          "anchor": "⟦δοξολογία?⟧",
+          "reason": "Det grekiska ordets bokstäver kan läsas som δοξολογια. Exakt accentplacering är svår att säkerställa i den använda bilden; den föreslagna accentuerade läsningen är därför markerad."
+        },
+        {
+          "id": "M1665-p23-03",
+          "anchor": "⟦g?⟧loria Spiritui",
+          "reason": "Första bokstaven i andra versraden är skadad eller ofullständigt tryckt. Resterna och de följande bokstäverna stöder gloria; läsningen har ändå markerats."
+        }
+      ],
+      "reading_join_overrides": [
+        {
+          "from": "di stinctionis",
+          "to": "distinctionis"
+        }
+      ],
+      "source_id": "M1665-p23"
+    },
+    {
+      "pdf_page": 14,
+      "side": "single",
+      "printed_page": "[24]",
+      "label": "Textsida [24]",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lines": [
+            "Viro-JUVENI eximiâ Eruditione & Humanitate polito,"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "DN. PETRO PLATINO Smolando, Philoso-",
+            "phiæ Candidato meritissimo, Amplissimi Consistorij A-",
+            "cademici Vice·Secretario fidelissimo, sympatriotæ & Amico meo sincerè di-",
+            "lecto, pro summis in Philosophia honoribus obtinendis accuratè di-",
+            "sputanti, pauca hæc, inter varia impedimenta, apposui."
+          ]
+        },
+        {
+          "type": "verse",
+          "lines": [
+            "Quid memorem multis, patriota adamande PLATI-",
+            "⟦Lamina?⟧ clara inter quì numerêre sophûm? (NE,",
+            "Nam pietas, constansq́; ardor, quô scripta Virorum",
+            "Versasti Doctûm; sic meruere satis!"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "L. Mq̀;"
+          ]
+        },
+        {
+          "type": "heading",
+          "lines": [
+            "OLAUS WEXIONIUS"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "J. U. D. & Prof."
+          ]
+        },
+        {
+          "type": "heading",
+          "lines": [
+            "Ad eundem."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "Alij alia studia amant. Tu naturæ tuæ bonitatem secutus, Musis opera-",
+            "ri maluisti. Quarum quàm strenuus fueris cultor, almæ ad Auram",
+            "testantur Athenæ. Quoties enim diligentiam tuam antelucana tempora",
+            "novêre? Quoties labores dies meminit? Quoties nox atra invictum stu-",
+            "dium? Et quod ad gloriam adhuc illustrius: Quoties publicam tuam vocem",
+            "cum laude percepimus? Quod Superest, cape iam illud honoris philosophi-",
+            "ci decus, quod meruit virtus, meruere cura & labores. I nunc tot molesti-",
+            "arum victor, quas studijs excolendis sæpè accommodatiores esse Tuo Exem-",
+            "plo didicimus. I nunc quò te natura tua trahit, & egregiæ animi dotes",
+            "admittunt. Tantum moneo, ut in studijs etiam Modum observasse salu-",
+            "tis partem existimes. Quem quia ægrè tenere potest insignis ille in re li-",
+            "terarum amor: Supplex Deum veneror, ut vires addat, addat successus.",
+            "Sic fiet, ut magnorum tuorum donorum olim præsagia ritè impleantur.",
+            "Et nos, quod hactenus iucundâ cogitatione præcepimus, in posterùm lætiori e-",
+            "ventu experiamur. Quod ut felicitèr eveniat, tantò constantius precor, quò",
+            "sanctiora sunt jura nostræ amicitiæ, Vale."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lines": [
+            "Tuus"
+          ]
+        },
+        {
+          "type": "heading",
+          "lines": [
+            "MAGNUS BAAZ."
+          ]
+        }
+      ],
+      "catchword": "",
+      "signature": "",
+      "marginalia": [],
+      "notes": [
+        {
+          "id": "M1665-p24-01",
+          "anchor": "Viro-JUVENI; Vice·Secretario",
+          "reason": "Efter Viro finns ett kort horisontellt skiljetecken, här återgivet som bindestreck. Skiljetecknet mellan Vice och Secretario är punktliknande och återges som mittpunkt."
+        },
+        {
+          "id": "M1665-p24-02",
+          "anchor": "PLATI- / … (NE,",
+          "reason": "Namnet är delat på ett ovanligt sätt i verssättningen: PLATI- står sist på första versraden, och (NE, står längst till höger på nästa rad, efter sophûm?. Tillsammans avses sannolikt PLATINE. Placeringen bevaras i den radtrogna texten."
+        },
+        {
+          "id": "M1665-p24-03",
+          "anchor": "⟦Lamina?⟧ clara",
+          "reason": "Den kursiva formen läses preliminärt Lamina i bilden, men Lumina är ett möjligt alternativ och passar sammanhanget. Ingen tyst rättelse har gjorts."
+        },
+        {
+          "id": "M1665-p24-04",
+          "anchor": "OLAUS WEXIONIUS; MAGNUS BAAZ.",
+          "reason": "Båda avslutande lyckönskningarna och deras underskrifter ingår. Genomslag från den motsatta sidan och avslutande ornament har inte behandlats som text."
+        }
+      ],
+      "source_id": "M1665-p24"
+    }
+  ]
+}

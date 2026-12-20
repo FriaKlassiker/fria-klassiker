@@ -1,0 +1,134 @@
+[
+  {
+    "id": "H1732-I-ARG",
+    "passage_id": "H1732-I",
+    "status": "Redaktionell argumentrekonstruktion, inte del av originalet",
+    "summary": "Avsnittet motiverar undersökningen genom kunskapens värde för livet och presenterar därefter en tredelad skala: faktakännedom, kunskap om orsaker och grunder samt bestämning av deras storlek och krafter.",
+    "premises": [
+      "Kunskap om sanningen vägleder handlingar som bidrar till ett välordnat och lyckligt liv.",
+      "Människor skiljer sig i begåvning, ihärdighet och möjligheter att söka sanningen.",
+      "Somliga känner endast fakta; andra kan ange orsaker och grunder; ytterligare andra mäter och bestämmer orsakers storlek och krafter."
+    ],
+    "conclusion": "Den mänskliga kunskapen kan indelas i historisk, filosofisk och matematisk kunskap, vilka behandlas som olika grader.",
+    "assessment": "Redaktionell bedömning: Avsnittet är främst programförklaring och motivering. De angivna skillnaderna visar inte i sig att indelningen är uttömmande eller att matematisk kunskap alltid är högre än all annan kunskap. Rangordningen införs här och behöver bedömas mot den fortsatta argumentationen."
+  },
+  {
+    "id": "H1732-II-ARG",
+    "passage_id": "H1732-II",
+    "status": "Redaktionell argumentrekonstruktion, inte del av originalet",
+    "summary": "Historisk kunskap avgränsas som kännedom om skeenden och observerbara samband, utan en distinkt redogörelse för varför de uppkommer.",
+    "premises": [
+      "Yttre sinneserfarenhet och uppmärksamhet på oss själva ger kännedom om vad som sker.",
+      "Man kan känna till ett orsakssamband därför att de sammanhörande företeelserna framträder för sinnena och ändå sakna en distinkt förklaring av sambandet.",
+      "Att veta att vatten kokar över eld är inte i sig att förstå grunden till kokningen."
+    ],
+    "conclusion": "En sådan faktakännedom räknas som historisk kunskap och som den lägsta kunskapsgraden; filosofisk kunskap kräver mer.",
+    "assessment": "Redaktionell bedömning: Vattenexemplet gör skillnaden mellan att känna ett samband och att förstå dess grund tydlig. Avsnittet visar däremot inte genom någon särskild undersökning hur mycket gemene man faktiskt vet. Påståendet att filosofisk kunskap helt saknas gäller den framställda typen av förhållningssätt."
+  },
+  {
+    "id": "H1732-III-ARG",
+    "passage_id": "H1732-III",
+    "status": "Redaktionell argumentrekonstruktion, inte del av originalet",
+    "summary": "Skillnaden mellan allmänt tillgängliga och fördolda fakta kan överbryggas med tekniska och experimentella hjälpmedel.",
+    "premises": [
+      "Vissa skeenden blir kända genom uppmärksamhet ensam; andra kräver särskilda hjälpmedel.",
+      "För den som vinner kunskap spelar det enligt texten ingen avgörande roll om det är naturen eller konsten som presenterar något för sinnena.",
+      "Gjutkonst, brännglas och luftpump används som exempel på hur tidigare fördolda egenskaper och verkningar kan bli kända."
+    ],
+    "conclusion": "Historisk kunskap om det fördolda kan föras över till allmän historisk kunskap.",
+    "assessment": "Redaktionell bedömning: Avsnittet ger tekniska ingrepp en tydlig plats i kunskapsbildningen. Det förutsätter samtidigt att hjälpmedlen verkligen gör de relevanta företeelserna kända; några särskilda kriterier för instrumentens eller experimentens tillförlitlighet anges inte här. Steget från synliggörande till kausal förklaring återstår."
+  },
+  {
+    "id": "H1732-IV-ARG",
+    "passage_id": "H1732-IV",
+    "status": "Redaktionell argumentrekonstruktion, inte del av originalet",
+    "summary": "Avsnittet skiljer människans begränsade faktiska förmåga från definitionen av filosofisk kunskap som kunskap om grunder och orsaker.",
+    "premises": [
+      "Orsakerna är många och deras förklaringssammanhang invecklade, vilket begränsar den mänskliga kunskapen.",
+      "Allt som finns eller sker har enligt textens utgångspunkt en grund till att det finns eller sker just så.",
+      "Kunskap om dessa grunder och orsaker är vad som kallas filosofisk kunskap.",
+      "En karakteristik av kunskapen sådan den bör vara kan ges även när människors faktiska kunskap är begränsad."
+    ],
+    "conclusion": "Man bör formulera den filosofiska kunskapens uppgift utan att på förhand sätta en slutlig gräns för undersökningen av grunder och orsaker.",
+    "assessment": "Redaktionell bedömning: Att allt har en grund och att människor kan få tillgång till denna grund är olika påståenden. Texten erkänner en faktisk begränsning men ger inget bevis för den universella utgångspunkten eller för obegränsad åtkomst. Dess sista steg är också motiverande: en öppen uppgift ska sporra undersökningen."
+  },
+  {
+    "id": "H1732-V-ARG",
+    "passage_id": "H1732-V",
+    "status": "Redaktionell argumentrekonstruktion, inte del av originalet",
+    "summary": "Historisk och filosofisk kunskap skiljs åt genom om en person kan redogöra för och bevisa grunden till den utsaga som personen känner till.",
+    "premises": [
+      "Kännedom om ett faktum eller ett samband kan föreligga utan att dess grund uppfattas distinkt.",
+      "Filosofisk kunskap gör grunden tydlig och härleder att ett predikat måste tillkomma ett subjekt utifrån dess bestämningar.",
+      "Triangelexemplet skiljer ett känt därför-påstående från en genomförd härledning av vinklarnas likhet ur sidornas likhet.",
+      "Fallrörelsen och medlidandet används på motsvarande sätt för att skilja erfarenhetsbaserad kännedom från en demonstrerad förklaringsgrund."
+    ],
+    "conclusion": "Distinkt filosofisk kunskap kräver mer än faktakännedom och mer än att bara kunna namnge en grund; den kräver en redovisbar förbindelse mellan grunden och det som ska förklaras.",
+    "assessment": "Redaktionell bedömning: Triangelexemplet uttrycker en tydlig skillnad mellan att känna ett påstående och att kunna härleda det. För fallen med fallande kroppar och medlidande anger avsnittet däremot endast hur ett tillräckligt bevis skulle fungera. Det redovisar inte de ytterligare antaganden som skulle behövas för att härleda nödvändig acceleration eller det angivna psykiska förloppet. Exemplen bör därför läsas som illustrationer av kunskapskravet, inte som redan genomförda bevis för alla tre fallen."
+  },
+  {
+    "id": "H1732-VI-ARG",
+    "passage_id": "H1732-VI",
+    "status": "Redaktionell argumentrekonstruktion, inte del av originalet",
+    "summary": "Historisk kunskap kan både leda till egen förståelse av någon annans bevis och ge erfarenhetsgrundade utgångspunkter för filosofiska förklaringar.",
+    "premises": [
+      "Kännedom om att en annan filosof har härlett en verkan ur vissa grunder kan vägleda den egna undersökningen av samma orsaker.",
+      "När man själv kan genomföra samma bevis med samma grunder har kunskapen fått filosofisk karaktär också för en själv.",
+      "Experiment och erfarenhet kan fastställa förhållanden ur vilka andra skeenden kan förklaras, även om orsakerna till de ursprungliga förhållandena ännu är okända."
+    ],
+    "conclusion": "Historisk kunskap bör inte försummas: den kan ge en mycket fast grund för filosofisk kunskap.",
+    "assessment": "Redaktionell bedömning: exemplen klargör ett möjligt förhållande mellan faktakännedom och förklaring. Avsnittet utvecklar däremot inte något kriterium för när experimentens vittnesbörd är tillräckligt säkert eller när de valda utgångspunkterna räcker för bevisets slutsats."
+  },
+  {
+    "id": "H1732-VII-ARG",
+    "passage_id": "H1732-VII",
+    "status": "Redaktionell argumentrekonstruktion, inte del av originalet",
+    "summary": "Samspelet mellan erfarenhet och förnuft sägs vara användbart i alla kunskapsområden, och historisk kunskap ges metodisk prioritet framför filosofisk.",
+    "premises": [
+      "Den experimentella framställningen kan träna läsaren att vinna satser ur erfarenheten och bevisa ytterligare satser genom förnuftets förbindelse med erfarenheten.",
+      "Samma färdighet är användbar för läkare, statsmän och andra som drar praktiska lärdomar av erfarenheten.",
+      "Erfarenheten ger enligt texten en fast grund för filosofisk kunskap."
+    ],
+    "conclusion": "Historisk kunskap ska alltid föregå filosofisk kunskap och fortlöpande vara förenad med den.",
+    "assessment": "Redaktionell bedömning: avsnittet går från ett antal användningsområden till ett generellt alltid. Exemplen förklarar hur samarbetet kan fungera, men visar inte ensamma att varje möjlig filosofisk kunskap måste ha precis denna ordningsföljd."
+  },
+  {
+    "id": "H1732-VIII-ARG",
+    "passage_id": "H1732-VIII",
+    "status": "Redaktionell argumentrekonstruktion, inte del av originalet",
+    "summary": "Matematisk kunskap definieras genom bestämning av kvantiteter och utsträcks till samtliga skapade ting, även immateriella egenskaper och själsliga förmågor.",
+    "premises": [
+      "Det ändliga kan enligt texten ökas och minskas och har därför en bestämd kvantitet.",
+      "Värme och vattnets hastighet varierar och ger exempel på kroppsliga kvantiteter.",
+      "Dygder, laster, sannolikhet och själsliga förmågor uppvisar enligt texten grader; förmågorna skiljer sig dessutom mellan människor.",
+      "Att vi har svårt att ange en viss kvantitet innebär enligt argumentet inte att den saknas."
+    ],
+    "conclusion": "Även immateriella ting kan vara föremål för matematisk kunskap, och kunskapen växer när bestämda grader hos fler ting klarläggs.",
+    "assessment": "Redaktionell bedömning: texten skiljer mellan en egenskaps påstådda bestämdhet och vår möjlighet att ange dess kvantitet. Men förekomsten av mer och mindre eller av skillnader mellan personer visar inte ensam att varje sådan egenskap har en bestämd kvantitet. Den universella slutsatsen om alla skapade ting är starkare än vad de givna exemplen i sig bevisar. Påståendet att också immateriella förmågor har bestämd kvantitet förblir författarens tes; någon allmän metod att ange dessa kvantiteter ges inte."
+  },
+  {
+    "id": "H1732-IX-ARG",
+    "passage_id": "H1732-IX",
+    "status": "Redaktionell argumentrekonstruktion, inte del av originalet",
+    "summary": "Historisk och filosofisk kunskap kan båda vägleda matematisk kunskap: observationer ger bevisprinciper, och orsaksinsikt hjälper till att bestämma relevanta storheter.",
+    "premises": [
+      "Astronomernas matematiska kunskap om rörelserna härleds enligt texten ur observationer.",
+      "Matematisk kunskap om regnbågen förutsätter i exemplet distinkt kännedom om dess orsaker och därefter bestämning av höjder, lägen och vinklar.",
+      "En mer utarbetad logik för det sannolika förväntas göra motsvarande framgång möjlig inom andra delar av filosofin."
+    ],
+    "conclusion": "De två tidigare kunskapsformerna är användbara för att förvärva den högsta, matematiska kunskapsgraden.",
+    "assessment": "Redaktionell bedömning: exemplen visar två olika vägar till matematisk kunskap. Utsträckningen till filosofins övriga delar är däremot en förväntan som görs beroende av en ännu efterlyst logik. Avsnittet ger ingen färdig metod för denna utvidgning."
+  },
+  {
+    "id": "H1732-X-ARG",
+    "passage_id": "H1732-X",
+    "status": "Redaktionell argumentrekonstruktion, inte del av originalet",
+    "summary": "Matematisk kunskap sägs ge filosofiska bevis exakthet och fullständig visshet genom kontroll av förhållandet mellan en verkan och dess orsaks krafter.",
+    "premises": [
+      "Filosofiska bevis uppnår enligt författaren knappast fullständig exakthet utan matematisk kunskap.",
+      "Om någon kan bevisa att en verknings kvantitet inte överstiger krafterna hos den orsak som den tillskrivs, uppfyller han det villkor som texten anger för visshetsanspråket."
+    ],
+    "conclusion": "Den som kan genomföra detta bevis sägs genom den matematiska kunskapen förvärva fullständig visshet för sin filosofiska kunskap.",
+    "assessment": "Redaktionell bedömning: ett villkor på förhållandet mellan verkans kvantitet och orsakens krafter kan begränsa vilka förklaringar som är möjliga. Men texten visar inte här att detta villkor ensamt är tillräckligt för att ge fullständig visshet om en viss förklaring. Det avgörande steget från kvantitativ överensstämmelse till fullständig visshet lämnas utan närmare argument."
+  }
+]

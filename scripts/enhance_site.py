@@ -38,6 +38,7 @@ def header(base,active=''):
  <a class="nav-brand" href="{base}index.html" aria-label="Fria klassiker – startsidan"><img src="{base}assets/brand-mark.svg" alt="" width="48" height="48">Fria klassiker</a>
  <nav class="nav-links" aria-label="Huvudnavigation">
  <a href="{base}index.html#bibliotek" {'aria-current="page"' if active=='books' else ''}>Biblioteket</a>
+ <a href="{base}latin.html" {'aria-current="page"' if active=='latin' else ''}>Svensk filosofi på latin</a>
  <a href="{base}om.html" {'aria-current="page"' if active=='about' else ''}>Om projektet</a>
  <a href="{base}rattelser.html" {'aria-current="page"' if active=='errors' else ''}>Rättelser</a>
  <a class="nav-cta" href="{REPO_URL}" rel="noopener noreferrer">GitHub ↗</a>
@@ -52,8 +53,8 @@ def alert(work_id=None):
 def footer(base):
  return f'''<footer class="site-footer"><div class="site-container footer-inner">
  <div><div class="footer-brand"><img src="{base}assets/brand-mark.svg" alt="" width="43" height="43">Fria klassiker</div>
- <p>Antik filosofi på svenska. Gratis att läsa, dela och förbättra. Oberoende öppet textprojekt och en transparent undersökning av AI-översättning.</p></div>
- <nav class="footer-links" aria-label="Sidfot"><a href="{base}index.html#bibliotek">Alla texter</a><a href="{base}om.html">Metod &amp; källor</a><a href="{base}rattelser.html">Rapportera fel</a><a href="{REPO_URL}">Källkod</a></nav>
+ <p>Antik filosofi och svensk akademisk filosofi på latin (1650–1850). Gratis att läsa, dela och förbättra. Oberoende öppet textprojekt och en transparent undersökning av AI-översättning.</p></div>
+ <nav class="footer-links" aria-label="Sidfot"><a href="{base}index.html#bibliotek">Alla texter</a><a href="{base}latin.html">Svensk filosofi på latin</a><a href="{base}om.html">Metod &amp; källor</a><a href="{base}rattelser.html">Rapportera fel</a><a href="{REPO_URL}">Källkod</a></nav>
  </div><div class="site-container footer-bottom">Arbetsutgåva 0.9 · 20 november 2026 · Svenska AI-översättningar · CC BY-SA 4.0 för publicerat textmaterial enligt angiven källlicens. Ingen extern filologisk granskning har bekräftats.</div></footer>'''
 
 def buttons(book):
@@ -81,6 +82,11 @@ def card(book):
  <div class="book-content"><span class="book-author">{q(book['forfattare'])}</span><h3><a href="{q(read)}">{q(book['titel'])}</a></h3><p class="book-description">{q(excerpt)}</p>
  <div class="book-links"><a href="{q(read)}">{q(read_label)} ↗</a><a href="{q(epub)}" download>↓ EPUB</a><a href="{q(pdf)}" download>↓ PDF</a></div></div></article>'''
 
+def latin_section_html():
+ from build_latin_section import latin_homepage_section_html
+ return latin_homepage_section_html()
+
+
 def homepage():
  cards='\n'.join(card(book_data[i]) for i in ordered)
  count=len(ordered)
@@ -96,14 +102,14 @@ def homepage():
  <div class="eyebrow">Ett öppet bibliotek för nyfikna läsare</div>
  <h1>Gamla tankar.<br><em>Nya röster.</em></h1>
  <p class="hero-lead">Från Sokrates och stoikerna till försokratikernas gåtfulla fragment. Utforska antikens filosofi på nutida svenska, utan betalväggar.</p>
- <div class="hero-actions"><a class="btn btn-primary" href="#bibliotek">Utforska biblioteket <span aria-hidden="true">↗</span></a><a class="btn btn-quiet" href="om.html">Så görs översättningarna</a></div>
+ <div class="hero-actions"><a class="btn btn-primary" href="#bibliotek">Utforska biblioteket <span aria-hidden="true">↗</span></a><a class="btn btn-quiet" href="latin.html">Svensk filosofi på latin (1650–1850)</a><a class="btn btn-quiet" href="om.html">Så görs översättningarna</a></div>
  <div class="hero-facts"><span>Gratis PDF &amp; EPUB</span><span>Läs direkt i webbläsaren</span><span>Öppen källtext och metod</span></div>
  </div><div class="hero-art" aria-hidden="true"><div class="art-circle"></div>
  <img class="hero-cover hero-cover-a" src="nedladdning/forsokratikerna-omslag.jpg" alt="">
  <img class="hero-cover hero-cover-b" src="nedladdning/sokrates-sista-dagar-omslag.jpg" alt="">
  <img class="hero-cover hero-cover-c" src="nedladdning/sjalvbetraktelser-omslag.jpg" alt="">
  <div class="hero-stamp">Läs · Dela<br>Utforska<br>Fritt</div></div></div></section>
- <div class="stats-band"><div class="site-container stats-inner"><div class="stat"><b>{count}</b><span>utgåvor i biblioteket</span></div><div class="stat"><b>805</b><span>försokratiska textposter</span></div><div class="stat"><b>2</b><span>nedladdningsformat</span></div></div></div>
+ <div class="stats-band"><div class="site-container stats-inner stats-4"><div class="stat"><b>{count}</b><span>antika utgåvor</span></div><div class="stat"><b>4</b><span>svenska latinverk (1665–1804)</span></div><div class="stat"><b>805</b><span>försokratiska textposter</span></div><div class="stat"><b>223</b><span>registrerade latinbegrepp</span></div></div></div>
  <section class="site-container section-pad" id="bibliotek"><div class="section-heading"><div><div class="eyebrow">Bokhyllan</div><h2>Upptäck ett verk</h2></div>
  <p>Hitta en dialog att börja med, följ ett filosofiskt argument eller fördjupa dig i ett helt fragmentarkiv.</p></div>
  <div class="catalog-toolbar"><div class="filter-tabs" role="group" aria-label="Filtrera efter författare eller område">
@@ -111,6 +117,7 @@ def homepage():
  <label class="search-box">{search_icon}<input id="search-books" type="search" placeholder="Sök bland böckerna" aria-label="Sök bland böckerna"></label></div>
  <p class="catalog-count" id="catalog-count" aria-live="polite">{count} av {count} utgåvor</p><div id="bok-katalog" class="book-grid">{cards}</div>
  </section>
+ {latin_section_html()}
  <section class="method-section"><div class="site-container section-pad method-inner"><div><div class="eyebrow">Öppet arbete, tydlig härkomst</div><h2>Vi berättar också hur böckerna blev till.</h2>
  <p>Här hittar du inte anonyma, maskinskapade texter. Översättningarna är AI-framställda, källtexterna och arbetsmetoden redovisas och utgåvorna är märkta med sin granskningsstatus. Rättelser välkomnas.</p>
  <a class="btn btn-primary" href="om.html">Läs om metoden ↗</a></div><div class="method-quote"><b>“</b><p>Kunskap blir större när fler får läsa, ifrågasätta och förbättra den.</p><small>FRIA KLASSIKER · ÖPPET TEXTARBETE</small></div></div></section></main>
@@ -216,4 +223,6 @@ if __name__=='__main__':
  # Documentation and the organization profile are managed as standalone files.
  if not (ROOT/'PUBLICERA_GITHUB.md').exists():update_docs()
  if not (ROOT/'org-profile/profile/README.md').exists():org_profile()
- print(f'Updated portal with {len(ordered)} library editions.')
+ from build_latin_section import build_all as build_latin_all
+ build_latin_all()
+ print(f'Updated portal with {len(ordered)} library editions + 4 Svensk filosofi på latin volumes.')

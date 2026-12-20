@@ -1,0 +1,588 @@
+[
+  {
+    "id": "H1732-TIT",
+    "source_blocks": [
+      {
+        "page_index": 0,
+        "block_index": 0,
+        "source_id": "H1732-titel",
+        "pdf_page": 1,
+        "side": "single",
+        "page_label": "Titelblad",
+        "block_type": "heading"
+      },
+      {
+        "page_index": 0,
+        "block_index": 1,
+        "source_id": "H1732-titel",
+        "pdf_page": 1,
+        "side": "single",
+        "page_label": "Titelblad",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Titelblad"
+    ]
+  },
+  {
+    "id": "H1732-DED",
+    "source_blocks": [
+      {
+        "page_index": 1,
+        "block_index": 0,
+        "source_id": "H1732-ded",
+        "pdf_page": 2,
+        "side": "left",
+        "page_label": "Dedikation",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 1,
+        "block_index": 1,
+        "source_id": "H1732-ded",
+        "pdf_page": 2,
+        "side": "left",
+        "page_label": "Dedikation",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 1,
+        "block_index": 2,
+        "source_id": "H1732-ded",
+        "pdf_page": 2,
+        "side": "left",
+        "page_label": "Dedikation",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Dedikation"
+    ]
+  },
+  {
+    "id": "H1732-INV",
+    "source_blocks": [
+      {
+        "page_index": 2,
+        "block_index": 0,
+        "source_id": "H1732-p01",
+        "pdf_page": 2,
+        "side": "right",
+        "page_label": "Trycksida [1]",
+        "block_type": "heading"
+      }
+    ],
+    "source_pages": [
+      "Trycksida [1]"
+    ]
+  },
+  {
+    "id": "H1732-I",
+    "source_blocks": [
+      {
+        "page_index": 2,
+        "block_index": 1,
+        "source_id": "H1732-p01",
+        "pdf_page": 2,
+        "side": "right",
+        "page_label": "Trycksida [1]",
+        "block_type": "heading"
+      },
+      {
+        "page_index": 2,
+        "block_index": 2,
+        "source_id": "H1732-p01",
+        "pdf_page": 2,
+        "side": "right",
+        "page_label": "Trycksida [1]",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 3,
+        "block_index": 0,
+        "source_id": "H1732-p02",
+        "pdf_page": 3,
+        "side": "left",
+        "page_label": "Trycksida 2",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 4,
+        "block_index": 0,
+        "source_id": "H1732-p03",
+        "pdf_page": 3,
+        "side": "right",
+        "page_label": "Trycksida 3",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 5,
+        "block_index": 0,
+        "source_id": "H1732-p04",
+        "pdf_page": 4,
+        "side": "left",
+        "page_label": "Trycksida 4",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Trycksida [1]",
+      "Trycksida 2",
+      "Trycksida 3",
+      "Trycksida 4"
+    ]
+  },
+  {
+    "id": "H1732-II",
+    "source_blocks": [
+      {
+        "page_index": 5,
+        "block_index": 1,
+        "source_id": "H1732-p04",
+        "pdf_page": 4,
+        "side": "left",
+        "page_label": "Trycksida 4",
+        "block_type": "heading"
+      },
+      {
+        "page_index": 5,
+        "block_index": 2,
+        "source_id": "H1732-p04",
+        "pdf_page": 4,
+        "side": "left",
+        "page_label": "Trycksida 4",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 6,
+        "block_index": 0,
+        "source_id": "H1732-p05",
+        "pdf_page": 4,
+        "side": "right",
+        "page_label": "Trycksida 5",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 7,
+        "block_index": 0,
+        "source_id": "H1732-p06",
+        "pdf_page": 5,
+        "side": "left",
+        "page_label": "Trycksida 6",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Trycksida 4",
+      "Trycksida 5",
+      "Trycksida 6"
+    ]
+  },
+  {
+    "id": "H1732-III",
+    "source_blocks": [
+      {
+        "page_index": 7,
+        "block_index": 1,
+        "source_id": "H1732-p06",
+        "pdf_page": 5,
+        "side": "left",
+        "page_label": "Trycksida 6",
+        "block_type": "heading"
+      },
+      {
+        "page_index": 7,
+        "block_index": 2,
+        "source_id": "H1732-p06",
+        "pdf_page": 5,
+        "side": "left",
+        "page_label": "Trycksida 6",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 8,
+        "block_index": 0,
+        "source_id": "H1732-p07",
+        "pdf_page": 5,
+        "side": "right",
+        "page_label": "Trycksida 7",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Trycksida 6",
+      "Trycksida 7"
+    ]
+  },
+  {
+    "id": "H1732-IV",
+    "source_blocks": [
+      {
+        "page_index": 8,
+        "block_index": 1,
+        "source_id": "H1732-p07",
+        "pdf_page": 5,
+        "side": "right",
+        "page_label": "Trycksida 7",
+        "block_type": "heading"
+      },
+      {
+        "page_index": 8,
+        "block_index": 2,
+        "source_id": "H1732-p07",
+        "pdf_page": 5,
+        "side": "right",
+        "page_label": "Trycksida 7",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 9,
+        "block_index": 0,
+        "source_id": "H1732-p08",
+        "pdf_page": 6,
+        "side": "left",
+        "page_label": "Trycksida 8",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 10,
+        "block_index": 0,
+        "source_id": "H1732-p09",
+        "pdf_page": 6,
+        "side": "right",
+        "page_label": "Trycksida 9",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Trycksida 7",
+      "Trycksida 8",
+      "Trycksida 9"
+    ]
+  },
+  {
+    "id": "H1732-V",
+    "source_blocks": [
+      {
+        "page_index": 10,
+        "block_index": 1,
+        "source_id": "H1732-p09",
+        "pdf_page": 6,
+        "side": "right",
+        "page_label": "Trycksida 9",
+        "block_type": "heading"
+      },
+      {
+        "page_index": 10,
+        "block_index": 2,
+        "source_id": "H1732-p09",
+        "pdf_page": 6,
+        "side": "right",
+        "page_label": "Trycksida 9",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 11,
+        "block_index": 0,
+        "source_id": "H1732-p10",
+        "pdf_page": 7,
+        "side": "left",
+        "page_label": "Trycksida 10",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 12,
+        "block_index": 0,
+        "source_id": "H1732-p11",
+        "pdf_page": 7,
+        "side": "right",
+        "page_label": "Trycksida 11",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 13,
+        "block_index": 0,
+        "source_id": "H1732-p12",
+        "pdf_page": 8,
+        "side": "left",
+        "page_label": "Trycksida 12",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 14,
+        "block_index": 0,
+        "source_id": "H1732-p13",
+        "pdf_page": 8,
+        "side": "right",
+        "page_label": "Trycksida 13",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Trycksida 9",
+      "Trycksida 10",
+      "Trycksida 11",
+      "Trycksida 12",
+      "Trycksida 13"
+    ]
+  },
+  {
+    "id": "H1732-VI",
+    "source_blocks": [
+      {
+        "page_index": 14,
+        "block_index": 1,
+        "source_id": "H1732-p13",
+        "pdf_page": 8,
+        "side": "right",
+        "page_label": "Trycksida 13",
+        "block_type": "heading"
+      },
+      {
+        "page_index": 14,
+        "block_index": 2,
+        "source_id": "H1732-p13",
+        "pdf_page": 8,
+        "side": "right",
+        "page_label": "Trycksida 13",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 15,
+        "block_index": 0,
+        "source_id": "H1732-p14",
+        "pdf_page": 9,
+        "side": "left",
+        "page_label": "Trycksida 14",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 16,
+        "block_index": 0,
+        "source_id": "H1732-p15",
+        "pdf_page": 9,
+        "side": "right",
+        "page_label": "Trycksida 15",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Trycksida 13",
+      "Trycksida 14",
+      "Trycksida 15"
+    ]
+  },
+  {
+    "id": "H1732-VII",
+    "source_blocks": [
+      {
+        "page_index": 17,
+        "block_index": 0,
+        "source_id": "H1732-p16",
+        "pdf_page": 10,
+        "side": "left",
+        "page_label": "Trycksida 16",
+        "block_type": "heading"
+      },
+      {
+        "page_index": 17,
+        "block_index": 1,
+        "source_id": "H1732-p16",
+        "pdf_page": 10,
+        "side": "left",
+        "page_label": "Trycksida 16",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 18,
+        "block_index": 0,
+        "source_id": "H1732-p17",
+        "pdf_page": 10,
+        "side": "right",
+        "page_label": "Trycksida 17",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 19,
+        "block_index": 0,
+        "source_id": "H1732-p18",
+        "pdf_page": 11,
+        "side": "left",
+        "page_label": "Trycksida 18",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Trycksida 16",
+      "Trycksida 17",
+      "Trycksida 18"
+    ]
+  },
+  {
+    "id": "H1732-VIII",
+    "source_blocks": [
+      {
+        "page_index": 19,
+        "block_index": 1,
+        "source_id": "H1732-p18",
+        "pdf_page": 11,
+        "side": "left",
+        "page_label": "Trycksida 18",
+        "block_type": "heading"
+      },
+      {
+        "page_index": 19,
+        "block_index": 2,
+        "source_id": "H1732-p18",
+        "pdf_page": 11,
+        "side": "left",
+        "page_label": "Trycksida 18",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 20,
+        "block_index": 0,
+        "source_id": "H1732-p19",
+        "pdf_page": 11,
+        "side": "right",
+        "page_label": "Trycksida 19",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 21,
+        "block_index": 0,
+        "source_id": "H1732-p20",
+        "pdf_page": 12,
+        "side": "left",
+        "page_label": "Trycksida 20",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 22,
+        "block_index": 0,
+        "source_id": "H1732-p21",
+        "pdf_page": 12,
+        "side": "right",
+        "page_label": "Trycksida 21",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 23,
+        "block_index": 0,
+        "source_id": "H1732-p22",
+        "pdf_page": 13,
+        "side": "left",
+        "page_label": "Trycksida 22",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Trycksida 18",
+      "Trycksida 19",
+      "Trycksida 20",
+      "Trycksida 21",
+      "Trycksida 22"
+    ]
+  },
+  {
+    "id": "H1732-IX",
+    "source_blocks": [
+      {
+        "page_index": 23,
+        "block_index": 1,
+        "source_id": "H1732-p22",
+        "pdf_page": 13,
+        "side": "left",
+        "page_label": "Trycksida 22",
+        "block_type": "heading"
+      },
+      {
+        "page_index": 23,
+        "block_index": 2,
+        "source_id": "H1732-p22",
+        "pdf_page": 13,
+        "side": "left",
+        "page_label": "Trycksida 22",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 24,
+        "block_index": 0,
+        "source_id": "H1732-p23",
+        "pdf_page": 13,
+        "side": "right",
+        "page_label": "Trycksida 23",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 25,
+        "block_index": 0,
+        "source_id": "H1732-p24",
+        "pdf_page": 14,
+        "side": "left",
+        "page_label": "Trycksida 24",
+        "block_type": "paragraph"
+      }
+    ],
+    "source_pages": [
+      "Trycksida 22",
+      "Trycksida 23",
+      "Trycksida 24"
+    ]
+  },
+  {
+    "id": "H1732-X",
+    "source_blocks": [
+      {
+        "page_index": 25,
+        "block_index": 1,
+        "source_id": "H1732-p24",
+        "pdf_page": 14,
+        "side": "left",
+        "page_label": "Trycksida 24",
+        "block_type": "heading"
+      },
+      {
+        "page_index": 25,
+        "block_index": 2,
+        "source_id": "H1732-p24",
+        "pdf_page": 14,
+        "side": "left",
+        "page_label": "Trycksida 24",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 26,
+        "block_index": 0,
+        "source_id": "H1732-p25",
+        "pdf_page": 14,
+        "side": "right",
+        "page_label": "Trycksida 25",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 26,
+        "block_index": 1,
+        "source_id": "H1732-p25",
+        "pdf_page": 14,
+        "side": "right",
+        "page_label": "Trycksida 25",
+        "block_type": "paragraph"
+      },
+      {
+        "page_index": 26,
+        "block_index": 2,
+        "source_id": "H1732-p25",
+        "pdf_page": 14,
+        "side": "right",
+        "page_label": "Trycksida 25",
+        "block_type": "heading"
+      }
+    ],
+    "source_pages": [
+      "Trycksida 24",
+      "Trycksida 25"
+    ]
+  }
+]
