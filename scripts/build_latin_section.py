@@ -398,8 +398,27 @@ VOLUMES = [
 ]
 
 PLANNED_VOLUMES = [
-    ("Volym VII", "1745", "Nils Hasselbom / Henrik Poppius", "Kritik av Leibniz monadlära", "Dissertatio philosophica examen monadum Leibnitianarum quoad elementa corporum exhibens", "Planerad · Svensk 1700-talsreception av Leibniz och rationalismen"),
-    ("Volym VIII", "1810", "Anders Johan Lagus / Fredrik Bergbom", "Representation som kunskapens yttersta princip", "Dissertatio metaphysica de repraesentatione originaria, principio cognoscendi ultimo", "Planerad · Jämförelseverk från den gemensamma akademiska traditionen i Åbo"),
+    ("Volym VII", "1745", "Nils Hasselbom / Henrik Poppius", "Kritik av Leibniz monadlära", "Dissertatio philosophica examen monadum Leibnitianarum quoad elementa corporum exhibens", "Planerad · Svensk 1700-talsreception av Leibniz och rationalismen (Åbo)"),
+    ("Volym VIII", "1751", "Karl Mesterton / Petter Lindfors", "Om kunskap", "De cognitione, dissertatio philosophica", "Under arbete · Kunskapsteori och kognition vid Kungliga akademien i Åbo"),
+    ("Volym IX", "1752", "Karl Mesterton / Sven Algeér", "Om metafysikens nytta och nödvändighet. Första delen", "Dissertatio philosophica de utilitate et necessitate metaphysicae", "Under arbete · Metafysikens nytta, nödvändighet och akademiska försvar (Åbo)"),
+    ("Volym X", "1737", "Johan Wallenius / Gustav Haartman", "Filosofisk avhandling om definitioner", "Commentatio philosophica de definitionibus", "Under arbete · Definitioner, begreppsanalys och logik (Åbo)"),
+    ("Volym XI", "1736", "Henrik Hassel / Johan Bergstedt", "Om sanningskriteriet", "De criterio veritatis", "Planerad · Sanningskriterier och kunskapssäkerhet (Åbo)"),
+    ("Volym XII", "1744", "Henrik Hassel / Jonas Dahlgren", "Om friheten att filosofera, del I", "De libertate philosophandi I", "Planerad · Filosofins och tänkandets frihet (Åbo)"),
+    ("Volym XIII", "1668", "Mårten Miltopaeus / Georg Prytz", "Filosofisk avhandling om affekterna i allmänhet", "Dissertatio philosophica de affectibus in genere", "Under arbete · Affektlära, själsliv och 1600-talets filosofiska psykologi (Åbo)"),
+    ("Volym XIV", "1730", "Johan (Jakob) Haartman / Jakob Sirelius", "Om fördomar", "De praejudiciis, dissertatio philosophica", "Planerad · Fördomar, omdömesbildning och kunskap (Åbo)"),
+    ("Volym XV", "1750", "Karl Mesterton / Karl Jerfvelin", "Om filosofisk synkretism", "De syncretismo philosophico", "Planerad · Sammanförande av filosofiska system (Åbo)"),
+    ("Volym XVI", "1804", "Anders Johan Lagus / Henrik Arenius", "Immanuel Kants lära om tiden, I. Metafysisk utredning", "Immanuëlis Kant de tempore doctrina, breviter dilucidata I", "Under arbete · Tidig nordisk Kantreception och tidsbegreppet (Åbo)"),
+    ("Volym XVII", "1810", "Anders Johan Lagus / Fredrik Bergbom", "Representation som kunskapens yttersta princip", "Dissertatio metaphysica de repraesentatione originaria, principio cognoscendi ultimo", "Planerad · Jämförelseverk från den gemensamma akademiska traditionen i Åbo"),
+    ("Volym XVIII", "1798", "Johan Bilmark / Abraham Liljenstrand", "Om konflikten mellan det moraliskt rätta och den allmänna nyttan", "De collisione inter honestum & utilitatem publicam", "Planerad · Etik: moralisk rättskaffenhet och allmännytta (Åbo)"),
+    ("Volym XIX", "1778", "Johan Bilmark / Abraham Erik Arckenholtz", "Om medborgerlig frihet", "De libertate civili", "Planerad · Politisk filosofi och medborgerlig frihet (Åbo)"),
+    ("Volym XX", "1798", "Frans Mikael Franzén / Karl Henrik Forssman", "Om den yttersta principen för människans plikter", "De principio ultimo officiorum hominis", "Planerad · Människans plikter och moralens grund (Åbo)"),
+    ("Volym XXI", "1745", "Johan Browallius / Gabriel Holmudd", "Om sambandet mellan intellektuella och moraliska dygder", "Dissertatio philosophica de nexu inter virtutes intellectuales & morales", "Planerad · Förhållandet mellan intellektuella och moraliska dygder (Åbo)"),
+    ("Volym XXII", "1744", "Algot Scarin / Johan Frosterus", "Filosofisk betraktelse över filosofers klokhet", "Meletema philosophicum de prudentia philosophantium", "Planerad · Filosofisk klokhet och omdöme (Åbo)"),
+    ("Volym XXIII", "1666", "Olaus Unonius / Henricus Stephani Sacklinius", "Om den naturliga kunskapen om Gud", "Disputatio philosophica de cognitione Dei naturali", "Planerad · Kunskapsteori och naturlig teologi (Uppsala universitet)"),
+    ("Volym XXIV", "1714", "Johannes Steuchius / Abrahamus Fougt", "Om skolastikernas filosofiska riktning", "Dissertatio philosophica de secta scholasticorum", "Planerad · Filosofihistoria och skolastik (Uppsala universitet)"),
+    ("Volym XXV", "1717", "Fabianus Törner / Andreas Andreae Bergius", "Om nödfallet", "Dissertatio philosophica de casu necessitatis", "Planerad · Moralfilosofi och rättsfilosofi: handlingar under nöd (Uppsala universitet)"),
+    ("Volym XXVI", "1739", "Petrus Ullén / Daniel Georgii Helsingius", "Om metafysikens natur och uppbyggnad", "Dissertatio philosophica de natura et constitutione metaphysicae", "Planerad · Metafysikens historia, läroinnehåll och användning (Uppsala universitet)"),
+    ("Volym XXVII", "1771", "Johannes Petrus Sleincour / Fridericus Petri Stenhagen", "Att kunskapen om Guds allestädesnärvaro är den bästa drivkraften till att leva väl", "Dissertatio academica, ostendens, cognitionem omnipraesentiae divinae optimum esse ad bene vivendum incitamentum", "Planerad · Religionsfilosofi och moralfilosofi: gudskunskap och moralisk motivation (Uppsala universitet)"),
 ]
 
 
@@ -443,7 +462,10 @@ def latin_homepage_section_html() -> str:
   <a class="btn btn-primary" href="latin.html">Utforska hela avdelningen &amp; begreppsdatabasen ↗</a>
  </div>
  <div class="book-grid latin-grid">{cards}</div>
- <div class="latin-upcoming"><h3>Kommande i utgivningsserien</h3><ul>{planned_items}</ul></div>
+ <div class="latin-upcoming"><h3>Kommande i utgivningsserien ({len(PLANNED_VOLUMES)} volymer · Volym VII–XXVII)</h3>
+  <p style="margin:0 0 12px;color:#554b44">Åbo akademi och Uppsala universitet (1666–1810) — varav 5 under arbete. <a href="latin.html#kommande">Se hela tabellen på samlingssidan ↗</a></p>
+  <ul>{planned_items}</ul>
+ </div>
 </div></section>'''
 
 
@@ -955,8 +977,8 @@ def build_latin_hub():
   <p>Samtliga sex volymer — Hartman (1801, 1804 &amp; 1808), Bilmark/Wadell (1792), Hasselbom/Lundmarck (1732) och Miltopaeus/Platinus (1665) — publiceras med komplett svensk översättning, parallellvisning, begreppsdatabas och argumentanalys.</p></div>
   <div class="book-grid latin-grid">{cards}</div>
 
-  <div class="latin-upcoming" style="margin-top:42px">
-   <h3>Planerade kommande volymer i pilotserien</h3>
+  <div class="latin-upcoming" id="kommande" style="margin-top:42px">
+   <h3>Kommande volymer i pilotserien (Volym VII–XXVII · {len(PLANNED_VOLUMES)} verk)</h3>
    <div class="latin-table-wrap"><table class="latin-table">
     <thead><tr><th>Volym</th><th>År</th><th>Preses / Respondent</th><th>Verk</th><th>Status</th></tr></thead>
     <tbody>{planned_rows}</tbody>
