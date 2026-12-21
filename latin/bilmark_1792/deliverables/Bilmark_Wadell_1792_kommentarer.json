@@ -1,0 +1,147 @@
+{
+  "B1792-TIT": [
+    [
+      "K01",
+      "Titel och akademiska roller",
+      "Titelbladet anger magistergraden, Bilmark som preses och Wadell som respondent. Det ger inte ensamt stöd för att kalla skriften en doktorsavhandling eller tillskriva Bilmark hela författarskapet. Den svenska titeln följer apprime necessario: särskilt nödvändig."
+    ],
+    [
+      "K02",
+      "Initialer och datum",
+      "D. D. är inte utskrivet och lämnas därför oupplöst. Datumet XXIV MAJI MDCCXCII är 24 maj 1792. Filosofia.fi:s metadatafält 1791 strider mot trycket och används inte. A. R. S. är en kristen årsräkningsformel; i översättningen återges själva årtalet."
+    ]
+  ],
+  "B1792-DED1": [
+    [
+      "K01",
+      "En ofullständig konstruktion",
+      "Dedikationens första mening saknar ett uttryckt verb som fullbordar förhoppningen om mottagarens förlåtelse. Originaltextens konstruktion behålls. Svenskans ”förlåter” och ”förlåtelse” gör den underförstådda förbindelsen begriplig; detta är en redaktionell syntaktisk utfyllnad, inte en avläst latinsk verbform."
+    ],
+    [
+      "K02",
+      "Skyddsling och beskyddare",
+      "Cliens återges som skyddsling och maecenas som beskyddare. Hänvisningen till välgärningar mot fädernehemmet visar en tacksamhetsrelation men fastställer inte vem som betalade tryckningen. Ämbetstitlarna återges funktionellt efter latinet; den exakta samtida svenska titulaturen har inte kollationerats separat."
+    ]
+  ],
+  "B1792-PREF": [
+    [
+      "K01",
+      "Smak som genomgående bild",
+      "Målningen och vinet är analogier för översättningens förlustproblem. Vinets le plus spirituel återges som det finaste och flyktigaste; uttrycket har här ingen religiös betydelse. Även det avslutande ”smaklösa” förbereder huvudbegreppet gustus."
+    ],
+    [
+      "K02",
+      "Kunskap är nödvändig men inte hela saken",
+      "Scientiae totum hoc non est opus säger att arbetet inte helt beror på kunskaper. Det innebär inte att språkkunskap kan undvaras. Jämför § IX. Den förkortade hänvisningen till de La Mothe Le Vayer är återgiven men inte kollationerad mot den citerade upplagan."
+    ]
+  ],
+  "B1792-I": [
+    [
+      "K01",
+      "Mening och ord",
+      "Sensus auctoris och mens auctoris återges efter sammanhang med författarens mening eller tanke. Textus autographus betyder här originaltext; det behöver inte vara en handskrift. Omskrivningen begränsas av nonnihil, ”i någon mån”, och av att författarens mening är känd från andra sammanhang."
+    ],
+    [
+      "K02",
+      "Daciers ande och bokstav",
+      "Citatet försvarar en frihet som också kan bevara bokstaven. Litotesen ne laisse pas de conserver får därför inte vändas till motsatsen. I översättningen förtydligas l’autre som det andra sättet att översätta. Citatets exakta ursprungsupplaga är inte fastställd; se sakkritiken."
+    ]
+  ],
+  "B1792-II": [
+    [
+      "K01",
+      "En normativ definition",
+      "Definitionen knyter smaken både till tingens och till människans natur. Den framställer inte alla preferenser som likvärdiga. Montesquieus doit donner återges med ”bör ge”. Jämförelse med hans text har gjorts i en senare utgåva, inte i den upplaga vars sida 2 avhandlingen citerar."
+    ]
+  ],
+  "B1792-III": [
+    [
+      "K01",
+      "Klarhet och distinktion",
+      "Clarus och distinctus hålls isär. Confusus översätts här med odistinkt eller osärskild, eftersom texten kan beskriva en igenkännbar helhet vars delar inte är åtskilda. Översättningen ”förvirrad” skulle ge ett starkare felanspråk än originalet."
+    ],
+    [
+      "K02",
+      "Sensus och bevisens roll",
+      "Unus sensus … et unum sensibile har tolkats som parallella urskiljbarheter: en förnimmelse från andra förnimmelser och ett sinnesföremål från andra. Sensus kan också beteckna en sinnesförmåga; ordets räckvidd är en tolkningsmarginal. Interdum, ”ibland”, är avgörande: texten säger inte att smak alltid är en säkrare sanningsmetod än bevis."
+    ],
+    [
+      "K03",
+      "Konster och humanitet",
+      "Artes liberales är de fria konsterna och bör inte utan förklaring likställas med vår tids snävare konstbegrepp. Studia humanitatis återges här nära ordalydelsen. I not (c) betyder ouvrages d’esprit litterära arbeten, och gustus mentalis själens smak."
+    ]
+  ],
+  "B1792-III-NC": [
+    [
+      "K01",
+      "Fransk nekonstruktion",
+      "Trycket har ne vient … mais utan pas. Nekningen behålls i svenska: behaget kommer inte egentligen från föremålet utan från reflexionen över efterbildningens likhet. Pas har inte lagts in i originaltexten."
+    ]
+  ],
+  "B1792-III-ND": [
+    [
+      "K01",
+      "Martialis numrering",
+      "Avhandlingens I.XXXIII behålls. Samma dikt har detta nummer i Leidenutgåvan 1656, s. 46, medan den är I.32 i Lindsays utgåva. Vilken edition som användes 1792 är okänd. Avvikelsen är därför inte ett säkert tryckfel."
+    ]
+  ],
+  "B1792-IV": [
+    [
+      "K01",
+      "Två risker för troheten",
+      "Texten kritiserar både att äldre uttryck anpassas alltför starkt till översättarens egen värld och att målspråket förvrids av ordagrann överföring. Adumbrare/obumbrare och vertere/pervertere bildar ordlekar: återge/skymma och översätta/förvanska. Stili temperamentum blir ”stilens avvägning”."
+    ]
+  ],
+  "B1792-V": [
+    [
+      "K01",
+      "En faktisk dubblering",
+      "Originalet trycker tamen två gånger i följd. Båda orden behålls i transkriptionen. Svenskans motsättningskonstruktion återger innebörden utan att upprepa ett ”ändå”."
+    ]
+  ],
+  "B1792-VI": [
+    [
+      "K01",
+      "Ett tillskrivet värdeomdöme",
+      "Jämförelsen mellan Luther och Schultens anges enligt J. D. Michaelis. Den är avhandlingens auktoritetsstödda exempel, inte vår genomförda kvalitetsjämförelse av översättningarna. Pulcherrimus återges med ”skönast”, och begränsningen av Luthers frihet i slutet är bevarad."
+    ]
+  ],
+  "B1792-VII": [
+    [
+      "K01",
+      "Källans tolkningar bevaras",
+      "Texten säger verkligen att Saul gick och lade sig och att κάμηλος även betyder ankartåg. Båda återges som påståenden i den historiska texten. Kommentaren granskar dem mot andra källor. I Themistoklespassagen läggs ”flottan” inte till i själva översättningen, eftersom originalet inte uttryckligen anger lösningen där."
+    ]
+  ],
+  "B1792-VIII": [
+    [
+      "K01",
+      "Medföljande föreställningar",
+      "Notiones sociae återges som medföljande föreställningar. Det är associationer som knyts till särskilt språkbruk och inte automatiskt följer med ett motsvarande ord. Gellertcitatets äldre och avvikande former har bevarats i originaltexten, men översätts till begriplig svenska."
+    ],
+    [
+      "K02",
+      "Mendelssohn och osäkerhet",
+      "Uppgiften om Mendelssohns arbetssätt är avhandlingens referat. Fere, ut multis videtur och forte motsvaras av ”nästan”, ”enligt mångas uppfattning” och ”kanske”. Det skadade sci⟦l?⟧icet har en grafiskt osäker bokstav men en klar funktion i sammanhanget; svenska ”nämligen” återger den."
+    ]
+  ],
+  "B1792-IX": [
+    [
+      "K01",
+      "Smak med kunskap och källtrohet",
+      "Sak- och språkkunskap krävs uttryckligen. Texten varnar för att översättaren utger egna påfund för författarens mening. Salis et saporis, bokstavligen salt och smak, återges idiomatiskt som skärpa och smak."
+    ],
+    [
+      "K02",
+      "Etymologi och slutsatsens räckvidd",
+      "Här tillmäts etymologisk anpassning en positiv uppgift när ordform, sak och argumentation hänger samman. § VI:s kritik är alltså inte ett totalt avvisande av etymologi. Paene ex solo gustu betyder ”nästan uteslutande genom smaken”, inte helt eller alltid enbart. Läsningen fit på s. 15 har valts efter förstoring; se granskningsrapporten."
+    ]
+  ],
+  "B1792-END": [
+    [
+      "K01",
+      "Slutformeln",
+      "S. D. G. återges konventionellt som Soli Deo gloria, Gud ensam äran. Den latinska upplösningen är redaktionell; trycket har bara initialerna."
+    ]
+  ]
+}

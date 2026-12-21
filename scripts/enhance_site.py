@@ -110,7 +110,7 @@ def homepage():
  <img class="hero-cover hero-cover-b" src="nedladdning/sokrates-sista-dagar-omslag.jpg" alt="">
  <img class="hero-cover hero-cover-c" src="nedladdning/sjalvbetraktelser-omslag.jpg" alt="">
  <div class="hero-stamp">Läs · Dela<br>Utforska<br>Fritt</div></div></div></section>
- <div class="stats-band"><div class="site-container stats-inner stats-4"><div class="stat"><b>{count}</b><span>antika utgåvor</span></div><div class="stat"><b>5</b><span>svenska latinverk (1665–1808)</span></div><div class="stat"><b>805</b><span>försokratiska textposter</span></div><div class="stat"><b>263</b><span>registrerade latinbegrepp</span></div></div></div>
+ <div class="stats-band"><div class="site-container stats-inner stats-4"><div class="stat"><b>{count}</b><span>antika utgåvor</span></div><div class="stat"><b>6</b><span>svenska latinverk (1665–1808)</span></div><div class="stat"><b>805</b><span>försokratiska textposter</span></div><div class="stat"><b>283</b><span>registrerade latinbegrepp</span></div></div></div>
  <section class="site-container section-pad" id="bibliotek"><div class="section-heading"><div><div class="eyebrow">Bokhyllan</div><h2>Upptäck ett verk</h2></div>
  <p>Hitta en dialog att börja med, följ ett filosofiskt argument eller fördjupa dig i ett helt fragmentarkiv.</p></div>
  <div class="catalog-toolbar"><div class="filter-tabs" role="group" aria-label="Filtrera efter författare eller område">
@@ -226,4 +226,4 @@ if __name__=='__main__':
  if not (ROOT/'org-profile/profile/README.md').exists():org_profile()
  from build_latin_section import build_all as build_latin_all
  build_latin_all()
- print(f'Updated portal with {len(ordered)} library editions + 5 Svensk filosofi på latin volumes.')
+ print(f'Updated portal with {len(ordered)} library editions + 6 Svensk filosofi på latin volumes.')

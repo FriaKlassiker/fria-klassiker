@@ -14,6 +14,7 @@ Also exports latin_homepage_section_html() for scripts/enhance_site.py.
 from __future__ import annotations
 
 import csv
+import csv
 import html
 import json
 import re
@@ -366,11 +367,39 @@ VOLUMES = [
             ("Argument JSON", "nedladdning/latin/hartman_1808_arguments.json"),
         ],
     },
+    {
+        "slug": "bilmark-1792",
+        "dir": "bilmark_1792",
+        "kind": "bilmark",
+        "vol": "Volym VI",
+        "year": "1792",
+        "author": "Johan Bilmark",
+        "respondent": "Lars (Laurentius) Wadell",
+        "title_sv": "Om den goda smaken vid översättning",
+        "full_title_sv": "Om den goda smaken, särskilt nödvändig vid översättning av böcker",
+        "title_la": "De bono gustu, in vertendis libris apprime necessario",
+        "institution": "Kungliga Akademien i Åbo",
+        "badge": "Volym VI · Översättning + apparat (Q0)",
+        "cover_tag": "ÖVERSÄTTNING + APPARAT · Q0",
+        "accent": "#3e3447",
+        "cover_lines": ["Om den goda", "smaken vid", "översättning"],
+        "cover_sub": "De bono gustu, in vertendis libris (1792)",
+        "summary": "Hur återger översättaren en författares mening när ordagrann överföring brister? 1700-talets smakbegrepp (bonus gustus) i dialog med Anne Dacier och Montesquieu. Komplett arbetsutgåva (L0–L4) med originalskanning, 24 parallellavsnitt, 20 begreppsposter, argumentanalys, sakkommentar och granskningsrapport.",
+        "downloads": [
+            ("Kommenterad PDF", "nedladdning/latin/Bilmark_Wadell_1792_kommenterad.pdf"),
+            ("Kommenterad DOCX", "nedladdning/latin/Bilmark_Wadell_1792_kommenterad.docx"),
+            ("Original PDF (L0)", "nedladdning/latin/bilmark_1792_original.pdf"),
+            ("Svensk MD (L4)", "nedladdning/latin/bilmark_1792_svenska_lasutgava.md"),
+            ("Latin MD (L2)", "nedladdning/latin/bilmark_1792_latin_transkription.md"),
+            ("Begrepp CSV", "nedladdning/latin/bilmark_1792_begreppsregister.csv"),
+            ("Underlag JSON", "nedladdning/latin/bilmark_1792_underlag.json"),
+        ],
+    },
 ]
 
 PLANNED_VOLUMES = [
-    ("Volym VI", "1745", "Nils Hasselbom / Henrik Poppius", "Kritik av Leibniz monadlära", "Dissertatio philosophica examen monadum Leibnitianarum quoad elementa corporum exhibens", "Planerad · Svensk 1700-talsreception av Leibniz och rationalismen"),
-    ("Volym VII", "1810", "Anders Johan Lagus / Fredrik Bergbom", "Representation som kunskapens yttersta princip", "Dissertatio metaphysica de repraesentatione originaria, principio cognoscendi ultimo", "Planerad · Jämförelseverk från den gemensamma akademiska traditionen i Åbo"),
+    ("Volym VII", "1745", "Nils Hasselbom / Henrik Poppius", "Kritik av Leibniz monadlära", "Dissertatio philosophica examen monadum Leibnitianarum quoad elementa corporum exhibens", "Planerad · Svensk 1700-talsreception av Leibniz och rationalismen"),
+    ("Volym VIII", "1810", "Anders Johan Lagus / Fredrik Bergbom", "Representation som kunskapens yttersta princip", "Dissertatio metaphysica de repraesentatione originaria, principio cognoscendi ultimo", "Planerad · Jämförelseverk från den gemensamma akademiska traditionen i Åbo"),
 ]
 
 
@@ -390,7 +419,7 @@ def latin_card_html(v: dict, base: str = "") -> str:
     first_dl_label, first_dl_path = v["downloads"][0]
     second_dl_label, second_dl_path = v["downloads"][1]
     author_line = f"{v['author']} / {v['respondent']} ({v['year']})"
-    read_cta = "Öppna utgåva ↗" if v["kind"] == "full" else "Läs transkription ↗"
+    read_cta = "Öppna utgåva ↗" if v["kind"] in ("full", "bilmark") else "Läs transkription ↗"
     return f'''<article class="book-card latin-card" data-latin-status="{q(v['kind'])}">
  <a href="{q(href)}" class="book-visual latin-visual" aria-label="Öppna {q(v['title_sv'])}">
  <img loading="lazy" src="{q(cover)}" alt="Bokomslag: {q(v['title_sv'])}" width="160" height="256"><span class="book-badge">{q(v['badge'])}</span></a>
@@ -410,7 +439,7 @@ def latin_homepage_section_html() -> str:
  <div class="section-heading"><div><div class="eyebrow">Ny avdelning · 1650–1850</div><h2>Svensk filosofi på latin</h2></div>
  <p>Akademiska dissertationer på nylatin från det svenska riket — med början i Kungliga Akademien i Åbo. Byggda som öppna femlagersutgåvor (L0–L4) med parallelltext, begreppsdatabas och argumentregister.</p></div>
  <div class="latin-intro-strip">
-  <div><strong>5 kompletta arbetsutgåvor i v0.1</strong> · Miltopaeus (1665), Hasselbom (1732) samt Hartman (1801, 1804 &amp; 1808) — samtliga med latinsk originaltext, svensk översättning, parallellvisning, begreppsdatabas och argumentregister.</div>
+  <div><strong>6 kompletta arbetsutgåvor i v0.1</strong> · Miltopaeus (1665), Hasselbom (1732), Bilmark (1792) samt Hartman (1801, 1804 &amp; 1808) — samtliga med latinsk originaltext, svensk översättning, parallellvisning, begreppsdatabas och argumentanalys.</div>
   <a class="btn btn-primary" href="latin.html">Utforska hela avdelningen &amp; begreppsdatabasen ↗</a>
  </div>
  <div class="book-grid latin-grid">{cards}</div>
@@ -755,18 +784,134 @@ def build_transcription_page(v: dict):
     (VERK_DIR / f"{v['slug']}.html").write_text(doc, encoding="utf-8")
 
 
+def load_bilmark_terms(wdir: Path) -> list[dict]:
+    csv_path = wdir / "deliverables" / "Bilmark_Wadell_1792_begreppsregister.csv"
+    out = []
+    with open(csv_path, encoding="utf-8-sig") as f:
+        for r in csv.DictReader(f):
+            func = r.get("argumentfunktion", "").strip()
+            risk = r.get("tolkningsrisk", "").strip()
+            comment = f"{func} Risk: {risk}".strip() if risk else func
+            out.append({
+                "latin": r.get("originalterm", ""),
+                "svenska": r.get("svensk_atergivning", ""),
+                "alternatives": [],
+                "locations": r.get("avsnitt", ""),
+                "comment": comment,
+            })
+    return out
+
+
+def build_bilmark_page(v: dict):
+    wdir = LATIN_DIR / v["dir"]
+    deliv = wdir / "deliverables"
+    underlag = json.loads((deliv / "Bilmark_Wadell_1792_underlag.json").read_text(encoding="utf-8"))
+    meta = underlag.get("metadata", {})
+    units = underlag.get("units", [])
+    las_md = (deliv / "Bilmark_Wadell_1792_lasutgava.md").read_text(encoding="utf-8")
+    komm_md = (deliv / "Bilmark_Wadell_1792_kommenterad.md").read_text(encoding="utf-8")
+    trans_md = (deliv / "Bilmark_Wadell_1792_transkription.md").read_text(encoding="utf-8")
+    arg_md = (deliv / "Bilmark_Wadell_1792_begrepp_och_argument.md").read_text(encoding="utf-8")
+    sak_md = (deliv / "Bilmark_Wadell_1792_sakkommentar.md").read_text(encoding="utf-8")
+    rapp_md = (deliv / "Bilmark_Wadell_1792_granskningsrapport.md").read_text(encoding="utf-8")
+    supp_md = (deliv / "Bilmark_Wadell_1792_supplement_preliminart.md").read_text(encoding="utf-8")
+    terms = load_bilmark_terms(wdir)
+
+    par_rows = []
+    for u in units:
+        chk = "bildkontrollerad" if u.get("image_checked") else "ej bildkontrollerad"
+        par_rows.append(
+            f'<div class="par-row"><div class="par-meta"><span>{q(u.get("id",""))}</span> · {q(u.get("heading",""))} · s. {q(u.get("pages",""))} · {chk}</div>'
+            f'<div class="par-cols">'
+            f'<div class="par-col par-la"><div class="par-col-label">Originaltext (L2)</div><p>{q(u.get("original","")).replace(chr(10), "<br>")}</p></div>'
+            f'<div class="par-col par-sv"><div class="par-col-label">Svenska (L3/L4)</div><p>{q(u.get("svenska","")).replace(chr(10), "<br>")}</p></div>'
+            f'</div></div>'
+        )
+
+    dl_links = "".join(
+        f'<a href="../{q(path)}" download>{q(lbl)} ↓</a>' for lbl, path in v["downloads"]
+    )
+
+    doc = f'''<!doctype html>
+<html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{q(v["title_sv"])} ({q(v["year"])}) – {q(v["author"])} | Fria klassiker</title>
+<meta name="description" content="{q(v['summary'])}">
+<link rel="icon" type="image/svg+xml" href="../assets/brand-mark.svg">
+<link rel="stylesheet" href="../stil.css"><link rel="stylesheet" href="../portal.css">
+<script defer src="../portal.js"></script></head>
+<body class="reader-page latin-reader-page">
+{site_alert('<strong>Arbetsutgåva v0.1 (Q0 · Svensk filosofi på latin).</strong> Hela huvudtexten och paketexemplarets förtexter är bildkontrollerade. Två extra dedikationssidor i Doria-exemplaret ligger enbart som preliminärt, ej bildkollationerat supplement. Ingen extern mänsklig slutgranskning har utförts.')}
+{site_header('../', active='latin')}
+<main class="reader-main latin-wide-main">
+ <a class="reader-crumb" href="../latin.html">← Till Svensk filosofi på latin (1650–1850)</a>
+ <h1>{q(v["full_title_sv"])}</h1>
+ <p class="noindent forf">{q(v["author"])} (preses) · Respondent: {q(v["respondent"])} · {q(v["institution"])}, {q(meta.get("defence_date", v["year"]))}</p>
+ <p class="latin-subtitle"><em>{q(v["title_la"])}</em></p>
+
+ <div class="reader-toolbar" role="group" aria-label="Läsverktyg och nedladdningar">
+  <span>Läsläge &amp; öppna datafiler ({q(v["vol"])})</span>
+  <div class="reader-tools">
+   <button type="button" data-reader-action="smaller" aria-label="Minska textstorleken">A−</button>
+   <button type="button" data-reader-action="larger" aria-label="Öka textstorleken">A+</button>
+   <button type="button" data-reader-action="night" aria-pressed="false">Mörkt läsläge</button>
+   {dl_links}
+  </div>
+ </div>
+
+ <div class="ai latin-meta-box">
+  <p><strong>Käll- och statusredovisning (v{q(meta.get("version","0.1"))}):</strong> {q(meta.get("status",""))} · Tryck: {q(meta.get("place","Åbo"))}, {q(meta.get("printer","Frenckell"))} · Individuellt författarskap till huvudtexten är inte fastställt genom titelbladet. Se även <a href="../filosofer/bilmark.html">personartikeln om Johan Bilmark och Lars Wadell</a>.</p>
+  <p style="margin-top:.55rem"><strong>Utgåvans gräns:</strong> Hela huvudtexten har bildkontrollerats, men två extra dedikationssidor i Doria-exemplarets förtext finns enbart som <strong>preliminärt, ej bildkollationerat supplement</strong>.</p>
+ </div>
+
+ <div class="layer-tabs" role="tablist" aria-label="Välj textlager eller apparat">
+  <button class="layer-tab" role="tab" aria-selected="true" data-tab="l4">L4 · Svensk läsutgåva</button>
+  <button class="layer-tab" role="tab" aria-selected="false" data-tab="parallel">L2/L3 · Parallellvisning ({len(units)})</button>
+  <button class="layer-tab" role="tab" aria-selected="false" data-tab="komm">Kommenterad utgåva</button>
+  <button class="layer-tab" role="tab" aria-selected="false" data-tab="l2">L2 · Latinsk transkription</button>
+  <button class="layer-tab" role="tab" aria-selected="false" data-tab="terms">Begrepp ({len(terms)})</button>
+  <button class="layer-tab" role="tab" aria-selected="false" data-tab="args">Begrepp &amp; argument</button>
+  <button class="layer-tab" role="tab" aria-selected="false" data-tab="sak">Sakkommentar</button>
+  <button class="layer-tab" role="tab" aria-selected="false" data-tab="rapp">Granskningsrapport</button>
+  <button class="layer-tab" role="tab" aria-selected="false" data-tab="supp">Supplement (preliminärt)</button>
+ </div>
+
+ <section class="layer-panel" data-panel="l4">{md_to_html(las_md)}</section>
+ <section class="layer-panel" data-panel="parallel" hidden>
+  <p class="panel-lead">Originaltext (L2) till vänster och svensk översättning (L3/L4) till höger, med stabila avsnitts-ID:n (<code>B1792-</code>).</p>
+  <div class="par-list">{"".join(par_rows)}</div>
+ </section>
+ <section class="layer-panel" data-panel="komm" hidden>{md_to_html(komm_md)}</section>
+ <section class="layer-panel" data-panel="l2" hidden>{md_to_html(trans_md)}</section>
+ <section class="layer-panel" data-panel="terms" hidden>
+  <div class="panel-search-row"><label class="search-box"><input type="search" class="table-filter" data-target="#terms-bilmark" placeholder="Filtrera latinska eller svenska begrepp…" aria-label="Filtrera begrepp"></label></div>
+  <div id="terms-bilmark">{render_terminology_table(terms, show_work=False)}</div>
+ </section>
+ <section class="layer-panel" data-panel="args" hidden>{md_to_html(arg_md)}</section>
+ <section class="layer-panel" data-panel="sak" hidden>{md_to_html(sak_md)}</section>
+ <section class="layer-panel" data-panel="rapp" hidden>{md_to_html(rapp_md)}</section>
+ <section class="layer-panel" data-panel="supp" hidden>
+  <div class="coming-soon-banner"><strong>Preliminärt, ej bildkollationerat supplement.</strong> Nedanstående två extra dedikationssidor bygger på OCR-vittne ur Doria-exemplaret och har ännu inte bildkollationerats mot originaltrycket.</div>
+  {md_to_html(supp_md)}
+ </section>
+</main>
+{site_footer('../')}</body></html>'''
+    (VERK_DIR / f"{v['slug']}.html").write_text(doc, encoding="utf-8")
+
+
 def build_latin_hub():
     all_terms = []
     all_args = []
     for v in VOLUMES:
-        if v["kind"] != "full":
-            continue
         wdir = LATIN_DIR / v["dir"]
         lbl = f"{v['author']} ({v['year']})"
-        for t in json.loads((wdir / "terminology.json").read_text(encoding="utf-8")):
-            all_terms.append({**t, "work": lbl})
-        for a in json.loads((wdir / "philosophical_arguments.json").read_text(encoding="utf-8")):
-            all_args.append(normalize_argument(a, lbl))
+        if v["kind"] == "full":
+            for t in json.loads((wdir / "terminology.json").read_text(encoding="utf-8")):
+                all_terms.append({**t, "work": lbl})
+            for a in json.loads((wdir / "philosophical_arguments.json").read_text(encoding="utf-8")):
+                all_args.append(normalize_argument(a, lbl))
+        elif v["kind"] == "bilmark":
+            for t in load_bilmark_terms(wdir):
+                all_terms.append({**t, "work": lbl})
 
     cards = "\n".join(latin_card_html(v, base="") for v in VOLUMES)
     planned_rows = "".join(
@@ -782,7 +927,7 @@ def build_latin_hub():
 <link rel="stylesheet" href="stil.css"><link rel="stylesheet" href="portal.css">
 <script defer src="portal.js"></script></head>
 <body class="home-page latin-hub-page">
-{site_alert('<strong>Svensk filosofi på latin (1650–1850) · Pilotserie v0.1.</strong> Samtliga fem volymer publiceras som öppna arbetsutgåvor (Q0) med transparent redovisning av källor, parallella textlager (L0–L4) och öppna tolkningsfrågor.')}
+{site_alert('<strong>Svensk filosofi på latin (1650–1850) · Pilotserie v0.1.</strong> Samtliga sex volymer publiceras som öppna arbetsutgåvor (Q0) med transparent redovisning av källor, parallella textlager (L0–L4) och öppna tolkningsfrågor.')}
 {site_header('', active='latin')}
 <main id="innehall">
  <section class="hero latin-hero"><div class="site-container" style="padding:72px 0 64px">
@@ -799,15 +944,15 @@ def build_latin_hub():
  </div></section>
 
  <div class="stats-band"><div class="site-container stats-inner stats-4">
-  <div class="stat"><b>5</b><span>kompletta arbetsutgåvor (1665–1808)</span></div>
+  <div class="stat"><b>6</b><span>kompletta arbetsutgåvor (1665–1808)</span></div>
   <div class="stat"><b>{len(all_terms)}</b><span>registrerade filosofiska begrepp</span></div>
   <div class="stat"><b>{len(all_args)}</b><span>rekonstruerade filosofiska argument</span></div>
   <div class="stat"><b>L0–L4</b><span>parallella textlager</span></div>
  </div></div>
 
  <section class="site-container section-pad" id="volymer">
-  <div class="section-heading"><div><div class="eyebrow">Utgivningsserien</div><h2>Volym I–V</h2></div>
-  <p>Samtliga fem volymer — Hartman (1801, 1804 &amp; 1808), Hasselbom/Lundmarck (1732) och Miltopaeus/Platinus (1665) — publiceras med komplett svensk översättning, parallellvisning, begreppsdatabas och argumentregister.</p></div>
+  <div class="section-heading"><div><div class="eyebrow">Utgivningsserien</div><h2>Volym I–VI</h2></div>
+  <p>Samtliga sex volymer — Hartman (1801, 1804 &amp; 1808), Bilmark/Wadell (1792), Hasselbom/Lundmarck (1732) och Miltopaeus/Platinus (1665) — publiceras med komplett svensk översättning, parallellvisning, begreppsdatabas och argumentanalys.</p></div>
   <div class="book-grid latin-grid">{cards}</div>
 
   <div class="latin-upcoming" style="margin-top:42px">
@@ -821,7 +966,7 @@ def build_latin_hub():
 
  <section class="method-section" id="begrepp"><div class="site-container section-pad">
   <div class="section-heading"><div><div class="eyebrow">Historisk begreppsdatabas</div><h2>Latinska och svenska nyckelbegrepp</h2></div>
-  <p>Samtliga {len(all_terms)} registrerade begrepp ur Volym I–V (1665–1808) — med vald översättning, alternativ och kontextuella kommentarer för att motverka lexikal och semantisk homogenisering.</p></div>
+  <p>Samtliga {len(all_terms)} registrerade begrepp ur Volym I–VI (1665–1808) — med vald översättning, alternativ och kontextuella kommentarer för att motverka lexikal och semantisk homogenisering.</p></div>
   <div class="panel-search-row"><label class="search-box"><input type="search" class="table-filter" data-target="#hub-terms" placeholder="Sök begrepp (t.ex. cognitio, notio, medvetande)…" aria-label="Sök i begreppsdatabasen"></label></div>
   <div id="hub-terms">{render_terminology_table(all_terms, show_work=True)}</div>
  </div></section>
@@ -901,6 +1046,23 @@ def build_filosofregister():
             ],
         },
         {
+            "slug": "bilmark",
+            "name": "Johan Bilmark",
+            "years": "1728–1801",
+            "role": "Historiker och professor i historia och praktisk filosofi vid Kungliga Akademien i Åbo",
+            "topics": "Praktisk filosofi, historia, estetik, översättning, naturrätt och pedagogik",
+            "count": 1,
+            "editions": [
+                ("1792 – Om den goda smaken, särskilt nödvändig vid översättning av böcker", "verk/bilmark-1792.html"),
+            ],
+            "replacements": [
+                (
+                    "**Svensk titel i arbetsutgåvan:** *Om den goda smaken, särskilt nödvändig vid översättning av böcker.*",
+                    "**Svensk titel i arbetsutgåvan:** *Om den goda smaken, särskilt nödvändig vid översättning av böcker.* — [Läs den svenska arbetsutgåvan (Volym VI)](../verk/bilmark-1792.html)",
+                ),
+            ],
+        },
+        {
             "slug": "hasselbom",
             "name": "Nils Hasselbom (Hasselblom)",
             "years": "1690–1764",
@@ -945,6 +1107,9 @@ def build_filosofregister():
             raw_md = "\n".join(lines[1:]).lstrip()
         for old, new in prof["replacements"]:
             raw_md = raw_md.replace(old, new)
+        # Render Markdown footnotes [^n] cleanly as [n] and numbered list items
+        raw_md = re.sub(r"^\[\^(\d+)\]:\s*", r"\1. ", raw_md, flags=re.MULTILINE)
+        raw_md = re.sub(r"\[\^(\d+)\]", r"[\1]", raw_md)
         body_html = md_to_html(
             raw_md,
             link_map={
@@ -1020,13 +1185,13 @@ def build_filosofregister():
   <p class="hero-lead" style="max-width:680px">En ingång till den filosofiska litteratur som tillkom vid de historiska svenska och finländska lärosätena — med personpresentationer, direktlänkar till Fria klassikers svenska arbetsöversättningar, digitaliserade original och bibliografiska resurser.</p>
   <div class="hero-actions">
    <a class="btn btn-primary" href="#profiler">Bläddra i profilerna ↗</a>
-   <a class="btn btn-quiet" href="latin.html">Alla latinska avhandlingar (Vol. I–V)</a>
+   <a class="btn btn-quiet" href="latin.html">Alla latinska avhandlingar (Vol. I–VI)</a>
   </div>
  </div></section>
 
  <section class="site-container section-pad" id="profiler">
-  <div class="section-heading"><div><div class="eyebrow">Personöversikt</div><h2>Tre skeden i nordisk filosofihistoria</h2></div>
-  <p>De första tre profilerna anknyter till Kungliga Akademien i Åbo (grundad 1640) från 1600-talets skolastik via 1700-talets wolffianism till 1800-talets Kantreception. Registret utvidgas successivt.</p></div>
+  <div class="section-heading"><div><div class="eyebrow">Personöversikt</div><h2>Fyra filosofer vid Kungliga Akademien i Åbo</h2></div>
+  <p>De första fyra profilerna anknyter till Kungliga Akademien i Åbo (grundad 1640) från 1600-talets skolastik via 1700-talets wolffianism och praktiska filosofi till 1800-talets Kantreception. Registret utvidgas successivt.</p></div>
 
   <div class="latin-table-wrap" style="margin-bottom:32px"><table class="latin-table">
    <thead><tr><th>Person</th><th>Levnadsår</th><th>Ämnen</th><th style="text-align:right">Utgåvor hos Fria klassiker</th></tr></thead>
@@ -1050,6 +1215,8 @@ def build_all():
     for v in VOLUMES:
         if v["kind"] == "full":
             build_hartman_page(v)
+        elif v["kind"] == "bilmark":
+            build_bilmark_page(v)
         else:
             build_transcription_page(v)
     build_latin_hub()

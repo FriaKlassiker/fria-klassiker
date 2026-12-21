@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-21",
+  "edition": "Bilmark/Wadell 1792, arbetsutgåva 0.1",
+  "pdf_pages": 29,
+  "units": 24,
+  "original_notes": 11,
+  "editorial_comments": 23,
+  "concept_entries": 20,
+  "argument_reconstructions": 5,
+  "all_swedish_units_in_docx": true,
+  "all_swedish_units_in_pdf": true,
+  "source_sha256": "542cb330eb34c59e8180e99fe2e3a61f6f8a83cbac0bbd9a487ae2e1d7e7da61",
+  "source_pdf_pages": 10,
+  "visual_review": "29 sidor granskade; ändrade sidor omkontrollerade.",
+  "supplement_status": "Två extra dedikationer: OCR-bearbetning utan bildkollation.",
+  "external_human_review": false,
+  "files": [
+    {
+      "name": "Bilmark_Wadell_1792_begrepp_och_argument.md",
+      "bytes": 15484,
+      "sha256": "72f0eeeb81886304f7ce66e47f7c61dbe5913975e87c230b0ea5764c9171291e"
+    },
+    {
+      "name": "Bilmark_Wadell_1792_begreppsregister.csv",
+      "bytes": 4540,
+      "sha256": "78d9b1e5ce74a6ff0799f8308f4c0f1077cc5ce3769826084b7d08b2c4c0aa32"
+    },
+    {
+      "name": "Bilmark_Wadell_1792_granskningsrapport.md",
+      "bytes": 10466,
+      "sha256": "054ad7774f6ea0334dae4bd3c5c3a1a8763e960c331c66a4139b210b2465f4e6"
+    },
+    {
+      "name": "Bilmark_Wadell_1792_kommentarer.json",
+      "bytes": 8291,
+      "sha256": "a48c188c5963a522d0bf4bc394b6ef23e987916b4d0c337c773634f9cbc7a786"
+    },
+    {
+      "name": "Bilmark_Wadell_1792_kommenterad.docx",
+      "bytes": 68885,
+      "sha256": "898d927e8ef2ec2fa0ee845eec80f6809285038c132ae9104dffdf8a75da4f6b"
+    },
+    {
+      "name": "Bilmark_Wadell_1792_kommenterad.md",
+      "bytes": 35513,
+      "sha256": "5fb36bce08988e92d26faed2a87465a8626f1047e6476e95d4680dbf0d6c1572"
+    },
+    {
+      "name": "Bilmark_Wadell_1792_kommenterad.pdf",
+      "bytes": 404999,
+      "sha256": "5ab6754bf0bda62c2947b6bc18d86e8f0621db06601529698194f289caf81018"
+    },
+    {
+      "name": "Bilmark_Wadell_1792_lasare.html",
+      "bytes": 85524,
+      "sha256": "04cf1703a70a33cb984a956abaafaad6079c0b97134ae8ea2582c985c659c2cc"
+    },
+    {
+      "name": "Bilmark_Wadell_1792_lasutgava.md",
+      "bytes": 27498,
+      "sha256": "c0dc1b8fbffdaf4f004dc3fa8ed468baca175b73e7ff6cd54906df8abd4e34b0"
+    },
+    {
+      "name": "Bilmark_Wadell_1792_parallelltext.md",
+      "bytes": 50009,
+      "sha256": "1dcda1f3269ada1d91613231c205cde5a89b7698b25353ffdb5e67b6b6c7883e"
+    },
+    {
+      "name": "Bilmark_Wadell_1792_sakkommentar.md",
+      "bytes": 10285,
+      "sha256": "8748527f9b0b977cc62a8593c9d416de67d8d01257363c50d31fa133f7df5369"
+    },
+    {
+      "name": "Bilmark_Wadell_1792_supplement_preliminart.md",
+      "bytes": 12294,
+      "sha256": "3ee78d0f1c1c25e16b657682e25556c8070d8e64aa4a4c83e5de4b96322a007b"
+    },
+    {
+      "name": "Bilmark_Wadell_1792_transkription.md",
+      "bytes": 24642,
+      "sha256": "dfcb93280d1926f64c3426c57ac56587e819acb160919740fec4086f33d0bdd7"
+    },
+    {
+      "name": "Bilmark_Wadell_1792_underlag.json",
+      "bytes": 94267,
+      "sha256": "b5fad350ee2781c3822d77d91e82b68b060a91cd16529bf03cee3811cfdc2ae5"
+    },
+    {
+      "name": "LAS_MIG.md",
+      "bytes": 4208,
+      "sha256": "06866091e2722a827f3c51bf54d6792a26363551e979f436eadee060f3712178"
+    },
+    {
+      "name": "johan_bilmark.md",
+      "bytes": 8316,
+      "sha256": "1e470cfc08c7a739f6561e2cacb377370fe5177b2dc7baf5ba423cd30942c2e4"
+    }
+  ]
+}
