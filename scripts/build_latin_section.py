@@ -33,19 +33,37 @@ def q(s) -> str:
     return html.escape(str(s if s is not None else ""), quote=True)
 
 
-def md_to_html(text: str) -> str:
+def md_to_html(text: str, link_map: dict[str, str] | None = None) -> str:
     """Lightweight dependency-free Markdown renderer for our Latin/Swedish files."""
     lines = text.splitlines()
     out: list[str] = []
     in_ul = False
+    in_ol = False
     in_code = False
+    table_rows: list[list[str]] = []
     para: list[str] = []
 
     def inline(s: str) -> str:
+        # Handle Markdown links first using placeholders so escaping doesn't break URLs
+        links: list[str] = []
+        def _repl_link(m):
+            lbl = m.group(1)
+            href = m.group(2).strip()
+            if link_map and href in link_map:
+                href = link_map[href]
+            lbl_html = re.sub(r"\*([^*]+)\*", r"<em>\1</em>", html.escape(lbl))
+            ext = ' target="_blank" rel="noopener noreferrer"' if href.startswith(("http://", "https://")) else ""
+            idx = len(links)
+            links.append(f'<a href="{q(href)}"{ext}>{lbl_html}</a>')
+            return f"@@LINK{idx}@@"
+
+        s = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", _repl_link, s)
         s = html.escape(s)
         s = re.sub(r"`([^`]+)`", r"<code>\1</code>", s)
         s = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", s)
         s = re.sub(r"\*([^*]+)\*", r"<em>\1</em>", s)
+        for idx, tag in enumerate(links):
+            s = s.replace(f"@@LINK{idx}@@", tag)
         return s
 
     def flush_para():
@@ -56,17 +74,30 @@ def md_to_html(text: str) -> str:
                 out.append(f"<p>{inline(joined)}</p>")
             para = []
 
-    def close_ul():
-        nonlocal in_ul
+    def close_lists():
+        nonlocal in_ul, in_ol
         if in_ul:
             out.append("</ul>")
             in_ul = False
+        if in_ol:
+            out.append("</ol>")
+            in_ol = False
+
+    def flush_table():
+        nonlocal table_rows
+        if not table_rows:
+            return
+        head = table_rows[0]
+        body = [r for r in table_rows[1:] if not all(re.match(r"^:?-{2,}:?$", c.strip()) for c in r)]
+        th = "".join(f"<th>{inline(c.strip())}</th>" for c in head)
+        tb = "".join("<tr>" + "".join(f"<td>{inline(c.strip())}</td>" for c in r) + "</tr>" for r in body)
+        out.append(f'<div class="latin-table-wrap"><table class="latin-table"><thead><tr>{th}</tr></thead><tbody>{tb}</tbody></table></div>')
+        table_rows = []
 
     for raw in lines:
         line = raw.rstrip()
         if line.startswith("```"):
-            flush_para()
-            close_ul()
+            flush_para(); close_lists(); flush_table()
             if not in_code:
                 out.append("<pre class='latin-pre'><code>")
                 in_code = True
@@ -80,20 +111,25 @@ def md_to_html(text: str) -> str:
 
         stripped = line.strip()
         if not stripped:
-            flush_para()
-            close_ul()
+            flush_para(); close_lists(); flush_table()
             continue
 
+        if stripped.startswith("|") and stripped.endswith("|"):
+            flush_para(); close_lists()
+            cells = [c.strip() for c in stripped.strip("|").split("|")]
+            table_rows.append(cells)
+            continue
+        else:
+            flush_table()
+
         if stripped == "---":
-            flush_para()
-            close_ul()
+            flush_para(); close_lists()
             out.append("<hr>")
             continue
 
         m = re.match(r"^(#{1,4})\s+(.*)$", stripped)
         if m:
-            flush_para()
-            close_ul()
+            flush_para(); close_lists()
             level = min(len(m.group(1)) + 1, 4)  # shift H1 -> H2 inside reader
             title = m.group(2).strip()
             slug = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:50]
@@ -102,15 +138,25 @@ def md_to_html(text: str) -> str:
 
         if stripped.startswith("- ") or stripped.startswith("* "):
             flush_para()
+            if in_ol:
+                out.append("</ol>"); in_ol = False
             if not in_ul:
-                out.append("<ul>")
-                in_ul = True
+                out.append("<ul>"); in_ul = True
             out.append(f"<li>{inline(stripped[2:].strip())}</li>")
             continue
 
-        if stripped.startswith("> "):
+        m_ol = re.match(r"^\d+\.\s+(.*)$", stripped)
+        if m_ol:
             flush_para()
-            close_ul()
+            if in_ul:
+                out.append("</ul>"); in_ul = False
+            if not in_ol:
+                out.append("<ol>"); in_ol = True
+            out.append(f"<li>{inline(m_ol.group(1).strip())}</li>")
+            continue
+
+        if stripped.startswith("> "):
+            flush_para(); close_lists()
             out.append(f"<blockquote><p>{inline(stripped[2:].strip())}</p></blockquote>")
             continue
 
@@ -120,8 +166,7 @@ def md_to_html(text: str) -> str:
         else:
             para.append(stripped)
 
-    flush_para()
-    close_ul()
+    flush_para(); close_lists(); flush_table()
     if in_code:
         out.append("</code></pre>")
     return "\n".join(out).replace("&lt;br&gt;", "<br>")
@@ -137,6 +182,7 @@ def site_header(base: str, active: str = "") -> str:
  <nav class="nav-links" aria-label="Huvudnavigation">
  <a href="{base}index.html#bibliotek" {'aria-current="page"' if active=='books' else ''}>Biblioteket</a>
  <a href="{base}latin.html" {'aria-current="page"' if active=='latin' else ''}>Svensk filosofi på latin</a>
+ <a href="{base}filosofregister.html" {'aria-current="page"' if active=='filosofer' else ''}>Filosofregister</a>
  <a href="{base}om.html" {'aria-current="page"' if active=='about' else ''}>Om projektet</a>
  <a href="{base}rattelser.html" {'aria-current="page"' if active=='errors' else ''}>Rättelser</a>
  <a class="nav-cta" href="{REPO_URL}" rel="noopener noreferrer">GitHub ↗</a>
@@ -147,7 +193,7 @@ def site_footer(base: str) -> str:
     return f'''<footer class="site-footer"><div class="site-container footer-inner">
  <div><div class="footer-brand"><img src="{base}assets/brand-mark.svg" alt="" width="43" height="43">Fria klassiker</div>
  <p>Antik filosofi och svensk akademisk filosofi på latin (1650–1850). Gratis att läsa, dela och förbättra. Oberoende öppet textprojekt med transparent redovisning av källor, lager och granskningsstatus.</p></div>
- <nav class="footer-links" aria-label="Sidfot"><a href="{base}index.html#bibliotek">Antik filosofi</a><a href="{base}latin.html">Svensk filosofi på latin</a><a href="{base}om.html">Metod &amp; källor</a><a href="{base}rattelser.html">Rapportera fel</a><a href="{REPO_URL}">Källkod</a></nav>
+ <nav class="footer-links" aria-label="Sidfot"><a href="{base}index.html#bibliotek">Antik filosofi</a><a href="{base}latin.html">Svensk filosofi på latin</a><a href="{base}filosofregister.html">Filosofregister</a><a href="{base}om.html">Metod &amp; källor</a><a href="{base}rattelser.html">Rapportera fel</a><a href="{REPO_URL}">Källkod</a></nav>
  </div><div class="site-container footer-bottom">Fria klassiker · Öppet textarbete · Historiska källtexter &amp; AI-assisterade arbetsutgåvor (Q0) utan påstådd extern fackgranskning. Kontrollera viktiga citat mot originaltrycket.</div></footer>'''
 
 
@@ -745,6 +791,7 @@ def build_latin_hub():
   <p class="hero-lead" style="max-width:680px">Under två sekler skrevs svensk akademisk filosofi på nylatin vid universiteten i Uppsala, Lund och Kungliga Akademien i Åbo. Här görs verken tillgängliga i fem parallella textlager (L0–L4) — med fokus på att <strong>bevara filosofiska begreppsdistinktioner och argument</strong>, inte släta ut dem.</p>
   <div class="hero-actions">
    <a class="btn btn-primary" href="#volymer">Utforska volymerna ↗</a>
+   <a class="btn btn-quiet" href="filosofregister.html">Filosofregister</a>
    <a class="btn btn-quiet" href="#begrepp">Begreppsdatabas ({len(all_terms)})</a>
    <a class="btn btn-quiet" href="#argument">Argumentregister ({len(all_args)})</a>
    <a class="btn btn-quiet" href="#metod-lager">Femlager- &amp; Q0–Q5-modellen</a>
@@ -818,6 +865,186 @@ def build_latin_hub():
     (SITE / "latin.html").write_text(doc, encoding="utf-8")
 
 
+def build_filosofregister():
+    reg_dir = LATIN_DIR / "filosofregister"
+    if not reg_dir.exists():
+        return
+    out_dir = SITE / "filosofer"
+    out_dir.mkdir(parents=True, exist_ok=True)
+
+    profiles = [
+        {
+            "slug": "hartman",
+            "name": "Gabriel Israel Hartman",
+            "years": "1776–1809",
+            "role": "Filosof, pedagog och akademibibliotekarie vid Kungliga Akademien i Åbo",
+            "topics": "Kunskapsteori, logik, sanning, medvetande, begrepp och språk, Kantreception",
+            "count": 3,
+            "editions": [
+                ("1801 – Meditationer över axiomens natur, ursprung och sanning", "verk/hartman-1801.html"),
+                ("1804 – Om skillnaden mellan instrumentella och reala begrepp", "verk/hartman-1804.html"),
+                ("1808 – Om försanthållandets tre grader: tro, antagande och vetande", "verk/hartman-1808.html"),
+            ],
+            "replacements": [
+                (
+                    "[Läs den svenska arbetsutgåvan i Fria Klassikers latinska samling](https://friaklassiker.github.io/fria-klassiker/latin.html)",
+                    "[Läs den svenska arbetsutgåvan (Volym I)](../verk/hartman-1801.html)",
+                ),
+                (
+                    "[Läs den svenska arbetsutgåvan](https://friaklassiker.github.io/fria-klassiker/latin.html) · Original och transkription:",
+                    "[Läs den svenska arbetsutgåvan (Volym II)](../verk/hartman-1804.html) · Original och transkription:",
+                ),
+                (
+                    "[Läs den svenska arbetsutgåvan](https://friaklassiker.github.io/fria-klassiker/latin.html) · [Original och latinsk transkription",
+                    "[Läs den svenska arbetsutgåvan (Volym V)](../verk/hartman-1808.html) · [Original och latinsk transkription",
+                ),
+            ],
+        },
+        {
+            "slug": "hasselbom",
+            "name": "Nils Hasselbom (Hasselblom)",
+            "years": "1690–1764",
+            "role": "Matematikprofessor, akademisk lärare och senare lagman vid Kungliga Akademien i Åbo",
+            "topics": "Kunskapsteori, matematisk metod, naturfilosofi, wolffianism",
+            "count": 1,
+            "editions": [
+                ("1732 – Om den mänskliga kunskapens grader", "verk/hasselbom-1732.html"),
+            ],
+            "replacements": [
+                (
+                    "[Läs den svenska arbetsutgåvan](https://friaklassiker.github.io/fria-klassiker/latin.html)",
+                    "[Läs den svenska arbetsutgåvan (Volym III)](../verk/hasselbom-1732.html)",
+                ),
+            ],
+        },
+        {
+            "slug": "miltopaeus",
+            "name": "Mårten Miltopaeus",
+            "years": "1631–1679",
+            "role": "Professor i vältalighet vid Kungliga Akademien i Åbo",
+            "topics": "Abstraktion, begreppsbildning, förstånd, själslära, affekter och pedagogik",
+            "count": 1,
+            "editions": [
+                ("1665 – Om abstraktion och begrepp samt deras användning", "verk/miltopaeus-1665.html"),
+            ],
+            "replacements": [
+                (
+                    "[Läs den svenska arbetsutgåvan](https://friaklassiker.github.io/fria-klassiker/latin.html)",
+                    "[Läs den svenska arbetsutgåvan (Volym IV)](../verk/miltopaeus-1665.html)",
+                ),
+            ],
+        },
+    ]
+
+    # Individual philosopher profile pages
+    for prof in profiles:
+        raw_md = (reg_dir / f"{prof['slug']}.md").read_text(encoding="utf-8")
+        # Strip leading H1 since we render a styled H1 header
+        lines = raw_md.splitlines()
+        if lines and lines[0].startswith("# "):
+            raw_md = "\n".join(lines[1:]).lstrip()
+        for old, new in prof["replacements"]:
+            raw_md = raw_md.replace(old, new)
+        body_html = md_to_html(
+            raw_md,
+            link_map={
+                "index.md": "../filosofregister.html",
+                "https://friaklassiker.github.io/fria-klassiker/latin.html": "../latin.html",
+            },
+        )
+        doc = f'''<!doctype html>
+<html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{q(prof["name"])} ({q(prof["years"])}) – Filosofregister | Fria klassiker</title>
+<meta name="description" content="{q(prof['name'])} ({q(prof['years'])}): {q(prof['role'])}. {q(prof['topics'])}.">
+<link rel="icon" type="image/svg+xml" href="../assets/brand-mark.svg">
+<link rel="stylesheet" href="../stil.css"><link rel="stylesheet" href="../portal.css">
+<script defer src="../portal.js"></script></head>
+<body class="information-page">
+{site_alert('<strong>Filosofregister · Fria klassiker.</strong> Presentationer av akademiska filosofer, direktlänkar till Fria klassikers svenska arbetsutgåvor (Q0) och externa digitaliserade original.')}
+{site_header('../', active='filosofer')}
+<main>
+ <a class="reader-crumb" href="../filosofregister.html">← Till filosofregistret</a>
+ <h1>{q(prof["name"])} <span style="font-weight:400;font-size:.65em;color:#7a6b5e">({q(prof["years"])})</span></h1>
+ {body_html}
+</main>
+{site_footer('../')}</body></html>'''
+        (out_dir / f"{prof['slug']}.html").write_text(doc, encoding="utf-8")
+
+    # Hub page: site/filosofregister.html
+    index_md = (reg_dir / "index.md").read_text(encoding="utf-8")
+    # Split off the "Om avhandlingarna och deras upphov" editorial section
+    om_idx = index_md.find("## Om avhandlingarna")
+    om_md = index_md[om_idx:] if om_idx != -1 else ""
+    om_html = md_to_html(
+        om_md,
+        link_map={"https://friaklassiker.github.io/fria-klassiker/latin.html": "latin.html"},
+    )
+
+    profile_cards = []
+    for prof in profiles:
+        ed_links = "".join(
+            f'<li><a href="{q(href)}">{q(title)} ↗</a></li>' for title, href in prof["editions"]
+        )
+        search_txt = f"{prof['name']} {prof['years']} {prof['role']} {prof['topics']}".casefold()
+        profile_cards.append(f'''<article class="arg-card" data-search="{q(search_txt)}">
+ <div class="arg-head"><span class="arg-id">{q(prof["years"])}</span><span class="arg-work">{prof["count"]} {"utgåvor" if prof["count"] != 1 else "utgåva"} hos Fria klassiker</span></div>
+ <h3 style="margin:6px 0 8px;font-size:1.55rem"><a href="filosofer/{q(prof['slug'])}.html" style="color:var(--wine)">{q(prof["name"])}</a></h3>
+ <p style="margin:0 0 8px;color:#554b44"><strong>{q(prof["role"])}</strong></p>
+ <p style="margin:0 0 12px;color:#6f6459;font-size:.92rem"><strong>Ämnen:</strong> {q(prof["topics"])}</p>
+ <div style="margin:0 0 14px"><strong style="font-size:.82rem;text-transform:uppercase;letter-spacing:.08em;color:#7a6856">Utgåvor hos Fria klassiker:</strong>
+  <ul style="margin:6px 0 0;padding-left:18px;font-size:.92rem">{ed_links}</ul>
+ </div>
+ <a class="btn btn-quiet" href="filosofer/{q(prof['slug'])}.html">Läs hela profilen, original &amp; källor ↗</a>
+</article>''')
+
+    table_rows = "".join(
+        f'<tr><td><a href="filosofer/{q(p["slug"])}.html"><strong>{q(p["name"])}</strong></a></td>'
+        f'<td>{q(p["years"])}</td><td>{q(p["topics"])}</td><td style="text-align:right"><strong>{p["count"]}</strong></td></tr>'
+        for p in profiles
+    )
+
+    hub_doc = f'''<!doctype html>
+<html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Filosofregister – Fria klassiker</title>
+<meta name="description" content="Fria klassikers filosofregister över historiska svenska och finländska filosofer vid Kungliga Akademien i Åbo: Gabriel Israel Hartman, Nils Hasselbom och Mårten Miltopaeus.">
+<link rel="icon" type="image/svg+xml" href="assets/brand-mark.svg">
+<link rel="stylesheet" href="stil.css"><link rel="stylesheet" href="portal.css">
+<script defer src="portal.js"></script></head>
+<body class="home-page">
+{site_alert('<strong>Filosofregister · Fria klassiker.</strong> En växande ingång till filosofer och akademiska skribenter vid historiska svenska och finländska lärosäten.')}
+{site_header('', active='filosofer')}
+<main id="innehall">
+ <section class="hero"><div class="site-container" style="padding:72px 0 60px">
+  <div class="eyebrow">Fria klassiker · Svensk och finländsk filosofihistoria</div>
+  <h1 style="max-width:760px">Filosofregister.<br><em>Kungliga Akademien i Åbo.</em></h1>
+  <p class="hero-lead" style="max-width:680px">En ingång till den filosofiska litteratur som tillkom vid de historiska svenska och finländska lärosätena — med personpresentationer, direktlänkar till Fria klassikers svenska arbetsöversättningar, digitaliserade original och bibliografiska resurser.</p>
+  <div class="hero-actions">
+   <a class="btn btn-primary" href="#profiler">Bläddra i profilerna ↗</a>
+   <a class="btn btn-quiet" href="latin.html">Alla latinska avhandlingar (Vol. I–V)</a>
+  </div>
+ </div></section>
+
+ <section class="site-container section-pad" id="profiler">
+  <div class="section-heading"><div><div class="eyebrow">Personöversikt</div><h2>Tre skeden i nordisk filosofihistoria</h2></div>
+  <p>De första tre profilerna anknyter till Kungliga Akademien i Åbo (grundad 1640) från 1600-talets skolastik via 1700-talets wolffianism till 1800-talets Kantreception. Registret utvidgas successivt.</p></div>
+
+  <div class="latin-table-wrap" style="margin-bottom:32px"><table class="latin-table">
+   <thead><tr><th>Person</th><th>Levnadsår</th><th>Ämnen</th><th style="text-align:right">Utgåvor hos Fria klassiker</th></tr></thead>
+   <tbody>{table_rows}</tbody>
+  </table></div>
+
+  <div class="panel-search-row"><label class="search-box"><input type="search" class="card-filter" data-target="#filosof-kort" placeholder="Filtrera på namn, ämne eller årtal (t.ex. Hasselblom, Kant, abstraktion)…" aria-label="Filtrera filosofregistret"></label></div>
+  <div id="filosof-kort">{"".join(profile_cards)}</div>
+ </section>
+
+ <section class="method-section"><div class="site-container section-pad">
+  <div style="max-width:780px">{om_html}</div>
+ </div></section>
+</main>
+{site_footer('')}</body></html>'''
+    (SITE / "filosofregister.html").write_text(hub_doc, encoding="utf-8")
+
+
 def build_all():
     generate_covers()
     for v in VOLUMES:
@@ -826,7 +1053,8 @@ def build_all():
         else:
             build_transcription_page(v)
     build_latin_hub()
-    print(f"Built Svensk filosofi på latin: {len(VOLUMES)} covers, site/latin.html, and {len(VOLUMES)} edition pages.")
+    build_filosofregister()
+    print(f"Built Svensk filosofi på latin: {len(VOLUMES)} covers, site/latin.html, {len(VOLUMES)} edition pages, and filosofregister.")
 
 
 if __name__ == "__main__":

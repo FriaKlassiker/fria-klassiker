@@ -39,6 +39,7 @@ def header(base,active=''):
  <nav class="nav-links" aria-label="Huvudnavigation">
  <a href="{base}index.html#bibliotek" {'aria-current="page"' if active=='books' else ''}>Biblioteket</a>
  <a href="{base}latin.html" {'aria-current="page"' if active=='latin' else ''}>Svensk filosofi på latin</a>
+ <a href="{base}filosofregister.html" {'aria-current="page"' if active=='filosofer' else ''}>Filosofregister</a>
  <a href="{base}om.html" {'aria-current="page"' if active=='about' else ''}>Om projektet</a>
  <a href="{base}rattelser.html" {'aria-current="page"' if active=='errors' else ''}>Rättelser</a>
  <a class="nav-cta" href="{REPO_URL}" rel="noopener noreferrer">GitHub ↗</a>
@@ -54,7 +55,7 @@ def footer(base):
  return f'''<footer class="site-footer"><div class="site-container footer-inner">
  <div><div class="footer-brand"><img src="{base}assets/brand-mark.svg" alt="" width="43" height="43">Fria klassiker</div>
  <p>Antik filosofi och svensk akademisk filosofi på latin (1650–1850). Gratis att läsa, dela och förbättra. Oberoende öppet textprojekt och en transparent undersökning av AI-översättning.</p></div>
- <nav class="footer-links" aria-label="Sidfot"><a href="{base}index.html#bibliotek">Alla texter</a><a href="{base}latin.html">Svensk filosofi på latin</a><a href="{base}om.html">Metod &amp; källor</a><a href="{base}rattelser.html">Rapportera fel</a><a href="{REPO_URL}">Källkod</a></nav>
+ <nav class="footer-links" aria-label="Sidfot"><a href="{base}index.html#bibliotek">Alla texter</a><a href="{base}latin.html">Svensk filosofi på latin</a><a href="{base}filosofregister.html">Filosofregister</a><a href="{base}om.html">Metod &amp; källor</a><a href="{base}rattelser.html">Rapportera fel</a><a href="{REPO_URL}">Källkod</a></nav>
  </div><div class="site-container footer-bottom">Arbetsutgåva 0.9 · 20 november 2026 · Svenska AI-översättningar · CC BY-SA 4.0 för publicerat textmaterial enligt angiven källlicens. Ingen extern filologisk granskning har bekräftats.</div></footer>'''
 
 def buttons(book):
