@@ -1,0 +1,72 @@
+{
+  "work_id": "hartman_frosterus_1808",
+  "pilot_id": "005",
+  "source_file": "ta-disput-julk-hartman-pers-litter_0.doc",
+  "source_library_id": "libfile_25117c0bbad88191bc127fd87e64a11e",
+  "original_title": "De tribus gradibus persvasionis (des Fürwahrhaltens): credere: opinari: scire.",
+  "date_as_printed": "13 april 1808",
+  "source_type": "Digital transkription i Word; inget faksimil av originaltrycket bifogat",
+  "source_pages": "i–ii och 1–12 enligt markörerna i transkriptionen; därefter en senare redaktionell eftertext",
+  "transcription_markers": "Rättelse- och normaliseringsmarkeringar bevaras; deras fullständiga teckenförklaring finns inte i källfilen.",
+  "source_sha256": "fa81b4c82a3816a0e490811d5fb4aec2eeaa5170248a64f92ccdba77535ead08",
+  "version": "0.1",
+  "date": "2026-12-20",
+  "title_swedish": "Om försanthållandets tre grader: tro, antagande och vetande",
+  "roles_in_swedish": "Gabr. Isr. Hartman, framställare; Gustavus Fredericus Frosterus, respondent",
+  "languages_historical": [
+    "la",
+    "de",
+    "sv"
+  ],
+  "languages_later_editorial": [
+    "fi",
+    "en",
+    "sv"
+  ],
+  "language_translation": "sv",
+  "translation_verification": "Q0: AI-granskad arbetsöversättning; mänsklig slutgranskning återstår",
+  "transcription_verification": "Bifogad digital transkription har extraherats via en DOCX-konvertering. Ingen ny kollationering mot originaltryckets faksimil har gjorts.",
+  "diplomatic_file_caveat": "latin_diplomatic.txt följer pilotens filnamn men är en stycketrogen återgivning av den digitala transkriptionen. Filen innehåller också de tyska och svenska citaten; den är inte en ny diplomatisk avskrift av originaltrycket.",
+  "normalization": "Endast mellanrum och två avstavningar över sidgräns har sammanförts i lästexten. Källans redaktionella tecken och avvikande former är bevarade.",
+  "bibliographic_verification": "Titelblad och citerade uppgifter följer källfilen; externa utgåvor ej kollationerade.",
+  "counts": {
+    "translation_passages": 40,
+    "historical_text_passages": 30,
+    "later_editorial_passages": 10,
+    "source_paragraphs_covered": 64,
+    "original_notes": 4,
+    "translation_commentaries": 92,
+    "terminology_records": 40,
+    "argument_records": 19,
+    "open_readings": 12,
+    "swedish_historical_translation_words": 4012,
+    "swedish_later_editorial_words": 228,
+    "document_pages": 35
+  },
+  "editorial_conventions": [
+    "Textnära översättning, läsutgåva och kommenterad version bygger på samma svenska grundtext. Läsversionen har mindre redaktionell apparat; den är inte en självständig andra översättning.",
+    "Persvasio och Fürwahrhalten återges med försanthållande; credere med tro, opinari med anta och scire med veta. Cognitio kan däremot beteckna ett kunskapsinnehåll som beskrivs som falskt. Skillnaden mellan denna bredare användning och det striktare vetandet kommenteras.",
+    "Det tyska citatet översätts fullständigt. I de redan svenska citaten moderniseras stavning och vissa böjningar försiktigt, medan historiska termval som jakande, mena, försanthållande och bondtro behålls. De exakta källformerna finns i den medföljande transkriptionen.",
+    "Avhandlingen saknar kapitelnumrering. Våra svenska innehållsrubriker och passage-ID:n är redaktionella. De två följderna a–e respektive a–d hålls åtskilda: först återgivna teser, sedan Hartmans invändningar och slutsatser.",
+    "Originalets fyra noter återges som egna, tydligt märkta notavsnitt vid sina huvudpassager. Numreringen 1–4 är redaktionell; källan använder asterisker. Översättningskommentarer och argumentanalyser är våra tillägg. En regel eller slutsats som originalet förutsätter får inte bli ett nytt bevis genom översättningen.",
+    "Sidhänvisningar avser markörerna i–ii och 1–12 i den digitala transkriptionen, inte detta dokuments sidnummer. Transkriptionens faktiska Wordpaginering är en annan. Varje översatt passage kopplas till konkreta stycken i källfilen.",
+    "Källans rättelsemarkeringar i vinkel-, klammer- och hakparenteser bevaras i källtexten. Någon fullständig förklaring till markeringarna följer inte med filen. Viktiga arbetsläsningar, möjliga skrivfel och äldre teckensnittskodning redovisas som sådana; de tillskrivs inte säkert originaltrycket.",
+    "Den senare flerspråkiga eftertexten hålls skild från avhandlingen. Dess finska och engelska delar översätts, medan dess svenska del återges ordagrant för dokumentation."
+  ],
+  "status": "Material för Fria Klassiker; webbpublicering inte utförd",
+  "lexical_references": [
+    {
+      "title": "Lewis och Short, A Latin Dictionary, uppslagsordet differo",
+      "url": "https://cld.bbaw.de/lemma/lat/differo",
+      "provider": "CLD, Berlin-Brandenburgische Akademie der Wissenschaften",
+      "used_for": "Ordkontroll till originalnot 3; fastställer inte originaltryckets läsning."
+    },
+    {
+      "title": "Lewis och Short, A Latin Dictionary, uppslagsordet dissero",
+      "url": "https://cld.bbaw.de/lemma/lat/dissero",
+      "provider": "CLD, Berlin-Brandenburgische Akademie der Wissenschaften",
+      "used_for": "Ordkontroll till originalnot 3; fastställer inte originaltryckets läsning."
+    }
+  ],
+  "document_visual_review": "Samtliga 35 sidor visuellt granskade med AI-stöd."
+}

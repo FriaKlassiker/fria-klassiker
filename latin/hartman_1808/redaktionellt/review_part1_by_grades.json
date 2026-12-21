@@ -1,0 +1,75 @@
+{
+  "reviewed_file": "/workspace/scratch/1c7106723a80/tmp/hartman_new/translation_part1.json",
+  "source_file": "/workspace/scratch/1c7106723a80/tmp/hartman_new/part1_source.txt",
+  "reviewer": "hartman_grades",
+  "scope": "Oberoende satsvis kontroll av fullständighet, betydelse, förbehåll, de tre formuleringarna av slutledningsregeln, originalets noter 1–2 och medvetenhetsvillkoret. Ingen ändring har gjorts i den granskade filen.",
+  "verdict": "Godkänd utan påvisade sakliga översättningsfel eller innehållsliga utelämnanden.",
+  "checked_units": [
+    "H1808-P01",
+    "H1808-N01",
+    "H1808-P02",
+    "H1808-P03",
+    "H1808-P04",
+    "H1808-P05",
+    "H1808-N02",
+    "H1808-P06"
+  ],
+  "findings": [],
+  "coverage": [
+    {
+      "unit": "H1808-P01",
+      "result": "Godkänd",
+      "details": "Sanningsdefinitionen, möjligheten till falsk cognitio, distinktionen mellan sinnet och dess innehåll samt hela havs- och dimliknelsen är med. Både vel saltem, eller åtminstone, och saltem in gravioribus rebus, åtminstone i viktigare frågor, har bevarats. Kommentarerna hindrar att kunskapsinnehåll läses som automatiskt faktivt vetande."
+    },
+    {
+      "unit": "H1808-N01",
+      "result": "Godkänd",
+      "details": "Materiell/objektiv och formell/logisk sanning skiljs åt. Wolffcitatet, hänvisningen till Logica § 505, påståendet om logiskt demonstrerade men falska system, quoad de materia agatur, omnia fere och författarens egen terminologiska regel för ospecificerad sanning finns med. Varken citatet eller dess proveniens har gjorts säkrare än underlaget medger."
+    },
+    {
+      "unit": "H1808-P02",
+      "result": "Godkänd",
+      "details": "Skillnaden mellan sanningskrav och uttömmande kunskap återges i rätt riktning. Förbehållet nec forte a nobis cognosci possunt, att något kanske inte kan läras känna av oss, och det avslutande omni fere, nästan all sanning, har bevarats."
+    },
+    {
+      "unit": "H1808-P03",
+      "result": "Godkänd",
+      "details": "Båda avvikelserna mellan sanning och försanthållande återges: sanningen kan sakna erkännande och falskhet kan hållas för sann. Slutförbehållet etsi illa semper veritatem cognitionis spectet finns kvar. Kommentarerna skiljer detta resonemang från ett obegränsat psykologiskt oberoendepåstående."
+    },
+    {
+      "unit": "H1808-P04",
+      "result": "Godkänd",
+      "details": "Både möjligheten att ha ett sant innehåll utan försanthållande och det praktiska villkoret att hålla det sanna för sant och det falska för falskt återges. Stavningsvarianten conditione [condicione] behandlas utan att skapa en innehållslig skillnad."
+    },
+    {
+      "unit": "H1808-P05",
+      "result": "Godkänd",
+      "details": "Hela utvecklingen från behovet av ett sanningskännetecken till varierande kriterier och en allmän regel finns med. Alla tre formuleringarna av slutledningsregeln är återgivna med respektive förklarande parenteser och quatenus/eatenus-begränsningar. Även det avslutande kravet på ett helt genomskådat samband mellan sakerna finns med."
+    },
+    {
+      "unit": "H1808-N02",
+      "result": "Godkänd",
+      "details": "Wolffs predikatbestämbarhet genom subjektbegreppet, hänvisningen till Logica § 524 och överföringen till objektets predikat genom tydlig uppfattning av objektet återges fullständigt. Kommentaren undviker att begränsa perceptio till sinnesperception."
+    },
+    {
+      "unit": "H1808-P06",
+      "result": "Godkänd",
+      "details": "Subjektiva respektive objektiva känneteckens källor är rätt relaterade till de förra och de senare. Det centrala villkoret si alias earum caussarum conscii simus, förutsatt att vi är medvetna om dessa grunder, står tydligt i översättningen och kommenteras korrekt. Även si quid pretii est in meo judicio och nisi omnia me fallunt samt löftet att försöka lägga fram argument är bevarade."
+    }
+  ],
+  "preserved_uncertainties": [
+    {
+      "unit": "H1808-P05",
+      "anchor": "hoc ipsum Termini medii",
+      "assessment": "Den partitiva arbetsläsningen just denna del av mellantermen är rimlig. Tillägget del redovisas uttryckligen som ett tydliggörande av en elliptisk genitivkonstruktion, och en öppen fråga är redan registrerad. Ingen ytterligare ändring rekommenderas utan nytt källunderlag."
+    }
+  ],
+  "integration_notes": [
+    {
+      "severity": "Redaktionell samordning, inte ett översättningsfel",
+      "location": "Författarnoterna",
+      "issue": "Del 1 använder originalets asteriskmarkörer i löptext och noter, medan del 2 anger [Not 3] vid P07.",
+      "recommendation": "Samordna markörerna vid sammanfogningen så att notlänkar och numrering blir entydiga, samtidigt som de latinska källmarkörerna bevaras."
+    }
+  ]
+}

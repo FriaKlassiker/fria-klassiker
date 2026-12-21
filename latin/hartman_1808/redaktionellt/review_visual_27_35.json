@@ -1,0 +1,77 @@
+{
+  "reviewer": "hartman_critique",
+  "review_type": "Visuell slutkontroll av renderade PDF-sidor",
+  "render_directory": "/workspace/scratch/1c7106723a80/tmp/hartman_new/final_render",
+  "pages_reviewed": [27, 28, 29, 30, 31, 32, 33, 34, 35],
+  "page_count_reviewed": 9,
+  "method": "Varje angiven page-N.png öppnades och granskades visuellt med view_image i full tillgänglig bildstorlek. Ingen bedömning grundas enbart på textextraktion. Ingen skalning eller beskärning behövdes för att avgöra de efterfrågade layoutfrågorna.",
+  "overall_status": "Godkänd",
+  "blocking_findings": [],
+  "nonblocking_findings": [],
+  "checks": {
+    "clipping": "Ingen observerad klippning av text, rubriker, sidnummer eller URL:er.",
+    "overlap": "Ingen observerad överlappning mellan textstycken, rubriker eller sidfot.",
+    "unreadable_characters": "Inga observerade oläsbara eller ersatta tecken. Svenska och tyska diakritiska tecken framträder läsligt.",
+    "orphan_headings": "Inga rubriker som står ensamma utan tillhörande innehåll på samma sida.",
+    "accidental_blank_pages": "Inga oavsiktliga blanka sidor.",
+    "ordinary_page_breaks": "Löpande fortsättningar över sidgränser bedömdes som tillåtna enligt uppdraget."
+  },
+  "page_reviews": [
+    {
+      "page": 27,
+      "image": "page-27.png",
+      "status": "Godkänd",
+      "notes": "Argumentrekonstruktionerna A-b och A-c är läsliga med tydliga marginaler. Rubriken A-d nära sidans slut följs av både introduktion och första premiss och är därför inte ensam. Ingen klippning eller överlappning."
+    },
+    {
+      "page": 28,
+      "image": "page-28.png",
+      "status": "Godkänd",
+      "notes": "Sidan fortsätter A-d med premiss 2 och 3 och återger därefter P14. Det tomma utrymmet efter avsnittets slut är en naturlig avslutning inför ordlistans nya sida, inte en oavsiktligt blank sida. Sidfoten är tydlig."
+    },
+    {
+      "page": 29,
+      "image": "page-29.png",
+      "status": "Godkänd",
+      "notes": "Ordlistans huvudrubrik och termrubriker är läsliga. Långa termrubriker radbryts inom marginalerna. De täta partierna nedtill överlappar inte. Den sista posten har synlig förklaring före sidfoten."
+    },
+    {
+      "page": 30,
+      "image": "page-30.png",
+      "status": "Godkänd",
+      "notes": "Samtliga ordlisteposter ryms inom satsytan. Den sista rubriken om fides som pålitlighet följs av hela förklaringen. Ingen kollision med sidnummer eller nedre marginal."
+    },
+    {
+      "page": 31,
+      "image": "page-31.png",
+      "status": "Godkänd",
+      "notes": "Även de långa rubrikerna för Fürwahrhalten och nota/character/criterium veritatis är läsliga och ryms inom marginalerna. Tätare mellanrum mellan enstaka poster ger ingen överlappning. Den sista posten avslutas tydligt."
+    },
+    {
+      "page": 32,
+      "image": "page-32.png",
+      "status": "Godkänd",
+      "notes": "Termrubriker, förklaringar och hänvisningar är läsliga. Avslutande subjectum/praedicatum har både rubrik och brödtext på samma sida. Inga avklippta rader eller sidfotkollisioner."
+    },
+    {
+      "page": 33,
+      "image": "page-33.png",
+      "status": "Godkänd",
+      "notes": "Ordlistan avslutas med fyra kompletta poster. Större tomt utrymme nedtill är förenligt med att bilagan börjar på nästa sida. Sidan är inte blank, och inga rubriker har lämnats utan text."
+    },
+    {
+      "page": 34,
+      "image": "page-34.png",
+      "status": "Godkänd",
+      "notes": "Bilagans rubriker, kursiverade passageidentifierare, kommentarer och finska diakritiska tecken är läsliga. Rubriken för den engelska titeln längst ned följs av både identifierare och översättning; kommentaren fortsätter normalt på nästa sida. Ingen klippning."
+    },
+    {
+      "page": 35,
+      "image": "page-35.png",
+      "status": "Godkänd",
+      "notes": "Sista sidan återger eftertextens avslutning, käll- och granskningsstatus samt lexikonreferenser. Båda URL:erna, inklusive den sista längst ned, är fullt synliga och avskilda från sidfoten. Inga ensamma rubriker, oläsbara tecken eller överlappningar."
+    }
+  ],
+  "documents_modified": false,
+  "scope_limitation": "Den visuella kontrollen omfattar exakt PDF-sidorna 27–35. Den gör inget anspråk på att kontrollera övriga sidor eller på att ersätta innehållsgranskningen."
+}

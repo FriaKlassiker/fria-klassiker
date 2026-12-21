@@ -1,0 +1,55 @@
+{
+  "scope": "Root integration review of all source units and all Swedish translations",
+  "status": "genomförd",
+  "source_coverage": {
+    "content_paragraphs": 64,
+    "mapped_once": 64,
+    "historical_passages": 30,
+    "later_editorial_passages": 10,
+    "author_notes": 4,
+    "source_tables": 0,
+    "source_textboxes": 0,
+    "source_drawings": 0
+  },
+  "resolutions": [
+    {
+      "passage": "H1808-N03",
+      "issue": "Den ursprungliga kommentaren gav differentes en för säker lexikal förklaring.",
+      "resolution": "Ändrat till olika filosofer; disserentes behandlas som en möjlig konjektur och öppet läsproblem. Två lexikonartiklar kontrollerade."
+    },
+    {
+      "passage": "H1808-A-a3",
+      "issue": "En redaktionell premiss kunde förväxla skälen till tron med orsaken till innehållets sanning.",
+      "resolution": "Preciserat till de grunder på vilka deras tro vilar."
+    },
+    {
+      "passage": "H1808-A-c",
+      "issue": "Analysen generaliserade från det särskilda fallet med faktiskt otillräckliga grunder.",
+      "resolution": "Allmän brist på genomlysta grunder hålls åtskild från det uttryckligen villkorliga fallet med otillräckliga grunder."
+    },
+    {
+      "passage": "H1808-P14",
+      "issue": "En redaktionell slutsats var svagare än huvudtexten.",
+      "resolution": "Författarens kategoriska inte antar det återges även i argumentanalysen."
+    },
+    {
+      "passage": "hela utgåvan",
+      "issue": "Notbeteckningar, närliggande termposter och eftertextens svenska citattecken behövde samordnas.",
+      "resolution": "Noterna numreras redaktionellt 1–4; termlistan har sammanförts till 40 poster; den senare svenska eftertexten kopieras teckenmässigt från källan."
+    }
+  ],
+  "additional_checks": [
+    "Alla översatta stycken återfinns i Worddokumentet.",
+    "Den svenska eftertextens tre enheter är teckenmässigt identiska med källan.",
+    "Nothänvisningarna 1–4 pekar på rätt huvudpassager; numreringen är uttryckligen redaktionell.",
+    "Källfilens bytes är oförändrade i paketet.",
+    "Citatgränser, negationer, medvetenhetsvillkor och slutets villkor har granskats."
+  ],
+  "limitations": [
+    "Granskningen är utförd med AI-stöd.",
+    "Ingen kollationering mot originalfaksimil.",
+    "De filosofiska externa citaten har inte kontrollerats mot separata utgåvor.",
+    "Ordkontrollen för differentes/disserentes är begränsad till två lexikonartiklar.",
+    "Mänsklig slutgranskning återstår."
+  ]
+}

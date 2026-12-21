@@ -1,0 +1,85 @@
+{
+  "reviewer": "hartman_truth",
+  "review_type": "Visuell slutkontroll av renderade PDF-sidor",
+  "image_directory": "/workspace/scratch/1c7106723a80/tmp/hartman_new/final_render",
+  "reviewed_pages": [9, 10, 11, 12, 13, 14, 15, 16, 17],
+  "reviewed_page_count": 9,
+  "method": "Varje angiven sida öppnades och granskades visuellt med view_image i sin befintliga upplösning, 1547 × 2002 bildpunkter. Hela sidytan, brödtexten, rubrikerna, kommentarerna, marginalerna och sidfoten kontrollerades. Bedömningen bygger på bilderna, inte enbart på textextraktion. Ingen omrendering, bildredigering eller dokumentändring gjordes.",
+  "checks": [
+    "Ingen text klipps vid sidkanter eller marginaler.",
+    "Ingen överlappning mellan brödtext, rubriker, kommentarer eller sidfot.",
+    "Inga oläsbara tecken eller synliga ersättningstecken.",
+    "Inga rubriker står ensamma utan tillhörande innehåll.",
+    "Inga oavsiktliga blanka sidor.",
+    "Vanliga sidbrytningar i löpande stycken accepteras enligt uppdraget."
+  ],
+  "pages": [
+    {
+      "page": 9,
+      "image": "page-9.png",
+      "status": "godkänd",
+      "findings": [],
+      "observation": "Kommentaren till P06, avsnittet om tre grader, originalnot 3 och början av avsnittet om vetande är läsbara. Samtliga rubriker följs av text. Sidfot och nedersta stycke är tydligt åtskilda."
+    },
+    {
+      "page": 10,
+      "image": "page-10.png",
+      "status": "godkänd",
+      "findings": [],
+      "observation": "Brödtext, kommentarer och rubriken om antagande har tydliga avstånd. De latinska transkriptionsmarkeringarna är läsbara. Det nedersta stycket om boken fortsätter normalt på sida 11; ingen klippning förekommer."
+    },
+    {
+      "page": 11,
+      "image": "page-11.png",
+      "status": "godkänd",
+      "findings": [],
+      "observation": "Fortsättningen från sida 10, kommentarerna och avsnittet om tro är väl separerade och läsbara. Det nedersta löpande stycket fortsätter normalt på sida 12."
+    },
+    {
+      "page": 12,
+      "image": "page-12.png",
+      "status": "godkänd",
+      "findings": [],
+      "observation": "Fortsättningen från sida 11 och P10-kommentarerna är kompletta inom sidytan. Den långa rubriken om de kantinfluerade framställningarna ryms utan klippning. Svenska och tyska specialtecken är läsbara. Citatet längst ned fortsätter normalt på sida 13."
+    },
+    {
+      "page": 13,
+      "image": "page-13.png",
+      "status": "godkänd",
+      "findings": [],
+      "observation": "Citat, övergångar och kommentarer är tydligt satta. Radavstånd och marginaler fungerar även i de längre kommentarerna. Den sista kommentaren fortsätter normalt på sida 14."
+    },
+    {
+      "page": 14,
+      "image": "page-14.png",
+      "status": "godkänd",
+      "findings": [],
+      "observation": "Avslutningen av föregående kommentar och de följande avsnitten om återgivna teser ryms väl. Varje rubrik har tillhörande källa och text på samma sida. Ingen överlappning vid den nedersta kommentaren eller sidfoten."
+    },
+    {
+      "page": 15,
+      "image": "page-15.png",
+      "status": "godkänd",
+      "findings": [],
+      "observation": "Teserna c–e och övergången till författarens invändningar är tydligt avgränsade. Rubrikerna är inte ensamma. Även den sista kommentaren ryms med god marginal till sidfoten."
+    },
+    {
+      "page": 16,
+      "image": "page-16.png",
+      "status": "godkänd",
+      "findings": [],
+      "observation": "Avsnittet om tro och medvetenhet samt dess fyra kommentarer är läsbara. Inga tecken saknas visuellt i de latinska ankartexterna. Sidans avslutning har normal luft före sidfoten och ingen övergiven rubrik."
+    },
+    {
+      "page": 17,
+      "image": "page-17.png",
+      "status": "godkänd",
+      "findings": [],
+      "observation": "Båda avsnitten, kommentarerna, uttrycket ipse dixit och nothänvisningen [Not 4] är läsbara. Den sista rubriken Översättningskommentarer följs av en hel kommentar på samma sida. Ingen klippning eller överlappning mot sidfoten."
+    }
+  ],
+  "overall_status": "godkänd",
+  "blocking_findings": [],
+  "nonblocking_findings": [],
+  "documents_modified": false
+}

@@ -1,0 +1,166 @@
+{
+  "reviewer": "hartman_critique",
+  "reviewed_file": "/workspace/scratch/1c7106723a80/tmp/hartman_new/translation_part2.json",
+  "source_file": "/workspace/scratch/1c7106723a80/tmp/hartman_new/part2_source.txt",
+  "policy_file": "/workspace/scratch/1c7106723a80/tmp/hartman_new/translation_policy.md",
+  "overall_status": "Fullständig och i huvudsak korrekt; en lokal lexikal förklaring i N03 behöver rättas eller uttryckligen göras osäker.",
+  "source_file_modified": false,
+  "translation_file_modified": false,
+  "findings": [
+    {
+      "id": "R2-01",
+      "severity": "medel",
+      "unit_id": "H1808-N03",
+      "fields": [
+        "translation[0]",
+        "commentary[0]"
+      ],
+      "source_anchor": "quia de hoc argumento novissimis temporibus differentes Philosophi, lingua Germaniae maxime sunt usi",
+      "current_translation_fragment": "eftersom de filosofer som på senare tid har diskuterat detta ämne framför allt har använt tyska",
+      "current_commentary": "Differentēs läses här som particip av differre i betydelsen diskutera eller avhandla. Noten motiverar det tyska fackspråket genom den samtida diskussionens språk; den säger inte bara att flera olika filosofer har skrivit på tyska.",
+      "issue": "Kommentaren ger en bestämd lexikal förklaring som inte är belagd av den kontrollerade standardordboken. Att diskutera eller avhandla är den normala betydelsen hos disserere, vars particip är disserentes. Differre/differens betyder bland annat att skilja sig eller vara olika. Transkriptionens differentes bör därför inte utan redovisad emendation förklaras som om den hade disserentes. Den nuvarande översättningen utelämnar samtidigt den naturliga läsningen olika filosofer.",
+      "recommendation": "Behåll transkriptionens differentes och använd den försiktiga läsningen olika filosofer. Ändra den kategoriska kommentaren. Om man i stället vill läsa disserentes måste detta märkas som en konjektur som inte har kontrollerats mot faksimil.",
+      "suggested_translation": "Jag ber om överseende med dessa tyska ord, som jag har velat lägga till som förklaring, eftersom olika filosofer på senare tid framför allt har använt tyska när de behandlat detta ämne.",
+      "suggested_commentary": "Transkriptionens differentes återges försiktigt med olika. Läsningen disserentes, avhandlande eller diskuterande, skulle ge en annan möjlig konstruktion men vore en emendation och har inte kontrollerats mot faksimil. Notens säkra huvudpoäng är att de tyska benämningarna förklaras av tyskan som språk för den samtida behandlingen av ämnet.",
+      "confidence": "Hög beträffande behovet av att ta bort den säkra lexikala identifikationen; avsedd ordform och eventuell avvikelse i ett tidigare överföringsled kan inte fastställas med detta underlag.",
+      "lexical_sources": [
+        {
+          "title": "Lewis och Short, A Latin Dictionary, differo, via BBAW:s CLD",
+          "url": "https://cld.bbaw.de/lemma/lat/differo",
+          "tool_ref": "turn895206504view0",
+          "relevance": "Uppslaget anger bland annat skillnad och olika för differre/differens; det ger inte den aktuella förklaringen diskutera eller avhandla."
+        },
+        {
+          "title": "Lewis och Short, A Latin Dictionary, dissero, via BBAW:s CLD",
+          "url": "https://cld.bbaw.de/lemma/lat/dissero",
+          "tool_ref": "turn895206504view1",
+          "relevance": "Uppslaget belägger avhandla och diskutera för disserere, bland annat med konstruktionen de följd av ämnet."
+        }
+      ]
+    }
+  ],
+  "completeness": {
+    "expected_units": [
+      "H1808-P07",
+      "H1808-N03",
+      "H1808-P08",
+      "H1808-P09",
+      "H1808-P10",
+      "H1808-P11",
+      "H1808-P12",
+      "H1808-Q-a",
+      "H1808-Q-b",
+      "H1808-Q-c",
+      "H1808-Q-d",
+      "H1808-Q-e"
+    ],
+    "all_units_present": true,
+    "all_examples_present": true,
+    "all_quoted_passages_present": true,
+    "all_note_and_bibliographic_references_present": true,
+    "substantive_omissions_found": false,
+    "qualification": "N03 har den lokala tolkningsfråga som anges i R2-01; ingen hel mening, något exempel eller citerat textparti har utelämnats."
+  },
+  "verified": [
+    {
+      "units": [
+        "H1808-P07",
+        "H1808-P12",
+        "H1808-Q-a",
+        "H1808-Q-b",
+        "H1808-Q-c",
+        "H1808-Q-d",
+        "H1808-Q-e"
+      ],
+      "aspect": "Egna definitioner och återgivna teser",
+      "result": "Författarens egen ordning tro–antagande–vetande skiljs tydligt från tesreferatets antagande–tro–vetande. P12 och rubrikerna till Q-a–Q-e markerar att dessa teser sammanfattar den ståndpunkt som senare angrips. Q-b:s kommentar uppmärksammar dessutom skillnaden mellan medvetenhet om tillräcklighet i Mellincitatet och medvetenhet om grunderna i Hartmans tes."
+    },
+    {
+      "units": [
+        "H1808-P08"
+      ],
+      "aspect": "Vetandets definition och exempel",
+      "result": "Både den tidigare och den pågående iakttagelsen i conspexerimus/repererimus respektive conspiciamus/reperiamus finns med. Samtliga sex exempel är bevarade: pågående skrivande, tidigare skrivande, triangeln, den likbenta triangeln, solen och stenen. Villkoren att stenen släpps och att hinder saknas är kvar. Ingen negation har fallit bort."
+    },
+    {
+      "units": [
+        "H1808-P09"
+      ],
+      "aspect": "Antagandets definition och exempel",
+      "result": "Skillnaden mellan sannolikt och säkert och mellan kända delar och okända sammanhang är bevarad. Samtliga tre vardagsexempel är fullständiga, inklusive broderns möjliga sjukdom, de omständigheter som kan omintetgöra uppfostringsavsikten samt nyckeln och det möjliga inbrottet. Fides i brodersexemplet återges riktigt som pålitlighet och hålls skilt från den epistemiska termen tro."
+    },
+    {
+      "units": [
+        "H1808-P10"
+      ],
+      "aspect": "Trons definition och subjektiv säkerhet",
+      "result": "Båda leden non considero och nec earum conscius sum är med. Lika stor säkerhet hos vetande och troende återges utan att grunderna likställs. Båda oförenligheterna, tro med tvivel och vetande med tvivel, finns med; även minsta tvivlets upplösande verkan, bilden av det dödande slaget och utvecklingen genom tvivel och antaganden till vetande är bevarade. Kommentaren skiljer avsaknad av medvetet prövade grunder från avsaknad av psykologiska orsaker."
+    },
+    {
+      "units": [
+        "H1808-P11"
+      ],
+      "aspect": "Mellincitatets tyska",
+      "result": "Hela den inledande nominalfrasen finns med. Verstand återges som förstånd och Gemüth som sinnet. Objektive Gründe skiljs från subjective Ursachen. Alla tre nivåerna samt samtliga negationer och tillräcklighetsvillkor är rätt återgivna: antagande otillräckligt subjektivt och objektivt, tro subjektivt tillräcklig men betraktad som objektivt otillräcklig, vetande tillräckligt i båda avseendena. Arbetsläsningarna mir och ist redovisas; de avvikande formerna jämnas inte ut utan kommentar."
+    },
+    {
+      "units": [
+        "H1808-P11"
+      ],
+      "aspect": "Modernisering av äldre svenska citat",
+      "result": "Moderniseringen bevarar meningsinnehållet och de bärande termerna jakande, mena, försanthållande och bondtro. Schultzutdragets rangordning och villkor är intakta. Praktiskt avseende, vissa avsikters skull, Gud och ett tillkommande liv samt det moraliska självföraktet finns med. De äldre eller grammatiskt avvikande uttrycken äntligen, det teoretiska otillräckliga jakandet och nödvändigt tro en Gud behandlas öppet i kommentarerna. Kiesewetters lista över avsikter, syftemål, intresse och känslor är komplett."
+    },
+    {
+      "units": [
+        "H1808-P11"
+      ],
+      "aspect": "Citatgränser och Hartmans Ergo",
+      "result": "De tre verken, orterna, åren och sidangivelserna är bevarade. Mellin, Schultz och Kiesewetter framträder som citerade genom Hartman. Ergo står utanför Schultzcitatet och kommenteras uttryckligen som Hartmans polemiska omformulering. Översättningen tillskriver därför inte Kant ordagrant den förenklade existensslutsatsen. Den sista negationen, att aldrig kunna veta och inte kunna få kunskap ur fasta och säkra grunder, är fullständig."
+    },
+    {
+      "units": [
+        "H1808-Q-a",
+        "H1808-Q-b",
+        "H1808-Q-c",
+        "H1808-Q-d",
+        "H1808-Q-e"
+      ],
+      "aspect": "Tesernas negationer och kvalifikationer",
+      "result": "Alla fem teser är kompletta. Q-b omfattar uttryckligen alla tre grader och både objektiva och subjektiva grunder. Q-c behåller nytta som motsvarighet till utilitas, utan att förväxla tesen med Kiesewetters ordalydelse. Q-d behåller båda alternativen filosofisk och blind tro. Q-e bevarar det starka påståendet inte kunna veta, inte bara ett tillfälligt kunskapsunderskott."
+    }
+  ],
+  "known_text_issues_already_handled": [
+    {
+      "unit_id": "H1808-P09",
+      "anchor": "reveniens ruri",
+      "assessment": "Riktningen från landet är osäker men redovisas uttryckligen som arbetsläsning och tas upp som öppen fråga. Detta är inte en tyst emendation och kräver därför ingen akut rättelse för att uppfylla arbetsprinciperna."
+    },
+    {
+      "unit_id": "H1808-P10",
+      "anchor": "illas res",
+      "assessment": "Singularläsningen illa res redovisas öppet. Inget påstående görs om hur originaltrycket såg ut."
+    },
+    {
+      "unit_id": "H1808-P11",
+      "anchor": "wir [mir]; its; det theoretiska otillräckliga Jakandet",
+      "assessment": "Samtliga viktiga avvikelser kommenteras. Citatgränser och modernisering framställs inte som en kollationering med de externa verken."
+    }
+  ],
+  "optional_editorial_coordination": [
+    {
+      "aspect": "rationalis",
+      "observation": "Del 2 använder rationell i P10 och Q-d, medan del 3 använder förnuftig i A-c. Båda är möjliga. Den färdiga sammanställningen kan med fördel välja en huvudmotsvarighet, samtidigt som de historiska svenska citatens förnuftiga grunder bevaras.",
+      "required": false
+    },
+    {
+      "aspect": "Notmarkeringar",
+      "observation": "Del 2 använder [Not 3], medan del 3 använder [4]. Noternas identitet och innehåll är tydliga, men markörerna bör samordnas vid rendering.",
+      "required": false
+    }
+  ],
+  "limitations": [
+    "Granskningen gäller den tillhandahållna digitala transkriptionen. Inget faksimil av originaltrycket har använts.",
+    "Mellin-, Schultz- och Kiesewettercitaten har inte kollationerats mot de externa verken. Den lexikala kontrollen av differentes/disserentes är en separat ordkontroll och förändrar inte denna proveniensbegränsning.",
+    "De kontrollerade standardordboksartiklarna fastställer inte ensamma vilken ordform Hartman avsåg 1808; de visar varför den nuvarande säkra förklaringen av differre inte bör lämnas okvalificerad."
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "units": [
+    {
+      "id": "H1808-TIT",
+      "section": "TIT",
+      "editorial_heading": "Titelblad",
+      "translation": [
+        "Akademisk avhandling om försanthållandets tre grader (des Fürwahrhaltens): tro, antagande och vetande.",
+        "Med samtycke av den högt ansedda filosofiska fakulteten vid Kungliga akademien i Åbo framlägger magister Gabr. Isr. Hartman, bibliotekarie vid Kungliga akademien i Åbo, denna avhandling till offentlig granskning.",
+        "Med Gustavus Fredericus Frosterus från Österbotten som respondent.",
+        "I auditoriet för fysik den 13 april 1808, på vanlig förmiddagstid. [H. a. m. c.]",
+        "Åbo, tryckt hos Frenckell."
+      ],
+      "commentary": [
+        {
+          "anchor": "PERSVASIONIS (DES FÜRWAHRHALTENS)",
+          "text": "Försanthållande återger här hållandet av något för sant. Termen ska skiljas från själva sanningen och från övertalning. Den tyska termen står redan på titelbladet. Hartman återkommer uttryckligen till skillnaden mellan att ha sann kunskap och att hålla en kunskap för sann.",
+          "category": "terminologi"
+        },
+        {
+          "anchor": "CREDERE: OPINARI: SCIRE",
+          "text": "Titeln har tre verb: att tro, att anta och att veta. De återges med substantiven tro, antagande och vetande i den svenska titeln. Ordningen motsvarar Hartmans egen slutsats, medan den ordning han senare kritiserar sätter antagandet lägst och tron i mitten.",
+          "category": "tolkning"
+        },
+        {
+          "anchor": "CONS. AMPL. FAC. PHILOS. REG. AC. ABOËNS.; RESPONDENTE",
+          "text": "Fakultets- och akademiförkortningarna har upplösts funktionellt i svenskan. Hartman anges som den som framlägger avhandlingen och Frosterus som respondent; titelbladet använder inte ordet preses. Respondentens namn har återgivits i nominativ i stället för latinets böjda form Gustavo Frederico Frostero.",
+          "category": "textproblem"
+        },
+        {
+          "anchor": "H. a. m. c.; Typis FRENCKELLIANIS",
+          "text": "Tidsförkortningen har återgetts med på vanlig förmiddagstid. Något utskrivet klockslag finns inte i transkriptionen. Tryckuppgiften har återgetts som Åbo, tryckt hos Frenckell, utan ytterligare bibliografiska kompletteringar.",
+          "category": "textproblem"
+        }
+      ],
+      "argument": null,
+      "open_questions": [
+        {
+          "anchor": "H. a. m. c.",
+          "issue": "Tidsangivelsen är förkortad; någon utskriven klocktid finns inte i filen.",
+          "proposal": "Behåll den funktionella återgivningen och förkortningen; kontrollera mot originaltrycket om en exakt upplösning behövs."
+        }
+      ]
+    },
+    {
+      "id": "H1808-RED-TIT",
+      "section": "RED-TIT",
+      "editorial_heading": "Den digitala källfilens senare eftertext",
+      "translation": [
+        "Hartman / Frosterus 1808 – Om försanthållandets tre grader (des Fürwahrhaltens): tro, antagande och vetande."
+      ],
+      "commentary": [
+        {
+          "anchor": "Eftertexten efter markören –12–",
+          "text": "Källfilen avslutas med en senare katalogliknande presentation på finska, engelska och svenska. Den har ingen namngiven upphovsperson i det bifogade dokumentet. Följande avsnitt dokumenterar denna eftertext och ska inte tillskrivas Hartman eller behandlas som en del av avhandlingen från 1808. De finska och engelska delarna översätts; den befintliga svenska versionen återges ordagrant.",
+          "category": "textproblem"
+        }
+      ],
+      "argument": null,
+      "open_questions": []
+    },
+    {
+      "id": "H1808-RED-FI-TIT",
+      "section": "RED-FI-TIT",
+      "editorial_heading": "Eftertextens finska titel i svensk översättning",
+      "translation": [
+        "Om övertygelsens (Fürwahrhalten) tre grader: att tro, att anta och att veta."
+      ],
+      "commentary": [
+        {
+          "anchor": "Vakuuttuneisuus; luuleminen",
+          "text": "Vakuuttuneisuus återges med övertygelse, som ligger nära den finska eftertextens eget ordval. Luuleminen blir att anta. Detta redovisar eftertextens språkbruk; huvudutgåvan använder försanthållande som term för persvasio/Fürwahrhalten.",
+          "category": "terminologi"
+        }
+      ],
+      "argument": null,
+      "open_questions": []
+    },
+    {
+      "id": "H1808-RED-FI-KEY",
+      "section": "RED-FI-KEY",
+      "editorial_heading": "Nyckelord i den finska eftertexten",
+      "translation": [
+        "Nyckelord: övertygelse, vetande, kunskap, tro, antagande, korrespondensteori, sanning, logik."
+      ],
+      "commentary": [],
+      "argument": null,
+      "open_questions": []
+    },
+    {
+      "id": "H1808-RED-FI-TXT",
+      "section": "RED-FI-TXT",
+      "editorial_heading": "Den finska eftertextens sammanfattning",
+      "translation": [
+        "Avhandlingen undersöker kritiskt den uppfattning om övertygelsens grader som bygger på korrespondensteorin om sanning och Wolfs tankar om logik. Övertygelse innebär att sinnet håller sin uppfattning för sann. Detta garanterar emellertid ännu inte att uppfattningen är sann; det kan vara fråga om tro, antagande (eller en åsikt) eller kunskap."
+      ],
+      "commentary": [
+        {
+          "anchor": "Wolfin ajatuksiin logiikasta perustuvaa käsitystä",
+          "text": "Denna karakteristik är eftertextens egen och återges som sådan. I avhandlingen använder Hartman bland annat Wolffhänvisningar när han kritiserar den kritiska filosofins indelning. Eftertextens komprimerade formulering ska därför inte ensam avgöra hur argumentets olika källor och motståndare identifieras.",
+          "category": "tolkning"
+        }
+      ],
+      "argument": null,
+      "open_questions": []
+    },
+    {
+      "id": "H1808-RED-EN-TIT",
+      "section": "RED-EN-TIT",
+      "editorial_heading": "Eftertextens engelska titel i svensk översättning",
+      "translation": [
+        "Om försanthållandets (Fürwahrhalten) tre grader: att tro, att anta och att veta."
+      ],
+      "commentary": [
+        {
+          "anchor": "persuasion (Fürwahrhalten)",
+          "text": "Engelskans persuasion återges här med försanthållande eftersom eftertexten själv förklarar termen som att hålla ett omdöme för sant.",
+          "category": "terminologi"
+        }
+      ],
+      "argument": null,
+      "open_questions": []
+    },
+    {
+      "id": "H1808-RED-EN-KEY",
+      "section": "RED-EN-KEY",
+      "editorial_heading": "Nyckelord i den engelska eftertexten",
+      "translation": [
+        "Nyckelord: övertygelse, kunskap, tro, förmodan, antagande, korrespondens, sanning, logik."
+      ],
+      "commentary": [],
+      "argument": null,
+      "open_questions": []
+    },
+    {
+      "id": "H1808-RED-EN-TXT",
+      "section": "RED-EN-TXT",
+      "editorial_heading": "Den engelska eftertextens sammanfattning",
+      "translation": [
+        "Avhandlingen undersöker kritiskt begreppet försanthållandets grader, vilket bygger på korrespondensteorin om sanning och på Wolfs tankar om logik. Försanthållande innebär att ett sinne betraktar sitt omdöme som en sanning. Detta gör emellertid inte omdömet sant; det kan i stället vara fråga om tro, antagande (eller en åsikt) eller kunskap."
+      ],
+      "commentary": [],
+      "argument": null,
+      "open_questions": []
+    },
+    {
+      "id": "H1808-RED-SV-TIT",
+      "section": "RED-SV-TIT",
+      "editorial_heading": "Eftertextens befintliga svenska titel",
+      "translation": [
+        "“Om försanthållandets (Fürwahrhalten) tre grader: tro, antagande, vetande”"
+      ],
+      "commentary": [],
+      "argument": null,
+      "open_questions": []
+    },
+    {
+      "id": "H1808-RED-SV-KEY",
+      "section": "RED-SV-KEY",
+      "editorial_heading": "Eftertextens befintliga svenska nyckelord",
+      "translation": [
+        "Nyckelord: övertygelse, vetskap, kunskap, tro, antagande, korrespondensteori, sanning, logik"
+      ],
+      "commentary": [],
+      "argument": null,
+      "open_questions": []
+    },
+    {
+      "id": "H1808-RED-SV-TXT",
+      "section": "RED-SV-TXT",
+      "editorial_heading": "Eftertextens befintliga svenska sammanfattning",
+      "translation": [
+        "Dissertationen granskar kritiskt uppfattningen om olika grader av övertygelse, som grundar sig på korrespondensteorin för sanning och Wolfs idéer om logik. Övertygelse är att sinnet håller ett omdöme för sant. Detta garanterar dock inte ännu att omdömet verkligen är riktigt, utan det kan vara frågan om antingen en trosövertygelse, ett antagande (eller en åsikt) eller vetande."
+      ],
+      "commentary": [],
+      "argument": null,
+      "open_questions": []
+    }
+  ],
+  "terminology": [
+    {
+      "latin": "persvasio / Fürwahrhalten",
+      "swedish": "försanthållande",
+      "comment": "Handlingen eller tillståndet att hålla något för sant, vilket texten uttryckligen skiljer från det hållna innehållets sanning.",
+      "units": [
+        "H1808-TIT",
+        "H1808-P03",
+        "H1808-P04"
+      ]
+    },
+    {
+      "latin": "credere; opinari; scire",
+      "swedish": "tro; anta; veta",
+      "comment": "Verbens skillnad bär hela avhandlingen. Den svenska titeln använder substantiven tro, antagande och vetande.",
+      "units": [
+        "H1808-TIT"
+      ]
+    }
+  ]
+}

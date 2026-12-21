@@ -1,0 +1,86 @@
+[
+  {
+    "id": "H1808-TIT-Q01",
+    "passage_id": "H1808-TIT",
+    "anchor": "H. a. m. c.",
+    "issue": "Tidsangivelsen är förkortad; någon utskriven klocktid finns inte i filen.",
+    "proposal": "Behåll den funktionella återgivningen och förkortningen; kontrollera mot originaltrycket om en exakt upplösning behövs."
+  },
+  {
+    "id": "H1808-P05-Q01",
+    "passage_id": "H1808-P05",
+    "anchor": "hoc ipsum Termini medii",
+    "issue": "Den elliptiska formuleringen anger inte uttryckligen vilket substantiv som ska förstås tillsammans med genitiven. Den digitala transkriptionen räcker inte för att avgöra om formuleringen återger originaltrycket exakt.",
+    "proposal": "Behåll den kommenterade arbetsläsningen just denna del av mellantermen. Vid framtida kollationering bör både ordalydelsen och den avsedda delrelationen kontrolleras; ändra inte tyst till hela mellantermen."
+  },
+  {
+    "id": "H1808-N03-Q01",
+    "passage_id": "H1808-N03",
+    "anchor": "differentes",
+    "issue": "Transkriptionen har differentes. Det kan läsas som olika, medan en eventuell läsning disserentes skulle ge avhandlande eller diskuterande. Lexikonkontrollen avgör inte vilken ordform som avsetts eller hur originaltrycket lyder.",
+    "proposal": "Behåll differentes i källtexten och den försiktiga svenska läsningen olika filosofer. Kontrollera ordformen mot faksimil innan en emendation till disserentes övervägs."
+  },
+  {
+    "id": "H1808-P09-Q01",
+    "passage_id": "H1808-P09",
+    "anchor": "reveniens ruri",
+    "issue": "Lokativformen ruri gör relationen mellan återvändandet och landsvistelsen språkligt osäker. Den digitala transkriptionen medger ingen säker bestämning av riktningen.",
+    "proposal": "Kontrollera läsningen mot ett faksimil om ett sådant blir tillgängligt. Behåll tills dess från landet som markerad arbetsläsning i svenskan och bevara ruri oförändrat i källtexten."
+  },
+  {
+    "id": "H1808-P10-Q01",
+    "passage_id": "H1808-P10",
+    "anchor": "illas res",
+    "issue": "Det är oklart om den avvikande frasen härrör från originaltrycket eller från den digitala transkriptionen.",
+    "proposal": "Kollationera frasen mot ett faksimil när det finns tillgängligt. Använd tills dess den öppet redovisade singularläsningen illa res för översättningen."
+  },
+  {
+    "id": "H1808-P11-Q01",
+    "passage_id": "H1808-P11",
+    "anchor": "Die subjective Gültigkeit des Urtheils …",
+    "issue": "Det citerade uppslagsverksutdragets inledande nominalfras och dess relation mellan subjektiv giltighet och övertygelse kan inte kontrolleras mot Mellins artikel med endast denna transkription.",
+    "proposal": "Kollationera hela citatet med artikeln Fürwahrhalten i den angivna utgåvan innan utdraget används som en verifierad ordalydelse från Mellin eller Kant."
+  },
+  {
+    "id": "H1808-P11-Q02",
+    "passage_id": "H1808-P11",
+    "anchor": "det theoretiska otillräckliga Jakandet",
+    "issue": "Det är oklart om den ovanliga svenska formen återger Schultzöversättningen exakt eller har uppkommit i något senare överföringsled.",
+    "proposal": "Kontrollera s. 181 i Lundöversättningen från 1799. Behåll tills dess den försiktigt stavningsmoderniserade formen och den uttryckliga kommentaren."
+  },
+  {
+    "id": "H1808-A-a3-Q01",
+    "passage_id": "H1808-A-a3",
+    "anchor": "¢utoj ™fa",
+    "issue": "Grekisk ordform och diakritik kan inte säkert fastställas ur den visade teckenföljden ensam.",
+    "proposal": "Behåll den latinska förklaringen som översättningsgrund. En framtida grekisk återställning ska kontrolleras mot faksimil eller uttryckligen märkas som en redaktionell rekonstruktion."
+  },
+  {
+    "id": "H1808-A-b-Q01",
+    "passage_id": "H1808-A-b",
+    "anchor": "opinot",
+    "issue": "Formen passar inte den avsedda parallellen scio–opinor–credo och kan inte kontrolleras mot originaltrycket i det tillgängliga underlaget.",
+    "proposal": "Översätt efter arbetsläsningen opinor, som stöds av Opinor vero i nästa exempel, och behåll opinot i källtexten tills ett faksimil kan kontrolleras."
+  },
+  {
+    "id": "H1808-A-b-Q02",
+    "passage_id": "H1808-A-b",
+    "anchor": "sinat [finat?]",
+    "issue": "Transkriptionen anger själv en alternativ och osäker läsning. Meningsbyggnaden med nemo, ut och nec är dessutom lös.",
+    "proposal": "Använd sinat som arbetsläsning eftersom den ger en begriplig konstruktion med conclusionem valere: tillåta eller godta att slutledningen gäller. Bevara hela källmarkeringen och kontrollera ordformen och interpunktionen mot faksimil om sådant blir tillgängligt."
+  },
+  {
+    "id": "H1808-A-d-Q01",
+    "passage_id": "H1808-A-d",
+    "anchor": "Fidei gradum",
+    "issue": "Det framgår inte uttryckligen om Fides här avsiktligt används som överterm eller om ordvalet är en terminologisk glidning.",
+    "proposal": "Behåll trons i översättningen och förklara räckviddsförändringen. Normalisera inte tyst till försanthållandets."
+  },
+  {
+    "id": "H1808-P14-Q01",
+    "passage_id": "H1808-P14",
+    "anchor": "nullam ... dubium",
+    "issue": "Kongruensavvikelsens ursprung kan inte avgöras utan jämförelse med originaltryck eller annan textvittnesbörd.",
+    "proposal": "Bevara transkriptionen och återge den syntaktiskt tydliga betydelsen inget tvivel. Markera en eventuell framtida emendation uttryckligen."
+  }
+]

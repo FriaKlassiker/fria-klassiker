@@ -1,0 +1,252 @@
+[
+  {
+    "id": "H1808-P01-ARG",
+    "passage_id": "H1808-P01",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Sanningen bestäms som överensstämmelse mellan ett kunskapsinnehåll och dess föremål, och dess värde motiveras genom risken att vilseledas av en missvisande föreställning.",
+    "premises": [
+      "Kunskapsinnehållet framställer något om en sak som kan skiljas från själva detta kunskapsinnehåll.",
+      "Det framställda kan antingen återfinnas i saken eller avvika från den.",
+      "När saken inte är sådan som den framställs för oss blir vi vilseledda av ett falskt sken."
+    ],
+    "conclusion": "Kunskapsinnehållet kallas sant när det överensstämmer med saken och falskt när det inte gör det; författaren knyter hela dess värde till sanningen.",
+    "assessment": "Distinktionen mellan sanning och falskhet följer av den införda definitionen. Den starkare värderingen att allt värde beror på sanning bevisas däremot inte av havsliknelsen, som fungerar som illustration av vilseledandets följder."
+  },
+  {
+    "id": "H1808-N01-ARG",
+    "passage_id": "H1808-N01",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Skillnaden mellan objektiv sanning och logisk form används för att bestrida att filosofiska systems logiska utformning garanterar deras innehållsliga sanning.",
+    "premises": [
+      "Den objektiva sanningen är enligt författaren en och alltid densamma.",
+      "De filosofiska systemen har varit många och olika.",
+      "Nästan alla dessa system har enligt författaren ändå utformats omsorgsfullt efter logikens regler."
+    ],
+    "conclusion": "De flesta systemen är enligt författaren falska till sitt innehåll, och formell sanning kan därför inte ensam garantera materiell sanning.",
+    "assessment": "Att system är många och olika räcker inte ensamt för slutsatsen att de flesta är falska; den behöver en ytterligare premiss om att deras innehåll motsäger varandra i samma frågor. Däremot är skillnaden mellan ett innehålls sanning och dess logiska utformning uttrycklig i texten."
+  },
+  {
+    "id": "H1808-P02-ARG",
+    "passage_id": "H1808-P02",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Ett sanningsvillkor för det faktiskt framställda skiljs från ett krav på uttömmande kunskap om föremålet.",
+    "premises": [
+      "Sanning kräver att det som kunskapsinnehållet framställer om saken finns i saken.",
+      "Detta kräver inte att kunskapsinnehållet omfattar allt som finns i saken.",
+      "En sak kan innehålla sådant som vi inte känner till eller kanske inte kan lära känna."
+    ],
+    "conclusion": "Ett mycket begränsat kunskapsinnehåll kan vara sant, medan ett omfattande kunskapsinnehåll kan sakna nästan all sanning.",
+    "assessment": "Skillnaden mellan sanningshalt och kunskapens omfång följer av den angivna definitionen. Uttrycket nästan all sanning är däremot ingen preciserad kvantitativ måttstock; texten anger här ingen metod för att mäta sanningshalt."
+  },
+  {
+    "id": "H1808-P03-ARG",
+    "passage_id": "H1808-P03",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Två möjliga avvikelser mellan sanning och försanthållande används för att skilja innehållets egenskap från sinnets hållning till den.",
+    "premises": [
+      "Ett kunskapsinnehåll kan överensstämma med saken utan att sinnet uppfattar dess sanning.",
+      "Sinnet kan hålla ett kunskapsinnehåll för sant trots att det är falskt."
+    ],
+    "conclusion": "Sanning garanterar inte försanthållande, och försanthållande garanterar inte sanning, även om försanthållandet alltid avser innehållets sanning.",
+    "assessment": "De båda fallen stöder distinktionen mellan faktisk sanning och försanthållande. Författarens bredare ord bero på ska här bedömas mot just dessa fall; argumentet visar inte att sanningen aldrig kan påverka hur vi bildar eller ändrar en uppfattning."
+  },
+  {
+    "id": "H1808-P04-ARG",
+    "passage_id": "H1808-P04",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Den begreppsliga skillnaden mellan sanning och försanthållande får en praktisk följd: behovet att kunna skilja sant från falskt.",
+    "premises": [
+      "Att ha ett sant innehåll och att hålla ett innehåll för sant kan förekomma var för sig.",
+      "Vi kan enligt författaren tillgodogöra oss sanningen endast om vi håller det sanna för sant och det falska för falskt."
+    ],
+    "conclusion": "Vi bör anstränga oss så mycket som möjligt för att korrekt skilja det sanna från det falska.",
+    "assessment": "Övergången är praktisk och normativ. Villkoret för att tillgodogöra sig sanningen antas här snarare än bevisas, men förklarar varför nästa passage söker ett sanningskriterium."
+  },
+  {
+    "id": "H1808-P05-ARG",
+    "passage_id": "H1808-P05",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Behovet att känna igen sanningen leder till ett krav på kriterier. En regel för dessa föreslås genom analogi med slutledningars bindning till sina premisser.",
+    "premises": [
+      "För att sant ska kunna skiljas från falskt måste det enligt författaren finnas något igenkännbart kännetecken för sanningen.",
+      "Föremålen och vägarna till kunskap varierar, vilket gör att de konkreta kriterierna också måste kunna variera.",
+      "En slutsats får inte innehålla mer eller något annat än vad som är bestämt i premisserna.",
+      "Ett påstående om en sak är inte att lita på om det tillskrivna inte återfinns i saken, och en slutledning mellan saker kräver ett genomskådat samband."
+    ],
+    "conclusion": "Endast det som har hämtats eller tydligt kan hämtas ur saken själv kan med visshet tillskrivas den; detta ska vägleda sökandet efter ett kriterium i varje fall.",
+    "assessment": "Analogin förklarar kravet på grunder som är knutna till föremålet. Den bevisar inte själv att varje sanning har ett igenkännbart kännetecken; det antas i övergången till att ett sådant måste finnas. Den allmänna regeln anger en källa för berättigande, men texten ger här ingen fristående praktisk prövningsmetod som avgör alla fall."
+  },
+  {
+    "id": "H1808-N02-ARG",
+    "passage_id": "H1808-N02",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Ett logiskt sanningskriterium som tillskrivs Wolff överförs analogiskt till objektiv sanning.",
+    "premises": [
+      "Hos Wolff anges det logiska kriteriet här som predikatets bestämbarhet genom begreppet om subjektet.",
+      "Författaren föreslår en motsvarande relation mellan ett objekts predikat och en tydlig uppfattning av själva objektet."
+    ],
+    "conclusion": "Kriteriet för objektiv sanning kan enligt författaren anges som objektets predikats bestämbarhet genom en tydlig uppfattning av objektet.",
+    "assessment": "Överföringen är författarens egen formulering. Hänvisningen till Wolff gäller det logiska kriteriet så som det återges här; analogin ensam visar inte att en tydlig uppfattning alltid är tillförlitlig."
+  },
+  {
+    "id": "H1808-P06-ARG",
+    "passage_id": "H1808-P06",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Det föregående kravet på objektanknutna grunder används som utgångspunkt för en invändning mot subjektiva sanningsgrunder.",
+    "premises": [
+      "Enligt den föregående passagen ska det som med visshet tillskrivs en sak hämtas ur saken själv eller ur ett fullt genomskådat samband.",
+      "De så kallade subjektiva kännetecknen hämtas enligt den återgivna indelningen ur en subjektiv källa, medan de objektiva hämtas ur kunskapsföremålen.",
+      "Författarens invändning förutsätter uttryckligen att personen är medveten om de subjektiva grunderna."
+    ],
+    "conclusion": "Enligt författaren kan inga subjektiva grunder föranleda ett försanthållande när personen är medveten om dem; indelningen av den objektiva sanningens kännetecken är därför förhastad och onyttig.",
+    "assessment": "Huvudtesen annonseras här, medan dess närmare stöd utlovas till det följande. Att subjektiva grunder saknar objektivt bevisvärde medför inte utan en ytterligare premiss att de inte kan få en medveten person att hålla något för sant; denna övergång måste därför bedömas mot den kommande argumentationen."
+  },
+  {
+    "id": "H1808-P08-ARG",
+    "passage_id": "H1808-P08",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Stenexemplet tillämpar definitionen av vetande på en förutsägelse.",
+    "premises": [
+      "Jag uppfattar den upplyfta stenens tyngd.",
+      "Jag ser att inget hinder finns för att stenen ska falla ända till marken när jag släpper den.",
+      "Hartman behandlar dessa iakttagelser som klar insikt i de villkor som bestämmer det kommande fallet."
+    ],
+    "conclusion": "Jag vet att stenen kommer att falla till marken om jag släpper den.",
+    "assessment": "Slutledningen visar hur Hartman låter vetande omfatta förutsägelser när de relevanta villkoren anses fullständigt genomskådade. Exemplet fastställer inte själv att inga okända villkor kan tillkomma; det förutsätter den fullständighet som skiljer detta fall från antagandets exempel."
+  },
+  {
+    "id": "H1808-P09-ARG",
+    "passage_id": "H1808-P09",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Medvetenhet om underlagets ofullständighet ger ett antagande i stället för vetande.",
+    "premises": [
+      "Vissa kända omständigheter talar för att saken förhåller sig på ett bestämt sätt.",
+      "Jag är medveten om att delar av saken eller av det relevanta sammanhanget är okända för mig.",
+      "Därmed kan jag inte utesluta händelser som gör slutsatsen falsk; detta illustreras av sjukdom, andra inflytanden över barnen och ett möjligt inbrott."
+    ],
+    "conclusion": "Jag kan hålla slutsatsen för sannolik och anta den, men jag vet den inte i Hartmans mening.",
+    "assessment": "Resonemanget ger antagandet en reflekterad och grundad ställning. Det vilar på att känd ofullständighet utesluter den visshet som definitionen av vetande kräver. Att personen faktiskt känner vissa relevanta omständigheter är förenligt med att den vidare slutsatsen endast antas."
+  },
+  {
+    "id": "H1808-P10-ARG",
+    "passage_id": "H1808-P10",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Hartman skiljer grundad visshet från tro utan reflektion och härleder trons upplösning ur medvetenhet om underlagets brister.",
+    "premises": [
+      "Vetande innebär klar insikt i grunderna för det som hålls för sant.",
+      "Tro innebär enligt den givna definitionen att man håller något för sant utan att överväga eller vara medveten om dess grunder.",
+      "Den som inte uppmärksammar någon grund för tvivel kan känna sig lika säker som den som har klar insikt.",
+      "Hartman uppställer samtidigt att även det minsta tvivel utesluter både tro och vetande och lämnar ett antagande."
+    ],
+    "conclusion": "Så snart en person blir medveten om att grunderna inte är fullständigt genomskådade upplöses hans tidigare tro; reflektionen för honom via tvivel och antaganden mot möjligheten till vetande.",
+    "assessment": "Slutledningen beror på Hartmans starka definition av tro och hans påstående att tro och tvivel inte kan förekomma samtidigt i samma fråga. Dessa antaganden förklarar hans ordning mellan graderna, men de fastställer inte i sig att den praktiska tro som motståndarna beskriver måste förstås på samma sätt. Det är också viktigt att skilja avsaknad av medvetet övervägda grunder från avsaknad av orsaker till att försanthållandet uppkommer."
+  },
+  {
+    "id": "H1808-P11-ARG",
+    "passage_id": "H1808-P11",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Hartman ställer det återgivna moralargumentet för praktisk tro mot kravet på kunskapsgrunder och ger det därefter en polemisk form.",
+    "premises": [
+      "Enligt framställningen hos Schultz finns inga spekulativa eller teoretiska grunder för en lära om Guds existens och natur.",
+      "I det återgivna citatet sägs de moraliska grundsatserna bli om intet om tron på Gud och ett tillkommande liv överges.",
+      "Den talande kan enligt samma citat inte förkasta dessa grundsatser utan att bli föraktlig i sina egna ögon.",
+      "Hartman omformulerar detta till att den talandes ovilja att förakta sig själv ska bära påståendet att Gud finns."
+    ],
+    "conclusion": "Hartman framställer den praktiska tron som en övergång från ett subjektivt motiv till ett objektivt existenspåstående trots medgiven frånvaro av teoretiskt vetande.",
+    "assessment": "Detta rekonstruerar Hartmans invändning, inte ett självständigt bevis för att den träffar hela den återgivna ståndpunkten. Det citerade materialet skiljer uttryckligen praktisk tro från teoretisk tillräcklighet. En bedömning av invändningen behöver därför pröva om Hartmans Ergo bevarar denna skillnad eller behandlar den praktiska motiveringen som om den gjorde anspråk på att vara ett teoretiskt existensbevis."
+  },
+  {
+    "id": "H1808-A-a1-ARG",
+    "passage_id": "H1808-A-a1",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Medveten prövning av grunderna sägs föra försanthållandet till antingen vetande eller antagande och därmed utesluta tro i författarens strikta mening.",
+    "premises": [
+      "En önskan eller ett behov visar inte i sig att det önskade förhållandet föreligger eller kommer att inträffa.",
+      "Den som inser att det enda stödet är den egna önskan eller det egna behovet kan enligt författaren inte förnuftigt hålla saken för säker.",
+      "Fullständig insikt i tillräckliga grunder ger vetande; insikt i grundernas begränsning ger tvivel och ett antagande efter de starkare skälen.",
+      "Tro, i den definition som används här, är oförenlig med tvivel."
+    ],
+    "conclusion": "Om subjektiva orsaker verkar i tron, kan den troende inte samtidigt medvetet granska och godta dem som sådana grunder för tron.",
+    "assessment": "Slutledningen beror både på definitionen av tro som tvivelfrihet och på antagandet om hur ett förnuftigt omdöme måste fungera. Exemplen visar varför önskningar inte räcker som belägg, men bevisar inte ensamma att människor psykologiskt omöjligen kan erkänna en önskans inflytande och ändå fortsätta tro."
+  },
+  {
+    "id": "H1808-A-a2-ARG",
+    "passage_id": "H1808-A-a2",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Subjektiva orsaker sägs påverka tron genom att styra uppmärksamheten och dölja grundernas verkliga beskaffenhet.",
+    "premises": [
+      "Begär, fruktan och vänskap kan avleda uppmärksamheten från verkliga grunder till inbillade eller mycket svaga grunder.",
+      "I sådana fall är den troende inte medveten om de verkliga grunderna eller om värdet och kraften hos det som får honom att tro.",
+      "Den medvetna granskning av grunderna som beskrivs i A-a1 skulle ge vetande eller antagande, inte tro."
+    ],
+    "conclusion": "Subjektiv påverkan kan förklara hur tro uppkommer utan att den subjektiva orsaken därmed fungerar som en medvetet insedd, bärande grund för tron.",
+    "assessment": "Distinktionen mellan en orsaks verkan och dess erkända roll som grund är tydlig. Den sista meningens universella påstående om all tro följer däremot inte enbart av exemplen på känslostyrd uppmärksamhet, utan förutsätter författarens definition av tro."
+  },
+  {
+    "id": "H1808-A-a3-ARG",
+    "passage_id": "H1808-A-a3",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Att ett trosinnehåll är sant eller har förmedlats av en auktoritet sägs inte visa att subjektiva orsaker kan bära en medvetet grundad tro.",
+    "premises": [
+      "Människor kan tro sådant som är sant utan att vara medvetna om de grunder på vilka deras tro vilar.",
+      "När grunderna börjar prövas lämnar man enligt författaren den fasta tron för tvivel och antaganden.",
+      "Om en grund i stället är den undervisandes auktoritet, hämtas den utifrån och räknas därför inte som subjektiv."
+    ],
+    "conclusion": "Varken sant trosinnehåll eller auktoritetstro ger det exempel på medvetet bärande subjektiva trosgrunder som författaren avvisar.",
+    "assessment": "Distinktionen mellan sanning och medvetenhet om grunderna är konsekvent med avhandlingens början. Generaliseringen om vanligt folk underbyggs däremot inte här, och en auktoritets yttre ursprung räcker inte i sig för att fastställa dess tillförlitlighet."
+  },
+  {
+    "id": "H1808-A-b-ARG",
+    "passage_id": "H1808-A-b",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "De tre graderna skiljs åt genom sättet att förstå objektiva grunder, inte genom att tro skulle ha en egen klass av medvetet tillräckliga subjektiva grunder.",
+    "premises": [
+      "Det som är känt som osäkert kan enligt författaren inte samtidigt förnuftigt hållas för säkert.",
+      "Klart och säkert insedda grunder för Guds existens skulle ge vetande; övervägande men inte avgörande argument ger antagande.",
+      "Utsagor eller naturargument som utan tvivel tas för tillräckliga kan ge tro även utan fullständig insikt i deras tillräcklighet.",
+      "De exempel på grunder som anges är hämtade från objekt eller utifrån, inte enbart från den troendes önskningar och behov."
+    ],
+    "conclusion": "I varje grad finns antingen objektivt hämtade argument eller inga argument alls; enbart subjektiva grunder sägs inte kunna bära tro.",
+    "assessment": "Exemplen klargör hans indelning men bevisar inte ensamma att den uttömmer alla möjliga former av försanthållande. Dessutom används objektiv om grundens ursprung, medan dess beviskraft behandlas som en separat fråga. Detta behöver hållas isär från den starkare innebörden att en grund är tillräcklig för vetande."
+  },
+  {
+    "id": "H1808-A-c-ARG",
+    "passage_id": "H1808-A-c",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Försanthållandets trosmoment sägs sakna fullständigt genomlysta grunder, medan det förnuftiga momentet hör till vetande eller antagande. Därefter analyseras särskilt fallet där otillräckliga grunder tas för tillräckliga.",
+    "premises": [
+      "Alla förnuftiga grunder för försanthållande är enligt författaren objektiva.",
+      "Om grunderna granskas och deras otillräcklighet inses, antar man; om de är tillräckliga och fullständigt insedda, vet man.",
+      "Om otillräckliga grunder hålls för tillräckliga kan man känna till grunderna men förbli omedveten om att de inte bevisar saken."
+    ],
+    "conclusion": "Försanthållandet är förnuftigt i den mån det stöds av insedda objektiva grunder, och blind tro i den mån saken hålls för sann utan fullständig insikt i grunderna. I det särskilda exemplet med faktiskt otillräckliga grunder är deras brist inte medvetet insedd.",
+    "assessment": "Uppdelningen ger en förklaring till hur kända grunder kan förenas med obefogad säkerhet om en slutsats. Slutsatsen att all tro därmed är blind följer dock av författarens avgränsning av credere och utesluter på förhand en vidare definition av förnuftigt grundad tro."
+  },
+  {
+    "id": "H1808-A-d-ARG",
+    "passage_id": "H1808-A-d",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Författaren rangordnar de tre graderna efter insikten i deras grunder.",
+    "premises": [
+      "Tro saknar medveten genomlysning av grunderna.",
+      "Antagande bygger på kända grunder tillsammans med medvetenhet om deras begränsning.",
+      "Vetande bygger på tillräckliga och fullständigt insedda grunder."
+    ],
+    "conclusion": "Tro placeras lägst, antagande i mitten och vetande högst.",
+    "assessment": "Rangordningen följer om insikt i grunderna är det värde som ska graderas. Den följer inte av att graden av subjektiv säkerhet skulle öka i samma ordning. Fides används i själva slutsatsen som en bredare överterm än tidigare."
+  },
+  {
+    "id": "H1808-P14-ARG",
+    "passage_id": "H1808-P14",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Den kritiska läran förkastas villkorligt, och författaren tillämpar därefter sin egen indelning på sin ståndpunkt.",
+    "premises": [
+      "Invändningarna a–d ska enligt författaren visa att den kritiska läran saknar en fast grund.",
+      "Om hans egna påståenden vilar på starkare grunder bör den konkurrerande läran förkastas.",
+      "Hans egen framställning förefaller honom sann och klart insedd.",
+      "Han hyser inget tvivel i frågan, medan antagande enligt hans definition innefattar medveten osäkerhet."
+    ],
+    "conclusion": "Han anser sig veta och inte tro det han har framlagt; han betraktar det som alldeles säkert att han inte antar det.",
+    "assessment": "Den första slutsatsen är villkorad av den egna argumentationens styrka. Självtillämpningens hänvisning till tvivelfrihet kan enligt hans egen teori bara utesluta antagande, inte bevisa vetande framför tro. Textens självförtroende och denna kvarstående prövningsfråga måste därför hållas isär."
+  }
+]

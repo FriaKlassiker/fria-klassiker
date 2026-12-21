@@ -1,0 +1,119 @@
+{
+  "reviewer": "hartman_truth",
+  "scope": {
+    "translation": "translation_part3.json",
+    "source": "part3_source.txt samt source_units.json",
+    "units": ["H1808-P13", "H1808-A-a1", "H1808-A-a2", "H1808-A-a3", "H1808-N04", "H1808-A-b", "H1808-A-c", "H1808-A-d", "H1808-P14"],
+    "additional_translation": "translation_front.json",
+    "additional_source": "source_units.json"
+  },
+  "method": "Oberoende jämförelse av hela delens latin med svensk översättning, därefter kontroll av kommentarernas och argumentrekonstruktionernas begreppsliga räckvidd. Titelbladets och den senare eftertextens enheter har också jämförts med källfilens transkription. Ingen jämförelse med originalfaksimil eller externa utgåvor har gjorts.",
+  "overall": "Inga materiella bortfall eller felvända negationer påträffades i själva del3-översättningen. De viktigaste föreslagna preciseringarna gäller redaktionella argument och en ordlistepost, inte den svenska huvudtexten. Titelrollerna, den finska eftertextens innehåll och skillnaden mellan avhandlingen och den senare eftertexten är korrekt redovisade.",
+  "critical_checks": [
+    {
+      "unit": "H1808-A-a1",
+      "anchor": "si etiam ... pendeat Fides nostra; ex firmioribus opinamur",
+      "result": "Eftergiften att subjektiva orsaker kan påverka tron är bevarad. Båda tankeexemplen, granskningen av grunderna, tvivlets roll och komparativen de starkare grunderna återges fullständigt."
+    },
+    {
+      "unit": "H1808-A-a2",
+      "anchor": "nequaquam negare ... sed tantum nego; ut in omnibus & semper",
+      "result": "Den dubbla distinktionen mellan faktisk påverkan och medvetenhet om orsaken är rätt återgiven. Den starka generaliseringen i alla fall och alltid har inte utelämnats."
+    },
+    {
+      "unit": "H1808-A-a3",
+      "anchor": "Nullus ... infitias ire potest ... non esse conscium: nec illud ... abire",
+      "result": "Nec fortsätter här förnekandet infitias ire. Översättningen läser följaktligen: ingen kan heller förneka att övergången till tvivel och antaganden sker. Det är korrekt och undviker att vända själva övergångens sanningsvärde."
+    },
+    {
+      "unit": "H1808-A-a3",
+      "anchor": "¢utoj ™fa (ipse dixit)",
+      "result": "Översättningen bygger öppet på det säkert läsbara latinska uttrycket. Det skadade grekiska teckenmaterialet har inte tyst rekonstruerats eller tillskrivits originaltrycket."
+    },
+    {
+      "unit": "H1808-N04",
+      "anchor": "Credere dicimur ... propter auctoritatem dicentis",
+      "result": "Hela fotnotens innehåll, § 611 och den talandes auktoritet som grund för bifallet finns med."
+    },
+    {
+      "unit": "H1808-A-b",
+      "anchor": "nemo sanus ... nec ... sinat [finat?]; scio ... opinot ... credo",
+      "result": "Den fortsatta negationen återges korrekt som inte heller kan han godta. Opinor används öppet som arbetsläsning av opinot. Gudsexemplens tre fall och skillnaden mellan verklig och förment tillräcklighet är bevarade."
+    },
+    {
+      "unit": "H1808-A-c",
+      "anchor": "sufficientes, i. e. plane perspectae; scimus ... caussas ... credimus rem",
+      "result": "Huvudöversättningen bevarar författarens egen likställande förklaring och skiftet mellan vetande om grunderna och tro på saken. Det villkorliga fallet med objektivt otillräckliga grunder återges korrekt. Se redaktionell precisering nedan."
+    },
+    {
+      "unit": "H1808-A-d",
+      "anchor": "Credere esse infimum Fidei gradum",
+      "result": "Fides får fortsatt översättningen trons och normaliseras inte till försanthållandets. Den vidare räckvidden förklaras tydligt i kommentar och öppen fråga."
+    },
+    {
+      "unit": "H1808-P14",
+      "anchor": "si alias firmioribus ... videtur ... existimem ... me id non opinari",
+      "result": "Villkoret för förkastandet, den självvärderande karaktären hos videtur/existimem och det kategoriska förnekandet av opinari återges i huvudtexten. Kommentaren uppmärksammar korrekt att tvivelfrihet ensam inte skiljer vetande från tro."
+    }
+  ],
+  "findings": [
+    {
+      "priority": "medel",
+      "unit": "H1808-A-a3",
+      "field": "argument.premises[0]",
+      "anchor": "de conscientia caussarum, quibus fides innitatur; caussarum, cur hoc vel illud ... credat",
+      "current": "Människor kan tro sådant som är sant utan att vara medvetna om varför det är sant.",
+      "issue": "Formuleringen varför det är sant kan läsas som orsaken till ett förhållandes sanning. Källan handlar uttryckligen om de grunder på vilka personen tror, vilket inte är samma fråga. Huvudöversättningen återger redan denna skillnad rätt.",
+      "suggestion": "Människor kan tro sådant som är sant utan att vara medvetna om de grunder på vilka deras tro vilar.",
+      "required": true
+    },
+    {
+      "priority": "medel",
+      "unit": "H1808-A-c",
+      "field": "argument.summary; argument.conclusion; terminology[fides caeca].comment",
+      "anchor": "Si vero contigerit, eas revera non esse sufficientes, quamquam eas pro sufficientibus habeamus",
+      "current": "Varje trosmoment sägs bero på att grundernas otillräcklighet inte är insedd. Ordlistan förklarar samtidigt blindheten med att grundernas brist inte är medvetet insedd.",
+      "issue": "Det allmänna påståendet gäller att trosmomentet saknar fullständig insikt i grunderna. Texten övergår därefter genom om till det särskilda fallet att grunderna faktiskt är otillräckliga men tas för tillräckliga. Redaktionens nuvarande formulering riskerar att göra faktisk otillräcklighet till ett redan fastställt villkor för varje tro, trots att detta inte följer enbart av den villkorliga meningen. Själva översättningen är korrekt.",
+      "suggestion": "Argumentets sammanfattning kan lyda: Försanthållandets trosmoment sägs sakna fullständigt genomlysta grunder, medan det förnuftiga momentet hör till vetande eller antagande. Därefter analyseras särskilt fallet där otillräckliga grunder tas för tillräckliga. I slutsats och ordlista: använd utan fullständig insikt i grunderna som allmän formulering och reservera omedvetenhet om grundernas otillräcklighet för det angivna fallet.",
+      "required": true
+    },
+    {
+      "priority": "låg",
+      "unit": "H1808-P14",
+      "field": "argument.conclusion",
+      "anchor": "omnino certum est, me id non opinari",
+      "current": "han betraktar det som alldeles säkert att han inte enbart befinner sig på antagandets nivå",
+      "issue": "Inte enbart är svagare än författarens kategoriska påstående att han inte antar det. Formuleringen kan dessutom antyda att han samtidigt befinner sig på flera nivåer i just detta fall, vilket slutstycket inte säger. Huvudöversättningen är redan mer exakt.",
+      "suggestion": "han betraktar det som alldeles säkert att han inte antar det",
+      "required": false
+    },
+    {
+      "priority": "låg",
+      "unit": "H1808-A-b",
+      "field": "commentary[dicta paterna / sufficientia mihi videntur]",
+      "anchor": "dicta paterna",
+      "current": "min fars ord",
+      "issue": "Läsningen är rimlig i det första personens exempel, men paterna kan också ha en vidare nedärvd eller fädernebetydelse. Detta är inte ett säkert översättningsfel och behöver inte föranleda ändring av huvudtexten.",
+      "suggestion": "Om en nyans ska tillföras: kommentera kort att min fars ord är den valda arbetsläsningen av paterna, utan att hävda att källan uttryckligen skriver min eller entydigt utesluter en vidare nedärvd auktoritet.",
+      "required": false
+    }
+  ],
+  "front_review": {
+    "overall": "Inget materiellt översättningsfel påträffades i titelbladet eller den finska och engelska eftertexten. Den svenska eftertextens exakta typografiska återgivning hanteras redan av huvudagenten.",
+    "checked": [
+      "Publico proponit examini identifierar Hartman som den som framlägger avhandlingen. Den svenska texten gör inte det obelagda tillägget preses.",
+      "Respondente identifierar Frosterus som respondent. Den normaliserade nominativformen och Österbottenuppgiften redovisas.",
+      "Det tryckta datumet XIII Apr. MDCCCVIII är korrekt återgivet som 13 april 1808. Något specifikt klockslag hittas inte på utifrån förkortningen H. a. m. c.",
+      "Finskans vakuuttuneisuus återges med övertygelse, med kommentar om skillnaden mot huvudutgåvans försanthållande. Luuleminen/luulo återges i linje med den valda termen antagande.",
+      "Finskans mieli pitää käsitystään totena återges som att sinnet håller sin uppfattning för sann. Kontrasten mot faktisk sanning och samtliga tre avslutande möjligheter är med.",
+      "Den engelska sammanfattningens innehåll och nyckelord är fullständiga. Eftertexten tillskrivs inte avhandlingens författare."
+    ],
+    "optional_suggestion": {
+      "unit": "H1808-TIT",
+      "anchor": "Typis FRENCKELLIANIS",
+      "current": "Åbo, hos Frenckell.",
+      "suggestion": "Åbo, tryckt hos Frenckell.",
+      "reason": "Det lilla tillägget tryckt gör typis uttryckliga tryckerifunktion synlig även för läsare som inte känner den äldre bibliografiska konventionen. Den befintliga återgivningen är inte ett materiellt fel."
+    }
+  }
+}

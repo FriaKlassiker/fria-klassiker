@@ -293,11 +293,38 @@ VOLUMES = [
             ("Argument JSON", "nedladdning/latin/miltopaeus_1665_arguments.json"),
         ],
     },
+    {
+        "slug": "hartman-1808",
+        "dir": "hartman_1808",
+        "kind": "full",
+        "vol": "Volym V",
+        "year": "1808",
+        "author": "Gabriel Israel Hartman",
+        "respondent": "Gustavus Fredericus Frosterus",
+        "title_sv": "Försanthållandets tre grader",
+        "full_title_sv": "Om försanthållandets tre grader: tro, antagande och vetande",
+        "title_la": "De tribus gradibus persvasionis (des Fürwahrhaltens): credere: opinari: scire.",
+        "institution": "Kungliga Akademien i Åbo",
+        "badge": "Volym V · Översättning + apparat (Q0)",
+        "cover_tag": "ÖVERSÄTTNING + APPARAT · Q0",
+        "accent": "#513245",
+        "cover_lines": ["Försant-", "hållandets", "tre grader"],
+        "cover_sub": "De tribus gradibus persvasionis (1808)",
+        "summary": "Hartmans sena kunskapsteoretiska analys av försanthållandets tre grader — tro (credere), antagande (opinari) och vetande (scire) — i dialog med Kant. Fullständig arbetsutgåva (L1–L4) med 40 passager, 40 begrepp, 19 argument och 12 alternativa läsningar.",
+        "downloads": [
+            ("Kommenterad PDF", "nedladdning/latin/Hartman_Frosterus_1808_kommenterad_oversattning_v0.1.pdf"),
+            ("Kommenterad DOCX", "nedladdning/latin/Hartman_Frosterus_1808_kommenterad_oversattning_v0.1.docx"),
+            ("Svensk MD (L4)", "nedladdning/latin/hartman_1808_svenska_lasutgava.md"),
+            ("Latin TXT (L2)", "nedladdning/latin/hartman_1808_latin_normalized.txt"),
+            ("Begrepp JSON", "nedladdning/latin/hartman_1808_terminology.json"),
+            ("Argument JSON", "nedladdning/latin/hartman_1808_arguments.json"),
+        ],
+    },
 ]
 
 PLANNED_VOLUMES = [
-    ("Volym V", "1745", "Nils Hasselbom / Henrik Poppius", "Kritik av Leibniz monadlära", "Dissertatio philosophica examen monadum Leibnitianarum quoad elementa corporum exhibens", "Planerad · Svensk 1700-talsreception av Leibniz och rationalismen"),
-    ("Volym VI", "1810", "Anders Johan Lagus / Fredrik Bergbom", "Representation som kunskapens yttersta princip", "Dissertatio metaphysica de repraesentatione originaria, principio cognoscendi ultimo", "Planerad · Jämförelseverk från den gemensamma akademiska traditionen i Åbo"),
+    ("Volym VI", "1745", "Nils Hasselbom / Henrik Poppius", "Kritik av Leibniz monadlära", "Dissertatio philosophica examen monadum Leibnitianarum quoad elementa corporum exhibens", "Planerad · Svensk 1700-talsreception av Leibniz och rationalismen"),
+    ("Volym VII", "1810", "Anders Johan Lagus / Fredrik Bergbom", "Representation som kunskapens yttersta princip", "Dissertatio metaphysica de repraesentatione originaria, principio cognoscendi ultimo", "Planerad · Jämförelseverk från den gemensamma akademiska traditionen i Åbo"),
 ]
 
 
@@ -337,7 +364,7 @@ def latin_homepage_section_html() -> str:
  <div class="section-heading"><div><div class="eyebrow">Ny avdelning · 1650–1850</div><h2>Svensk filosofi på latin</h2></div>
  <p>Akademiska dissertationer på nylatin från det svenska riket — med början i Kungliga Akademien i Åbo. Byggda som öppna femlagersutgåvor (L0–L4) med parallelltext, begreppsdatabas och argumentregister.</p></div>
  <div class="latin-intro-strip">
-  <div><strong>4 kompletta arbetsutgåvor i v0.1</strong> · Miltopaeus (1665), Hasselbom (1732) samt Hartman (1801 &amp; 1804) — samtliga med latinsk originaltext, svensk översättning, parallellvisning, begreppsdatabas och argumentregister.</div>
+  <div><strong>5 kompletta arbetsutgåvor i v0.1</strong> · Miltopaeus (1665), Hasselbom (1732) samt Hartman (1801, 1804 &amp; 1808) — samtliga med latinsk originaltext, svensk översättning, parallellvisning, begreppsdatabas och argumentregister.</div>
   <a class="btn btn-primary" href="latin.html">Utforska hela avdelningen &amp; begreppsdatabasen ↗</a>
  </div>
  <div class="book-grid latin-grid">{cards}</div>
@@ -376,7 +403,7 @@ def load_work_passages(work_dir: Path, slug: str) -> list[dict]:
                 "id": p["id"],
                 "section": p.get("section", ""),
                 "kind": p.get("kind", "text"),
-                "latin": p.get("normalized_source") or p.get("latin_normalized") or p.get("source_text") or p.get("latin_original", ""),
+                "latin": p.get("normalized_source") or p.get("latin_normalized") or p.get("source_reading") or p.get("source_text") or p.get("latin_original") or p.get("source_original", ""),
                 "swedish": p.get("translation", ""),
                 "q": p.get("status") or f"{p.get('transcription_q','Q0')} / {p.get('translation_q','Q0')}",
             }
@@ -709,7 +736,7 @@ def build_latin_hub():
 <link rel="stylesheet" href="stil.css"><link rel="stylesheet" href="portal.css">
 <script defer src="portal.js"></script></head>
 <body class="home-page latin-hub-page">
-{site_alert('<strong>Svensk filosofi på latin (1650–1850) · Pilotserie v0.1.</strong> Samtliga fyra volymer publiceras som öppna arbetsutgåvor (Q0) med transparent redovisning av källor, parallella textlager (L0–L4) och öppna tolkningsfrågor.')}
+{site_alert('<strong>Svensk filosofi på latin (1650–1850) · Pilotserie v0.1.</strong> Samtliga fem volymer publiceras som öppna arbetsutgåvor (Q0) med transparent redovisning av källor, parallella textlager (L0–L4) och öppna tolkningsfrågor.')}
 {site_header('', active='latin')}
 <main id="innehall">
  <section class="hero latin-hero"><div class="site-container" style="padding:72px 0 64px">
@@ -725,15 +752,15 @@ def build_latin_hub():
  </div></section>
 
  <div class="stats-band"><div class="site-container stats-inner stats-4">
-  <div class="stat"><b>4</b><span>kompletta arbetsutgåvor (1665–1804)</span></div>
+  <div class="stat"><b>5</b><span>kompletta arbetsutgåvor (1665–1808)</span></div>
   <div class="stat"><b>{len(all_terms)}</b><span>registrerade filosofiska begrepp</span></div>
   <div class="stat"><b>{len(all_args)}</b><span>rekonstruerade filosofiska argument</span></div>
   <div class="stat"><b>L0–L4</b><span>parallella textlager</span></div>
  </div></div>
 
  <section class="site-container section-pad" id="volymer">
-  <div class="section-heading"><div><div class="eyebrow">Utgivningsserien</div><h2>Volym I–IV</h2></div>
-  <p>Samtliga fyra volymer — Hartman (1801 &amp; 1804), Hasselbom/Lundmarck (1732) och Miltopaeus/Platinus (1665) — publiceras med komplett svensk översättning, parallellvisning, begreppsdatabas och argumentregister.</p></div>
+  <div class="section-heading"><div><div class="eyebrow">Utgivningsserien</div><h2>Volym I–V</h2></div>
+  <p>Samtliga fem volymer — Hartman (1801, 1804 &amp; 1808), Hasselbom/Lundmarck (1732) och Miltopaeus/Platinus (1665) — publiceras med komplett svensk översättning, parallellvisning, begreppsdatabas och argumentregister.</p></div>
   <div class="book-grid latin-grid">{cards}</div>
 
   <div class="latin-upcoming" style="margin-top:42px">
@@ -747,14 +774,14 @@ def build_latin_hub():
 
  <section class="method-section" id="begrepp"><div class="site-container section-pad">
   <div class="section-heading"><div><div class="eyebrow">Historisk begreppsdatabas</div><h2>Latinska och svenska nyckelbegrepp</h2></div>
-  <p>Samtliga {len(all_terms)} registrerade begrepp ur Volym I–IV (1665–1804) — med vald översättning, alternativ och kontextuella kommentarer för att motverka lexikal och semantisk homogenisering.</p></div>
+  <p>Samtliga {len(all_terms)} registrerade begrepp ur Volym I–V (1665–1808) — med vald översättning, alternativ och kontextuella kommentarer för att motverka lexikal och semantisk homogenisering.</p></div>
   <div class="panel-search-row"><label class="search-box"><input type="search" class="table-filter" data-target="#hub-terms" placeholder="Sök begrepp (t.ex. cognitio, notio, medvetande)…" aria-label="Sök i begreppsdatabasen"></label></div>
   <div id="hub-terms">{render_terminology_table(all_terms, show_work=True)}</div>
  </div></section>
 
  <section class="site-container section-pad" id="argument">
   <div class="section-heading"><div><div class="eyebrow">Filosofisk argumentgranskning</div><h2>Argumentregister ({len(all_args)} poster)</h2></div>
-  <p>Strukturerade rekonstruktioner av premisser, slutledningar, slutsatser och bedömningar ur Volym I–IV (1665–1804, redaktionell arbetsanalys).</p></div>
+  <p>Strukturerade rekonstruktioner av premisser, slutledningar, slutsatser och bedömningar ur Volym I–V (1665–1808, redaktionell arbetsanalys).</p></div>
   <div class="panel-search-row"><label class="search-box"><input type="search" class="card-filter" data-target="#hub-args" placeholder="Sök i argumentregister (t.ex. kausalitet, tecken, Kant)…" aria-label="Sök i argumentregistret"></label></div>
   <div id="hub-args">{render_arguments_cards(all_args, show_work=True)}</div>
  </section>
@@ -799,7 +826,7 @@ def build_all():
         else:
             build_transcription_page(v)
     build_latin_hub()
-    print("Built Svensk filosofi på latin: 4 covers, site/latin.html, and 4 edition pages.")
+    print(f"Built Svensk filosofi på latin: {len(VOLUMES)} covers, site/latin.html, and {len(VOLUMES)} edition pages.")
 
 
 if __name__ == "__main__":

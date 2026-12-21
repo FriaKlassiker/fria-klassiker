@@ -1,0 +1,90 @@
+{
+  "pilot_id": "005",
+  "stem": "Hartman_Frosterus_1808",
+  "title_swedish": "Om försanthållandets tre grader",
+  "subtitle_swedish": "Tro, antagande och vetande",
+  "title_latin": "De tribus gradibus persvasionis (des Fürwahrhaltens): credere: opinari: scire.",
+  "roles": "Gabr. Isr. Hartman, framställare; Gustavus Fredericus Frosterus, respondent",
+  "date_printed": "13 april 1808",
+  "date_edition": "2026-12-20",
+  "introduction": [
+    "Denna arbetsutgåva återger hela avhandlingen på svenska, inklusive titelblad, fyra originalnoter, det tyska citatet och de historiskt svenska citaten. Den bygger på den bifogade digitala Wordtranskriptionen. Originaltryckets faksimil ingår inte i underlaget. Källfilens senare finska, engelska och svenska eftertext redovisas i en separat bilaga.",
+    "Hartman skiljer mellan att en kunskap är sann och att vi håller den för sann (källsidorna 1–3). Sanning gäller kunskapens överensstämmelse med saken; försanthållande gäller vårt förhållande till kunskapens sanningsanspråk. En övertygelse kan därför vara säker för den som har den utan att dess innehåll är sant.",
+    "Därefter behandlas tro, antagande och vetande och den roll medvetenhet om grunder spelar (s. 5–7). Hartman återger en annan indelning ur Mellin, Schultz och Kiesewetter, med tron mellan antagandet och vetandet, och kritiserar den genom att skilja psykologiskt verkande orsaker från grunder som medvetet kan bära ett försanthållande (s. 7–12). Hans egen slutliga ordning är tro, antagande, vetande.",
+    "Kommentarerna hjälper läsaren att skilja Hartmans definitioner, de ståndpunkter han citerar, hans polemiska omformuleringar och utgåvans egna argumentanalyser. De citerade externa verken har inte kollationerats separat. Vår granskning gäller därför Hartmans framställning sådan den föreligger i den bifogade transkriptionen."
+  ],
+  "conventions": [
+    "Textnära översättning, läsutgåva och kommenterad version bygger på samma svenska grundtext. Läsversionen har mindre redaktionell apparat; den är inte en självständig andra översättning.",
+    "Persvasio och Fürwahrhalten återges med försanthållande; credere med tro, opinari med anta och scire med veta. Cognitio kan däremot beteckna ett kunskapsinnehåll som beskrivs som falskt. Skillnaden mellan denna bredare användning och det striktare vetandet kommenteras.",
+    "Det tyska citatet översätts fullständigt. I de redan svenska citaten moderniseras stavning och vissa böjningar försiktigt, medan historiska termval som jakande, mena, försanthållande och bondtro behålls. De exakta källformerna finns i den medföljande transkriptionen.",
+    "Avhandlingen saknar kapitelnumrering. Våra svenska innehållsrubriker och passage-ID:n är redaktionella. De två följderna a–e respektive a–d hålls åtskilda: först återgivna teser, sedan Hartmans invändningar och slutsatser.",
+    "Originalets fyra noter återges som egna, tydligt märkta notavsnitt vid sina huvudpassager. Numreringen 1–4 är redaktionell; källan använder asterisker. Översättningskommentarer och argumentanalyser är våra tillägg. En regel eller slutsats som originalet förutsätter får inte bli ett nytt bevis genom översättningen.",
+    "Sidhänvisningar avser markörerna i–ii och 1–12 i den digitala transkriptionen, inte detta dokuments sidnummer. Transkriptionens faktiska Wordpaginering är en annan. Varje översatt passage kopplas till konkreta stycken i källfilen.",
+    "Källans rättelsemarkeringar i vinkel-, klammer- och hakparenteser bevaras i källtexten. Någon fullständig förklaring till markeringarna följer inte med filen. Viktiga arbetsläsningar, möjliga skrivfel och äldre teckensnittskodning redovisas som sådana; de tillskrivs inte säkert originaltrycket.",
+    "Den senare flerspråkiga eftertexten hålls skild från avhandlingen. Dess finska och engelska delar översätts, medan dess svenska del återges ordagrant för dokumentation."
+  ],
+  "overview": [
+    {
+      "pages": "1–4",
+      "heading": "Sanning, försanthållande och sanningskriterier",
+      "description": "Kunskapens överensstämmelse med saken skiljs från vårt hållande-för-sant; materiell och formell sanning samt grunder för slutsatser diskuteras."
+    },
+    {
+      "pages": "5–7",
+      "heading": "Hartmans tre grader",
+      "description": "Vetande, antagande och tro förklaras genom exempel och genom graden av medveten insyn i grunderna."
+    },
+    {
+      "pages": "7–9",
+      "heading": "Den kritiska filosofins indelning sådan den återges här",
+      "description": "Mellin, Schultz och Kiesewetter citeras, varefter Hartman sammanfattar ståndpunkterna i fem teser."
+    },
+    {
+      "pages": "9–12",
+      "heading": "Invändningar och omvänd rangordning",
+      "description": "Hartman bestrider att medvetet subjektiva grunder kan bära tro och avslutar med ordningen tro, antagande och vetande."
+    }
+  ],
+  "review_findings": [
+    {
+      "passage": "H1808-N03",
+      "issue": "Den ursprungliga kommentaren gav differentes en för säker lexikal förklaring.",
+      "resolution": "Ändrat till olika filosofer; disserentes behandlas som en möjlig konjektur och öppet läsproblem. Två lexikonartiklar kontrollerade."
+    },
+    {
+      "passage": "H1808-A-a3",
+      "issue": "En redaktionell premiss kunde förväxla skälen till tron med orsaken till innehållets sanning.",
+      "resolution": "Preciserat till de grunder på vilka deras tro vilar."
+    },
+    {
+      "passage": "H1808-A-c",
+      "issue": "Analysen generaliserade från det särskilda fallet med faktiskt otillräckliga grunder.",
+      "resolution": "Allmän brist på genomlysta grunder hålls åtskild från det uttryckligen villkorliga fallet med otillräckliga grunder."
+    },
+    {
+      "passage": "H1808-P14",
+      "issue": "En redaktionell slutsats var svagare än huvudtexten.",
+      "resolution": "Författarens kategoriska inte antar det återges även i argumentanalysen."
+    },
+    {
+      "passage": "hela utgåvan",
+      "issue": "Notbeteckningar, närliggande termposter och eftertextens svenska citattecken behövde samordnas.",
+      "resolution": "Noterna numreras redaktionellt 1–4; termlistan har sammanförts till 40 poster; den senare svenska eftertexten kopieras teckenmässigt från källan."
+    }
+  ],
+  "review_status": "Genomförd: satsvis egenkontroll, oberoende granskning av tre textdelar och titel/eftertext, följd av redaktionell samordning. Mänsklig slutgranskning återstår.",
+  "lexical_references": [
+    {
+      "title": "Lewis och Short, A Latin Dictionary, uppslagsordet differo",
+      "url": "https://cld.bbaw.de/lemma/lat/differo",
+      "provider": "CLD, Berlin-Brandenburgische Akademie der Wissenschaften",
+      "used_for": "Ordkontroll till originalnot 3; fastställer inte originaltryckets läsning."
+    },
+    {
+      "title": "Lewis och Short, A Latin Dictionary, uppslagsordet dissero",
+      "url": "https://cld.bbaw.de/lemma/lat/dissero",
+      "provider": "CLD, Berlin-Brandenburgische Akademie der Wissenschaften",
+      "used_for": "Ordkontroll till originalnot 3; fastställer inte originaltryckets läsning."
+    }
+  ]
+}

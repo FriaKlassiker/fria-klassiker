@@ -1,0 +1,512 @@
+{
+  "units": [
+    {
+      "id": "H1808-P01",
+      "section": "P01",
+      "editorial_heading": "Sanning som överensstämmelse",
+      "translation": [
+        "Ett kunskapsinnehåll kallas sant när det svarar mot den sak som är föremål för kunskapen på ett sådant sätt att allt som det framställer om saken finns och inryms i saken själv. Sanningen består nämligen i denna överensstämmelse mellan kunskapsinnehållet och den sak som är känd eller ska läras känna [Not 1].",
+        "Kunskapsinnehållet finns inom sinnets gränser. De saker som det framställer för oss finns utanför sinnet eller åtminstone utanför kunskapen om just dessa saker. Därför kan kunskapsinnehållet om en sak också antingen överensstämma med saken eller avvika från den. Om det överensstämmer med saken kallas det sant, annars falskt. Vem inser inte att hela värdet av varje kunskapsinnehåll ligger i dess sanning? Om sakerna i sig inte är sådana som de framställs för oss i vår kunskap, bedras vi nämligen av ett falskt sken. Liksom vi, när vi irrar ute på det öppna och omätliga havet, ibland tror oss skymta fosterlandet i dimbankar som kommer emot oss och sedan, när dimmorna åter skingras, med oro märker att vi förgäves har sökt oss dit, kommer vi till sist också att till vår olycka inse vårt misstag, åtminstone i viktigare frågor."
+      ],
+      "commentary": [
+        {
+          "anchor": "Vera illa dicitur Cognitio",
+          "text": "Cognitio återges här främst med kunskapsinnehåll. Författaren kan uttryckligen kalla en cognitio falsk; termen betecknar alltså inte genomgående kunskap i en strikt betydelse som redan förutsätter sanning. Den ska därför hållas isär från det starkare scire, att veta, som behandlas senare.",
+          "category": "terminologi"
+        },
+        {
+          "anchor": "extra Mentem, vel saltem extra cognitionem istarum rerum",
+          "text": "Förbehållet eller åtminstone är väsentligt. Texten kräver här att saken kan skiljas från kunskapen om saken; den slår inte utan förbehåll fast att varje kunskapsföremål ligger utanför sinnet. Mens återges med sinnet, medan conscientia senare återges med medvetenhet.",
+          "category": "tolkning"
+        },
+        {
+          "anchor": "Omne vero omnis cognitionis pretium in veritate ejus positum esse",
+          "text": "Påståendet att hela kunskapsinnehållets värde ligger i sanningen är starkare än själva sanningsdefinitionen. Havsbilden illustrerar hur en missvisande föreställning kan styra oss fel; både det återkommande dimmotivet och begränsningen åtminstone i viktigare frågor har bevarats.",
+          "category": "tolkning"
+        }
+      ],
+      "argument": {
+        "summary": "Sanningen bestäms som överensstämmelse mellan ett kunskapsinnehåll och dess föremål, och dess värde motiveras genom risken att vilseledas av en missvisande föreställning.",
+        "premises": [
+          "Kunskapsinnehållet framställer något om en sak som kan skiljas från själva detta kunskapsinnehåll.",
+          "Det framställda kan antingen återfinnas i saken eller avvika från den.",
+          "När saken inte är sådan som den framställs för oss blir vi vilseledda av ett falskt sken."
+        ],
+        "conclusion": "Kunskapsinnehållet kallas sant när det överensstämmer med saken och falskt när det inte gör det; författaren knyter hela dess värde till sanningen.",
+        "assessment": "Distinktionen mellan sanning och falskhet följer av den införda definitionen. Den starkare värderingen att allt värde beror på sanning bevisas däremot inte av havsliknelsen, som fungerar som illustration av vilseledandets följder."
+      },
+      "open_questions": []
+    },
+    {
+      "id": "H1808-N01",
+      "section": "N01",
+      "editorial_heading": "Materiell och formell sanning",
+      "translation": [
+        "På detta sätt definierar vår tids filosofer den sanning som de kallar materiell eller objektiv, för att den ska skiljas från formell eller logisk sanning, som ska bestå i det tänktas överensstämmelse med logikens lagar. Förr var definitionen av logisk sanning densamma som den nuvarande definitionen av denna materiella sanning. Så heter det exempelvis hos Wolff: ”Sanning är alltså”, säger han, ”vårt omdömes överensstämmelse med objektet, det vill säga med den föreställda saken. Denna sanning kallas emellertid logisk, eftersom detta är ordets betydelse i logiken.” (Se samme författares Logica, § 505.)",
+        "Man har nämligen förhastat antagit att den materiella sanningen innefattas i denna formella sanning och att ett kunskapsinnehåll som är formellt sant alltid också är materiellt sant, som om inte mycket vore falskt i verkligheten trots att det har bevisats med logisk metod. Den objektiva sanningen är bara en och alltid densamma. De system som filosoferna har tänkt ut har däremot varit många och olika; därför är de flesta av dem falska till sitt innehåll, även om nästan alla noggrant har utformats efter logikens regler. Läsaren bör noga hålla denna skillnad mellan materiell och formell sanning i minnet. Det ska också uppmärksammas att sanning utan något tillagt bestämningsord hos oss, liksom i människors vanliga språkbruk, alltid betyder den materiella sanningen, som ensam är verklig sanning."
+      ],
+      "commentary": [
+        {
+          "anchor": "materialem sive objectivam … formali sive logica",
+          "text": "Materiell avser här kunskapens innehåll och dess överensstämmelse med föremålet, inte fysisk materia. Formell avser det tänktas överensstämmelse med logiska lagar. Författarens egen terminologiska skillnad ska inte utan vidare överföras till alla äldre användningar av logisk sanning.",
+          "category": "terminologi"
+        },
+        {
+          "anchor": "ut apud WOLFIUM … Logicae §. 505",
+          "text": "Citatet är översatt efter Hartmans återgivning och har inte kollationerats mot Wolffs verk. Det är just skillnaden mellan den citerade äldre användningen av logisk sanning och författarens samtida språkbruk som exemplet ska visa. Föreställd betyder här representerad i ett omdöme, inte nödvändigtvis påhittad.",
+          "category": "tolkning"
+        },
+        {
+          "anchor": "quamquam methodo logica demonstrata",
+          "text": "Bevisats med logisk metod återger författarens ordval utan att lägga till förment. Hans invändning gäller att logisk bearbetning inte i sig garanterar innehållets sanning; passagen specificerar inte vilka premisser de kritiserade systemen utgår från.",
+          "category": "tolkning"
+        },
+        {
+          "anchor": "apud nos … quae sola est veritas vera",
+          "text": "Hos oss anger hur ordet sanning ska förstås i den egna framställningen. Slutorden ger den materiella sanningen företräde som verklig sanning; detta är författarens uttryckliga värdering av de båda begreppen.",
+          "category": "tolkning"
+        }
+      ],
+      "argument": {
+        "summary": "Skillnaden mellan objektiv sanning och logisk form används för att bestrida att filosofiska systems logiska utformning garanterar deras innehållsliga sanning.",
+        "premises": [
+          "Den objektiva sanningen är enligt författaren en och alltid densamma.",
+          "De filosofiska systemen har varit många och olika.",
+          "Nästan alla dessa system har enligt författaren ändå utformats omsorgsfullt efter logikens regler."
+        ],
+        "conclusion": "De flesta systemen är enligt författaren falska till sitt innehåll, och formell sanning kan därför inte ensam garantera materiell sanning.",
+        "assessment": "Att system är många och olika räcker inte ensamt för slutsatsen att de flesta är falska; den behöver en ytterligare premiss om att deras innehåll motsäger varandra i samma frågor. Däremot är skillnaden mellan ett innehålls sanning och dess logiska utformning uttrycklig i texten."
+      },
+      "open_questions": []
+    },
+    {
+      "id": "H1808-P02",
+      "section": "P02",
+      "editorial_heading": "Sann kunskap behöver inte vara fullständig",
+      "translation": [
+        "Här måste man dock noga lägga märke till att sanningen inte kräver att ett kunskapsinnehåll om en viss sak omfattar allt som finns i själva saken, utan att saken själv innehåller det som kunskapsinnehållet framställer om den. I saken kan det nämligen finnas mycket som vi inte känner till och kanske inte heller kan lära känna. Ändå är vårt kunskapsinnehåll sant, om saken har det som vår kunskap om den framställer för oss såsom förekommande i saken. Det är nämligen kunskapsinnehållets överensstämmelse med den sak som ska läras känna, inte sakens överensstämmelse med kunskapsinnehållet, som utgör den sanning vi behandlar. Härav följer att ett begränsat kunskapsinnehåll, som består av ytterst få delar, kan vara sant, medan någons rika och omfattande kunskapsinnehåll tvärtom kan sakna nästan all sanning."
+      ],
+      "commentary": [
+        {
+          "anchor": "non postulare … omnia ea, quae in re ipsa sint",
+          "text": "Författaren skiljer sanningskravet från ett fullständighetskrav. Det som kunskapsinnehållet tillskriver saken måste finnas där, men allt som finns i saken behöver inte vara känt. Därför kan även begränsad kunskap vara sann.",
+          "category": "tolkning"
+        },
+        {
+          "anchor": "nec forte a nobis cognosci possunt",
+          "text": "Förbehållet kanske gäller möjligheten att vissa aspekter över huvud taget inte kan läras känna av oss. Denna möjliga gräns för vår kunskap framställs inte som ett hinder för att den kunskap vi faktiskt har kan vara sann.",
+          "category": "tolkning"
+        },
+        {
+          "anchor": "Consensus enim Cognitionis cum re cognoscenda, non Rei cum cognitione",
+          "text": "Den betonade riktningen innebär att kunskapsinnehållet ska svara mot saken. Saken behöver inte vara uttömd av det begränsade innehåll som vi har om den. Formuleringen bör därför läsas tillsammans med det uttryckliga förnekandet av ett fullständighetskrav.",
+          "category": "tolkning"
+        }
+      ],
+      "argument": {
+        "summary": "Ett sanningsvillkor för det faktiskt framställda skiljs från ett krav på uttömmande kunskap om föremålet.",
+        "premises": [
+          "Sanning kräver att det som kunskapsinnehållet framställer om saken finns i saken.",
+          "Detta kräver inte att kunskapsinnehållet omfattar allt som finns i saken.",
+          "En sak kan innehålla sådant som vi inte känner till eller kanske inte kan lära känna."
+        ],
+        "conclusion": "Ett mycket begränsat kunskapsinnehåll kan vara sant, medan ett omfattande kunskapsinnehåll kan sakna nästan all sanning.",
+        "assessment": "Skillnaden mellan sanningshalt och kunskapens omfång följer av den angivna definitionen. Uttrycket nästan all sanning är däremot ingen preciserad kvantitativ måttstock; texten anger här ingen metod för att mäta sanningshalt."
+      },
+      "open_questions": []
+    },
+    {
+      "id": "H1808-P03",
+      "section": "P03",
+      "editorial_heading": "Sanning och försanthållande",
+      "translation": [
+        "Men eftersom sanningen består i en sådan överensstämmelse kan den också finnas i ett kunskapsinnehåll, även om sinnet inte uppfattar dess sanning. Ett kunskapsinnehåll är nämligen inte sant för att vi håller det för sant, utan för att det är sant i sig. Omvänt anser vi också mycket ofta att vårt kunskapsinnehåll är sant, trots att det i sig är falskt. Det som sinnet anser om kunskapsinnehållets sanning kallas försanthållande (das Fürwahrhalten). Det är då också klart och uppenbart att sanningen inte beror på försanthållandet och att vårt försanthållande inte heller beror på sanningen, även om försanthållandet alltid gäller kunskapsinnehållets sanning."
+      ],
+      "commentary": [
+        {
+          "anchor": "Persvasio (das Fürwahrhalten)",
+          "text": "Persvasio återges med försanthållande, alltså att hålla ett innehåll för sant. Översättningen övertalning skulle här felaktigt göra termen till en påverkanshandling. Den tyska termen behålls som författarens egen motsvarighet till det redan översatta begreppet.",
+          "category": "terminologi"
+        },
+        {
+          "anchor": "veritatem non a persvasione, nec persvasionem nostram a veritate pendere",
+          "text": "Passagens fall visar att sanning och försanthållande inte behöver sammanfalla: ett sant innehåll kan sakna erkännande, och ett falskt kan hållas för sant. Texten ger här ingen empirisk teori om att sanning och försanthållande skulle vara psykologiskt oberoende i alla avseenden.",
+          "category": "tolkning"
+        },
+        {
+          "anchor": "etsi illa semper veritatem cognitionis spectet",
+          "text": "Försanthållandet har kunskapsinnehållets sanning som sitt föremål även när det misstar sig. Att försanthållandet gäller sanning innebär alltså inte att dess innehåll därför är sant.",
+          "category": "tolkning"
+        }
+      ],
+      "argument": {
+        "summary": "Två möjliga avvikelser mellan sanning och försanthållande används för att skilja innehållets egenskap från sinnets hållning till den.",
+        "premises": [
+          "Ett kunskapsinnehåll kan överensstämma med saken utan att sinnet uppfattar dess sanning.",
+          "Sinnet kan hålla ett kunskapsinnehåll för sant trots att det är falskt."
+        ],
+        "conclusion": "Sanning garanterar inte försanthållande, och försanthållande garanterar inte sanning, även om försanthållandet alltid avser innehållets sanning.",
+        "assessment": "De båda fallen stöder distinktionen mellan faktisk sanning och försanthållande. Författarens bredare ord bero på ska här bedömas mot just dessa fall; argumentet visar inte att sanningen aldrig kan påverka hur vi bildar eller ändrar en uppfattning."
+      },
+      "open_questions": []
+    },
+    {
+      "id": "H1808-P04",
+      "section": "P04",
+      "editorial_heading": "Att ha ett sant innehåll och att hålla det för sant",
+      "translation": [
+        "Det är alltså två helt olika saker att ha ett sant kunskapsinnehåll och att hålla ett kunskapsinnehåll för sant: vart och ett kan nämligen förekomma i vårt sinne utan det andra. Och eftersom vi inte kan tillgodogöra oss sanningen annat än under förutsättning att vi håller det sanna för sant och det falska för falskt, måste vi lägga största möjliga möda på att rätt skilja det sanna från det falska."
+      ],
+      "commentary": [
+        {
+          "anchor": "veram habere cognitionem … cognitionem pro vera habere",
+          "text": "Skillnaden ligger mellan att ha ett innehåll som faktiskt är sant och att själv hålla ett innehåll för sant. Orden ha och hålla bevarar så långt möjligt latinets närliggande formuleringar utan att sudda ut den begreppsliga skillnaden.",
+          "category": "terminologi"
+        },
+        {
+          "anchor": "veritate frui non possumus",
+          "text": "Frui återges med tillgodogöra sig. Författaren går här från sanningsdefinitionen till frågan hur vi kan få nytta av sanningen och gör korrekt åtskillnad mellan sant och falskt till ett villkor för detta.",
+          "category": "tolkning"
+        },
+        {
+          "anchor": "conditione [condicione]",
+          "text": "Transkriptionen anger två stavningsformer av samma ord. Varianten påverkar inte översättningen under förutsättning och ger ingen grund för en saklig skillnad i tolkningen.",
+          "category": "textproblem"
+        }
+      ],
+      "argument": {
+        "summary": "Den begreppsliga skillnaden mellan sanning och försanthållande får en praktisk följd: behovet att kunna skilja sant från falskt.",
+        "premises": [
+          "Att ha ett sant innehåll och att hålla ett innehåll för sant kan förekomma var för sig.",
+          "Vi kan enligt författaren tillgodogöra oss sanningen endast om vi håller det sanna för sant och det falska för falskt."
+        ],
+        "conclusion": "Vi bör anstränga oss så mycket som möjligt för att korrekt skilja det sanna från det falska.",
+        "assessment": "Övergången är praktisk och normativ. Villkoret för att tillgodogöra sig sanningen antas här snarare än bevisas, men förklarar varför nästa passage söker ett sanningskriterium."
+      },
+      "open_questions": []
+    },
+    {
+      "id": "H1808-P05",
+      "section": "P05",
+      "editorial_heading": "Sanningskriteriet och dess allmänna regel",
+      "translation": [
+        "För att detta ska vara möjligt måste det emellertid finnas något med vars hjälp sanningen kan kännas igen i ett kunskapsinnehåll eller i någon del av det. I ett sant kunskapsinnehåll måste det alltså finnas något kännetecken eller märke, med ledning av vars närvaro eller frånvaro den som söker sanningen kan skilja mellan sanning och falskhet. Ett sådant kännetecken eller märke kallas ett sanningskriterium. Eftersom de saker som är kända eller ska läras känna är så många och så olika, kan detta kriterium inte vara enkelt och ett och samma i varje fall. Det måste i stället växla efter de olika saker som möter oss och de olika vägar på vilka vi når kunskap om en sak. Ändå kan vi formulera en allmän regel för det som kriteriet i varje givet fall ska hämtas ur och som vi måste uppmärksamma om vi vill väga sanningen på en rättvisande våg.",
+        "Den allmänna regel eller norm enligt vilken allt sant i slutsatserna bedöms kan nämligen ungefär lyda så här: Det får inte finnas mer eller något annat i slutsatsen än vad som är bestämt i premisserna. Eller, om man föredrar det, så här: I den mån två led (slutsatsens subjekt och predikat) överensstämmer i ett och samma tredje led (syllogismens mellanterm), överensstämmer de också sinsemellan i samma mån (i samma mån tillkommer predikatet subjektet i slutsatsen). Eller slutligen på detta sätt: I den mån övertermen (slutsatsens predikat) innefattar mellantermen, och i den mån just denna del av mellantermen innefattar undertermen (slutsatsens subjekt), innefattar övertermen också undertermen i samma mån (det vill säga: i samma mån tillkommer predikatet subjektet i slutsatsen).",
+        "På samma sätt kan man också med full rätt allmänt säga att man med visshet kan tillskriva en viss sak endast det som har hämtats ur denna sak själv eller som vi tydligt inser kan hämtas ur den [Not 2]. Ty om det som man fastslår om en sak inte återfinns i just den saken, kan man säkerligen inte lita på påståendet. Inte heller är en slutledning från en sak till en annan giltig, om inte denna senare är så innefattad och bestämd i den förra att vårt sinne klart uppfattar hela sambandet mellan dem."
+      ],
+      "commentary": [
+        {
+          "anchor": "non simplex tantum & unum … in formam regulae generalis",
+          "text": "Kriterierna varierar med föremålet och vägen till kunskap. Den följande allmänna regeln anger varifrån kriteriet ska hämtas; den upphäver inte författarens påstående att konkreta kriterier kan vara olika.",
+          "category": "tolkning"
+        },
+        {
+          "anchor": "Quatenus … eatenus",
+          "text": "De tre formuleringarna av slutledningsregeln är alla bevarade. Upprepningen i den mån och i samma mån begränsar vad slutsatsen får innehålla. Överterm, mellanterm och underterm är syllogistiska termer; författarens egna förklaringar knyter övertermen till slutsatsens predikat och undertermen till dess subjekt.",
+          "category": "terminologi"
+        },
+        {
+          "anchor": "hoc ipsum Termini medii",
+          "text": "Arbetsläsningen just denna del av mellantermen uppfattar genitiven Termini medii partitivt. Ordet del är ett redaktionellt tydliggörande av en elliptisk formulering, inte ett uttryckligt substantiv i transkriptionen. Läsningen bevarar att det ska vara just det innehåll hos mellantermen som omfattas av övertermen som i sin tur omfattar undertermen.",
+          "category": "textproblem"
+        },
+        {
+          "anchor": "falsi<t>atem; occur<<r>>entium; scil. [scilicet]; [(]; desum<<p>>ta",
+          "text": "Transkriptionens markerade former har i översättningen förståtts enligt arbetsläsningarna falsitatem, occurrentium och desumpta; scil. har utvecklats till scilicet. Markeringen [(] vid Termino medio har motsvarats av en vanlig förklarande parentes. Någon fullständig teckenförklaring till markeringarna eller något originalfaksimil finns inte i underlaget, så deras exakta redaktionella historia kan inte fastställas här.",
+          "category": "textproblem"
+        }
+      ],
+      "argument": {
+        "summary": "Behovet att känna igen sanningen leder till ett krav på kriterier. En regel för dessa föreslås genom analogi med slutledningars bindning till sina premisser.",
+        "premises": [
+          "För att sant ska kunna skiljas från falskt måste det enligt författaren finnas något igenkännbart kännetecken för sanningen.",
+          "Föremålen och vägarna till kunskap varierar, vilket gör att de konkreta kriterierna också måste kunna variera.",
+          "En slutsats får inte innehålla mer eller något annat än vad som är bestämt i premisserna.",
+          "Ett påstående om en sak är inte att lita på om det tillskrivna inte återfinns i saken, och en slutledning mellan saker kräver ett genomskådat samband."
+        ],
+        "conclusion": "Endast det som har hämtats eller tydligt kan hämtas ur saken själv kan med visshet tillskrivas den; detta ska vägleda sökandet efter ett kriterium i varje fall.",
+        "assessment": "Analogin förklarar kravet på grunder som är knutna till föremålet. Den bevisar inte själv att varje sanning har ett igenkännbart kännetecken; det antas i övergången till att ett sådant måste finnas. Den allmänna regeln anger en källa för berättigande, men texten ger här ingen fristående praktisk prövningsmetod som avgör alla fall."
+      },
+      "open_questions": [
+        {
+          "anchor": "hoc ipsum Termini medii",
+          "issue": "Den elliptiska formuleringen anger inte uttryckligen vilket substantiv som ska förstås tillsammans med genitiven. Den digitala transkriptionen räcker inte för att avgöra om formuleringen återger originaltrycket exakt.",
+          "proposal": "Behåll den kommenterade arbetsläsningen just denna del av mellantermen. Vid framtida kollationering bör både ordalydelsen och den avsedda delrelationen kontrolleras; ändra inte tyst till hela mellantermen."
+        }
+      ]
+    },
+    {
+      "id": "H1808-N02",
+      "section": "N02",
+      "editorial_heading": "Wolffs logiska kriterium och det objektiva kriteriet",
+      "translation": [
+        "Hos Wolff är kriteriet för logisk sanning predikatets bestämbarhet genom begreppet om subjektet (se Logica, § 524). På samma sätt kan också kriteriet för objektiv sanning sägas vara att de predikat som tillkommer ett visst objekt är bestämbara genom själva den tydliga uppfattningen av just detta objekt."
+      ],
+      "commentary": [
+        {
+          "anchor": "determinabilitas praedicati per notionem subjecti",
+          "text": "Bestämbarhet betecknar här möjligheten att bestämma predikatet med utgångspunkt i begreppet om subjektet. Subjekt betyder satsens eller omdömets subjekt, inte den person som har kunskapen. Hänvisningen till Wolff är bevarad efter Hartman och har inte kollationerats mot Wolffs text.",
+          "category": "terminologi"
+        },
+        {
+          "anchor": "per ipsam ejusdem Objecti distinctam perceptionem",
+          "text": "I överföringen till objektiv sanning ersätts utgångspunkten i ett begrepp om subjektet av en tydlig uppfattning av själva objektet. Perceptio har här återgetts med uppfattning; ordalydelsen kräver inte att detta begränsas till sinnesperception.",
+          "category": "tolkning"
+        }
+      ],
+      "argument": {
+        "summary": "Ett logiskt sanningskriterium som tillskrivs Wolff överförs analogiskt till objektiv sanning.",
+        "premises": [
+          "Hos Wolff anges det logiska kriteriet här som predikatets bestämbarhet genom begreppet om subjektet.",
+          "Författaren föreslår en motsvarande relation mellan ett objekts predikat och en tydlig uppfattning av själva objektet."
+        ],
+        "conclusion": "Kriteriet för objektiv sanning kan enligt författaren anges som objektets predikats bestämbarhet genom en tydlig uppfattning av objektet.",
+        "assessment": "Överföringen är författarens egen formulering. Hänvisningen till Wolff gäller det logiska kriteriet så som det återges här; analogin ensam visar inte att en tydlig uppfattning alltid är tillförlitlig."
+      },
+      "open_questions": []
+    },
+    {
+      "id": "H1808-P06",
+      "section": "P06",
+      "editorial_heading": "Invändningen mot subjektiva sanningsgrunder",
+      "translation": [
+        "Det är alltså ytterst märkligt att filosoferna har delat in den objektiva sanningens kännetecken i subjektiva och objektiva. De senare hämtas från de saker som ska läras känna (från objekten), medan de förra springer ur en egen (subjektiv) källa. Detta har de nämligen, åtminstone som det förefaller mig, gjort förhastat och till ingen nytta. Ty om mitt omdöme har något värde finns det över huvud taget inga subjektiva grunder som kan få oss att hålla ett kunskapsinnehåll för sant, förutsatt att vi är medvetna om dessa grunder. Detta kommer var och en som med större uppmärksamhet överväger det jag ska försöka lägga fram lätt att ge mig rätt i, om jag inte helt tar miste."
+      ],
+      "commentary": [
+        {
+          "anchor": "Notas veritatis objectivae in subjectivas & objectivas",
+          "text": "Författaren återger först en indelning och invänder sedan mot den. Subjektiva och objektiva kännetecken skiljs här efter varifrån de hämtas; termerna ska inte reduceras till den nutida vardagliga motsatsen mellan personlig smak och opartiskhet.",
+          "category": "tolkning"
+        },
+        {
+          "anchor": "nullae omnino sunt causae subjectivae … si alias earum caussarum conscii simus",
+          "text": "Villkoret om medvetenhet är avgörande. Författaren nekar subjektiva grunder denna verkan när personen är medveten om dem; formuleringen här utesluter inte utan vidare omedveten psykologisk påverkan. Förbehållen om det egna omdömets värde och möjligheten att ta miste har också bevarats.",
+          "category": "tolkning"
+        },
+        {
+          "anchor": "causae … cognitionem pro vera habere possimus",
+          "text": "Grunder återger causae, som kan avse både skäl för ett försanthållande och det som orsakar det. Formuleringen kan få oss bevarar anspråket om vad som faktiskt kan föranleda försanthållande. Den har inte försvagats till enbart ett påstående om vilka argument som ger ett gott berättigande.",
+          "category": "terminologi"
+        },
+        {
+          "anchor": "attentiori [attentiore] animo",
+          "text": "Transkriptionens alternativa form attentiore ger den väntade ablativformen tillsammans med animo. Översättningen med större uppmärksamhet följer denna arbetsläsning; ingen saklig skillnad mellan läsningarna har förts in.",
+          "category": "textproblem"
+        }
+      ],
+      "argument": {
+        "summary": "Det föregående kravet på objektanknutna grunder används som utgångspunkt för en invändning mot subjektiva sanningsgrunder.",
+        "premises": [
+          "Enligt den föregående passagen ska det som med visshet tillskrivs en sak hämtas ur saken själv eller ur ett fullt genomskådat samband.",
+          "De så kallade subjektiva kännetecknen hämtas enligt den återgivna indelningen ur en subjektiv källa, medan de objektiva hämtas ur kunskapsföremålen.",
+          "Författarens invändning förutsätter uttryckligen att personen är medveten om de subjektiva grunderna."
+        ],
+        "conclusion": "Enligt författaren kan inga subjektiva grunder föranleda ett försanthållande när personen är medveten om dem; indelningen av den objektiva sanningens kännetecken är därför förhastad och onyttig.",
+        "assessment": "Huvudtesen annonseras här, medan dess närmare stöd utlovas till det följande. Att subjektiva grunder saknar objektivt bevisvärde medför inte utan en ytterligare premiss att de inte kan få en medveten person att hålla något för sant; denna övergång måste därför bedömas mot den kommande argumentationen."
+      },
+      "open_questions": []
+    }
+  ],
+  "terminology": [
+    {
+      "latin": "cognitio",
+      "swedish": "kunskap; kunskapsinnehåll",
+      "comment": "Ett mentalt innehåll som enligt författaren kan vara sant eller falskt. Kunskapsinnehåll används särskilt där modern svensk kunskap annars lätt skulle uppfattas som ett ord som redan garanterar sanning. Ska skiljas från scire, veta.",
+      "units": [
+        "H1808-P01",
+        "H1808-N01",
+        "H1808-P02",
+        "H1808-P03",
+        "H1808-P04",
+        "H1808-P05",
+        "H1808-P06"
+      ]
+    },
+    {
+      "latin": "veritas",
+      "swedish": "sanning",
+      "comment": "Bestäms här genom kunskapsinnehållets överensstämmelse med saken. När inget bestämningsord tillfogas avser författaren den materiella eller objektiva sanningen.",
+      "units": [
+        "H1808-P01",
+        "H1808-N01",
+        "H1808-P02",
+        "H1808-P03",
+        "H1808-P04",
+        "H1808-P05",
+        "H1808-N02",
+        "H1808-P06"
+      ]
+    },
+    {
+      "latin": "convenientia; consensus; consentire",
+      "swedish": "överensstämmelse; överensstämma",
+      "comment": "Betecknar både kunskapsinnehållets relation till föremålet och relationer mellan led i en slutledning. Överensstämmelsen innebär inte i sig ett krav på uttömmande kunskap om saken.",
+      "units": [
+        "H1808-P01",
+        "H1808-N01",
+        "H1808-P02",
+        "H1808-P05"
+      ]
+    },
+    {
+      "latin": "res",
+      "swedish": "sak",
+      "comment": "Det som kunskapen gäller. Ordet ska inte generellt begränsas till ett fysiskt föremål; texten skiljer åt att vara utanför sinnet och att åtminstone vara utanför kunskapen om saken.",
+      "units": [
+        "H1808-P01",
+        "H1808-N01",
+        "H1808-P02",
+        "H1808-P05",
+        "H1808-P06"
+      ]
+    },
+    {
+      "latin": "mens",
+      "swedish": "sinnet",
+      "comment": "Den mentala sfär där kunskapsinnehåll och försanthållande förekommer. Ska hållas isär från medvetenhet om en viss grund, som uttrycks med conscius och conscientia.",
+      "units": [
+        "H1808-P01",
+        "H1808-P03",
+        "H1808-P04",
+        "H1808-P05"
+      ]
+    },
+    {
+      "latin": "veritas materialis; veritas objectiva",
+      "swedish": "materiell sanning; objektiv sanning",
+      "comment": "Materiell gäller innehållet och dess överensstämmelse med föremålet, inte fysisk materia. Författaren presenterar materiell och objektiv som motsvarande benämningar i denna framställning.",
+      "units": [
+        "H1808-N01",
+        "H1808-N02",
+        "H1808-P06"
+      ]
+    },
+    {
+      "latin": "veritas formalis; veritas logica",
+      "swedish": "formell sanning; logisk sanning",
+      "comment": "Det tänktas överensstämmelse med logikens lagar i författarens aktuella terminologi. Han påpekar uttryckligen att logisk sanning har en annan innebörd i det citerade äldre språkbruket hos Wolff.",
+      "units": [
+        "H1808-N01",
+        "H1808-N02"
+      ]
+    },
+    {
+      "latin": "persvasio (das Fürwahrhalten)",
+      "swedish": "försanthållande",
+      "comment": "Att hålla ett kunskapsinnehåll för sant. Termen betecknar varken övertalning eller en garanti för att innehållet faktiskt är sant.",
+      "units": [
+        "H1808-P03"
+      ]
+    },
+    {
+      "latin": "pro vero habere; pro vera habere",
+      "swedish": "hålla för sant",
+      "comment": "Avser sinnets hållning till innehållet och skiljs från att faktiskt ha ett sant innehåll. Böjningen i latinet beror på vilket substantiv eller neutralt innehåll som åsyftas.",
+      "units": [
+        "H1808-P03",
+        "H1808-P04",
+        "H1808-P06"
+      ]
+    },
+    {
+      "latin": "nota; character; criterium veritatis",
+      "swedish": "kännetecken; märke; sanningskriterium",
+      "comment": "Ett kännetecken vars närvaro eller frånvaro ska göra det möjligt att skilja sant från falskt. De konkreta kriterierna kan enligt författaren variera med saken och kunskapsvägen.",
+      "units": [
+        "H1808-P05",
+        "H1808-N02",
+        "H1808-P06"
+      ]
+    },
+    {
+      "latin": "causa",
+      "swedish": "grund",
+      "comment": "I P06 rör sig ordet mellan ett skäl för ett försanthållande och det som faktiskt föranleder det. Översättningen kan få oss bevarar denna kausala sida och skiljer den från enbart logiskt bevisvärde.",
+      "units": [
+        "H1808-P06"
+      ]
+    },
+    {
+      "latin": "subjectivus; objectivus",
+      "swedish": "subjektiv; objektiv",
+      "comment": "När sanningskännetecken indelas gäller motsättningen deras källa: en egen subjektiv källa eller de föremål som ska läras känna. Detta är den indelning som författaren själv invänder mot.",
+      "units": [
+        "H1808-P06"
+      ]
+    },
+    {
+      "latin": "conscius",
+      "swedish": "medveten",
+      "comment": "I P06 avses att personen är medveten om de aktuella grunderna för sitt försanthållande. Detta villkor begränsar uttryckligen författarens påstående om subjektiva grunder.",
+      "units": [
+        "H1808-P06"
+      ]
+    },
+    {
+      "latin": "certe",
+      "swedish": "med visshet; säkerligen",
+      "comment": "I regeln om vad som tillkommer en sak avses vissheten i tillskrivningen. I den följande meningen används adverbet också som en förstärkning av påståendet att något inte är att lita på.",
+      "units": [
+        "H1808-P05"
+      ]
+    },
+    {
+      "latin": "terminus major; terminus medius; terminus minor",
+      "swedish": "överterm; mellanterm; underterm",
+      "comment": "Syllogismens tre termer. Författaren identifierar övertermen som slutsatsens predikat och undertermen som dess subjekt. Mellantermen förmedlar den relation som slutsatsen uttrycker.",
+      "units": [
+        "H1808-P05"
+      ]
+    },
+    {
+      "latin": "subjectum; praedicatum",
+      "swedish": "subjekt; predikat",
+      "comment": "Logiska led i ett omdöme eller en slutsats. Subjekt i denna användning ska inte sammanblandas med det kunskapshavande subjekt som avses i subjektiva grunder.",
+      "units": [
+        "H1808-P05",
+        "H1808-N02"
+      ]
+    },
+    {
+      "latin": "praemissae; conclusio",
+      "swedish": "premisser; slutsats; slutledning",
+      "comment": "Conclusio återges med slutsats när det gäller det dragna resultatet och med slutledning när det gäller övergången från en sak till en annan. Författarens regel förbjuder att resultatet går utöver det som är bestämt i premisserna.",
+      "units": [
+        "H1808-P05"
+      ]
+    },
+    {
+      "latin": "competere",
+      "swedish": "tillkomma",
+      "comment": "Avser att ett predikat kan tillskrivas ett subjekt eller ett objekt. I den allmänna sanningsregeln begränsas detta uttryckligen av med visshet.",
+      "units": [
+        "H1808-P05",
+        "H1808-N02"
+      ]
+    },
+    {
+      "latin": "determinabilitas; notio",
+      "swedish": "bestämbarhet; begrepp",
+      "comment": "I den återgivna formuleringen av Wolffs kriterium ska predikatet kunna bestämmas genom begreppet om subjektet. Begrepp är därför kunskapsgrundens innehåll, inte subjektets egen personliga uppfattning.",
+      "units": [
+        "H1808-N02"
+      ]
+    },
+    {
+      "latin": "distincta perceptio",
+      "swedish": "tydlig uppfattning",
+      "comment": "I kriteriet för objektiv sanning avses en tydlig uppfattning av själva objektet. Perceptio behöver här inte begränsas till enbart sinnesperception.",
+      "units": [
+        "H1808-N02"
+      ]
+    },
+    {
+      "latin": "frui",
+      "swedish": "tillgodogöra sig",
+      "comment": "Uttrycker i P04 hur sanningen blir tillgänglig för nytta eller bruk när vi också skiljer sant från falskt korrekt.",
+      "units": [
+        "H1808-P04"
+      ]
+    }
+  ]
+}

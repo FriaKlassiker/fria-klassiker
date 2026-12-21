@@ -1,0 +1,109 @@
+{
+  "work_id": "hartman_frosterus_1808",
+  "source_coverage": {
+    "passed": true,
+    "mapped_exactly_once": 64,
+    "expected_content_paragraphs": 64,
+    "structural_elements": 17,
+    "note": "Strukturell täckning bevisar inte varje enskilt ords översättningsriktighet."
+  },
+  "stages": [
+    {
+      "stage": "källextraktion",
+      "status": "genomförd",
+      "scope": "digital Wordtranskription; originaltryckets faksimil saknas"
+    },
+    {
+      "stage": "översättning",
+      "status": "genomförd",
+      "scope": "hela avhandlingen inklusive noter och separat senare eftertext"
+    },
+    {
+      "stage": "AI-granskning",
+      "status": "Genomförd: satsvis egenkontroll, oberoende granskning av tre textdelar och titel/eftertext, följd av redaktionell samordning. Mänsklig slutgranskning återstår.",
+      "findings": [
+        {
+          "passage": "H1808-N03",
+          "issue": "Den ursprungliga kommentaren gav differentes en för säker lexikal förklaring.",
+          "resolution": "Ändrat till olika filosofer; disserentes behandlas som en möjlig konjektur och öppet läsproblem. Två lexikonartiklar kontrollerade."
+        },
+        {
+          "passage": "H1808-A-a3",
+          "issue": "En redaktionell premiss kunde förväxla skälen till tron med orsaken till innehållets sanning.",
+          "resolution": "Preciserat till de grunder på vilka deras tro vilar."
+        },
+        {
+          "passage": "H1808-A-c",
+          "issue": "Analysen generaliserade från det särskilda fallet med faktiskt otillräckliga grunder.",
+          "resolution": "Allmän brist på genomlysta grunder hålls åtskild från det uttryckligen villkorliga fallet med otillräckliga grunder."
+        },
+        {
+          "passage": "H1808-P14",
+          "issue": "En redaktionell slutsats var svagare än huvudtexten.",
+          "resolution": "Författarens kategoriska inte antar det återges även i argumentanalysen."
+        },
+        {
+          "passage": "hela utgåvan",
+          "issue": "Notbeteckningar, närliggande termposter och eftertextens svenska citattecken behövde samordnas.",
+          "resolution": "Noterna numreras redaktionellt 1–4; termlistan har sammanförts till 40 poster; den senare svenska eftertexten kopieras teckenmässigt från källan."
+        }
+      ]
+    },
+    {
+      "stage": "mänsklig slutgranskning",
+      "status": "återstår"
+    },
+    {
+      "stage": "publicering",
+      "status": "inte utförd"
+    }
+  ],
+  "document_visual_review": {
+    "status": "genomförd; inga kvarstående layoutfel påträffade",
+    "pages_reviewed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "method": "Varje renderad sida öppnades och granskades visuellt; separat text- och strukturkontroll har gjorts.",
+    "reports": [
+      "review_visual_18_26.json",
+      "review_visual_1_8.json",
+      "review_visual_27_35.json",
+      "review_visual_9_17.json"
+    ],
+    "human_review": "återstår"
+  }
+}

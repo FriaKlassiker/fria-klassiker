@@ -1,0 +1,21 @@
+{
+  "reviewer": "root",
+  "method": "Visuell granskning av individuella renderade sidor vid 1100 pixlars bredd. Textkontroll har gjorts separat.",
+  "pages_reviewed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "status": "godkänd",
+  "findings": [],
+  "observations": [
+    "Brödtext, rubriker, notbeteckningar, sidfötter och källmarkörer är läsbara och ryms inom marginalerna.",
+    "Inga överlappningar, klippta textrader eller oavsiktliga blanka sidor.",
+    "Vanliga sidbrytningar i löpande stycken förekommer."
+  ]
+}

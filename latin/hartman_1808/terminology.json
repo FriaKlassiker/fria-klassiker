@@ -1,0 +1,449 @@
+[
+  {
+    "latin": "assensum praebere",
+    "swedish": "ge sitt bifall",
+    "comment": "I Wolffcitatet: att instämma i eller godta en sats. Den angivna grunden för bifallet är den talandes auktoritet.",
+    "units": [
+      "H1808-N04"
+    ]
+  },
+  {
+    "latin": "auctoritas docentis / auctoritas dicentis",
+    "swedish": "den undervisandes auktoritet / den talandes auktoritet",
+    "comment": "En utifrån hämtad grund. Att någon åberopas som auktoritet får inte sammanblandas med ett redan fastställt bevis för utsagans sanning.",
+    "units": [
+      "H1808-A-a3",
+      "H1808-N04"
+    ]
+  },
+  {
+    "latin": "causa; caussa; fundamentum",
+    "swedish": "orsak; grund; skäl",
+    "comment": "Orsak används vid psykologisk påverkan, grund eller skäl vid medveten prövning och beviskraft. Latinets eget växlande bruk lämnas samtidigt synligt. P06:s kan få oss bevarar anspråket om vad som faktiskt kan föranleda försanthållande; det har inte försvagats till enbart ett påstående om gott berättigande.",
+    "units": [
+      "H1808-P06",
+      "H1808-P09",
+      "H1808-P10",
+      "H1808-P11",
+      "H1808-Q-b",
+      "H1808-Q-c",
+      "H1808-Q-d",
+      "H1808-Q-e",
+      "H1808-A-a1",
+      "H1808-A-a2",
+      "H1808-A-a3",
+      "H1808-A-b",
+      "H1808-A-c"
+    ]
+  },
+  {
+    "latin": "caussae objectivae / argumenta ex objectis collecta",
+    "swedish": "objektiva grunder / argument hämtade från objekten",
+    "comment": "I dessa exempel avser objektiv främst grundens anknytning till det som betraktas eller hämtas utifrån. Ordet betyder inte i sig att grunden är tillräcklig eller att slutsatsen är sann.",
+    "units": [
+      "H1808-A-b",
+      "H1808-A-c"
+    ]
+  },
+  {
+    "latin": "caussae subjectivae",
+    "swedish": "subjektiva orsaker / subjektiva grunder",
+    "comment": "Exempelvis begär, fruktan, vänskap och behov. Deras psykologiska verkan medges, medan deras förmåga att bära en medvetet grundad tro avvisas.",
+    "units": [
+      "H1808-A-a1",
+      "H1808-A-a2",
+      "H1808-A-b"
+    ]
+  },
+  {
+    "latin": "certus; certe; fiducia",
+    "swedish": "säker; med visshet; förvissning",
+    "comment": "I jämförelsen mellan den vetande och den troende gäller säkerheten den upplevda förvissningen. Deras grunder görs inte därigenom likvärdiga. Certe återges efter sammanhanget med med visshet eller säkerligen; det senare används även som en förstärkning av ett påstående.",
+    "units": [
+      "H1808-P05",
+      "H1808-P09",
+      "H1808-P10"
+    ]
+  },
+  {
+    "latin": "cognitio; cognoscere",
+    "swedish": "kunskapsinnehåll; kunskap; känna till",
+    "comment": "Cognitio kan enligt texten vara sant eller falskt. Kunskapsinnehåll används särskilt där modern svensk kunskap annars lätt skulle uppfattas som ett ord som redan garanterar sanning. Det ska hållas isär från det starkare scire, veta. Cognoscere återges efter sammanhanget med känna till eller få kunskap om.",
+    "units": [
+      "H1808-P01",
+      "H1808-N01",
+      "H1808-P02",
+      "H1808-P03",
+      "H1808-P04",
+      "H1808-P05",
+      "H1808-P06",
+      "H1808-P08",
+      "H1808-P09",
+      "H1808-P10",
+      "H1808-P11"
+    ]
+  },
+  {
+    "latin": "competere",
+    "swedish": "tillkomma",
+    "comment": "Avser att ett predikat kan tillskrivas ett subjekt eller ett objekt. I den allmänna sanningsregeln begränsas detta uttryckligen av med visshet.",
+    "units": [
+      "H1808-P05",
+      "H1808-N02"
+    ]
+  },
+  {
+    "latin": "conscius; conscientia; sibi conscius esse",
+    "swedish": "medveten; medvetenhet; vara medveten om",
+    "comment": "Gäller personens medvetenhet om grunderna för ett försanthållande och om deras tillräcklighet eller begränsningar. Betyder här inte samvete. Villkoret att grunderna är medvetna begränsar uttryckligen tesen om subjektiva grunder i P06.",
+    "units": [
+      "H1808-P06",
+      "H1808-P08",
+      "H1808-P09",
+      "H1808-P10",
+      "H1808-Q-b",
+      "H1808-Q-e",
+      "H1808-A-a1",
+      "H1808-A-a2",
+      "H1808-A-a3",
+      "H1808-A-c"
+    ]
+  },
+  {
+    "latin": "consilium; propositum; utilitas; sensus",
+    "swedish": "avsikt; föresats; nytta; känsla",
+    "comment": "Den latinska tesens uppräkning av subjektiva grunder. Den är inte lexikalt identisk med Kiesewettercitatets avsikter, syftemål, intresse och känslor.",
+    "units": [
+      "H1808-Q-c"
+    ]
+  },
+  {
+    "latin": "convenientia; consensus; consentire",
+    "swedish": "överensstämmelse; överensstämma",
+    "comment": "Betecknar både kunskapsinnehållets relation till föremålet och relationer mellan led i en slutledning. Överensstämmelsen innebär inte i sig ett krav på uttömmande kunskap om saken.",
+    "units": [
+      "H1808-P01",
+      "H1808-N01",
+      "H1808-P02",
+      "H1808-P05"
+    ]
+  },
+  {
+    "latin": "credere; fides; Glauben",
+    "swedish": "tro",
+    "comment": "Credere betecknar i Hartmans egen indelning ett tvivelfritt försanthållande utan medveten genomlysning av grunderna. De citerade framställningarna ger tron andra villkor, särskilt subjektiv tillräcklighet. Fides används ofta för motsvarande tillstånd men omfattar i A-d även antagande och vetande. Denna räckviddsförändring bevaras; ordets betydelse pålitlighet i brodersexemplet redovisas separat.",
+    "units": [
+      "H1808-TIT",
+      "H1808-P07",
+      "H1808-P10",
+      "H1808-P11",
+      "H1808-Q-a",
+      "H1808-Q-b",
+      "H1808-Q-c",
+      "H1808-Q-d",
+      "H1808-Q-e",
+      "H1808-A-a1",
+      "H1808-A-a2",
+      "H1808-A-a3",
+      "H1808-N04",
+      "H1808-A-b",
+      "H1808-A-c",
+      "H1808-A-d",
+      "H1808-P14"
+    ]
+  },
+  {
+    "latin": "cultura",
+    "swedish": "bildning",
+    "comment": "I sammanhanget mental utveckling mot reflektion och kunskap på säkra grunder.",
+    "units": [
+      "H1808-P10"
+    ]
+  },
+  {
+    "latin": "determinabilitas; notio",
+    "swedish": "bestämbarhet; begrepp",
+    "comment": "I den återgivna formuleringen av Wolffs kriterium ska predikatet kunna bestämmas genom begreppet om subjektet. Begrepp är därför kunskapsgrundens innehåll, inte subjektets egen personliga uppfattning.",
+    "units": [
+      "H1808-N02"
+    ]
+  },
+  {
+    "latin": "distincta perceptio",
+    "swedish": "tydlig uppfattning",
+    "comment": "I kriteriet för objektiv sanning avses en tydlig uppfattning av själva objektet. Perceptio behöver här inte begränsas till enbart sinnesperception.",
+    "units": [
+      "H1808-N02"
+    ]
+  },
+  {
+    "latin": "fides philosophica; fides caeca",
+    "swedish": "filosofisk tro; blind tro",
+    "comment": "Två benämningar i Hartmans sammanfattning av motståndarpositionen. Själv gör han i A-c blindheten till ett kännetecken på trosmomentet: grunderna är inte medvetet genomlysta. I det särskilda exemplet med otillräckliga grunder innebär det att bristen inte är insedd. Kiesewetterutdragets bondtro bevaras som ett historiskt värderande citatord.",
+    "units": [
+      "H1808-P11",
+      "H1808-Q-d",
+      "H1808-A-c"
+    ]
+  },
+  {
+    "latin": "fides, i fidem ejus cognitam habeam",
+    "swedish": "pålitlighet",
+    "comment": "I brodersexemplet syftar ordet på förtroendet för att brodern håller sitt löfte. Denna betydelse måste skiljas från tro som epistemisk kategori.",
+    "units": [
+      "H1808-P09"
+    ]
+  },
+  {
+    "latin": "firmior / firmitas",
+    "swedish": "starkare / hållbarhet",
+    "comment": "Starkare grunder behöver inte vara tillräckliga för vetande. Komparativen är viktig både för antagandet i A-a1 och för det villkorade anspråket i slutsatsen.",
+    "units": [
+      "H1808-A-a1",
+      "H1808-P14"
+    ]
+  },
+  {
+    "latin": "formido oppositi",
+    "swedish": "farhåga om att motsatsen kan vara sann",
+    "comment": "Den kvarstående osäkerhet som hindrar att ett antagande räknas som vetande.",
+    "units": [
+      "H1808-A-b"
+    ]
+  },
+  {
+    "latin": "frui",
+    "swedish": "tillgodogöra sig",
+    "comment": "Uttrycker i P04 hur sanningen blir tillgänglig för nytta eller bruk när vi också skiljer sant från falskt korrekt.",
+    "units": [
+      "H1808-P04"
+    ]
+  },
+  {
+    "latin": "Fürwahrhalten, återgivet i det historiska svenska citatet som Jakande",
+    "swedish": "jakande",
+    "comment": "Det äldre svenska termvalet bevaras i Schultzutdraget. I den nya översättningen av latin och tyska används försanthållande.",
+    "units": [
+      "H1808-P11"
+    ]
+  },
+  {
+    "latin": "Gründe; Ursachen",
+    "swedish": "grunder; orsaker",
+    "comment": "Mellincitatets två tyska ord hålls isär: objektiva grunder och subjektiva orsaker i sinnet. Distinktionen är viktig för att följa vad Hartmans kritik riktas mot.",
+    "units": [
+      "H1808-P11"
+    ]
+  },
+  {
+    "latin": "ipse dixit",
+    "swedish": "han själv har sagt det",
+    "comment": "Den säkert läsbara latinska förklaringen ligger till grund för översättningen av talesättet. Den grekiska teckenföljdens ordform och diakritik återställs inte tyst.",
+    "units": [
+      "H1808-A-a3"
+    ]
+  },
+  {
+    "latin": "mens; Gemüth",
+    "swedish": "sinnet",
+    "comment": "Den mentala sfär eller verksamhet där kunskapsinnehåll och försanthållande förekommer. Skiljs från medvetenhet om en viss grund, som uttrycks med conscius och conscientia. Gemüth återges på samma sätt i Mellincitatet, medan Verstand återges med förstånd.",
+    "units": [
+      "H1808-P01",
+      "H1808-P03",
+      "H1808-P04",
+      "H1808-P05",
+      "H1808-P09",
+      "H1808-P10",
+      "H1808-P11"
+    ]
+  },
+  {
+    "latin": "nota; character; criterium veritatis",
+    "swedish": "kännetecken; märke; sanningskriterium",
+    "comment": "Ett kännetecken vars närvaro eller frånvaro ska göra det möjligt att skilja sant från falskt. De konkreta kriterierna kan enligt författaren variera med saken och kunskapsvägen.",
+    "units": [
+      "H1808-P05",
+      "H1808-N02",
+      "H1808-P06"
+    ]
+  },
+  {
+    "latin": "opinari; opinio; Meinen; Vermuthen",
+    "swedish": "anta; antagande",
+    "comment": "Hos Hartman ett försanthållande där kända grunder vägs med medvetenhet om deras otillräcklighet eller kvarstående osäkerhet. Det är inte enbart en godtycklig gissning. Schultzcitatets historiska svenska term mena behålls.",
+    "units": [
+      "H1808-TIT",
+      "H1808-P07",
+      "H1808-P09",
+      "H1808-P10",
+      "H1808-P11",
+      "H1808-Q-a",
+      "H1808-Q-b",
+      "H1808-A-a1",
+      "H1808-A-a3",
+      "H1808-A-b",
+      "H1808-A-c",
+      "H1808-A-d",
+      "H1808-P14"
+    ]
+  },
+  {
+    "latin": "perspectus / perspicere",
+    "swedish": "klart eller fullständigt insedd / ha klar insikt i",
+    "comment": "Markerar den genomlysta insikt som författaren förbinder med vetande. Hans upplevelse av sådan insikt i P14 är fortfarande ett uttalande om hans egen bedömning.",
+    "units": [
+      "H1808-A-a1",
+      "H1808-A-b",
+      "H1808-A-c",
+      "H1808-P14"
+    ]
+  },
+  {
+    "latin": "persvasio; Fürwahrhalten",
+    "swedish": "försanthållande",
+    "comment": "Att hålla ett innehåll för sant. Överordnad term för tro, antagande och vetande. Försanthållandet garanterar varken innehållets sanning eller att grunderna är tillräckliga. Den tyska termen står redan i källtexten.",
+    "units": [
+      "H1808-TIT",
+      "H1808-P03",
+      "H1808-P04",
+      "H1808-P07",
+      "H1808-P08",
+      "H1808-P11",
+      "H1808-Q-a",
+      "H1808-A-a1",
+      "H1808-A-b",
+      "H1808-A-c",
+      "H1808-P14"
+    ]
+  },
+  {
+    "latin": "praemissae; conclusio",
+    "swedish": "premisser; slutsats; slutledning",
+    "comment": "Conclusio återges med slutsats när det gäller det dragna resultatet och med slutledning när det gäller övergången från en sak till en annan. Författarens regel förbjuder att resultatet går utöver det som är bestämt i premisserna.",
+    "units": [
+      "H1808-P05"
+    ]
+  },
+  {
+    "latin": "pro vero habere; pro vera habere",
+    "swedish": "hålla för sant",
+    "comment": "Avser sinnets hållning till innehållet och skiljs från att faktiskt ha ett sant innehåll. Böjningen i latinet beror på vilket substantiv eller neutralt innehåll som åsyftas.",
+    "units": [
+      "H1808-P03",
+      "H1808-P04",
+      "H1808-P06"
+    ]
+  },
+  {
+    "latin": "probabilis",
+    "swedish": "sannolik",
+    "comment": "Markerar stöd som är otillräckligt för visshet. Texten ger ingen numerisk sannolikhetsmodell.",
+    "units": [
+      "H1808-P09"
+    ]
+  },
+  {
+    "latin": "rationalis",
+    "swedish": "förnuftig",
+    "comment": "Avser här ett försanthållande eller en grund som kan underkastas medveten prövning, med den egna teorins anknytning till objektiva grunder.",
+    "units": [
+      "H1808-A-c"
+    ]
+  },
+  {
+    "latin": "res",
+    "swedish": "sak",
+    "comment": "Det som kunskapen gäller. Ordet ska inte generellt begränsas till ett fysiskt föremål; texten skiljer åt att vara utanför sinnet och att åtminstone vara utanför kunskapen om saken.",
+    "units": [
+      "H1808-P01",
+      "H1808-N01",
+      "H1808-P02",
+      "H1808-P05",
+      "H1808-P06"
+    ]
+  },
+  {
+    "latin": "scire; scientia; Wissen",
+    "swedish": "veta; vetande",
+    "comment": "Hartmans högsta grad, knuten till tillräckliga och fullständigt insedda grunder. Skiljs från det vidare cognitio/cognoscere. I A-c skiljs vetande om grunderna från tro på den slutsats som de anses stödja.",
+    "units": [
+      "H1808-TIT",
+      "H1808-P07",
+      "H1808-P08",
+      "H1808-P09",
+      "H1808-P10",
+      "H1808-P11",
+      "H1808-Q-a",
+      "H1808-Q-b",
+      "H1808-Q-e",
+      "H1808-A-a1",
+      "H1808-A-b",
+      "H1808-A-c",
+      "H1808-A-d",
+      "H1808-P14"
+    ]
+  },
+  {
+    "latin": "subjectivus; objectivus",
+    "swedish": "subjektiv; objektiv",
+    "comment": "I Hartmans indelning av sanningskännetecken gäller motsättningen deras källa: en subjektiv källa eller de föremål som ska läras känna. De citerade framställningarna arbetar också med subjektiv och objektiv tillräcklighet. Skillnaden mellan dessa användningar jämnas inte ut; termerna ska inte reduceras till den vardagliga motsatsen mellan personlig smak och opartiskhet.",
+    "units": [
+      "H1808-P06",
+      "H1808-P11",
+      "H1808-Q-b",
+      "H1808-Q-c",
+      "H1808-Q-e"
+    ]
+  },
+  {
+    "latin": "subjectum; praedicatum",
+    "swedish": "subjekt; predikat",
+    "comment": "Logiska led i ett omdöme eller en slutsats. Subjekt i denna användning ska inte sammanblandas med det kunskapshavande subjekt som avses i subjektiva grunder.",
+    "units": [
+      "H1808-P05",
+      "H1808-N02"
+    ]
+  },
+  {
+    "latin": "terminus major; terminus medius; terminus minor",
+    "swedish": "överterm; mellanterm; underterm",
+    "comment": "Syllogismens tre termer. Författaren identifierar övertermen som slutsatsens predikat och undertermen som dess subjekt. Mellantermen förmedlar den relation som slutsatsen uttrycker.",
+    "units": [
+      "H1808-P05"
+    ]
+  },
+  {
+    "latin": "veritas",
+    "swedish": "sanning",
+    "comment": "Bestäms här genom kunskapsinnehållets överensstämmelse med saken. När inget bestämningsord tillfogas avser författaren den materiella eller objektiva sanningen.",
+    "units": [
+      "H1808-P01",
+      "H1808-N01",
+      "H1808-P02",
+      "H1808-P03",
+      "H1808-P04",
+      "H1808-P05",
+      "H1808-N02",
+      "H1808-P06"
+    ]
+  },
+  {
+    "latin": "veritas formalis; veritas logica",
+    "swedish": "formell sanning; logisk sanning",
+    "comment": "Det tänktas överensstämmelse med logikens lagar i författarens aktuella terminologi. Han påpekar uttryckligen att logisk sanning har en annan innebörd i det citerade äldre språkbruket hos Wolff.",
+    "units": [
+      "H1808-N01",
+      "H1808-N02"
+    ]
+  },
+  {
+    "latin": "veritas materialis; veritas objectiva",
+    "swedish": "materiell sanning; objektiv sanning",
+    "comment": "Materiell gäller innehållet och dess överensstämmelse med föremålet, inte fysisk materia. Författaren presenterar materiell och objektiv som motsvarande benämningar i denna framställning.",
+    "units": [
+      "H1808-N01",
+      "H1808-N02",
+      "H1808-P06"
+    ]
+  }
+]

@@ -1,0 +1,514 @@
+{
+  "units": [
+    {
+      "id": "H1808-P13",
+      "section": "P13",
+      "editorial_heading": "Författarens invändningar",
+      "translation": [
+        "Mot dessa ståndpunkter ska jag anföra följande. Må läsaren betrakta det med välvillig blick."
+      ],
+      "commentary": [
+        {
+          "anchor": "Contra quas positiones",
+          "text": "Här börjar författarens egna invändningar mot de ståndpunkter som han har sammanställt i Q-a–Q-e. Dessa ståndpunkter är hans återgivning av den kritiska filosofins lära, inte genomgående ordagranna citat ur Kant.",
+          "category": "tolkning"
+        }
+      ],
+      "argument": null,
+      "open_questions": []
+    },
+    {
+      "id": "H1808-A-a1",
+      "section": "A-a1",
+      "editorial_heading": "a. Tro och medvetenhet om grunderna",
+      "translation": [
+        "a) Jag vågar bestämt bestrida att vi, när vi tror, är medvetna om dessa orsaker, även om vår tro beror på subjektiva orsaker av detta slag. Ty vem skulle inte ge mig rätt i att ingen vid sina sinnens fulla bruk kan tro att det som han önskar och behöver inträffar enbart av det skälet att han önskar eller behöver det, när han samtidigt är medveten om att han inte har någon kunskap om just denna sak? Skulle den vara vid sina sinnens fulla bruk som ligger hungrig mitt i en vidsträckt och vild skog, känner behov av mat och tror att han där ska få den efterlängtade födan, samtidigt som han vet att han inte grundar sin tro på något annat än sin egen längtan? Ska den kallas vid sina sinnens fulla bruk som seglar i en liten båt över ett väldigt hav och, när stormen bryter ut, tror att han ska nå en säker hamn, fast han vet att det inte finns någon annan grund för hans tro än att han annars skulle behöva ge upp hoppet om att överleva?",
+        "Vidare: när jag riktar min uppmärksamhet mot trons grunder och prövar deras hållbarhet, står mitt försanthållande fast och orubbligt, om jag har klar insikt i sakens verkliga natur och samband eller i tillräckliga grunder; jag vet nämligen då att saken förhåller sig så. Men om jag inser att jag inte vet hur saken förhåller sig och inte heller kan nå säker kunskap om den, tränger tvivel in i sinnet, och redan den minsta gnista av dem förmår kullkasta all tro från grunden: den som tvivlar tror ju förvisso inte. När vi nämligen prövar grunderna och sanningskriterierna, ser vi antingen att de är hållbara, och då vet vi hur saken förhåller sig, eller också finner vi dem mindre hållbara, och då tror vi inte, utan antar något på grundval av de starkare grunderna. När jag överväger huruvida något önskat finns eller inträffar eller inte, väger jag i mitt sinne noga skälen för att det finns eller inte finns, för att det skulle inträffa eller inte inträffa. Därigenom kommer jag att anta att det som förefaller mig ha de starkare skälen för sig också finns eller inträffar. Om jag önskar det eller avskyr det spelar ingen roll."
+      ],
+      "commentary": [
+        {
+          "anchor": "si etiam ex caussis istiusmodi subjectivis pendeat Fides nostra",
+          "text": "Den inledande eftergiften är avgörande: subjektiva orsaker kan påverka tron. Det som bestrids är att den troende samtidigt känner igen dem som de orsaker eller grunder på vilka tron vilar. Skillnaden mellan psykologisk påverkan och medvetet åberopade grunder utvecklas i A-a2.",
+          "category": "tolkning"
+        },
+        {
+          "anchor": "is, qui dubitat, certe non credit",
+          "text": "Tro används här i den strikta betydelsen tvivelfritt försanthållande utan genomlysta grunder. Därför räknas ett försanthållande som förenas med medvetet tvivel som antagande, även om man i vanligt språk skulle kunna kalla det en osäker tro.",
+          "category": "terminologi"
+        },
+        {
+          "anchor": "ex firmioribus opinamur",
+          "text": "Komparativen firmioribus betyder de starkare grunderna, inte tillräckliga eller bevisande grunder. Den medvetna jämförelsen kan därför ge ett antagande utan att ge vetande.",
+          "category": "tolkning"
+        },
+        {
+          "anchor": "sanus / sana mens",
+          "text": "Uttrycken återges med vid sina sinnens fulla bruk. I argumentet fungerar de som en polemisk appell till förnuftigt omdöme, inte som en närmare utvecklad medicinsk klassifikation.",
+          "category": "terminologi"
+        }
+      ],
+      "argument": {
+        "summary": "Medveten prövning av grunderna sägs föra försanthållandet till antingen vetande eller antagande och därmed utesluta tro i författarens strikta mening.",
+        "premises": [
+          "En önskan eller ett behov visar inte i sig att det önskade förhållandet föreligger eller kommer att inträffa.",
+          "Den som inser att det enda stödet är den egna önskan eller det egna behovet kan enligt författaren inte förnuftigt hålla saken för säker.",
+          "Fullständig insikt i tillräckliga grunder ger vetande; insikt i grundernas begränsning ger tvivel och ett antagande efter de starkare skälen.",
+          "Tro, i den definition som används här, är oförenlig med tvivel."
+        ],
+        "conclusion": "Om subjektiva orsaker verkar i tron, kan den troende inte samtidigt medvetet granska och godta dem som sådana grunder för tron.",
+        "assessment": "Slutledningen beror både på definitionen av tro som tvivelfrihet och på antagandet om hur ett förnuftigt omdöme måste fungera. Exemplen visar varför önskningar inte räcker som belägg, men bevisar inte ensamma att människor psykologiskt omöjligen kan erkänna en önskans inflytande och ändå fortsätta tro."
+      },
+      "open_questions": []
+    },
+    {
+      "id": "H1808-A-a2",
+      "section": "A-a2",
+      "editorial_heading": "Psykologiska orsaker och medvetet prövade grunder",
+      "translation": [
+        "Man måste emellertid noga lägga märke till att jag ingalunda förnekar att människor tror många saker, drivna av subjektiva orsaker. Jag förnekar bara att de är medvetna om dessa orsaker som orsaker till sin tro. Ty känslor som begär, fruktan, vänskap och så vidare kan avleda sinnet från att överväga verkliga förhållanden och grunder och rikta det mot förhållanden och grunder som är rent inbillade och av ytterst ringa vikt. Då tror sinnet, omedvetet om de verkliga grunderna, att det ena eller det andra är fallet eller inträffar så som man önskar, vilket många redan för länge sedan har påpekat; men detta är något helt annat. I ett sådant fall, liksom i alla fall och alltid, tror vi nämligen inte på grund av subjektiva orsaker som skulle kunna framkalla tro när sinnet väl uppfattat dem, utan endast därför att vi inte är medvetna om grunderna och inte överväger deras värde och kraft."
+      ],
+      "commentary": [
+        {
+          "anchor": "caussis subjectivis impellentibus / ut caussarum fidei",
+          "text": "Författaren skiljer mellan att något faktiskt driver fram en tro och att den troende är medveten om detta som trons grund. Latinets caussa täcker båda funktionerna; översättningen använder orsaker för den psykologiska påverkan och grunder när deras bevisande värde övervägs.",
+          "category": "terminologi"
+        },
+        {
+          "anchor": "credit hoc vel illud optato esse aut fieri",
+          "text": "Optato återges med så som man önskar. Det som tros är att förhållandet faktiskt är eller blir sådant som man önskar; passagen handlar inte enbart om att känna hopp eller begär.",
+          "category": "tolkning"
+        },
+        {
+          "anchor": "ut in omnibus & semper",
+          "text": "Orden i alla fall och alltid gör omedvetenheten om grunderna till ett allmänt kännetecken på tro. Detta är starkare än den föregående, mer begränsade iakttagelsen att känslor kan styra uppmärksamheten mot inbillade eller svaga grunder.",
+          "category": "tolkning"
+        }
+      ],
+      "argument": {
+        "summary": "Subjektiva orsaker sägs påverka tron genom att styra uppmärksamheten och dölja grundernas verkliga beskaffenhet.",
+        "premises": [
+          "Begär, fruktan och vänskap kan avleda uppmärksamheten från verkliga grunder till inbillade eller mycket svaga grunder.",
+          "I sådana fall är den troende inte medveten om de verkliga grunderna eller om värdet och kraften hos det som får honom att tro.",
+          "Den medvetna granskning av grunderna som beskrivs i A-a1 skulle ge vetande eller antagande, inte tro."
+        ],
+        "conclusion": "Subjektiv påverkan kan förklara hur tro uppkommer utan att den subjektiva orsaken därmed fungerar som en medvetet insedd, bärande grund för tron.",
+        "assessment": "Distinktionen mellan en orsaks verkan och dess erkända roll som grund är tydlig. Den sista meningens universella påstående om all tro följer däremot inte enbart av exemplen på känslostyrd uppmärksamhet, utan förutsätter författarens definition av tro."
+      },
+      "open_questions": []
+    },
+    {
+      "id": "H1808-A-a3",
+      "section": "A-a3",
+      "editorial_heading": "Sann tro, prövning och auktoritet",
+      "translation": [
+        "Inte heller vill jag förneka att människor kan tro sådant som är sant. Det finns nämligen mycket sant som människor omfattar enbart genom tro, så som de vanligen gör i frågor som rör religionen. Här handlar det emellertid inte om trons sanning, utan om medvetenheten om de grunder som tron vilar på. Ingen vid sina sinnens fulla bruk kan förneka att vanligt folk inte är medvetet om grunderna för att tro det ena eller det andra, även om det är aldrig så sant. Inte heller kan någon förneka att vanligt folk, när det börjar fråga efter grunderna, lämnar den fasta tron och övergår till tvivel och antaganden. Eller, om man medger att det finns en grund, är den i alla händelser inte subjektiv utan hämtad utifrån, exempelvis från auktoriteten hos den som undervisar. Därför har också pythagoréernas »han själv har sagt det« (ipse dixit) blivit ett talesätt. [Not 4] Därför också:"
+      ],
+      "commentary": [
+        {
+          "anchor": "non agitur de veritate fidei",
+          "text": "Att tron saknar genomlysta grunder betyder enligt texten inte att det trodda måste vara falskt. Frågan gäller den troendes förhållande till grunderna, inte om trosinnehållet råkar eller faktiskt visar sig vara sant.",
+          "category": "tolkning"
+        },
+        {
+          "anchor": "nec illud ... in dubia & opiniones a fide firma abire",
+          "text": "Nekandet i nec fortsätter här uttrycket infitias ire: ingen kan heller förneka att vanligt folk går från fast tro till tvivel och antaganden när grunderna börjar undersökas. Översättningen upprepar förneka för att undvika att den latinska ellipsen läses som ett förnekande av själva övergången.",
+          "category": "tolkning"
+        },
+        {
+          "anchor": "foris desum<<p>>ta, ut ex auctoritate docentis",
+          "text": "Auktoriteten räknas som en utifrån hämtad grund. Att grunden hämtas utifrån gör den inte automatiskt till ett tillräckligt bevis; detta behöver skiljas från författarens indelning i subjektiva och objektiva grunder.",
+          "category": "tolkning"
+        },
+        {
+          "anchor": "¢utoj ™fa (ipse dixit)",
+          "text": "Den digitala transkriptionen återger de grekiska orden som ¢utoj ™fa. Teckenföljden är knuten till teckensnittet Greek;Cambria i källfilen och tyder på ett problem med äldre teckensnittskodning. Översättningen utgår från den uttryckliga latinska förklaringen ipse dixit. Ingen säker grekisk ordform eller diakritik har återställts och inget fel i originaltrycket påstås.",
+          "category": "textproblem"
+        }
+      ],
+      "argument": {
+        "summary": "Att ett trosinnehåll är sant eller har förmedlats av en auktoritet sägs inte visa att subjektiva orsaker kan bära en medvetet grundad tro.",
+        "premises": [
+          "Människor kan tro sådant som är sant utan att vara medvetna om de grunder på vilka deras tro vilar.",
+          "När grunderna börjar prövas lämnar man enligt författaren den fasta tron för tvivel och antaganden.",
+          "Om en grund i stället är den undervisandes auktoritet, hämtas den utifrån och räknas därför inte som subjektiv."
+        ],
+        "conclusion": "Varken sant trosinnehåll eller auktoritetstro ger det exempel på medvetet bärande subjektiva trosgrunder som författaren avvisar.",
+        "assessment": "Distinktionen mellan sanning och medvetenhet om grunderna är konsekvent med avhandlingens början. Generaliseringen om vanligt folk underbyggs däremot inte här, och en auktoritets yttre ursprung räcker inte i sig för att fastställa dess tillförlitlighet."
+      },
+      "open_questions": [
+        {
+          "anchor": "¢utoj ™fa",
+          "issue": "Grekisk ordform och diakritik kan inte säkert fastställas ur den visade teckenföljden ensam.",
+          "proposal": "Behåll den latinska förklaringen som översättningsgrund. En framtida grekisk återställning ska kontrolleras mot faksimil eller uttryckligen märkas som en redaktionell rekonstruktion."
+        }
+      ]
+    },
+    {
+      "id": "H1808-N04",
+      "section": "N04",
+      "editorial_heading": "Wolff om auktoritetstro",
+      "translation": [
+        "Den berömde Wolff hade i stort sett samma uppfattning (se Logiken, § 611). »Vi sägs tro på den sats«, säger han, »som vi ger vårt bifall åt på grund av den talandes auktoritet.«"
+      ],
+      "commentary": [
+        {
+          "anchor": "Credere dicimur ... propter auctoritatem dicentis",
+          "text": "Citatet förbinder tro med bifall på grund av den talandes auktoritet. Hartman använder det som stöd i resonemanget om utifrån hämtade grunder. Citatets definition är inte utan vidare identisk med hans egen bestämning av tro som omedvetenhet om grunderna.",
+          "category": "tolkning"
+        },
+        {
+          "anchor": "vid. Log. §. 611",
+          "text": "Hänvisningen och Wolffcitatet återges enligt Hartmans digitalt transkriberade text. De har inte här kollationerats mot en separat utgåva av Wolffs verk.",
+          "category": "textproblem"
+        }
+      ],
+      "argument": null,
+      "open_questions": []
+    },
+    {
+      "id": "H1808-A-b",
+      "section": "A-b",
+      "editorial_heading": "b. Objektiva grunder i de tre graderna",
+      "translation": [
+        "b) Jag förnekar att subjektiva orsaker eller argument kan få någon att tro. Ingen vid sina sinnens fulla bruk kan nämligen vara så oförnuftig att han håller det som han vet är osäkert för säkert. Inte heller kan han godta en slutledning från en sak till en annan, helt olik sak, om han inser att de är olika.",
+        "Antingen vet jag att Gud finns, eller antar jag det, eller tror jag det, men alltid på objektiva grunder. Jag vet att Gud finns när jag i tingens natur finner grunder som kan få mig att tydligt och säkert uppfatta det högsta gudomliga väsendets existens. Jag antar däremot att Gud finns när jag, vid prövningen av de argument som läran om Gud bygger på, ser att de flesta visserligen tyder på att Gud finns, men också att jag inte har så klar insikt i saken att all farhåga om att motsatsen kan vara sann med nödvändighet är utesluten. Slutligen tror jag att Gud finns när jag håller detta för sant därför att jag inte hyser något tvivel om grunderna för att min fars ord är sanna, eller därför att de argument som jag har hämtat ur betraktandet av naturens ting förefaller mig tillräckliga för att bevisa saken.",
+        "På varje grad av försanthållande finns nämligen antingen argument hämtade från objekten eller inga argument alls. Ur enbart subjektiva grunder uppkommer ingen tro. Av detta följer:"
+      ],
+      "commentary": [
+        {
+          "anchor": "Caussas sive argumenta subjectiva fidem alicui facere posse, nego",
+          "text": "Den kategoriska formuleringen måste läsas tillsammans med A-a2, där subjektiva orsakers psykologiska inflytande uttryckligen medges. Författaren avvisar dem här som medvetet erkända, bärande grunder för tro. Latinets växling mellan orsak och argument lämnas synlig.",
+          "category": "tolkning"
+        },
+        {
+          "anchor": "Scio ... Opinor ... Credo ... Deum esse",
+          "text": "Gudsexemplen är författarens falluppdelning av hur samma innehåll kan vetas, antas eller tros. Skillnaden ligger i insikten i grunderna. Formido oppositi betecknar här kvarvarande osäkerhet om huruvida motsatsen kan vara sann, inte bara en känsla av obehag inför den.",
+          "category": "tolkning"
+        },
+        {
+          "anchor": "dicta paterna / sufficientia mihi videntur",
+          "text": "Dicta paterna återges som min fars ord, vilket passar det första personens exempel. Paterna kan också förstås vidare som fäderneärvda utsagor; källan skriver inte uttryckligen min. Både en faders utsagor och argument hämtade ur naturbetraktelse kan bli föremål för tro om deras tillräcklighet inte betvivlas. Objektiva grunder betyder därför här inte i sig bevisade eller tillräckliga grunder: texten skiljer mellan att grunderna förefaller tillräckliga och att de verkligen är det.",
+          "category": "tolkning"
+        },
+        {
+          "anchor": "sinat [finat?] / opinot",
+          "text": "Transkriptionen har sinat [finat?] och senare opinot. Översättningen arbetar med sinat, låter eller tillåter, och med opinor, jag antar, vilket stöds av den efterföljande meningen Opinor vero. Källtextens former ändras inte. Samordningen med nec återges som en fortsatt negation: den förnuftige kan inte heller godta den angivna slutledningen.",
+          "category": "textproblem"
+        }
+      ],
+      "argument": {
+        "summary": "De tre graderna skiljs åt genom sättet att förstå objektiva grunder, inte genom att tro skulle ha en egen klass av medvetet tillräckliga subjektiva grunder.",
+        "premises": [
+          "Det som är känt som osäkert kan enligt författaren inte samtidigt förnuftigt hållas för säkert.",
+          "Klart och säkert insedda grunder för Guds existens skulle ge vetande; övervägande men inte avgörande argument ger antagande.",
+          "Utsagor eller naturargument som utan tvivel tas för tillräckliga kan ge tro även utan fullständig insikt i deras tillräcklighet.",
+          "De exempel på grunder som anges är hämtade från objekt eller utifrån, inte enbart från den troendes önskningar och behov."
+        ],
+        "conclusion": "I varje grad finns antingen objektivt hämtade argument eller inga argument alls; enbart subjektiva grunder sägs inte kunna bära tro.",
+        "assessment": "Exemplen klargör hans indelning men bevisar inte ensamma att den uttömmer alla möjliga former av försanthållande. Dessutom används objektiv om grundens ursprung, medan dess beviskraft behandlas som en separat fråga. Detta behöver hållas isär från den starkare innebörden att en grund är tillräcklig för vetande."
+      },
+      "open_questions": [
+        {
+          "anchor": "opinot",
+          "issue": "Formen passar inte den avsedda parallellen scio–opinor–credo och kan inte kontrolleras mot originaltrycket i det tillgängliga underlaget.",
+          "proposal": "Översätt efter arbetsläsningen opinor, som stöds av Opinor vero i nästa exempel, och behåll opinot i källtexten tills ett faksimil kan kontrolleras."
+        },
+        {
+          "anchor": "sinat [finat?]",
+          "issue": "Transkriptionen anger själv en alternativ och osäker läsning. Meningsbyggnaden med nemo, ut och nec är dessutom lös.",
+          "proposal": "Använd sinat som arbetsläsning eftersom den ger en begriplig konstruktion med conclusionem valere: tillåta eller godta att slutledningen gäller. Bevara hela källmarkeringen och kontrollera ordformen och interpunktionen mot faksimil om sådant blir tillgängligt."
+        }
+      ]
+    },
+    {
+      "id": "H1808-A-c",
+      "section": "A-c",
+      "editorial_heading": "c. Blind tro och förnuftigt försanthållande",
+      "translation": [
+        "c) Allt försanthållande är blind tro i den mån man tror, och förnuftigt endast i den mån det grundar sig på vetande och stöds av objektiva argument. Alla förnuftiga grunder för försanthållande är nämligen objektiva, som redan påpekats. Och på förnuftiga grunder tror vi inte, utan antingen antar vi, om vi inser att grunderna är otillräckliga för att bevisa saken, eller också vet vi, om de är tillräckliga, det vill säga fullständigt insedda. Men om grunderna faktiskt skulle vara otillräckliga, trots att vi håller dem för tillräckliga, så vet vi till en del och tror till en del. Vi har nämligen vetande om de grunder vi känner till, och tror på saken i den mån vi inte är medvetna om grundernas otillräcklighet. – Och därför:"
+      ],
+      "commentary": [
+        {
+          "anchor": "eatenus ... quatenus",
+          "text": "Uttrycken i den mån delar upp ett försanthållande efter dess olika moment. Texten säger alltså att ett försanthållande kan innehålla både insedda grunder och ett trosmoment; den delar inte här enkelt in hela personer i enbart troende eller vetande.",
+          "category": "tolkning"
+        },
+        {
+          "anchor": "sufficientes, i. e. plane perspectae",
+          "text": "Författaren förklarar tillräckliga med det vill säga fullständigt insedda. Översättningen bevarar denna förbindelse. Att en grund är klart uppfattad och att den räcker till för slutsatsen är annars skilda frågor, vilket följande mening själv gör aktuellt.",
+          "category": "tolkning"
+        },
+        {
+          "anchor": "scimus enim caussas illas cognitas; & credimus rem",
+          "text": "Objekten växlar: det man har vetande om är de kända grunderna, medan det man tror är saken som grunderna antas bevisa. Formuleringen bör därför inte utan vidare läsas som att man i exakt samma avseende både vet och tror samma sats.",
+          "category": "tolkning"
+        },
+        {
+          "anchor": "Fidem caecam / rationalem",
+          "text": "Blind tro är här en generell beteckning på trosmomentet, eftersom medvetet granskade förnuftiga grunder enligt författaren leder till antagande eller vetande. Därmed avvisas den återgivna uppdelningen mellan förnuftig och blind tro i Q-d.",
+          "category": "terminologi"
+        }
+      ],
+      "argument": {
+        "summary": "Försanthållandets trosmoment sägs sakna fullständigt genomlysta grunder, medan det förnuftiga momentet hör till vetande eller antagande. Därefter analyseras särskilt fallet där otillräckliga grunder tas för tillräckliga.",
+        "premises": [
+          "Alla förnuftiga grunder för försanthållande är enligt författaren objektiva.",
+          "Om grunderna granskas och deras otillräcklighet inses, antar man; om de är tillräckliga och fullständigt insedda, vet man.",
+          "Om otillräckliga grunder hålls för tillräckliga kan man känna till grunderna men förbli omedveten om att de inte bevisar saken."
+        ],
+        "conclusion": "Försanthållandet är förnuftigt i den mån det stöds av insedda objektiva grunder, och blind tro i den mån saken hålls för sann utan fullständig insikt i grunderna. I det särskilda exemplet med faktiskt otillräckliga grunder är deras brist inte medvetet insedd.",
+        "assessment": "Uppdelningen ger en förklaring till hur kända grunder kan förenas med obefogad säkerhet om en slutsats. Slutsatsen att all tro därmed är blind följer dock av författarens avgränsning av credere och utesluter på förhand en vidare definition av förnuftigt grundad tro."
+      },
+      "open_questions": []
+    },
+    {
+      "id": "H1808-A-d",
+      "section": "A-d",
+      "editorial_heading": "d. Den omvända rangordningen",
+      "translation": [
+        "d) Jag vågar hävda följande: att tro är trons lägsta grad; att anta är den mellersta; och att veta är den högsta."
+      ],
+      "commentary": [
+        {
+          "anchor": "Credere esse infimum Fidei gradum",
+          "text": "Fides får här en vidare räckvidd än det särskilda credere: även antagande och vetande räknas som grader av Fides. Därför behålls det ordagranna trons i översättningen. Att ersätta det med försanthållandets skulle ge en jämnare terminologi men dölja textens faktiska ordval.",
+          "category": "terminologi"
+        },
+        {
+          "anchor": "infimum ... medium ... supremum",
+          "text": "Ordningen tro–antagande–vetande byter plats på de två första leden jämfört med den kritiska filosofins ordning i Q-a. Rangordningen gäller graden av insikt i grunderna, inte en enkel ökning av upplevd säkerhet: enligt P10 kan tro och vetande vara lika tvivelfria.",
+          "category": "tolkning"
+        }
+      ],
+      "argument": {
+        "summary": "Författaren rangordnar de tre graderna efter insikten i deras grunder.",
+        "premises": [
+          "Tro saknar medveten genomlysning av grunderna.",
+          "Antagande bygger på kända grunder tillsammans med medvetenhet om deras begränsning.",
+          "Vetande bygger på tillräckliga och fullständigt insedda grunder."
+        ],
+        "conclusion": "Tro placeras lägst, antagande i mitten och vetande högst.",
+        "assessment": "Rangordningen följer om insikt i grunderna är det värde som ska graderas. Den följer inte av att graden av subjektiv säkerhet skulle öka i samma ordning. Fides används i själva slutsatsen som en bredare överterm än tidigare."
+      },
+      "open_questions": [
+        {
+          "anchor": "Fidei gradum",
+          "issue": "Det framgår inte uttryckligen om Fides här avsiktligt används som överterm eller om ordvalet är en terminologisk glidning.",
+          "proposal": "Behåll trons i översättningen och förklara räckviddsförändringen. Normalisera inte tyst till försanthållandets."
+        }
+      ]
+    },
+    {
+      "id": "H1808-P14",
+      "section": "P14",
+      "editorial_heading": "Slutsats och författarens egen visshet",
+      "translation": [
+        "Hela läran om försanthållandets grader, som så ofta förekommer i de kritiska filosofernas skrifter och är av sådan vikt att knappt någon annan del är viktigare, saknar alltså en stadig och fast grund. Och om mina påståenden för övrigt vilar på starkare grunder, måste denna lära i alla händelser förkastas. Den som är mer skarpsynt får emellertid avgöra vad man ska anse om mina påståenden. För mig framstår det som jag haft för avsikt att framlägga som så sant och klart insett att jag inte kan annat än anse att jag vet det och inte tror det. Men det är fullständigt säkert att jag inte antar det, eftersom jag ännu inte hyser något tvivel i denna fråga."
+      ],
+      "commentary": [
+        {
+          "anchor": "si alias firmioribus nitantur mea dicta",
+          "text": "Uppmaningen att förkasta den kritiska läran är uttryckligen villkorad av att de egna påståendena vilar på starkare grunder. Villkoret bevaras även om tonen i den omgivande texten är självsäker.",
+          "category": "tolkning"
+        },
+        {
+          "anchor": "tam verum & perspectum videtur",
+          "text": "Videtur, framstår, och existimem, anser, markerar författarens egen bedömning av sin insikt. Översättningen gör inte denna självvisshet till ett självständigt bevis för att han har vetande.",
+          "category": "tolkning"
+        },
+        {
+          "anchor": "me id non opinari, quoniam ... dubium",
+          "text": "Frånvaron av tvivel utesluter antagande enligt hans egna definitioner. Den räcker däremot inte ensam för att skilja vetande från tro, eftersom båda enligt P10 kan vara lika säkra. Den avslutande självtillämpningen förutsätter därför också att hans upplevelse av klar insikt är berättigad.",
+          "category": "tolkning"
+        },
+        {
+          "anchor": "nullam circa hanc materiam dubium",
+          "text": "Transkriptionen har kongruensavvikelsen nullam ... dubium. Översättningen återger den tydliga avsedda betydelsen inget tvivel utan att ändra källtexten eller tillskriva originaltrycket felet.",
+          "category": "textproblem"
+        }
+      ],
+      "argument": {
+        "summary": "Den kritiska läran förkastas villkorligt, och författaren tillämpar därefter sin egen indelning på sin ståndpunkt.",
+        "premises": [
+          "Invändningarna a–d ska enligt författaren visa att den kritiska läran saknar en fast grund.",
+          "Om hans egna påståenden vilar på starkare grunder bör den konkurrerande läran förkastas.",
+          "Hans egen framställning förefaller honom sann och klart insedd.",
+          "Han hyser inget tvivel i frågan, medan antagande enligt hans definition innefattar medveten osäkerhet."
+        ],
+        "conclusion": "Han anser sig veta och inte tro det han har framlagt; han betraktar det som alldeles säkert att han inte antar det.",
+        "assessment": "Den första slutsatsen är villkorad av den egna argumentationens styrka. Självtillämpningens hänvisning till tvivelfrihet kan enligt hans egen teori bara utesluta antagande, inte bevisa vetande framför tro. Textens självförtroende och denna kvarstående prövningsfråga måste därför hållas isär."
+      },
+      "open_questions": [
+        {
+          "anchor": "nullam ... dubium",
+          "issue": "Kongruensavvikelsens ursprung kan inte avgöras utan jämförelse med originaltryck eller annan textvittnesbörd.",
+          "proposal": "Bevara transkriptionen och återge den syntaktiskt tydliga betydelsen inget tvivel. Markera en eventuell framtida emendation uttryckligen."
+        }
+      ]
+    }
+  ],
+  "terminology": [
+    {
+      "latin": "persvasio",
+      "swedish": "försanthållande",
+      "comment": "Att hålla något för sant. Termen garanterar varken innehållets sanning eller att grunderna är tillräckliga.",
+      "units": [
+        "H1808-A-a1",
+        "H1808-A-b",
+        "H1808-A-c",
+        "H1808-P14"
+      ]
+    },
+    {
+      "latin": "credere / fides",
+      "swedish": "tro",
+      "comment": "Credere betecknar i den egna indelningen tvivelfritt försanthållande utan fullständig medveten prövning av grunderna. Fides används ofta för motsvarande tillstånd men får i A-d även omfatta antagande och vetande; denna variation jämnas inte ut.",
+      "units": [
+        "H1808-A-a1",
+        "H1808-A-a2",
+        "H1808-A-a3",
+        "H1808-N04",
+        "H1808-A-b",
+        "H1808-A-c",
+        "H1808-A-d",
+        "H1808-P14"
+      ]
+    },
+    {
+      "latin": "opinari / opinio",
+      "swedish": "anta / antagande",
+      "comment": "Försanthållande där de kända grunderna vägs och deras otillräcklighet eller kvarstående osäkerhet är medveten. Inte enbart en godtycklig gissning.",
+      "units": [
+        "H1808-A-a1",
+        "H1808-A-a3",
+        "H1808-A-b",
+        "H1808-A-c",
+        "H1808-A-d",
+        "H1808-P14"
+      ]
+    },
+    {
+      "latin": "scire / scientia",
+      "swedish": "veta / vetande",
+      "comment": "Författarens högsta grad, knuten till tillräckliga och fullständigt insedda grunder. I A-c skiljs vetande om grunderna från tro på den slutsats som de anses stödja.",
+      "units": [
+        "H1808-A-a1",
+        "H1808-A-b",
+        "H1808-A-c",
+        "H1808-A-d",
+        "H1808-P14"
+      ]
+    },
+    {
+      "latin": "causa / caussa",
+      "swedish": "orsak, grund eller skäl",
+      "comment": "Orsak används vid psykologisk påverkan, grund eller skäl vid medveten prövning och beviskraft. Latinets eget växlande bruk måste samtidigt förbli synligt.",
+      "units": [
+        "H1808-A-a1",
+        "H1808-A-a2",
+        "H1808-A-a3",
+        "H1808-A-b",
+        "H1808-A-c"
+      ]
+    },
+    {
+      "latin": "caussae subjectivae",
+      "swedish": "subjektiva orsaker / subjektiva grunder",
+      "comment": "Exempelvis begär, fruktan, vänskap och behov. Deras psykologiska verkan medges, medan deras förmåga att bära en medvetet grundad tro avvisas.",
+      "units": [
+        "H1808-A-a1",
+        "H1808-A-a2",
+        "H1808-A-b"
+      ]
+    },
+    {
+      "latin": "caussae objectivae / argumenta ex objectis collecta",
+      "swedish": "objektiva grunder / argument hämtade från objekten",
+      "comment": "I dessa exempel avser objektiv främst grundens anknytning till det som betraktas eller hämtas utifrån. Ordet betyder inte i sig att grunden är tillräcklig eller att slutsatsen är sann.",
+      "units": [
+        "H1808-A-b",
+        "H1808-A-c"
+      ]
+    },
+    {
+      "latin": "conscientia / sibi conscius esse",
+      "swedish": "medvetenhet / vara medveten om",
+      "comment": "Gäller här uppfattningen om trons orsaker eller grundernas beskaffenhet. Betyder inte samvete.",
+      "units": [
+        "H1808-A-a1",
+        "H1808-A-a2",
+        "H1808-A-a3",
+        "H1808-A-c"
+      ]
+    },
+    {
+      "latin": "fides caeca",
+      "swedish": "blind tro",
+      "comment": "I A-c görs blindheten till ett kännetecken på trosmomentet: grunderna är inte medvetet genomlysta. I det särskilda fallet med faktiskt otillräckliga grunder är bristen inte insedd.",
+      "units": [
+        "H1808-A-c"
+      ]
+    },
+    {
+      "latin": "rationalis",
+      "swedish": "förnuftig",
+      "comment": "Avser här ett försanthållande eller en grund som kan underkastas medveten prövning, med den egna teorins anknytning till objektiva grunder.",
+      "units": [
+        "H1808-A-c"
+      ]
+    },
+    {
+      "latin": "auctoritas docentis / auctoritas dicentis",
+      "swedish": "den undervisandes auktoritet / den talandes auktoritet",
+      "comment": "En utifrån hämtad grund. Att någon åberopas som auktoritet får inte sammanblandas med ett redan fastställt bevis för utsagans sanning.",
+      "units": [
+        "H1808-A-a3",
+        "H1808-N04"
+      ]
+    },
+    {
+      "latin": "assensum praebere",
+      "swedish": "ge sitt bifall",
+      "comment": "I Wolffcitatet: att instämma i eller godta en sats. Den angivna grunden för bifallet är den talandes auktoritet.",
+      "units": [
+        "H1808-N04"
+      ]
+    },
+    {
+      "latin": "formido oppositi",
+      "swedish": "farhåga om att motsatsen kan vara sann",
+      "comment": "Den kvarstående osäkerhet som hindrar att ett antagande räknas som vetande.",
+      "units": [
+        "H1808-A-b"
+      ]
+    },
+    {
+      "latin": "perspectus / perspicere",
+      "swedish": "klart eller fullständigt insedd / ha klar insikt i",
+      "comment": "Markerar den genomlysta insikt som författaren förbinder med vetande. Hans upplevelse av sådan insikt i P14 är fortfarande ett uttalande om hans egen bedömning.",
+      "units": [
+        "H1808-A-a1",
+        "H1808-A-b",
+        "H1808-A-c",
+        "H1808-P14"
+      ]
+    },
+    {
+      "latin": "firmior / firmitas",
+      "swedish": "starkare / hållbarhet",
+      "comment": "Starkare grunder behöver inte vara tillräckliga för vetande. Komparativen är viktig både för antagandet i A-a1 och för det villkorade anspråket i slutsatsen.",
+      "units": [
+        "H1808-A-a1",
+        "H1808-P14"
+      ]
+    },
+    {
+      "latin": "ipse dixit",
+      "swedish": "han själv har sagt det",
+      "comment": "Den säkert läsbara latinska förklaringen ligger till grund för översättningen av talesättet. Den grekiska teckenföljdens ordform och diakritik återställs inte tyst.",
+      "units": [
+        "H1808-A-a3"
+      ]
+    }
+  ]
+}
