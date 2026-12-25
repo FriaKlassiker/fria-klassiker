@@ -1,0 +1,38 @@
+Plats	PP-OCRv6 / tidigare läsning	CATMuS	Vald läsning	Anmärkning
+L-01 · p001	Del `1`; år `MDCCCIV`	Del `I.`; år `MDCCCIK`	I.; MDCCCIV. Bildverifierat. Del I och år 1804. Modellerna bidrar med olika korrekta delar.	
+L-02 · p002	`SUMMA FIDEI`	`SUMMÆ FIDEI`	SUMMÆ FIDEI. Bildverifierat. Dedikationens syntax och titulatur.	
+L-03 · p002	`AROL AD. WAC … HMeiStEr`	`AROL. AD. VAO … IMEISTER` med skräp	CAROL. AD. WACHTMEISTER. Bildverifierat. Namnet kan inte säkras genom att rösta mellan OCR-svaren.	
+L-04 · p004	`Svårds-Orden`, `Hoͤgvålborne`	`Svârds-Orden`, `Hógvâlborne`	Svärds-Orden; Högvälborne. Bildverifierat. Den svenska paratexten har diakritikfel i båda.	
+L-05 · p005	`ensualitas`	`ensualitas`	Sensualitas. Bildverifierat. Båda har tappat den stora initialen. Centralt uppslagsord: sinnlighet.	
+L-06 · p005 not a	`Je- / 1802`	`Je- / næ 1802`	Jenæ 1802. Bildverifierat. PP har tappat andra halvan av ortnamnet.	
+L-07 · p006	`GUSTAVT II. ADOLPHE`	`GUSTAVT II. ADOLPHE`	GUSTAVI II. ADOLPHI. Bildverifierat. Genitiv i statyexemplet; Gustav II Adolf i svensk text.	
+L-08 · p007 not b	`pioducere`	`ptoducere`	producere. Bildverifierat. Båda fel; verbet handlar om att frambringa samma ljud.	
+L-09 · p009 not cc	Grekiska börjar `Ουκ εσιν…`	Blandad grekiska/latin börjar `Ovz esw…`	OLÄST L-GR01. Två rader bevaras som rå-OCR i auditfilen; ingen säker full läsning etablerad.	
+L-10 · p009 not e	`Gött. 1787`	`Gött. 1782`	1787. Bildverifierat. Referensår ska inte väljas genom latinmodellens flyt.	
+L-11 · p011	`mul-lis … definita fit`	`nul-lis … definita fit`	nullis … definita sit. Bildverifierat. Inga absoluta gränser. Att välja ”många gränser” skulle vända argumentet.	
+L-12 · p011 not hh	`p. 323`	`p. 325`	p. 325. Bildverifierat. Gassendi-referens. Ingen modern edition har bytts in.	
+L-13 · p013	`dispesei`	`dispesci`	dispesci. Bildverifierat. Tidsintervallen kan delas i mindre intervall.	
+L-14 · p013 not l	`Dergleiehen … fliessende`	`Dergleichen … Riessende`	Dergleichen … fliessende. Bildverifierat. Kantcitat om ”flytande” storheter; förena modellernas rätta delar efter bilden.	
+L-15 · p014–p015	`tempus fit … Non itaque fine erro- / re`	Samma `fit` och `fine`	tempus sit … Non itaque sine errore. Bildverifierat. Översätt över sidgränsen: ”Det förefaller därför inte kunna hävdas utan misstag att …”. Den följande satsen är en kritiserad ståndpunkt.	
+L-16 · p014 not m	Relativt grekiskt teckenmaterial, flera fel	Än mer blandad latin/grekisk teckentext	OLÄST L-GR03 och L-GR04. Ingen komplett ”rättning” genom att klistra in kända Aristoteles-citat. Latinska resonemanget runt citaten översätts.	
+L-17 · p016	`ab insinito tempore aternitas`	`ab infinito tempore aternitas`	ab infinito tempore æternitas. Bildverifierat. Bevara oändlighet och evighet i Cicero-allusionen.	
+L-18 · p017	`medii cevi`	`medii cevi`	medii ævi. Bildverifierat. ”Medeltidens”; samma ligaturfel i båda.	
+L-19 · p021	`ambæ bæ`, `autiquam`, `WOLFRIUS`	`ambæ bæ`, `autiquam`, `WOLFEIUS`	ambæ hæ; antiquam; WOLFFIUS. Bildverifierat. Pronomen, adjektiv och Wolffs namn.	
+L-20 · p021 not d	`… b aniquisι- / mis`; `temρuς diχera`	`quam ab antiquissi- / mis`; `tempus dixerat`	quam ab antiquissimis; tempus dixerat. Bildverifierat. Återställ latinets gräns mot de grekiska citaten. Grekiskan i samma not förblir markerad L-GR06–08.	
+L-21 · p021 not f	`Francof. 1736`	`Francof. 1756`	1736. Bildverifierat. Här har PP den korrekta läsningen.	
+L-22 · p023 not k	`gebt`, `Erfabrung`, `sinnlieben Wahrnebmung`, `Recbt`	Många liknande b/h-fel, dessutom `mir` för `wir`	geht; Erfahrung; sinnlichen Wahrnehmung; Recht, med övriga bildkontrollerade rättelser i arbetsbasen. Den fulla noten måste läsas; den skiljer *der Möglichkeit nach* från *der Zeit nach*.	
+Faksimil 2026-12-24	[OLÄST: L-GR01; grekiskt original måste kollationeras före översättning]		Ουκ εστιν ουδεν των εν ανθρωποις, ὁ,τι ουκ εν χρονω ζητουσιν εξευρισκεται.	Läst mot faksimilen 2026-12-24
+Faksimil 2026-12-24	[OLÄST: L-GR02; grekiskt original måste kollationeras före översättning]		Ποσειδωνιος· τα μεν εστι κατα παν απειρα ὡς ὁ συμπας χρονος.	Läst mot faksimilen 2026-12-24
+Faksimil 2026-12-24	[OLÄST: L-GR03; grekiskt original måste kollationeras före översättning]		τουτων δ’οντων αναγκη και τον χρονον συνεχη ειναι· λεγω δε συνεχες το διαιρετον ες αει διαιρετα	Läst mot faksimilen 2026-12-24
+Faksimil 2026-12-24	[OLÄST: L-GR04; grekiskt original måste kollationeras före översättning]		το μεν γαρ αυτου (του χρονου) γεγονε, και ουκ εστι, το δε μελλει, και ουπω εστιν. Εκ δε τουτων και ὁ απειρος και ὁ αει λαμβανομενος χρονος συγκειται· το δε εκ μη οντων συγκειμενον, αδυνατον αν δοξειε κατεχειν ποτε ουσιας	Läst mot faksimilen 2026-12-24
+Faksimil 2026-12-24	[OLÄST: L-GR05; grekiskt original måste kollationeras före översättning]		Ου Στωικοι χρονου ουσιας αυτην την κινησιν.	Läst mot faksimilen 2026-12-24
+Faksimil 2026-12-24	[OLÄST: L-GR06; grekiskt original måste kollationeras före översättning]		διαστημα του κοσμου vel διαστημα της κινησεως, vel denique διαστημα της του κοσμου κινησεως,	Läst mot faksimilen 2026-12-24
+Faksimil 2026-12-24	[OLÄST: L-GR07; grekiskt original måste kollationeras före översättning]		συμπτωμα συμπτωματων	Läst mot faksimilen 2026-12-24
+Faksimil 2026-12-24	[OLÄST: L-GR08; grekiskt original måste kollationeras före översättning]		ασωματον· ου παραπλησιως δε τοις Στωικοις· εκεινοι μεν γαρ ασωματον τι καθ’ αὑτο νοουμενον ὑπεστησαντο τον χρονον· Επικουρος δε συμβεβηκως τισιν.	Läst mot faksimilen 2026-12-24
+Faksimil 2026-12-24	[OLÄST: L-GR09; grekiskt original måste kollationeras före översättning]		σωμα μεν ουν τον χρονον ειναι· μη διαφερειν γαρ αυτον του οντος και του πρωτου σωματος,	Läst mot faksimilen 2026-12-24
+Faksimil 2026-12-24	72, 75 p. 632		72, 73 p. 632	Läst mot faksimilen 2026-12-24
+Faksimil 2026-12-24	T. I.p. 164		T. II. p. 164	Läst mot faksimilen 2026-12-24
+Faksimil 2026-12-24	III. Sect. 132		III. Sect. 138	Läst mot faksimilen 2026-12-24
+Faksimil 2026-12-24	ii) Crit. d. v. V.		ii) Crit. d. r. V.	Läst mot faksimilen 2026-12-24
+Faksimil 2026-12-24	multi -flores		multi flores	Läst mot faksimilen 2026-12-24
+Faksimil 2026-12-24	iidem-continent		iidem continent	Läst mot faksimilen 2026-12-24

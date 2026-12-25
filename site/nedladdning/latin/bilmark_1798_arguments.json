@@ -1,0 +1,177 @@
+[
+  {
+    "id": "C1798-P01-A01",
+    "passage_id": "C1798-P01",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Naturlagar kolliderar bara skenbart.",
+    "premises": [
+      "Två lagar kan vara oförenliga vid tillämpningen i ett visst fall.",
+      "Människans krafter är begränsade.",
+      "Den lag som får vika behåller sin förpliktande kraft."
+    ],
+    "conclusion": "En kollision upphäver ingen lag; den skjuter bara upp en plikt.",
+    "assessment": "Lösningen bevarar naturrättens motsägelsefrihet. Den förutsätter att det alltid finns fler eller viktigare bevekelsegrunder på ena sidan och säger inget om genuint jämbördiga fall."
+  },
+  {
+    "id": "C1798-P02-A01",
+    "passage_id": "C1798-P02",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "En handling är moraliskt rätt bara om alla dess moment är det.",
+    "premises": [
+      "Avsikt, bevekelsegrunder, medel, ändamål och verkan hör till bedömningen.",
+      "Ett fel i ett enda moment fläckar handlingen."
+    ],
+    "conclusion": "Ett gott ändamål räcker inte om medlet är orätt.",
+    "assessment": "Principen (bonum ex integra causa) avgör på förhand fallen i §§ VI–IX. Den är starkare än en ren konsekvensbedömning, trots att slutet av paragrafen hänvisar till den större lyckan."
+  },
+  {
+    "id": "C1798-P03-A01",
+    "passage_id": "C1798-P03",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Provinsvinster är inte allmän nytta om de flesta får det sämre.",
+    "premises": [
+      "Allmän nytta kräver fördel för alla eller de flesta utan de övrigas förlust.",
+      "Nya provinser kan medföra högre skatter för de flesta."
+    ],
+    "conclusion": "Nationens tillväxt är inte i sig allmän nytta.",
+    "assessment": "Definitionen skiljer statens storhet från medborgarnas välfärd. Exemplet är politiskt laddat i Sverige efter Gustav III:s krig, men avhandlingen gör ingen sådan koppling."
+  },
+  {
+    "id": "C1798-P03-A02",
+    "passage_id": "C1798-P03",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Det allmännas väl är högsta lag bara om nyttan är sann.",
+    "premises": [
+      "Sann nytta kan inte strida mot det moraliskt rätta.",
+      "Det mänskliga är underordnat det gudomliga."
+    ],
+    "conclusion": "Satsen salus publica suprema lex är godtagbar endast med denna tolkning.",
+    "assessment": "Genom att definiera sann nytta som moraliskt rätt nytta upplöses konflikten begreppsligt, som hos Cicero i De officiis III."
+  },
+  {
+    "id": "C1798-P04-A01",
+    "passage_id": "C1798-P04",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Det moraliskt rätta går alltid före nyttan.",
+    "premises": [
+      "Förpliktelsen till det rätta följer av vårt beroende av Gud.",
+      "Detta beroende kan inte upphävas.",
+      "Nyttan har bara villkorligt värde och är ingen utan det rätta."
+    ],
+    "conclusion": "Vid kollision ska nyttan vika.",
+    "assessment": "Huvudargumentet är teologiskt. Den sista premissen gör dock att konflikten egentligen aldrig gäller sann nytta, vilket försvagar talet om en verklig kollision."
+  },
+  {
+    "id": "C1798-P04-A02",
+    "passage_id": "C1798-P04",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Om nyttan fick företräde skulle all rättsordning falla.",
+    "premises": [
+      "Nästan varje brott kan ges skenet av allmän nytta.",
+      "Avtal, fördrag och folkrätt gäller bara om de inte får brytas för nyttans skull."
+    ],
+    "conclusion": "Företräde för nyttan leder till allmänt kaos.",
+    "assessment": "Ett indirekt argument från följderna. En nyttoetiker kan svara att just dessa följder talar för regelföljande på nyttans egna grunder."
+  },
+  {
+    "id": "C1798-P04-A03",
+    "passage_id": "C1798-P04",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Även skurken vittnar om det rättas företräde.",
+    "premises": [
+      "Den som gör orätt söker ge handlingen ett sken av det rätta.",
+      "Det gör han eftersom han inser att det rätta erkänns av alla."
+    ],
+    "conclusion": "Det moraliska sinnet och förnuftet sätter det rätta först.",
+    "assessment": "Hyckleriet som vittnesbörd om normen är ett psykologiskt argument. Det visar att normen är allmänt erkänd, inte att den är giltig."
+  },
+  {
+    "id": "C1798-P05a-A01",
+    "passage_id": "C1798-P05a",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Statsräsonen kan inte ge undantag från naturlagen.",
+    "premises": [
+      "Den enskilde får inte berika sig på andras bekostnad.",
+      "Samma lag gäller nationer och furstar.",
+      "Det som är nyttigt nu är ofta skadligt senare."
+    ],
+    "conclusion": "Den furste som skadar andra för statens nytta bryter mot naturlagen.",
+    "assessment": "Bygger på att enskilda och stater har samma moraliska ställning, vilket är just vad statsräsonens försvarare bestrider. Den sista premissen är ett klokhetsargument och hör inte till huvudlinjen."
+  },
+  {
+    "id": "C1798-P05b-A01",
+    "passage_id": "C1798-P05b",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Fördragsbrott för nyttans skull leder till naturtillståndet.",
+    "premises": [
+      "Fördrag ingås som eviga.",
+      "Om de får brytas när nyttan växlar binder de ingen.",
+      "Utan bindande fördrag står nationerna i ett hobbesianskt tillstånd."
+    ],
+    "conclusion": "Fördrag ska hållas även när de inte längre är nyttiga.",
+    "assessment": "Vänder Hobbes mot statsräsonen. Eftersom Hobbes själv räknar staterna till dem som lever i naturtillstånd visar argumentet hur mycket avhandlingen förutsätter av en gällande folkrätt."
+  },
+  {
+    "id": "C1798-P06-A01",
+    "passage_id": "C1798-P06",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Camillus visar att sann seger kräver bevarad tro.",
+    "premises": [
+      "Förräderiet hade gett romarna en säker fördel.",
+      "Att utnyttja det hade kränkt det moraliskt rätta.",
+      "Camillus avvisade det och prisas av historikerna."
+    ],
+    "conclusion": "Verkliga hjältar sätter det rätta före nyttan.",
+    "assessment": "Ett exempel, inte ett bevis. Hos Livius leder ädelmodet dessutom till att staden ger sig, så att det rätta och det nyttiga till slut sammanfaller."
+  },
+  {
+    "id": "C1798-P07-A01",
+    "passage_id": "C1798-P07",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Atenarna förkastade nyttan utan att känna planen.",
+    "premises": [
+      "Aristides intygade att planen var nyttig men orätt.",
+      "Atenarna ansåg att det orätta inte heller är nyttigt."
+    ],
+    "conclusion": "De avvisade förslaget.",
+    "assessment": "Skillnaden mot § VI är att ett helt folk handlar. Att de inte visste vad det gällde stärker exemplet: principen, inte följderna, avgjorde."
+  },
+  {
+    "id": "C1798-P08b-A01",
+    "passage_id": "C1798-P08b",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Miltiades handling var orätt trots det goda ändamålet.",
+    "premises": [
+      "Miltiades hade gett perserkungen sin tro och tagit emot hans gåvor.",
+      "Man får inte göra det onda för att gott ska komma därav.",
+      "Förräderi är ont."
+    ],
+    "conclusion": "Nepos beröm är oberättigat.",
+    "assessment": "Följer av principen i § II. Argumentet prövar inte om troheten mot en främmande erövrare alls var bindande, vilket är den punkt där Lambinus invänder (B-N08)."
+  },
+  {
+    "id": "C1798-P08b-A02",
+    "passage_id": "C1798-P08b",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Nepos omdöme leder till en orimlig allmän princip.",
+    "premises": [
+      "Om förslaget är berömvärt, är det därför att nyttan sattes före det rätta.",
+      "Den principen gör fosterlandskärlek heligare än religionen."
+    ],
+    "conclusion": "Principen är värre än barbarisk och måste förkastas.",
+    "assessment": "En reductio som bygger på att Nepos beröm bara kan motiveras på detta sätt. Nepos egen formulering åberopar frihet, inte nytta."
+  },
+  {
+    "id": "C1798-P09-A01",
+    "passage_id": "C1798-P09",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Zopyros stympning var orätt trots gott ändamål och lyckat utfall.",
+    "premises": [
+      "Ingen har rätt över sina lemmar utom för att bevara kroppen.",
+      "Något nödfall fanns inte.",
+      "Bevekelsegrunden var ärelystnad, inte plikt."
+    ],
+    "conclusion": "Handlingen kan inte gillas, även om den gagnade staten.",
+    "assessment": "Tillämpar alla momenten från § II: medel och motiv fläckar handlingen. Exemplet är det enda där offret är den handlande själv och prövar därför gränsen mellan självuppoffring och självskada."
+  }
+]

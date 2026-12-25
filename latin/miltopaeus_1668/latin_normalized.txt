@@ -1,0 +1,179 @@
+Dissertatio philosophica de affectibus in genere
+Mårten Miltopaeus, preses; Georg Prytz, respondent. 2 maj 1668.
+Normaliserad latinsk lästext v0.1. Osäkra läsningar märks [?]; [sic: ] och [tr. ] anger tryckfel.
+
+[M1668-TIT · faksimil p001]
+Q. F. F. Q. V. SS T. S. L.
+DISSERTATIO PHILOSOPHICA
+
+De
+AFFECTIBUS IN
+GENERE:
+Quam
+Divinâ disponente Providentiâ
+Ex præscripto constitutionum Academicarum, nec non
+Amplissimæ Facultatis Philosophicæ suffragio,
+IN REGIA AC ILLUSTRI ACADEMIA ABOENSI
+SUB PRÆSIDIO
+VIRI Præclarissimi
+DN. M. MARTINI MILTOPÆI,
+Eloq. Prof. Publ. celeberr. Præceptoris, Promotoris atq́; Fautoris sui plurimum honorandi;
+Pro Gradu, & Privilegijs Studiorum Philosophicorum legitimè obtinendis, loco Examinis publici, humaniori disserentium disquisitioni sistit
+GEORGIUS GEORGII PRYTZ,
+Arctopoli Finl.
+In Auditorio superiori & Maximo, ad diem 6. Non. Maij,
+Anno Θεανθρωπογονίας M DC LXVIII horis ab 8. antemerid.
+ABOÆ,
+Excusa à PETRO HANSONIO Acad. Typ.
+
+[M1668-DED · faksimil p002]
+Admodum Reverendo atq; Eminentissimo in Christo Patri ac
+DOMINO,
+DN. JOHANNI GEZELIO S.S. Th.
+Doctori Excellentissimo, Amplissimæ Diœcesios
+Aboënsis Episcopo Celeberrimo, Regiæ Academiæ Auraicæ Pro-Cancellario permagnifico,
+nec non Ven: Cons: Eccl: Antistiti laudatissimo,
+Mecœnati ac Patrono suo humilimâ animi veneratione ætatèm suspiciendo:
+Simul ac Plurimum Reverendis atq́ Præclarissimis VIRIS
+CONSISTORII ECCL. DNN. ADSESSO-
+RIBUS Gravissimis, Promotoribus atq́; Fautoribus officiosa mentis observantiâ jugitèr prosequendis:
+NEC NON
+Reverendis, Eruditione, ac vita integritate conspicuis VIRIS;
+DN. GUDMUNDO J. ROTHOVIO, Templi
+Cathedralis Aboënsis Oeconomo, ac Consist,
+Eccl. Notario accuratissimo, Affini ac hospiti suo
+debitis grati animi studiis officiose colendo:
+DN. GEORGIO N. Prytz/ verbi Divini Præconi
+in Eccl. Biörneburg. & Vlfzbyensi vigilantissimo, Patri charissimo, obsequiosâ reverentia perpetîm
+honorando:
+Disputationem hanc solennem, debitum reverentiæ ac gratitudinis affectum declaraturus, ulterioremq sui promotionem ac favorem conciliaturus,
+Submisse
+Reverenter
+atq
+Perofficiosè D. D. D.
+GEORG. Prytz.
+
+[M1668-INL1 · faksimil p003]
+Εἴσοδος. Divina immensæ bonitatis sapientia, Homini (operum visibilium præstantissimo) quem Plato θαῦμα θαυμάτων ac Mercurius Trismegistus, miraculum magnum non minus scitè quam verè salutarunt, insigni præcellentes nobilitate, facultates principes indidit duas; ne hisce splendidissima Divinitatis imago orbata, ignorantiæ nebulis obscurata, & errorum caligine obruta infra bestiarum videretur dejecta sortem. Harum una Intellectus, Voluntas altera audit; ille primis auspiciis perfectissima rerum æternarum nec non caducarum pollebat notitia: hæc ad sanctissimum creatoris arbitrium & nutum se totum componebat ac accommodabat. Sed, proh dolor, ἄγνοιαν veri in illo, in hac appetitus ἀταξίαν labes peccati à primo parente contracti & in posteros derivati infelicissimè produxit, hacq́; rerum facie asperrimâ concreatæ primitus homini vires vel in deterius mutatæ vel penitus prostratæ jacuissent, nisi ineffabilis supremi Numinis subvenisset benignitas, quæ amissæ felicioris conditionis reliquias, in ignorantiæ tenebris gliscentes, in hujus morbi remedium residuas esse voluisset. Has ipsas Divinæ similitudinis scintillulas, Platoni ζώπυρα æternitatis, & Philosophiæ nunquam satis celebratæ semina ii, quibus de meliori luto finxit præcordia Titan, crebris excitanda exercitiis, inq́; pleniorem atq́; perfectiorem deducenda actum facilè animadvertunt: ideoq́; ad sacratiora Philosophiæ adyta toto impetu properare adnituntur, inæstimabili ejusdem utilitate, jucunditate, ac necessitate commoti, quippe quæ inscitiæ fuliginem ab Intellectu discutiendo, & Voluntatem actione honestá imbuendo, suos egregiè exornat alumnos. Illud Theoretica hoc Practica Philosophia præstat.
+
+[M1668-INL2 · faksimil p003–p004]
+Generalis autem
+
+Practicæ Philosophiæ partis necessitatem nullo non tempore, eruditus agnovit orbis, nullius quippe honestæ societatis tuta absq́; illâ erit felicitas, vitæ siquidem normam subministrando, agenda atq́; omittenda salutaritèr monstrando, moresq́; hominum dirigendo, suæ satis superq́; præfert insignia præstantiæ. Hac sublata vitiorum copiosior quam Gargaris segetum sese ingeret cumulus, liberrimoq́; sordidioris vitæ libidines vagabuntur passu, vinculo pene Vulcanio magis infucata vitia innocentissimum virtutum invadent chorum: perditissimi insuper mores sibi optimorum coronam morum poscere non erubescent. His inquam chironicis malis & Camarinâ nocentioribus palude nobilissimum Ethica antidoton præparat. Hæc affectus intra honestatis cancellos coërcet, & quod vitiosum ac exuberans est, castigat. Hujus igitur Materiæ eximiâ utilitate & dignitate allectus, Amplissimæ Facultatis Philosophicæ mandato obsequens, Divino subveniẽte auxilio διάσκεψιν de Affectibus, publico examini committere non dubitavi: obtestatus Candidi Lectoris æquanimitatem, ut illa quæ studio honesti, & animo proficiendi in melius, subitâ cura scripseram, benignè accipiat & in meliorem partem interpretetur. Aspiret facilis celso de culmine cœli Aura meis studiis, Castalidumq; favor.
+
+[M1668-T01 · faksimil p004–p005]
+THESIS I. Doctrinam non minus utilitate eximiam, quam jucunditate insignem, παθολογίαν, viâ non incommodâ aggressurus, operæ pretium me facturum non ambigo, si in limine, affectuum quâ intra Philosophiæ limites considerandi veniunt, conceptus, evolvam. Hos in circo Philosophico triplices præcipuè offendimus. I. Scientificum & in terminis quidditativis, quo Naturalis scientia eorum tractationem suis includit cancellis, in eorum principia, Essentiales proprietates, nec non naturales effectus inquirendo. 2. Practicum quo moralis eos persequitur Philosophia prout motus cordis in se indeterminati, ac intra μεσότητος termines coërcendi, & ad virtutis normam dirigendi sunt. 3. Oratorium, quo artis dicendi periti eos nunc cient, nunc sedant, prout argumenti ratio admittit vel requirit. Et licet affectus diversimode à diversis definiantur, mihi non inconcinna videtur hæc sequens definitio:
+
+[M1668-T02 · faksimil p005]
+II. Affectus est passio animæ sensitivæ à cognitione objecti excitata, quâ illud aut prosequitur aut fugit. Vel illa clariss. Vendelin. Appen. II. c. 36. Affectus est commotio facultatis appetentis ex boni aut mali existimatione orta, ad persequendum vel fugiendum aliquid.
+
+[M1668-T03 · faksimil p005]
+III. Affectus dicuntur ab afficiendo: variè namq́; ipsum Subjectum afficiunt atq́; alterant, peculiares ipsi commotiones inferendo. Insigniuntur & aliis Nominibus, ut sunt passiones, perpessiones, motus animi, perturbationes, πάθη καὶ ὁρμαί.
+
+[M1668-T04 · faksimil p005]
+IV. Genus affectus est passio, non illa quæ classem rerum peculiarem continet, sed quæ tertiæ speciei qualitas est.
+
+[M1668-T05 · faksimil p005–p006]
+V. Subjectum affectuum est appetitus sensitivus, tam concupiscibilis quam irascibilis, quorum illo animalia ad sibi proficua sectanda, & noxia avertenda incitantur, hoc verò objecti consequendi remoras atq̀; impedimenta summovere adnituntur. Primarium autem subjectum in quo sedem habent est ipsum cor. Ut enim nimia animi attentio, quæ cerebri opus est, insaniam adfert; ita affectus animi, vim inferunt vitæ, quod non fieret, nisi commotiones istæ fontem vitæ occuparent. Idipsum nihilo secius ex appetitus motibus colligere licet, cum quibus mutatio cordis quam maximè conjuncta est. Cor enim ad bonum objectum spiritus extrorsum fundendo se dilatat; Contra verò ad malum
+
+eosdem introrsum recipiendo se constringit. Appetitus etjam sensitivus causa efficiens affectus excitans statuitur, quo quæ nobis obiiciuntur prosequimur vel fugimus.
+
+[M1668-T06 · faksimil p006]
+VI. Neutra autem facultatum animæ rationalis, ut Stoici existimant affectuum subjectum est constituendum. Affectus enim cum motione sanguinis, spirituum & alicujus partis corporeæ alteratione fiunt. Motus vero voluntatis vel mentis nullus cum mutatione corporis primo fit: Nam anima rationalis ut sine instrumento corporeo intelligit, ita absq̀; ejusdem passione appetit. Affectus etiam in bruta, ratione & voluntate destituta cadunt, ideoq̀; quod homini cum brutis commune est, frustra in animâ rationali residere statuitur. Huc facit & quod affectus sæpè nobis invitis insurgant, quod non possent si in voluntate sedem haberent.
+
+[M1668-T07 · faksimil p006]
+VII. Objectum affectuum est vel Bonum vel Malum idq; cognitum, absq̀; notitià enim appetitus moveri nequit. Duos è diametro oppositos in nobis offendimus alterandi modos, unum quo objectum appetimus, alterum quo illud ipsum vitamus. Circa utrumq; affectus sunt occupati. Circa bonum quidem, nam una quæq̀; rerum inclinatur ad aliquod sibi conveniens. Ad malum autem non quâ tale, sed quã fucatam boni præfert faciem, appetitus fertur. Præterea utrumq; tam bonum quam malum est vel ἀληθινὸν vel φαινόμενον, nam voluptates non semper ex bono illo, sed quandoq; etiam ex hoc capiuntur, quoniam malum sub forma boni nobis quandoq; offertur. Sic lætitia sæpè afficimur, non propter bonum verum sed etiam apparens, cum sæpenumero nobis bonum quod revera tamen non est, appareat.
+
+[M1668-T08 · faksimil p006–p007]
+VIII. Finis ob quem natura affectibus animum instruxit est vel Remotus vel Proximus. Ille, qua intra mediocritatis sese continet limites, salus & incolumitas animalis est, sacris idipsum monstrantibus pandectis, ut Prov. 15: 13. Cor gaudens faciem exhilarat: nec non Eccl. 30: 16. Non est oblectatio supra cordis gaudium. Hic est motus ad bonum, seu boni consecutio. Nam re aliquâ sub ratione grati & jucundi cognitâ excitatur affectus ad illam obtinendam, vicissim sub ratione mali ingrati & molesti oblatà, ad illam fugiendam.
+
+[M1668-T09 · faksimil p007]
+IX. Solent alias quærere, utrum formalis ratio affectuum consistat in actione vel passione? In quâ inquirendâ triplex hic concurrens motus accuratè notandus est. α. Facultatis cognoscentis quæ ab objecto movetur, affectumq̀; antecedit, & de ejus Essentiâ non est. β. Facultatis appetentis quæ â judicio movetur, & affectus essentiam ingreditur, ac pro diversâ consideratione rationem induit actionis vel passionis; respectu namq̀; objecti cogniti actio, facultatis vero appetentis respectu primò est passio, paulo post verò actio. γ. Totius animalis à facultate appetente per media moti, qui motus plane est corporeus. His positis respondemus formalem affectus rationem in passione potius quam in actione consistere: nam accuratè loquendo, actualis propensio ad fugiendum aliquid vel prosequendum non absolvit rationem affectus: sed ipsa mutatio quæ ex hac inclinatione oritur in facultate appetente. Vid. Vendel. I. 1. App. 2. c. 36. q. 1.
+
+[M1668-T10 · faksimil p007–p008]
+X. Omnes affectus, ad morborum animi censum simpliciter esse referendos, atq̀; malos dicendos cum Stoicis non statuimus; cum physicè in se & per se bonitate sc. naturali boni sint, quippe à summo bono naturæ insiti. Attamen secundum quid Ethicè & Moralitèr spectati, non tam quâ Affectus, eatenus enim ἀδιάφορον, sed quà à rectæ rationis deviant præscripto, aut minus rectè á judicio hominis compescuntur ac refrænantur, mali judicantur. Nam amare & odisse simpliciter peccata non sunt, sed amare & odisse id
+
+quod non debes. Pari ratione timere, dolere, irasci, vitia non sunt, nifi injusto tempore, inconvenienti loco, ac indebito modo, timeas, doleas, irascaris &c.
+
+[M1668-T11 · faksimil p008]
+XI. In questione illa multæ inter Philosophos Stoicos & Peripateticos contentionis, An in sapientem cadere affectus possint? ab horum stamus partibus qui sapientes etiam affectibus obnoxios esse dicunt. In quam rem affabrè B. August. lib. 9. de civit. Dei, hæc reliquit verba: Non quærimus utrum pius animus irascatur, sed quare irascatur? nec utrum sit tristis, sed unde sit tristis? nec utrum timeat, sed quid timeat? Irâsci enim peccanti ut corrigatur, contristari pro afflicto ut liberetur; Timere periclitanti ne pereat; nescio utrum quisquam sanâ consideratione reprehendat?
+
+[M1668-T12 · faksimil p008]
+XII. Hanc sententiam confirmat sacra pagina, dum in sapientià illâ æternâ ac Hypostatica Christo Salvatore nostro affectus repertos fuisse testatur, utpote tristatum fuisse ob mortem Lazari Joh. 11. Lætatum de successu Evangelii, Luc. 10. Misericordiâ motum ob inediam populi, Matth. 15. Affectus autem hic intelligimus nullam implicantes pravitatem vel imperfectionem, qui in nobis esse possunt & rationem antevertentes, voluntatem in consensum trahunt, quod de Christo cogitare impium est. Quin imò ipse Jehovah quosdam hominibus injungit affectus, utpote amorem boni & odium mali, lætitiam, tristitiam, misericordiam, &c. Imò in cordibus fidelium à spiritu Sancto excitantur, & propterea in sacris commendatur Pinehas Num. 25.
+
+[M1668-T13 · faksimil p008–p009]
+XIII. IIlud etiam Stoicorum, solum hominem (cujus ratio & opinio sunt) affectuum esse capacem, bestias verò rationis & opinionis expertes de iis non participare contendentium, non approbamus, cum ab aliis rectius utrumq; asseratur. Sufficientia enim causarum in operando effectum producit.
+
+Brutis ergo cum causæ non desint, animâ enim gaudent sensitivâ, & sic facultate appetitivà cum requisitis affectuum necessariis, utpote motione appetitus, imaginatione, temperamento &c. affectus competere non diffitemur. Experientia etiam suum addit calculum, non voluptatem solum & dolorem, perpetuos affectuum comites, sed etiam amorem, odium spem, & metum, brutis animantibus competere testata. V. g. Canis è longinquo leporem, accipiter avem videns, non persequitur, de capiendo dubitans; de propinquo autem aspiciens quasi spe adipiscendi ad sectandum festinat. Ex his igitur quæ visui animalis bruti obiiciuntur, movetur ejus appetitus, vel ad persequendum vel vitandum, ideoq̀ spem & desperationem iisdem denegare non possumus.
+
+[M1668-T14 · faksimil p009]
+XIV. Affectus quoqͥ; ut plurimum, corporis sequi temperamentum, veritati videtur consonum: excessum namq; & temperiem qualitatum & humorum sequi deprehenduntur, qui vicissim ab affectibus turbantur atqͥ: agitantur. Hinc ad lætitiam sanguinei, ad iram biliosi, ad tristitiam Melancholici, ad metum phlegmatici procliviores sunt. Hinc præterea diversos in distinctis & climatum intervallo disjunctis populis pro temperamentorum varietate offendimus affectus, utpote in Europæis ob caloris interni excessum audaciam; in Africanis ob defectum, timiditatem, in Asiaticis utriusq; moderationem, ob caloris temperiem. Interim infallibile ex temperamento de affectibus indicium non est, siquidem inclinant temperamenta non necessitant, (ut loquuntur) frequentiq̀; assvefactione & exercitio, sub rationis imperio detineri affectus non detrectant. Duplicis igitur illa quæ temperamenta sequuntur dicimus esse conditionis; alia immutabilitèr & necessariò, ex illis oriuntur ut sapores odores, colores, & aliæ qualitates; alia contingenter & mutabiliter, ut perturbationes, quæ variè studio & assuetudine emendari & mutari possunt.
+
+[M1668-T15 · faksimil p010]
+XV. Voluntas sicut impelli ac cogi nequit, ita etiam affectus eam cogere non possunt, nam si id per se possent, semper idipsum essent acturi. Experientiæ potius suffragium de affectuum obsequio rectæ rationi nonnunquam præstito testatur. Voluntas verò licet sæpè ab affectibus superata succumbat, nec dum coacta est. quippe liberè sine ulla eorundem coactione, statione suâ desertâ hosti cedit; alias affectuum impetu si delinqueret à culpà immunis foret, quod quia praxi repugnat, falsum esse, nullus non videt
+
+[M1668-T16 · faksimil p010]
+XVI. Affectuum numerum constituenti, diversæ Philosophorum circa eundem occurrunt opiniones, quibus recensendis supersedeo. Vulgò affectus secundum duas appetitus sensitivi potentias, concupiscentem & irascentem vel aversantem dividuntur: Ad illam referuntur 6. Amor, desiderium, lætitia, & eorum contraria, odium, fuga, tristitia. Ad hanc 5. spes, desperatio, audacia, timor vel metus & ira. Numeri hujus sufficientiam non operosè jam probatum eo, inductione illam collegêre Authores, alios affectus ad hæc genera referentes. Horum Definitionibus immorari prolixum est, quas apud Philosophos, passim invenies.
+
+[M1668-COR · faksimil p010–p011]
+COROLLARIUM. Colophonis loco specimini occasionis lege coarctato summam impositurus manum, hanc appono coronidem. Musicam, svavissimam illam animorum moderatricem, pereximiæ esse utilitatis atq̀; jucunditatis, vel hinc elucet, quod interiora animorum penetrando, ipsos etiam affectus commoveat: ad mærorem enim sedandum, mores mitigandos, animiq̀; motus leniendos atqͥ; concitandos plurimum valet, nihilo etiam secius ad fallendos labores, animiq̀; curam ac tristitiam arcendam, defatigatamq; naturam recreandam. Hæc ab
+
+ipsis orbis incunabulis, per multa secula ad supremi Numinis gloriam celebrandam, Divinaq; opera ac beneficia decantanda est adhibita. Hujus, numerosæ varietatis Heroës ac viri pietate ac virtutibus celebres, amore ducti, magnum non exiguis sumptibus Musicorum aluêre numerum Quid! imò sanctissimæ mentes, Divinæ Majestatis nocturni diurniq̀; apparitores, Musicâ delectantur liberali, omnisq̀ illa svavisono aures feriens modulamine harmonia, præsertim cum affectu piæ voluptatis conjuncta, ipsis accidit gratissima. Hæc ad nunquam finienda, continuanda erit secula, dum præconia summo rerum Moderatori, beatorum chorus decantare non desinet. Sed jam manum de Tabulâ. Sit Nomen Domini benedictũ, ex hoc, nunc, & usq; in seculũ.
+
+[M1668-GR1 · faksimil p011]
+Præstantissimo Candidato
+GEORGIO Prytz/ pro gradu disputaturo,
+Affectus moderari, prudentiæ civilis pars est haud postrema. Doctè Tu illorum naturam explicas ornatissime PREu TZI: Fecerimus
+igitur operæ pretium, si prævia singularum circumstantiarum, consultatione debita, illos jam constringere, jam laxare, didicerimus
+ac meminerimus. Vale.
+L. Mq; scripsi
+PETRUS Bång D. & Prof.
+
+[M1668-GR2 · faksimil p011–p012]
+Humanissimo JUVENI
+DN. GEORGIO Prytz/ Philosophiæ Candidato doctiss.
+Patriota & amico honorando, felices studiorum progressus merito gratulari volui:
+Alciden memorant factis insignibus olim
+Illustrem veteres Hellados historiæ.
+Affectus rexisse suos sapienter, honesti
+
+Legibus & justi; viribus Herculeis
+Non erit inferius. Quos si correxeris, Hydram
+Multiplici monstrum conficies capite.
+Hinc amor, inde furor, dolor, indignatio, falsa
+Gaudia, spes vanæ, tristitia, invidià,
+
+Perturbant hominum mentes: Si fræna relaxes
+Victus eris: ratio & sensibus obruitur.
+Pugna frequens: ne sit nobis victoria rara
+
+Proderit affectus noscere, corrigere.
+Hæc tibi digna fuit, victrici fronde decore,
+Discursus PRTZI, materies sophici.
+Rectè agis: applausu probat hoc studiosa juventus;
+Et tibi nobiscum mitia fata vovet.
+Symphonicis assvete choris, rationis & illam
+Harmoniam sensus perficis atq; doces.
+Sic tibi Castalias lauros, exculta coronam
+Dat sophia in terris, inter & astra Deus.
+Licet occupatus, animo tamen lubenti,
+MARTINUS MILTOPÆUS E. P.P.
+
+[M1668-GR3 · faksimil p012]
+Affectum Phineus dum non compescuit, ipsum
+Vexabant superûm jussu Stymphalia monstra,
+Æternâ justè damnatum lumina nocte;
+Ast cum deposuit rabiem, cum fercula lauta
+Præbuit Æsonidis, Zetes Calaisq́ volucrum
+Agmina & harpyias gladio occidêre minaci.
+Queis ergo affectus nimium dominantur acerbi;
+Illos tartareæ sævo clangore volucres
+Infestant, placidi rapiuntq; levamina somni.
+At tibi, mi Prytzi, non dira nocere Celano,
+Ocypeteq; potest, lacerat nec pectus Aëllo,
+Id monstrat studij specimen, tua docta Minerva:
+Comprobat & Candor multa cum laude canendas.
+Ergo tuis faveat cæli Clementia cæptis!
+Longa, precor supplex, concedat stamina vitæ!
+Ita Præstantiss. Dn. Candidato, affini & amico suo charissimo, non infucatà mente applaudit,
+JOHANNES SALMENIUS. Phil,Cand.

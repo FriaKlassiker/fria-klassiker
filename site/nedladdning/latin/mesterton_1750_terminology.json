@@ -1,0 +1,205 @@
+[
+  {
+    "latin": "syncretismus",
+    "svenska": "synkretism",
+    "alternatives": [],
+    "locations": "§ I, §§ I, VI, IX",
+    "comment": "Verkets huvudbegrepp; i § I delas det i toleransbetydelse och sammanjämkningsbetydelse (conciliatio dogmatum), varav den senare är avhandlingens egentliga föremål. Titel, §§ I, VI, IX."
+  },
+  {
+    "latin": "syncretista",
+    "svenska": "synkretist",
+    "alternatives": [],
+    "locations": "§§ I, IX",
+    "comment": "Avser i snäv mening den som söker visa att skilda tänkare lär samma sak trots verklig oenighet i principerna. §§ I, IX."
+  },
+  {
+    "latin": "conciliatio / conciliare",
+    "svenska": "sammanjämkning / sammanjämka (el. försona)",
+    "alternatives": [],
+    "locations": "§§ I–VIII",
+    "comment": "Nyckelverb genom hela avhandlingen för försöken att få Skriften och filosofer, eller filosofer inbördes, att stämma överens. §§ I–VIII."
+  },
+  {
+    "latin": "tolerantia",
+    "svenska": "tolerans, fördragsamhet",
+    "alternatives": [],
+    "locations": "§§ I och IX",
+    "comment": "Skiljs skarpt från synkretism i §§ I och IX: författaren avvisar synkretism men rekommenderar tolerans och kärlek."
+  },
+  {
+    "latin": "dissentientes / dissensio",
+    "svenska": "oliktyckande / meningsskiljaktighet, oenighet",
+    "alternatives": [],
+    "locations": "§§ I, VI, VII, IX",
+    "comment": "Avser verklig läromässig skiljaktighet, inte bara stridslystnad. §§ I, VI, VII, IX."
+  },
+  {
+    "latin": "dogmata",
+    "svenska": "lärosatser, dogmer",
+    "alternatives": [],
+    "locations": "§§ I, II, IV",
+    "comment": "Används om både filosofiska skolors satser (t.ex. stoiker, epikuréer, hermetiker) och teologiska satser. §§ I, II, IV."
+  },
+  {
+    "latin": "sententia",
+    "svenska": "åsikt, mening, läromening",
+    "alternatives": [],
+    "locations": "§ IX, §§ I, VII, IX",
+    "comment": "Kontextberoende: en filosofs uppfattning eller ståndpunkt; i § IX 'ex animi sui sententia' = av uppriktig övertygelse. §§ I, VII, IX."
+  },
+  {
+    "latin": "placita",
+    "svenska": "läromeningar, satser",
+    "alternatives": [],
+    "locations": "§§ III, IV",
+    "comment": "Standardterm för filosofernas etablerade satser ('placitis philosophi nimis addicti', 'Philosophorum Placitis'). §§ III, IV."
+  },
+  {
+    "latin": "secta",
+    "svenska": "filosofisk skola, riktning (el. sekt)",
+    "alternatives": [],
+    "locations": "§§ IV–VIII",
+    "comment": "1700-talets neutralare term för filosofiska skolor (platoniker, aristoteliker, stoiker, epikuréer, ramister, cartesianer); undvik modern religiös sektklang. §§ IV–VIII."
+  },
+  {
+    "latin": "philosophandi ratio",
+    "svenska": "sätt att filosofera, filosofisk metod",
+    "alternatives": [],
+    "locations": "§ V",
+    "comment": "Om kemisternas/alkemisternas metod i motsats till andra skolors. § V."
+  },
+  {
+    "latin": "Physiologia Mosaica",
+    "svenska": "mosaisk naturfilosofi (el. naturlära)",
+    "alternatives": [],
+    "locations": "§§ II, IV",
+    "comment": "Fysik/naturlära byggd på Mose skapelseberättelse (Gen. 1), inte modern fysiologi. §§ II, IV."
+  },
+  {
+    "latin": "Theologia naturalis",
+    "svenska": "naturlig teologi",
+    "alternatives": [],
+    "locations": "§ III",
+    "comment": "Kunskap om Gud vunnen genom förnuftet ('ex lumine naturæ') utan särskild uppenbarelse. § III."
+  },
+  {
+    "latin": "lumen naturæ",
+    "svenska": "naturens ljus, det naturliga förnuftet",
+    "alternatives": [],
+    "locations": "§ III",
+    "comment": "I Zeisolds titel om vad Aristoteles når utan uppenbarelse. § III."
+  },
+  {
+    "latin": "fatum Stoicum",
+    "svenska": "det stoiska ödet",
+    "alternatives": [],
+    "locations": "§ IV",
+    "comment": "Hos Lipsius sammanjämkat med försynen; författaren kallar det 'impietatum Sentinam' (en kloak av ogudaktighet). § IV."
+  },
+  {
+    "latin": "providentia",
+    "svenska": "försyn",
+    "alternatives": [],
+    "locations": "§ IV",
+    "comment": "Guds styrande försyn i kristen mening, i motsats till stoisk ödesdeterminism. § IV."
+  },
+  {
+    "latin": "Geogonia Mosis",
+    "svenska": "Mose skapelse- och jorduppkomstlära",
+    "alternatives": [],
+    "locations": "§ IV",
+    "comment": "Tryckets form 'Geogonia' i samband med Whistons och Burnets jordteorier; återge med kort not. § IV."
+  },
+  {
+    "latin": "anima mundi",
+    "svenska": "världssjälen",
+    "alternatives": [],
+    "locations": "§ VII",
+    "comment": "Platons naturprincip enligt Fox Morzillo; hålls skarpt skild från Aristoteles inre naturkraft. § VII."
+  },
+  {
+    "latin": "vis intima / vis insita",
+    "svenska": "inre kraft / inneboende kraft",
+    "alternatives": [],
+    "locations": "§ VII",
+    "comment": "Aristoteles naturprincip i enskilda ting; får inte blandas ihop med världssjälen. § VII."
+  },
+  {
+    "latin": "essentia",
+    "svenska": "väsen",
+    "alternatives": [],
+    "locations": "§ VII",
+    "comment": "I Aristoteles-referatet § VII ('in essentia jam adepta' = i det redan uppnådda väsendet)."
+  },
+  {
+    "latin": "principia rerum naturalium",
+    "svenska": "naturtingens principer (el. grunder)",
+    "alternatives": [],
+    "locations": "§§ V, VII",
+    "comment": "Platons tre (materia, idé, Gud) mot Aristoteles tre (materia, form, privation). §§ V, VII."
+  },
+  {
+    "latin": "privatio",
+    "svenska": "privation, brist",
+    "alternatives": [],
+    "locations": "§ VII",
+    "comment": "Aristotelisk fackterm (steresis) som tredje naturprincip; förklara kort i kommentaren. § VII."
+  },
+  {
+    "latin": "ideæ Platonicæ / ideæ exemplares",
+    "svenska": "platonska idéer / urbildsidéer",
+    "alternatives": [],
+    "locations": "§ II, § VII",
+    "comment": "Hos Clemens av Alexandria (§ II), Fox Morzillo och Jakob Thomasius (§ VII)."
+  },
+  {
+    "latin": "substantiæ immateriales actu",
+    "svenska": "immateriella substanser i aktualitet (el. till verkligheten)",
+    "alternatives": [],
+    "locations": "§ III",
+    "comment": "Aristoteles-citatet i § III ('libro VI. Meth.') som Zeisold tolkar om änglar."
+  },
+  {
+    "latin": "verborum captatores",
+    "svenska": "ordryttare, ordvrängare",
+    "alternatives": [],
+    "locations": "§ V",
+    "comment": "Omdöme om stoikerna i § V som förklaring till varför de lättare låter sig sammanjämkas med andra."
+  },
+  {
+    "latin": "notiunculæ",
+    "svenska": "småbegrepp, terminologiska etiketter",
+    "alternatives": [],
+    "locations": "§ VIII",
+    "comment": "Nedsättande diminutiv i Bajerus-citatet om ramisterna (§ VIII): de lånade Aristoteles begrepp och satte andra beteckningar på dem."
+  },
+  {
+    "latin": "res literaria",
+    "svenska": "lärdomsvärlden, vetenskapen",
+    "alternatives": [],
+    "locations": "§ IX",
+    "comment": "Bred 1700-talsbetydelse ('rei literariæ plurimum nocuisse'), inte skönlitteratur. § IX."
+  },
+  {
+    "latin": "orbis eruditus",
+    "svenska": "den lärda världen",
+    "alternatives": [],
+    "locations": "§§ VIII, IX",
+    "comment": "Samfundet av lärda och filosofer. §§ VIII, IX."
+  },
+  {
+    "latin": "affectus",
+    "svenska": "lidelse, partiskhet, känslostämning",
+    "alternatives": [],
+    "locations": "§ IX",
+    "comment": "I Buddeus-citatet § IX ('Sineqve affectu approbanda' = prövas och gillas utan partisk lidelse)."
+  },
+  {
+    "latin": "regia via",
+    "svenska": "kungsleden, den raka vägen",
+    "alternatives": [],
+    "locations": "§ IX",
+    "comment": "Avslutande metafor i Buddeus-citatet om vägen till sanningen utan hinder. § IX."
+  }
+]

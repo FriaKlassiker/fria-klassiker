@@ -1,0 +1,756 @@
+[Fria klassiker: radtrogen OCR-läsning (PP-OCRv6) med långt s och originalets radfall. Maskinläst och INTE korrekturläst; använd L2 eller faksimilen för citat.]
+
+[p001_pdf001_S | PP-OCRv6 diplomatic]
+all
+akt. 14
+
+IMMANUËLIS KANT
+DE TEMPORE DOCTRINA,
+BREVITER DILUCIDATA.
+1
+EXPOSITIO METAPHYSICA,
+QUAM,
+CONs. AMPL. FAc. PHIL. REg. Ac. AB.
+PUBLICO PROPONIT EXAMINI
+Mag. ANDREAS JOH. LAGUS,
+S. THEOL. LIC. & ADJ. IN FAC. PHILOS.
+RESPONDENTE
+HENRICO ARENIO,
+Bor
+In Aud. Maj. d. 17. Novembr. MDCCCIV.
+horis a. m. folitis.
+ABOÆ, Typis FRENCKELLIANIS.
+
+[p002_pdf002_L | PP-OCRv6 diplomatic]
+IN SACRAM REGIAM MAJ:TEM
+SUMMA FIDEI
+VIRO,
+E REGNI SVECIÆ OPTIMATIBUS UNI,
+SUPREMO AD AULAM REGINÆ VIDUÆ
+
+MARESCHALLO,
+REGIE ANTEHAC EDUCATIONIS GUBERNATORE
+VICARIO,
+ACADEMIÆ ABOËNSIS CANCELLARIO,
+REGIORUM ORDINUM EQUITI &
+COMMENDATORI,
+ILLUSTRISSIMO ATQUE EXCELLENTISSIMO
+COMITI AC DOMINO,
+DOMINO
+AROL AD. WAC
+
+
+
+HMeiStEr,
+GRANDI HUjUS MuSARUM SEDIS COLUMINI,
+MÆCENATI SUO MAXIMO,
+SACRUM
+voluit, debuit
+AuCTOR,
+
+[p003_pdf002_R | PP-OCRv6 diplomatic]
+KONGL. MAJ:TS
+Tro-Man, Krigs-Rådet
+Välborne
+Herr REJNH. ERNST JÄGERHORN.
+Välgerningar fordra tackſamhet: de fordra den i ſam-
+ma mån, som välgörarens afſigt varit ren, hög och o-
+egennyttig. Jag känner mig djupt rörd vid åtankan
+af det ädelmod, ſom Herr Krigs-Rådet behagat viſa
+mina Föråldrar. Jag önskade på något sätt kun-
+na vedergälla de välgerningar, hvarmed I dem
+hugnat. Nådige Herre! jag förmår det ej. En vird-
+nadsfull erkänsla är den enda belöning jag kan åſtad-
+komma. Värdens ſaſom ett ringa prof därpå emotta-
+ga dessa rader: värdens anſe dem ſåſom ett bevis af
+den lifliga tackfamhet, och djupa vördnad, hvarmed jag
+har äran städse framhårda
+Välborne Herr Krigs-Rådets
+ódmjukaste tjenare
+HENRIC ARENIUS,
+
+[p004_pdf003_L | PP-OCRv6 diplomatic]
+KONGL. MAJ:TS
+Tro-Tjenare, Majoren och Riddaren
+af Kongl. Svårds-Orden,
+Hoͤgvålborne FRIHERRE,
+Herr GEORG HENRIC LYBECKER.
+Att med Herr Baronens vordade namn få pryda deſsa
+blad, anhåller i djupaſte odmjukhet
+Höguälborne Herr Baron, Majoren och Riddarens
+ödmjukaste tjenare
+HENRIC ARENIUS.
+
+[p005_pdf003_R | PP-OCRv6 diplomatic]
+Conceptus Temporis Expoſitio Metapbyſica.
+ensualitas nostra, vel vis illa, qua fit, ut ad mo¬
+dum, quo a rebus objectis pellamur atque affici-
+amur, representationes in nobis oriantur, determi-
+nata sit, necesse est, certisque legibus subjecta et con-
+ditionibus. Hasce leges atque proprietates easdem,
+determinatas, fixas atque immutabiles, quibus effi-
+citur, ut quæ in visis infunt, varia illa quidem, in
+certum ordinem redigi possint atque disponi, formas
+ſenſualitatis nominat KANT a). Diſtinguit nempe inter
+illud, quod in intuitionibus a rebus oblatis suppedi¬
+tatur, materiam, atque id, quod ab ipsa proficiscitur
+vi formatrice, cui applicabitur et congruet materia:
+pariter fere atque in arte plastica distinguimus inter
+materiam, æs e. gr. ex quo conslata est Statua
+A
+Gu-
+a) V. Krit. der rein. Vern. v. IMMAN. KANT p. 34. Ed. III.
+Riga 1790. Cfr G. S. A. MELLIN Encyclopædiſches Wör-
+terbuch der krit. Pbiloſopbie V Bs. 1 Abth. p. 313. Je-
+ 1802.
+
+[p006_pdf004_L | PP-OCRv6 diplomatic]
+2
+
+GUSTAVT II. ADOLPHE atque ipfam formam, qua
+magnifieum monumentum configuratum cernis b).
+Hæ-
+b) Haud fine timore quodam hancce inter materiam et for-
+mam, et reliquas quæ cum eadem cohœrent, distinctio¬
+nem adoptamus atque metu, ne in crimen incurramus sum¬
+mæ hebetudinis. Vid. Jen. Allg. Litt. Zeit. 1804. N:o
+142.
+Notum namque est, materiam, quæ dicta fuit, omnem
+perire atque in nihilum redigi, ex recentioris, qui, nubi¬
+bus sublime caput condens, semet extulit, Idealismi
+Transscendentalis decretis, quæ forinfecus nosmet im¬
+pelli negant, res vero externas omnes in meras cogitatic¬
+nes, rerum ab animo non pendentium speciem mentien-
+tes, abire jubent. Reale jam, si his credamus, ex actio-
+ne mentis primitiva omne proficiscitur (V. C. B.H. Hoijer
+de Conſtructione Philoſ. p. 13. Upf. 1799): ſplendor eſt
+ipfius Ego repercuſſus Wiederſchein, Abglanz des Ich
+V. J. B. Schad Gemeinfaſsl. Darſtell. des Fiehtiſchen
+Syſtems 1 B. p. 101. Erfurt 1800). At vero negandum
+non esse videtur; quasdam repræsentationes, ipsumque
+modum, quo in nobis oriuntur, ex arbitrio nostro neuti-
+quam pendere. Senfationes nempe eam continere depre-
+henduntur necesſitatem, ut nec vel ingenioſisſimus ita
+sensibus suis possit imperare, ut ab illa se liberet; quid
+quod sentiat huicce necessitati et coactioni frustra reniti
+intellectum, quamobrem ab ipsius actione interna eandem
+oriri posse, haud facillimo intelligitur negotio. Locum,
+ubi explodendum ſit tormentum bellicum, vitare quidem
+potes: at si adstiteris, aut inopinato et inscio te si fuerit
+explosum, neque aures tibi natura vel arte fuerint obtu-
+ratæ; non potes quin fragorem ita percipias, ut, præter
+omne tuum adminiculum et arbitrium temet affecerit, qua¬
+
+[p007_pdf004_R | PP-OCRv6 diplomatic]
+23 1
+
+Hancce materiam augeri posse atque minui de-
+prehenditur, objecto tamen eodem manente. Super
+æquore velificanti aliquid a coelo sereno et mari di¬
+versum e longinquo obiter tibi apparere videtur:
+coeruleam primo intuitu ægre discernis lineolam, at
+paullatim augetur, crescit — consurgunt montes,
+arbores: prodeunt porro homines in littore stantes,
+quibus propius advectus dilectos demum agnoscis
+parentes, amicos, qui advenientem excipiunt sospitan¬
+tur. Mutabilis ergo est, quæ ab objectis proficiscitur
+ma-
+A 2
+lemque actio mentis primitiva ejus, qui illam non audive¬
+rit, eundem pioducere non valebit. Hancce vero
+necessitatem atque coactionem, si ab interna item derivas
+actione, sed quæ actio esse desierit, quæque exstincta in
+Productum rigescat, ideoque natura objecti induta, ada¬
+mantinam ejus involvat necesſitatem (V. Höijer I. c.) no¬
+vis memet irretitum laqueis intelligo. — Bona igitur
+cum pace virorum, quorum acumina et eruditionem
+meas multum antecedere dotes scio, palam fatear, quod
+ex animo ejicere non valeam persuasionem, unicuique
+phænomeno aliquid extra mentem subsistens ultimo sub¬
+esse fundamento, quod, ut phænomenon fieri possit, effi-
+ciat: ipsum vero hocce ultimum omnem nostram fugere
+perscrutationem, quippe quum extra visionum sphæram
+positum sit, absoluta vero materiæ constructio, qua ali-
+quid ex nihilo producatur h. e. creetur, Philosopho non
+sit data. Experientiam errare exiſtimaverim, ſi ultimum
+eruere, naturam funditus perscrutari, semet valere stolide
+opinetur: pariter vero labitur Speculatio, ſi abſolutam
+cognitionem semet ignorantiæ substistuturam, arrogans
+ſibi imaginetur. V. Disſ. de Idealiſmo Ficht. et Kant. Præf.
+Cel. FREMLING. Lundæ 1801.
+
+[p008_pdf005_L | PP-OCRv6 diplomatic]
+4
+c
+
+materia, atque fortuita, neque cum facultate repræ-
+fentandi necessario quodam cohærens vinculo; forma
+vero una eademque manet, a mente divelli nescia
+atque immutabilis, simulque omnem necesfario con¬
+comitatur intuitionem, eandem determinans.
+Jam vero duplex nobis est fensus: alter in rebus
+versatur externis, quo percipimus, objecta extra
+nos et se invicem esse. Hujus forma est Spatium.
+Alter vero, quo seil. femet ipsam, statum nec non
+mutationes suas interiores intuetur mens, interior
+est sensus, h. e. facultas interiores empiricas, eo quod
+afficiatur, intuitiones obtinendi, simulque fensationes
+grati et ingrati o). Cujus forma rursus est Tempus.
+Atqui unaquæque repræsentatio phænomenorum
+exteriorum, quam ope sensus exterioris nanciscamur,
+quoniam in nobis orta sit atque mutationem effece-
+rit, phænomenon est interius et sensus intimi obje-
+ctum, adeoque sub hujus forma comprehenditur. Un-
+de neque phænomenon quodpiam exterius nisi in
+tempore potest repræsentari. Aures tuas feriunt va-
+gitibus infantum intermixtæ nutricum neniæ: vides
+navigia undis placide vecta, plantarum florentes a-
+lias, alias marcescentes. Omnes vero hæ mutatio-
+nes
+() V. Prüfung der kantiſchen Krit. d. r. Vern. von Jom⸗
+SCHULTZ Th. II, p. 280. Königsb. 1792.
+
+[p009_pdf005_R | PP-OCRv6 diplomatic]
+5
+nes in tempore procedunt cc). Tempus itaque im¬
+mediate quidem interiorum, at mediate etiam exterio¬
+rum, adeoque omnium omnino phænomenorum est
+forma universalis, atque ipsius repræsentatio ex
+anticipatione necessaria d). Jam vero facile ap-
+paret, non talem heic intelligi necesfitatem perver¬
+sam, quæ in unaquaque perceptione, ex lege, quam
+dicunt associationis, ita nos persequeretur, ut rubedi-
+nem e. gr. rosæ, vel dulcedinem facchari sine tempo-
+ris cogitatione percipere non possemus. Neque mens
+Auctoris ita torquenda, quasi urgeat, temporis re-
+præsentationem semper et ubique nobis obtrudi: ve-
+lut in conceptibus amicitiæ, stupiditatis vel arrogan-
+tiæ e). Sed in eo posita cernitur, de qua sermo est,
+temporis necessitas et natura immutabilis, quod quis-
+que fateri cogatur, tempus tale quid esse, cujus aut
+non — existentia, aut alio, quam quo existit, modo
+existentia a nobis haud ulla ratione cogitari potest,
+vel repræsentari. Nam neque sensationibus, quæ
+quidem in absoluto et necessario non verfantur, ne-
+que filo judiciorum ariadneo; sed intima confcien-
+tia
+A3
+ές) Ουκ εσιν ουδεν τῶν εν ανθρωποις, ὁ, ττί
+ουκ εν χρονω ζητοῦσιν εξευρισκεταὶ.
+CHÆREMON:
+Vid STOBÆI Eclog. Pby(. L. I. c. XI. p. 17.
+d) Critik der reinen Vernunft v. IMM. KANT. p. 46. Ed. III.
+Riga 1790
+e) V. Ueb. Raum und Couſſalitet zur Prüf. der Kant Pbilof.
+V.J. G.H. FEDER. p. 28-30, Gött. 1787.
+
+[p010_pdf006_L | PP-OCRv6 diplomatic]
+6
+
+tia f) manuducto, tibi immediate constat, æque
+absurde statui temporis absentiam vel ordinem inver-
+sum, ac trianguli rectil. figuram rotundam, vel fin-
+ceritatis cum fraude et fallacia convenientiam. Res
+oblatas omnes mente abstrahere atque tollere possu-
+mus, temporis autem exstinguere repræsentationem
+frustra conaremur: manet indelebilis illa, nullumque
+existere tempus, quantumcumque nitaris, animo con¬
+cipere omnino nequis. Objecta nempe temporis,
+quem occuparunt, locum deserere atque in alium mu¬
+tari videntur. Placide fluit glacie mox reversura
+expeditus amnis. Fuit Iliadis auctor, quem HESIODO
+coætaneum faciunt alii, alii priorem, posteriorem
+alii. Longam HOMERO vitam plures tribuunt, non¬
+nulli exstitisse plane negant. Tempus autem ipsum
+perire, vel ex additione, diminutione, aut transloca-
+tione mutationem pati, cogitari nequit. Fixum ma-
+net atque immutabile, ipsiusque ordinem ullo modo
+turbare vel invertere, nemini in mentem venit. Ne-
+que reperitur phantasia quædam, ea pollens vi at-
+que audacia mirabili, quæ hesternum diem e. gr. vel
+exterminare penitus, vel in crastinum migrare susti-
+neat. Ex quibus jam patet, tempus neque aliquid
+rebus inhærens, neque relationem quandam ipsas
+inter cogitatam esse posse, sed in repræsentatione
+versari, quæ a perceptionibus non pendens, adeoque
+pura sit. g).
+Tem-
+ƒ) V. SCHULTZ Prüf. Th. II. p. 161.
+g) Quibus penſitatis ruere videtur Leibnitio—Wolffiana defini¬
+
+[p011_pdf006_R | PP-OCRv6 diplomatic]
+Tempus porro menti obversatur tamquam quan-
+titas infinita data et oblata, cujus repræsentatio mul-
+lis terminis circumscripta et definita fit, neque defi-
+nienda, absolutis h). Tempus, secundum se totum,
+inquit GASSENDI, nec principium nec finem habet hh).
+In quo probe observandum est, hancce infiniti Tem-
+poris (ut et Spatii) repræsentationem haud quidem
+fictam esse posse et formatam remotione duntaxat li-
+mitum. Ipsos nempe quomodo removeas, nisi ex an-
+ticipatione tibi insit infiniti temporis intuitio pura.
+Neque melius rem expediunt, qui infinitatem tem-
+poris in eo ponunt, quod indefinitum duntaxat sit
+vel finitum indeterminabile. Quin potius facultas
+nostra repræsentandi tempus immediate sistit tam-
+quam individuum totum, nullarumque partium, præ-
+te
+tio, ex qua tempus est ordo rerum quæ serie continua fibi suc¬
+cedunt. Et fruſtra niti nobis videtur Cel. PLATNER (Philoſ.
+Apbor. p.463) probaturus, ſimilitudinem quandam intercede¬
+re Theorias LEIBNITII atque KANTII. Rerum nempe ordo
+cum ad intellectum pertineat, non vero ſensus (qui præ-
+terea, secundum Leibnitium, in confusa rerum repræsentatio-
+ne versarentur); patet, tempus in intellectus latere notione,
+quæ si vel penitus tollatur sensualitas, sarta tectaque mansu¬
+ra esset. Kant e contrario statuit, formam esse senfualitati
+nostræ propriam, ut res omnes perceptas in tempore repræ-
+sentemus. Fac ergo sensualitatem perire, et simul peribit e¬
+tiam temporis repræsentatio omnis.
+b) Crit. d. r. Vern. p. 47.
+bb) V. GA SENDI Animadverſiones in DIOG. LAëRT. Lib. X.
+P.I. p. 323.
+
+[p012_pdf007_L | PP-OCRv6 diplomatic]
+*   (
+ter illas, quas quidem ipfi determinaverimus; ſimul¬
+que ut quantum, quod quocumque homogeneo majus
+h. e. infinitum sit. Hinc fit ut limites in ipso tem-
+pore cogitare, atque pro lubitu ponere possimus:
+ultimum vexo, quo ipsum tempus absolute finiatur,
+phantasia attingere, ne pertinacissimo quidem nisu
+valemus i). Finem quemcumque assequaris semper
+excipit tempus instans, quod itaque in puncto quo-
+dam, etiamsi remotissimo, cessaturum fore, haud
+sine repugnantia statui posset. Quumque unius di¬
+mensionis, quippe punctis modo vel momentis di-
+stinguendum, tempus sit, ex analogia cum spatio, per
+rectam, utrimque infinitam, idem depingimus li¬
+neam ii). Quæ sicuti puncto quovis sumto in partes
+duas, sibi invicem oppositas, easdemque infinitas, dis-
+pescitur: similiter tempus momento præsenti distingui¬
+mus in Præteritum et Futurum, absoluti utrumque fi¬
+nis expers k).
+Quocumque oculos convertamus nihil absolute
+perpetui detegere valemus: interrupta nobis appa-
+rent
+ἱ) Ποσριδωνιος· τα μεν ετι κατα πᾶν ἀπειρα ὧς ὁ συμπας χρονος,
+V. STOBÆI Eclog. Lib. I. C. XI. p. 20. Antwerp. 1575.
+Idem statuerunt Stoici. V. STOB, I. c. Cfr. J. L. MOSHEIM
+in Annott. ad RAD. CUDwORTH Syſtema Intell. C. V. S. I.
+§. XXV. p. 779 fq. Ed. Jenæ 1733.
+zi) Crit. d. v. V. p. 50. Cfr. Afbandl. om den pbiloſopbiſka
+Constructionen af B. C. H. HöjER. p. 41. Ups. 1799.
+k) V. ARIsTOTELIs Nat. Auſc. Lib. IV.C. XIX. p. 370, 14
+Cfr. C.XVII. p. 367, 5.
+
+[p013_pdf007_R | PP-OCRv6 diplomatic]
+rent omnia.
+Nihil percipere nobis licet, quod
+ita cohæreat, ut omni liberum ſit hiatu: quin
+in solidissimis corporibus lacunas detegit mierosco¬
+pium. Seorsim fieri videmus omnia. Contrariam
+temporis esse rationem, a priori nobis constat: conti-
+nuam nempe, ex qua partes ipsius ita cohærent,
+ut in quo puncto unam finiri cogitemus, in eodem
+succedens altera mox incipiat. Inter ipsas nullum
+est interstitium temporis vacuum, sed continenter si-
+bi succedentes fluunt 1). Neque ergo a se invicem
+separari possunt et segregari, sed finibus tantummodo
+communibus distingui. Ita si annum, mensem, cogita-
+veris; finem antecedentis iidem-continent atque prin¬
+cipium simul succedentis: momenta seil. quibus locus
+ipsorum in infinito tempore determinatus cogitatur.
+Hæcce temporis intervalla, si tamquam tota, can-
+cellis nempe circumscripta, considerantur, in minora,
+menses, septimanas, eadem dispesei posse intelligimus,
+quæ rursus in suos decomponi possunt articulos, dies,
+horas, vicissim dividuos; atque sic in infinitum.
+Nulla nempe pars temporis dari potest atque offerri,
+quæ absolute minima sit, ita ut ne intra fines inclu-
+B
+da-
+1) Dergleiehen Grösſen (Raum und Zeit) kann man auch
+fliessende nennen, weil die Synthesis der Productiven
+Einbildungskraft in ihrer Erzeugung ein Fortgang in der
+Zeit iſt, deren Continuität man beſonders durch den
+Ausdruck des Fliesſens zu bezeichnen pflegt. Cr. d. r.
+Vern. p. 211.
+
+[p014_pdf008_L | PP-OCRv6 diplomatic]
+10
+
+datur, adeoque tempus fit illa ipſa m). Ex quo pro¬
+manat, tempus temporibus constare, quocirca parti¬
+bus simplicibus effici nequit. Non itaque fine erro-
+re
+s) Eandem temporis in infinitum diviſibilitatem docuiſſe jam
+Stoicos, videſis in ILUTARCHI Commentario: quo oftendi¬
+tur Stoicos quam Poetas absu diora dicere Opp. Tom.
+X. p. 451. Iqq. (Ed.Lip. 1778), graviter a PLUTARCHO,
+ob hocce ipli viſum paradoxon, reprehenſos. Neque mi¬
+tius judicat TIEDEMANN, addens Stoicos in hoc ab ARI-
+STOTELE discesliſſe. Contrarium docet TENNEMANN, in¬
+finitam temporis diviſibilitatem ab Ariſtotele ſtatui, quo¬
+dammodo probans. Luculentisſime vero hoc elucet e
+Nat. Auſc. L. VI. Cap. !. tot, quod iplam demonſtratio¬
+nem continuitatis, quam defiderat TIEDEMANN, temporis
+continet. Hacce nimirums ex natura motus mathematice
+deducta, σolligit: τουτων δ’οντων αναγκη και τον χρονον
+συνεχῆ ειναι λεγω δε συιεχες το διαιρετον ες αει διαιρετα
+p. 385, 17; 373. Cfr. de Lin. Inſec. C. VII. p. 1240.
+TIEDEMANNUM vero id fefelliſſe videtur, quod ARISTOTE-
+LES statuat divisionem non cadere in momenta; sed qui-
+bus nec tempus effici posse docet: I. cit. Ratiocinio au¬
+tem quod adfert TIEDEMANN (— το μεν γαρ αυτο͂ (το
+χρονο) γεγονε, και ουκ έσι, τοδε μελλει, και ουπτω εσιν¬
+Εκ δε τουτων και ὁ απειρος και ὁ αει λαμβανομενος χρονος
+συγκειται: το δὲ εκ μη οντων συγειμενον, αδυνατον ἀν
+δοξειε κατεχεινποτε ουσια) hoc nihil aliud probare νο¬
+luit ARISTOTELES, quam problematicam et ſubjectivam
+tantummodo temporis realitatem.. V. TIEDEMANN Geiſt
+den Spekulativen Pbiloſopbie B. II. p. 439. Marb. 1791.
+TENNEMANN Geſch. der Pbilof. B. III. p. 142. Leipz.
+1201. ARISTOTELIs Natural. Auſc: Lib. IV. C. XVI.
+p. 366, 3. (Cfr. C.. XVII, XVIII. p. 367, 4; 368, 2.),
+et C. XIV.. p. 364, 2. Ed. Du VAL. Lut. Par 1629.
+
+[p015_pdf008_R | PP-OCRv6 diplomatic]
+re statui poſse videtur tempus compositum esſe reale,
+infinitis constans partibus, cum ideale tantum sit h. e.
+tale, quod, per se indivisum, nullis constet partibus aliis,
+neque pluribus, quam quot limitando in ipso pro-
+duxeris n). Quarum quidem partium numerus,
+quamquam tempus in infinitum sit dividuum, semper
+tamen finitus erit o). Et frustra niti nobis videtur
+Cel. J. A. EBERHARD probaturus, revera compoſi-
+tum esse tempus concretum: repræsentationes scili-
+cet ipsius esse elementa, quæ vero cum simplicia
+sint, extra fensualitatis sphæram omnem ponens, di-
+tioni subjicit intellectus, qui simplex illud, forma ca¬
+rens detegeret p). Noumena itaque ipsius ex opi¬
+nione sunt hæcce elementa. Ut vero taceamus re¬
+pugnans illud, quod objectum intuitionis empiricæ
+elementis constaret prorsus heterogeneis; postulat ra-
+tio simplex harumce repræsentationum, ut momenta-
+neæ ſint q). Ut autem recte obſervavit jam ARISTO-
+TELES r), momenta non ſunt temporis, ut nec pun-
+cta lineæ partes, sed tantum limites, ex quibus
+nihil quidem componi potest. Atque contradictio¬
+nem involvere videtur, rem simplicibus com-
+BA
+p-
+n) V. Cr. d. r. Vern. p. 468.
+o) V. SCHULTZ Prüf Th. II. p. 29.
+p) V. EBERHARDS Pbilo/. Mag. Halle 1788-1791. B. I. P.
+169. sq
+9) V. Ueber eine Entdeckung v. IMM. KANT p. 34. [99 2.
+Aufl Königsb. 1791.
+r) Nat. Ausc. L. IV. C. XVII. p. 368, 7.
+
+[p016_pdf009_L | PP-OCRv6 diplomatic]
+poſitam eſſe elementis, et tamen in infinitum divi-
+duam. Namque si partibus ejusmodi efficiatur sim¬
+plicibus, hæ partes erunt indivisibiles rei, quæ ta-
+men ex lege continui meras partes compositas, eas-
+demque ergo dividuas, contineat.
+Conceptum generalem, seu ut mavult Kant dis-
+cursivum, eum esse constat, quo per notas certas
+objecta cogitantur. Sic e. gr. conceptus libri notas
+continet, omnibus libris forma et argumento quan-
+tumcumque diversis communes, atque plures suppo¬
+nit, cui tribui possit s). Tale autem quidpiam
+Tempus non esse posse facile patet t). Non enim,
+ut multi libri, multi -flores, multa item tempora funt.
+Atque temporis repræsentatio non in plurium obje-
+ctorum versatur repræsentatione, sed in unius tan-
+tummodo ex suo genere individui, neque præter se-
+met ipsum ulli rei potest prædicati instar tribui.
+Quare ad unguem accurate loquendo hocce duntaxat
+individuum tempus dicendum esset, non vero inter-
+valla mensium, annorum, quæ hujus tantum partes
+funt circumscriptæ. Unum namque tempus est: illa,
+quam CICERO appellat, ab insinito tempore aternitas,
+quam nulla temporum circumscriptio metitur u). Plura ne
+ipsa
+s) V. MELLINs Enc. Woͤrterb. der krit. Pbil. B. II. Abth. I.
+p. 132 Jena 1799.
+t) V. KANT Cr. d. v. Vern. p. 47, fq.
+u) De Natura Deorum Lib I. T. IV. P.I. pag. 479. Ed. J.A.
+ERNESTI, Halæ Sax. 1776.
+
+[p017_pdf009_R | PP-OCRv6 diplomatic]
+)13 (
+
+ipfa quidem Phantaſia fingere poteſt. Verum enim-
+vero sæpe fit, ut vulgari loquendi usu certam ipso-
+rum eventuum seriem tempus vel tempora appellemus:
+ut cum Augusti, medii cevi vel reformationis tempora
+dicimus. His vero locutionibus impropriis nemo
+tempora vel numero vel genere diverfa, sed
+partes tantummodo unius per naturam fuam tempo-
+cis, intelligi vult; quæ quidem non, ut aliarum rerum
+partes, seorsim cogitari possunt. Oculum e. gr. faci-
+li negotio tibi potes repræsentare sine adjunćta capi-
+tis humani, bovini vel felini, ex quo promineat, re-
+præsentatione: hodiernum diem non item, nifi in ipso
+tempore comprehensum.
+In aliis rebus si totum componi queat, antece-
+dat necesse est, partium illud constituentium repræ-
+sentatio. Elephantis e. gr. imaginem fi tibi fingere
+velis; proboscidem fuam, pedes deformes ceteraque
+bestiæ immanis membra fingillatim phantasia depin-
+gat necesse est, antequam totum prodire queat mi¬
+randi animantis fimulacrum. Ordinis claram quo
+menti informare possis notionem, varia cogites, ne-
+cesse est, objecta, eorumque inter se relationem &c.,
+ex quibus ipsius ordinis eonceptum coagmentas,
+componis. Temporis autem (ut et Spatii) contraria
+est ratio, eademque peculiaris. Namque, uti jam mo-
+nuimus, non partibus constat; sed totius tantum tem-
+poris repræsentatio efficit, ut partium oriri possit
+repræsentatio, quarum quidem partium conceptus
+B3
+
+[p018_pdf010_L | PP-OCRv6 diplomatic]
+> 14 (
+
+generalis in cancellis et terminis in ipſo tempore po-
+ſitis verſatur.
+Neque in empirico conceptu, ab ulla umquam
+experientia separato atque abstracto, tempus cerni pos-
+se, facili animadvertitur negotiou). Temporis namque
+repræsentatio non oritur tamquam empiricum ali-
+quid, sed perceptionibus sensualibus fundamento est,
+easdem necessario antevertens. Quodcumque e¬
+nim fenſus intret exteriores vel interiorem, in tem-
+pore necessario est repræsentandum. Durationis con¬
+ceptus nullus est sine temporis repræsentatione. Qua
+enim quæso ratione durationem cogitare poteris at-
+que repræsentare, nisi ab uno ad alterum temporis mo-
+mentum transeundo? Cum duratione itaque si tempus
+idem esse statuis &), vel e durationis conceptu ortam
+temporis repræsentationem, per circulum vagus erras
+manifestum, eo quidem neutiquam vitandum, quod du-
+rationis notio ex reflexione in successionem idearum
+nostrarum derivetur y). Namque perceptio rerum,
+quæ ſimul ſunt vel ſibi invicem ſuccedunt, temporis dun¬
+taxat repræsentatione oriri potest. Simul nempe res
+esse, quid est aliud, quam illas in codem temporis
+loco esse? Sibi invicem ipsas succedere, quonam
+alio
+v) KANTS Cr. d. v. Vern. p. 46
+x) Vid. JEAN LOCKE de l'Entendement Humain L.I. Chap XIV.
+Abregé trad. p. BOSSET p. 57. Upf. 1792.
+P) V. Lib. cit. p. 58.
+
+[p019_pdf010_R | PP-OCRv6 diplomatic]
+) 15 (
+
+alio modo tibi repræsentabis, quam ut diversa tem-
+poris occupent momenta? Ad utrumque ergo concep¬
+tum tam simultaneitatis (ignoscatur barbaro vocabu-
+lo, precor, ut sæpe), quam succesfionis, quum ne-
+cessario requiratur temporis repræsentatio, quæ ipsis
+fundamento ſit; patet, eandem neque ex illis derivari
+posse, neque pro eodem cum ipsis haberi 2). In ab-
+folutum namque tempus nec cadit successio, neque
+mutabilitas, sed in ipso tempore ſibi fuccedunt muta¬
+bilia. Unde nec in motu poni potest tempus a),
+mo-
+2) In quo tamen errantem videmus magnum ARISTOTELEM,
+cujus acumen in temporis natura explicanda mireris.
+Tempus nempe ex fuccessione derivat. V. Nat. Ausc.
+L. IV. C. XVII. Rectius vidit CHRYSIPPUS, qui tem-
+pus pro conditione mutationis perceptæ habuit V. STo¬
+BÆI Ecl. p. 20. DIOG. LAëRT: L. VII. T.I.p. 477 Cfr. TENNE-
+MANNS Geſch. d. Pbiloſ. B IV. p. 284.fq. —Recentiores,
+inter quos MAASS (EBERHARDS Pbiloſ. Mag. B. I p. 340
+et BRASTBERGER (Unterſ. üb. Kants Crit. p. 62), qui
+tempus idem cum succestione eſse statuunt, acute refellit
+SCHULTZ. V. Prüf. v. Kants Crit. d. r. Vern. B. II. p.
+270.
+") OU ΣTωι Xρον ουσια αυτην την κηι. V. STOB Ecl.
+p. 19.Cfr. PLUTARCH Plac. Pbiloſ. Lib. 1. 884 Tom. IX p.
+504 (Lipf. 1778). Quam e PLATONE ſententiam fluxiſſe arbi-
+tramur. Licet enim vix certo definiri posſit, quid ipse
+de temporis natura fenſerit, probabile tamen videtur il¬
+lum tempus pro eodem quod motus universi habuiſſe. V.
+PIoG. LAëRT Vitæ Pbiloſopb. Lib. III S 73.T.I. p. 210.
+T. I.p. 164 Amſt 1692; SExTI Empir Pyrrbon. Hypotypoſ.
+C.XVII p. 161. Lipf. 1718. et PLUT. I. c. — Una cum Coelo
+
+[p020_pdf011_L | PP-OCRv6 diplomatic]
+-
+) 16 ( 
+motum namque ipso tempore mensuramus. Quum¬
+que motus diversus sit, tardior vel celerior, tempora
+quoque si idem cum motu sint, uti acute observat
+ARISTOTELES, diverſa eſſent, quod abſonum vide-
+tur b). Præterea observandum probe est, quod con¬
+ceptus mutationis in genere, adeoque etiam motus
+(qui cernitur in mutatione loci), non nisi per repræ-
+sentationem temporis esse possit. Mutationis nempe
+notio versatur in copulatione attributorum in eodem
+objecto sibi invicem contrariorum. Sic quum Solem
+ab Oriente in Occidentem mutatum esse statuis, quid
+aliud prædicas, quam Solem esse in Oriente, et ta-
+men non esse in Oriente, sed in Occidente c)? Hæc
+inter se contraria ex meris conceptibus componere
+frustra niteris, nisi ipsa tamquam succedentia cogites,
+h.e.
+ortum efſe docet. V PLUT. Plat. Quæſt. 1007. T.X. p. 187.
+ARISTOT. Nat. Auſc. L. IV. p. 409 Ab æternitate,
+cujus imago tantum ſit, diſtinguit. V. STOB. Ecl. p. 20.
+Cfr DIOG. LAëRT. I. c. PLUT. T. IX. p. 564. Objectivam
+vero ipſum tempori tribuiſſe conſtat realitatem.
+b) Nat Ausc. C. XV. p. 365, 2-4.
+c) Quod idem dilemma notum est, quantos motus et quanta
+bella cierit inter priſci ævi Philoſophos, quorum haud
+pauci motum omnem negasſe videntur. V. DIOG. LAëRT.
+Vitæ Pbilo/. Lib. IX, 29 et 90. T.I. pagg. 566 et 592. SEx-
+T1 EMPIR. Opp. Lib. X. C. II. p. 641. ſq. Imprimis ve-
+ro adeatur ARISTOTELES Nat. Auſc. Lib. VI. C. XIV. p.
+595 ſq. L. VI. Cap. I. p. 386 ſq. ubi captioſa hæcce ſo-
+phismata, argumentis e natura motus et temporis petitis,
+acute refutata videas.
+
+[p021_pdf011_R | PP-OCRv6 diplomatic]
+п
+
+h. e. nisi a priori adfuerit temporis repræsentatio,
+qua fit, ut ambæ bæ, ex repugnantia contrariæ de-
+terminationes, in una re, nimirum alia post aliam, de-
+prehendi possint. Quæ cum ita sint, quumque nec
+simultaneitas nec successio ullo percipi possit modo,
+sine temporis a priori repræsentatione, indubium vi-
+detur, falsam esse autiquam d) licet et vulgarem e)
+opinionem eorum, qui tempus notionem empiri-
+cam esse putant, ex observatis rerum conversionibus
+iisque inter se collatis depromtam.
+Hinc simul elucet quanto laboret vitio, quam
+suam fecit WOLFRIUS f), definitio temporis Leibnitia-
+na g), ex qua tempus est ordo successivorum in serie
+
+con-
+d) Hanc notionem subesse sulpicamur locutioni, tempus esse
+δια,ημα το͂κοσμο vel διαημα της κιηαεως, vel denique
+διατημα της το͂υκοσμο κινησεως,  b aniquiſι¬
+mis Græciæ Philosophis maxime frequentatam esse obser¬
+vavimus. V. STOBÆI Ecl. p. 19 fq.; PLUTARCHI Opp. Tom.
+IX. p. 504, Tom. X. p. 126 ſq.; SEXTI EMPIR. p. 161, 362
+ſqq. Clare hanc ſententiam expresſit LUCRETIUs De re¬
+rum Natura Lib. I. V. 410. obſcure ita EPICURUS, ut quid
+fenſerit, vix certo definias. V. loc. citt. Ex SEXTO EMP.
+temρuς diχera συμπτωμα συμπτωματων itemque ασωμα-
+τον· ου παραπλησιως δε το͂ις Στωικοις· εκεινοι μεν γαρ α-
+σωματον τι καθ αυτο νοουμενον ὑπετησαυτο τον χρονον·
+Eπρο deσμβεη τισw. p. 171. Gfr. DIOG. LÄRT.
+Lib. X. 72, 73 p. 632.
+e) N. Materialien zur Geſch. der Crit. Philoſ. 2:te Samml. p.
+29 lo. Leipz. 1793.
+f) V. Pbiloſopbia prima ſive Ontologia pagg. 443 ſqq. Fran¬
+cof. 1736.
+g) V. Script. III. adverſus CLARKIUM, qui tempori (ut et ſpa-
+
+[p022_pdf012_L | PP-OCRv6 diplomatic]
+) 18 (*
+continua.
+Namque tam ordinis, quam successionis
+conceptus fine tempore nulli sunt, atque seriei, quo¬
+modo oriri poterit, nisi unius ad alterum additione,
+quam item necessario antevertet temporis repræfen-
+tatio. Hac itaque fublata, si de ordine, quo in Solio
+Romano serie continua fibi fuccesserunt Caligula,
+Claudius et Nero, loquaris, ut intelligare frustra alla-
+borabis, atque successio tua pro lubitu capi poterit
+vel pro gradu eminentiori vel inferiori, in quo alius
+super alium positi fuerint, vel pro diversis domici-
+liorum antris, quorsum cives vorandos rapuerit
+monstrorum triga.
+Vel ex his jam patere arbitramur, quid ex mente
+KANTII tempus sit. Si nempe per objectivum, fensu
+arctiori, illas intelligis conditiones, quæ rebus per se
+competunt, per subjectivum vero illas, quæ ex facul-
+tate nostra repræsentandi unice pendent; nibil nisi
+subjectivum tempus continere censendum est, nulli nem-
+pe, præter mentem nostram, rei inhærens h). Quod si
+tempus per se existere statuas, se ipsum tollit et in nihi-
+lum redigitur i). Jam ad unamquamque perceptionem
+necessario requiritur eandem præcedens temporis re-
+præsentatio, quapropter nec perceptione suppedita-
+ta
+tio) abſolutam tribuit realitatem p. 56 Lond. Cfr. MEL-
+EIN Enc Wörterb. der krit. Pbil. Art. Leibnitz.
+b) V. Hauptmom. d. krit. Pbiloſ. p. 109. fqq. Münſter 1803.
+Idem docet ARISTOTELES Nat. Auſc. Lib. IV. C. XX.
+p. 372, 4.
+i) Quod ex argutis cernitur SEXTI Empirici ratiociniis adver-
+ſus Phyficos Lib. X. C. III. p. 662. ſqq., quibus tempus
+
+[p023_pdf012_R | PP-OCRv6 diplomatic]
+1 19 (
+
+ta ejusdemque materies esse ullo modo potest. A
+priori k) ergo erit, et quidem forma, ad cujus legem re-
+C2
+-
+Nihil eſſe demonſtrat, tam contra HERACLITUM et ÆENESIDE-
+μυΜ, qui σῶμα μεν οῦν τον χρονον ειναι μη διαφερειν
+γαρ αυτον τοῦ οντος και τοῦ πρωτο σωματος, ſatuebant,
+quam in genere contra omnes, qui tempus pro fubstantia,
+accidenti, vel relatione haberent. V. Sect. 216, 230 Cfr.
+Lib. I. S.c. 337 et Pyrrbon. III. Sect. 138 atque ad hos
+locoS JO. A. FABRICII notas.
+k) Eine Vorſtellung iſt im Erkenntniſs Vermögen ſelbſt ge-
+gründet, gebt der Erfabrung vorber, iſt a priori, beisſt
+nieht, wir würden dieſe Vorſtellung doch baben, wenn
+auch gar kein Gegenſtand der ſinnlieben Wahrnebmung
+uns afficirte und eine Empfindung in uns bervorbrach-
+te; — — aber ſo bald wir durch Empfindung Vorſtel-
+lungen von Gegenständen bekommen, ſo erbalten wir zu
+gleicher Zeit auch Vorſtellungen, die nicht durch Emp-
+findung gegeben werden, sondern ihren Grund in un-
+serm Vorstellungsvermögen selbst haben, dergleichen
+ſind Raum und Zeit als Anſchauungen, die in der
+Sinnlichkeit gegründet lind, — — Was übrigens —
+unſere Sinnlichkeit für eine Beſchaffenbeit babe, daſs ſie
+gerade bei ibrer W'irkung grade dieſe und keine andere
+Vorſtellungen erzeugen, wiſſen wir nicht. Da wir aber
+um Vorſtellungen zu baben, Vorſtellungsvermoͤgen in
+uns vorausſetzen müsſen, und die Vorſtellungen a priori
+in der eigentbümlichen Beſchaffenbeit derſelben gegrün-
+det ſind, ſo ſagt man mit Recbt, daſs die Vorſtellun-
+gen a priori der Möglichkeit nach, der ſinnlichen Wahr-
+nehmung und Erfahrung vorhergehen, ob ſie gleich der
+Zeit nach, mit ihr Zugleich entſpringen. Vid. J. G. C.
+KIESEWETTER in libro, qui pariter ac cetera egregii Au-
+coris scripta, singulari se commendat perspicuitate ora¬
+
+[p024_pdf013_S | PP-OCRv6 diplomatic]
+) 20 
+præsentari necessario poterunt omnia quæcumque
+perceptionum fieri queant objectum. Atqui tempo-
+ris repræsentatio non cernitur in conceptu quodam,
+sed intuitione, et quidem pura, a sensatione nimirum
+vacua; quamobrem neque origo ipsius in intellectu
+poni debet, sed in facultate, qua gaudemus, intuendi,
+et quidem interiori illa. Repræsentatio temporis
+nempe nihil continere deprehenditur, quod extra nos
+sit, nullas formas vel figuras, sed immediate refertur
+ad statum nostrum interiorem, atque relationem re-
+præsentationum nostrarum definit, quarum successio-
+nis perceptione sola prædicatum successionis rebus
+extra nos in spatio existentibus tribuere possumus.
+Sic e. gr. litterarum atque vocabulorum, quæ jam
+perlegis, ordinem, quo semet invicem sequuntur, et sen¬
+sum, intuitu illorum atque externa perceptione sola ti¬
+bi repræsentare nequis, nisi aliud post aliud animum
+tuum impellant ac moveant, hujusque interioris con¬
+scius fias mutationis: quam si Tibi, Lector, gratam
+quodammodo fuisse comperero; insigni id mihi erit
+delectamento, præmioque simul operis, in posterum,
+si ita tulerint fata, forfan continuandi.
+tionis et ſvavitate: Verſuch einer faſsl. Darſtellung der
+wichtigſten Wabrheiten der neuern Philoſopbie, p. 47.
+2te Aufl. Berlin 1798.

@@ -1,0 +1,247 @@
+[
+  {
+    "latin": "sensualitas; Sinnlichkeit",
+    "svenska": "sinnlighet",
+    "alternatives": [],
+    "locations": "p005, p008, p023 not k",
+    "comment": "En kunskapsförmåga, inte erotisk sinnlighet eller ”sensualitet”. p005, p008, p023 not k."
+  },
+  {
+    "latin": "sensus exterior",
+    "svenska": "yttre sinne",
+    "alternatives": [],
+    "locations": "p008",
+    "comment": "Rum är dess form. Ska inte blandas ihop med ett enskilt sinnesorgan. p008."
+  },
+  {
+    "latin": "sensus interior / intimus",
+    "svenska": "inre sinne",
+    "alternatives": [],
+    "locations": "p008, p024",
+    "comment": "Behandlas som samma centrala kontrast till det yttre sinnet; undvik ”innersta känsla”. p008, p024."
+  },
+  {
+    "latin": "intuitio; Anschauung",
+    "svenska": "åskådning",
+    "alternatives": [],
+    "locations": "p005, p011, p023–p024",
+    "comment": "Omedelbar föreställning i den tekniska diskussionen; inte intuitiv gissning. p005, p011, p023–p024."
+  },
+  {
+    "latin": "intuitio pura",
+    "svenska": "ren åskådning",
+    "alternatives": [],
+    "locations": "p011, p024",
+    "comment": "Ren från förnimmelseinnehåll i den angivna meningen, inte moraliskt ren. p011, p024."
+  },
+  {
+    "latin": "repræsentatio / representatio; Vorstellung",
+    "svenska": "föreställning",
+    "alternatives": [],
+    "locations": "p005–p024",
+    "comment": "Samma grundterm oavsett latinsk ligatur. Skilj från sinnesintryck och från begrepp. p005–p024."
+  },
+  {
+    "latin": "facultas repræsentandi; Vorstellungsvermögen",
+    "svenska": "föreställningsförmåga",
+    "alternatives": [],
+    "locations": "p008, p011, p022–p023",
+    "comment": "I enskilda satser kan ”förmågan att föreställa sig” vara klarare. p008, p011, p022–p023."
+  },
+  {
+    "latin": "sensatio; Empfindung",
+    "svenska": "förnimmelse",
+    "alternatives": [],
+    "locations": "p006 not b, p008, p023–p024",
+    "comment": "Ofrivillig påverkan respektive sinnesinnehåll; inte samma ord som erfarenhet. p006 not b, p008, p023–p024."
+  },
+  {
+    "latin": "perceptio; Wahrnehmung",
+    "svenska": "varseblivning",
+    "alternatives": [],
+    "locations": "p009–p010, p018, p023",
+    "comment": "Använd ”uppfattning” när latinets verb kräver det, men håll den tekniska nominaltermen stabil. p009–p010, p018, p023."
+  },
+  {
+    "latin": "experientia; Erfahrung",
+    "svenska": "erfarenhet",
+    "alternatives": [],
+    "locations": "p007 not b, p018, p023",
+    "comment": "Skilj från en enskild förnimmelse eller varseblivning. p007 not b, p018, p023."
+  },
+  {
+    "latin": "intellectus",
+    "svenska": "förstånd",
+    "alternatives": [],
+    "locations": "p006 not b, p011 not g, p015, p024",
+    "comment": "Inte ”intelligens”; motsatsen till sinnlighet i den relevanta analysen. p006 not b, p011 not g, p015, p024."
+  },
+  {
+    "latin": "conceptus / notio",
+    "svenska": "begrepp",
+    "alternatives": [],
+    "locations": "p005, p016–p020",
+    "comment": "Notio kan behöva ”föreställning” i lösare bruk; avgör genom satsens funktion. Tvinga inte in rubrikens generiska conceptus i den senare snäva betydelsen. p005, p016–p020."
+  },
+  {
+    "latin": "conceptus generalis / discursivus",
+    "svenska": "allmänt / diskursivt begrepp",
+    "alternatives": [],
+    "locations": "p016–p018",
+    "comment": "Gemensamma kännetecken hos flera objekt; uttrycklig kontrast till tiden som en enda åskådning. p016–p018."
+  },
+  {
+    "latin": "notæ",
+    "svenska": "kännetecken",
+    "alternatives": [],
+    "locations": "p016",
+    "comment": "Begreppets bestämningar, inte fotnoter. p016."
+  },
+  {
+    "latin": "materia",
+    "svenska": "materia, förklarat som innehåll",
+    "alternatives": [],
+    "locations": "p005–p008",
+    "comment": "Bevara form–materia-paret vid första förklaringen. I statyexemplet avses faktiskt material; i sinnligheten det givna innehållet. p005–p008."
+  },
+  {
+    "latin": "forma",
+    "svenska": "form",
+    "alternatives": [],
+    "locations": "p005, p008–p009, p023–p024",
+    "comment": "Anger villkoret för ordningen, inte bara yttre gestalt. p005, p008–p009, p023–p024."
+  },
+  {
+    "latin": "phænomenon",
+    "svenska": "framträdelse",
+    "alternatives": [],
+    "locations": "p007 not b, p008–p009",
+    "comment": "Välj denna term konsekvent i den filosofiska utläggningen. ”Fenomen” kan anges i en termnot. Inte automatiskt illusion eller inbillning. p007 not b, p008–p009."
+  },
+  {
+    "latin": "tempus; Zeit",
+    "svenska": "tid",
+    "alternatives": [],
+    "locations": "p016–p017",
+    "comment": "”Tider” kan avse avgränsade historiska perioder; det hävdas inte att flera separata tider finns. p016–p017."
+  },
+  {
+    "latin": "spatium; Raum",
+    "svenska": "rum",
+    "alternatives": [],
+    "locations": "p008, p011–p013, p023",
+    "comment": "Inte rymden i astronomisk mening. p008, p011–p013, p023."
+  },
+  {
+    "latin": "duratio",
+    "svenska": "varaktighet",
+    "alternatives": [],
+    "locations": "p018",
+    "comment": "Gör inte definitionen cirkulär genom att översätta både tempus och duratio med tid. p018."
+  },
+  {
+    "latin": "simultaneitas",
+    "svenska": "samtidighet",
+    "alternatives": [],
+    "locations": "p019, p021",
+    "comment": "Bevara eller kommentera författarens ursäkt för den ”barbariska” latinska termen. p019, p021."
+  },
+  {
+    "latin": "successio; succedentia",
+    "svenska": "succession / tidsföljd; det som följer på vartannat",
+    "alternatives": [],
+    "locations": "p018–p022",
+    "comment": "Tiden själv sägs inte succedera; föränderliga saker gör det i tiden. p018–p022."
+  },
+  {
+    "latin": "motus",
+    "svenska": "rörelse",
+    "alternatives": [],
+    "locations": "p020 not c, p019–p021",
+    "comment": "Särskilt rörelse som platsförändring. Motus i den retoriska frasen om filosofiska strider i p020 not c kan kräva ”uppståndelse”. p019–p021."
+  },
+  {
+    "latin": "mutatio",
+    "svenska": "förändring",
+    "alternatives": [],
+    "locations": "p008, p019–p020, p024",
+    "comment": "Den vidare kategorin; rörelse är en särskild förändring. p008, p019–p020, p024."
+  },
+  {
+    "latin": "quantitas / quantum",
+    "svenska": "storhet",
+    "alternatives": [],
+    "locations": "p011–p012",
+    "comment": "Undvik att förvandla tiden till antal eller mängd diskreta enheter. p011–p012."
+  },
+  {
+    "latin": "infinitum; indefinitum; finitum indeterminabile",
+    "svenska": "oändligt; obestämt; ändligt vars gränser inte kan bestämmas",
+    "alternatives": [],
+    "locations": "p011–p012",
+    "comment": "Tre uttryck som måste förbli åtskilda eftersom det senare alternativet avvisas. p011–p012."
+  },
+  {
+    "latin": "continuum / continuitas",
+    "svenska": "kontinuerligt / kontinuitet",
+    "alternatives": [],
+    "locations": "p012–p014",
+    "comment": "Utan tidsligt mellanrum mellan angränsande delar. Inte bara ”pågående”. p012–p014."
+  },
+  {
+    "latin": "in infinitum dividuum / divisibilitas",
+    "svenska": "delbart i oändlighet / delbarhet",
+    "alternatives": [],
+    "locations": "p013–p016",
+    "comment": "Skilj obegränsad möjlighet till delning från att redan ha ett faktiskt oändligt antal framställda delar. p013–p016."
+  },
+  {
+    "latin": "momenta; puncta; limites",
+    "svenska": "ögonblick; punkter; gränser",
+    "alternatives": [],
+    "locations": "p012–p015",
+    "comment": "Ögonblicken är gränser mellan tidsintervall, inte tidens minsta beståndsdelar. p012–p015."
+  },
+  {
+    "latin": "compositum reale / ideale",
+    "svenska": "reell / ideal sammansättning",
+    "alternatives": [],
+    "locations": "p015–p016",
+    "comment": "Förklara vid behov ”sammansatt av i sig föreliggande delar” respektive ”genom vår avgränsning”. Ideal betyder här inte föredömlig. p015–p016."
+  },
+  {
+    "latin": "a priori; ex anticipatione",
+    "svenska": "a priori",
+    "alternatives": [],
+    "locations": "p009, p011, p021, p023 not k",
+    "comment": "Ex anticipatione kan återges ”a priori” i den tekniska argumentationen; inte förutsägelse. p009, p011, p021, p023 not k."
+  },
+  {
+    "latin": "objectivum sensu arctiori; subjectivum",
+    "svenska": "objektivt i snävare mening; subjektivt",
+    "alternatives": [],
+    "locations": "p022",
+    "comment": "Texten definierar motsatsen genom tingen i sig respektive vår föreställningsförmåga. Inte motsatsen sann/falsk eller offentlig/privat. p022."
+  },
+  {
+    "latin": "phantasia; Einbildungskraft",
+    "svenska": "inbillningskraft, ibland fantasi",
+    "alternatives": [],
+    "locations": "p010, p012–p013, p017",
+    "comment": "Teknisk förmåga i Kantcitatet; ”fantasi” kan vara ledigare i exemplen där man föreställer sig gårdagens förflyttning eller en elefant. p010, p012–p013, p017."
+  },
+  {
+    "latin": "Synthesis der Productiven Einbildungskraft",
+    "svenska": "den produktiva inbillningskraftens syntes",
+    "alternatives": [],
+    "locations": "p013 not l",
+    "comment": "Bevara frasens tekniska sammanhang och citatstatus. p013 not l."
+  },
+  {
+    "latin": "Noumena",
+    "svenska": "noumena, vid behov förståndsföremål i termnot",
+    "alternatives": [],
+    "locations": "p015",
+    "comment": "Här främst som Eberhards påstådda enkla element, vilka avhandlingen kritiserar. Översätt inte till ”ting i sig” överallt utan prövning. p015."
+  }
+]

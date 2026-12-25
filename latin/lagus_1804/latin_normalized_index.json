@@ -1,0 +1,285 @@
+[
+  {
+    "id": "L1804-TIT",
+    "facsimile_pages": [
+      "p001"
+    ],
+    "printed_pages": []
+  },
+  {
+    "id": "L1804-DED",
+    "facsimile_pages": [
+      "p002",
+      "p003",
+      "p004"
+    ],
+    "printed_pages": []
+  },
+  {
+    "id": "L1804-P01",
+    "facsimile_pages": [
+      "p005",
+      "p006",
+      "p007",
+      "p008"
+    ],
+    "printed_pages": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "id": "L1804-P02",
+    "facsimile_pages": [
+      "p008",
+      "p009"
+    ],
+    "printed_pages": [
+      "4",
+      "5"
+    ]
+  },
+  {
+    "id": "L1804-P03",
+    "facsimile_pages": [
+      "p009",
+      "p010"
+    ],
+    "printed_pages": [
+      "5",
+      "6"
+    ]
+  },
+  {
+    "id": "L1804-P04",
+    "facsimile_pages": [
+      "p010"
+    ],
+    "printed_pages": [
+      "6"
+    ]
+  },
+  {
+    "id": "L1804-P05",
+    "facsimile_pages": [
+      "p011",
+      "p012"
+    ],
+    "printed_pages": [
+      "7",
+      "8"
+    ]
+  },
+  {
+    "id": "L1804-P06",
+    "facsimile_pages": [
+      "p012",
+      "p013",
+      "p014"
+    ],
+    "printed_pages": [
+      "8",
+      "9",
+      "10"
+    ]
+  },
+  {
+    "id": "L1804-P07",
+    "facsimile_pages": [
+      "p014",
+      "p015",
+      "p016"
+    ],
+    "printed_pages": [
+      "10",
+      "11",
+      "12"
+    ]
+  },
+  {
+    "id": "L1804-P08",
+    "facsimile_pages": [
+      "p016",
+      "p017"
+    ],
+    "printed_pages": [
+      "12",
+      "13"
+    ]
+  },
+  {
+    "id": "L1804-P09",
+    "facsimile_pages": [
+      "p017",
+      "p018"
+    ],
+    "printed_pages": [
+      "13",
+      "14"
+    ]
+  },
+  {
+    "id": "L1804-P10",
+    "facsimile_pages": [
+      "p018"
+    ],
+    "printed_pages": [
+      "14"
+    ]
+  },
+  {
+    "id": "L1804-P11",
+    "facsimile_pages": [
+      "p018",
+      "p019",
+      "p020",
+      "p021"
+    ],
+    "printed_pages": [
+      "14",
+      "15",
+      "16",
+      "17"
+    ]
+  },
+  {
+    "id": "L1804-P12",
+    "facsimile_pages": [
+      "p021",
+      "p022"
+    ],
+    "printed_pages": [
+      "17",
+      "18"
+    ]
+  },
+  {
+    "id": "L1804-P13",
+    "facsimile_pages": [
+      "p022",
+      "p023",
+      "p024"
+    ],
+    "printed_pages": [
+      "18",
+      "19",
+      "20"
+    ]
+  },
+  {
+    "id": "L1804-Na",
+    "facsimile_pages": [
+      "p005",
+      "p006",
+      "p007"
+    ],
+    "printed_pages": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "id": "L1804-Nc",
+    "facsimile_pages": [
+      "p008",
+      "p009",
+      "p010"
+    ],
+    "printed_pages": [
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "id": "L1804-Ng",
+    "facsimile_pages": [
+      "p010",
+      "p011"
+    ],
+    "printed_pages": [
+      "6",
+      "7"
+    ]
+  },
+  {
+    "id": "L1804-Ni",
+    "facsimile_pages": [
+      "p012",
+      "p013"
+    ],
+    "printed_pages": [
+      "8",
+      "9"
+    ]
+  },
+  {
+    "id": "L1804-Nm",
+    "facsimile_pages": [
+      "p014"
+    ],
+    "printed_pages": [
+      "10"
+    ]
+  },
+  {
+    "id": "L1804-Nn",
+    "facsimile_pages": [
+      "p015",
+      "p016",
+      "p018"
+    ],
+    "printed_pages": [
+      "11",
+      "12",
+      "14"
+    ]
+  },
+  {
+    "id": "L1804-Nz",
+    "facsimile_pages": [
+      "p019",
+      "p020"
+    ],
+    "printed_pages": [
+      "15",
+      "16"
+    ]
+  },
+  {
+    "id": "L1804-Nb",
+    "facsimile_pages": [
+      "p020"
+    ],
+    "printed_pages": [
+      "16"
+    ]
+  },
+  {
+    "id": "L1804-Nd",
+    "facsimile_pages": [
+      "p021",
+      "p022"
+    ],
+    "printed_pages": [
+      "17",
+      "18"
+    ]
+  },
+  {
+    "id": "L1804-Nh",
+    "facsimile_pages": [
+      "p022",
+      "p023",
+      "p024"
+    ],
+    "printed_pages": [
+      "18",
+      "19",
+      "20"
+    ]
+  }
+]

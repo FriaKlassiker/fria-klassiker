@@ -1,0 +1,58 @@
+[
+  {
+    "id": "H1730-DED2-Q01",
+    "passage_id": "H1730-DED2",
+    "anchor": "hctenus",
+    "issue": "Trycket har ”hctenus”, sannolikt för hactenus, hittills.",
+    "proposal": "Läs hactenus; översättningen följer denna läsning."
+  },
+  {
+    "id": "H1730-N1-Q01",
+    "passage_id": "H1730-N1",
+    "anchor": "lib. VI. Ep. 96.",
+    "issue": "Plinius brev om Curianus står i moderna utgåvor som V.1. Trycket hänvisar till VI.96.",
+    "proposal": "Bevara hänvisningen och undersök vilken utgåva som använts."
+  },
+  {
+    "id": "H1730-N1-Q02",
+    "passage_id": "H1730-N1",
+    "anchor": "Rict. in disp.",
+    "issue": "Upplösningen Richter är en gissning av förkortningen Rict.",
+    "proposal": "Identifiera disputationen under Guhling i Wittenberg."
+  },
+  {
+    "id": "H1730-N2-Q01",
+    "passage_id": "H1730-N2",
+    "anchor": "Phil. Ecl. Rat. p. b.",
+    "issue": "Trycket har ”p. b.”, troligen för p. I (del I).",
+    "proposal": "Kontrollera mot Syrbius Institutiones philosophiae rationalis eclecticae."
+  },
+  {
+    "id": "H1730-P05b-Q01",
+    "passage_id": "H1730-P05b",
+    "anchor": "conscientia redamante",
+    "issue": "Trycket har redamante (”återälskande”), troligt tryckfel för reclamante (”protesterande”).",
+    "proposal": "Läs reclamante; formeln conscientia reclamante är gängse."
+  },
+  {
+    "id": "H1730-P07b-Q01",
+    "passage_id": "H1730-P07b",
+    "anchor": "λογομαχίας",
+    "issue": "Bokstäverna i mitten är svagt tryckta.",
+    "proposal": "Läsningen λογομαχίας är rimlig i sammanhanget men bör jämföras med ett annat exemplar."
+  },
+  {
+    "id": "H1730-P09-Q01",
+    "passage_id": "H1730-P09",
+    "anchor": "πολυθύλλητον",
+    "issue": "Trycket saknar ρ; avsett är πολυθρύλλητον, ”mycket omtalat”.",
+    "proposal": "Läs πολυθρύλλητον."
+  },
+  {
+    "id": "H1730-GR1-Q01",
+    "passage_id": "H1730-GR1",
+    "anchor": "Aldrig af wet",
+    "issue": "Arbetsbasens ”Aldrig” ger dålig mening. Antitesen till ”ung uti år” talar för ”Åldrig af wet”, gammal i fråga om vett.",
+    "proposal": "Läs Åldrig; kontrollera frakturens begynnelsebokstav mot Doriaexemplaret."
+  }
+]

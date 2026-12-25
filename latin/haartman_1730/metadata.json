@@ -1,0 +1,50 @@
+{
+  "work_id": "haartman_1730",
+  "pilot_id": "007",
+  "original_title": "De præjudiciis, dissertatio philosophica",
+  "title_swedish": "Om fördomar. Filosofisk avhandling",
+  "roles_in_swedish": "Johan Haartman, preses; Jacob Sirelius, respondent",
+  "date_as_printed": "12 juni 1730",
+  "source_file": "07_Haartman_1730_De_praejudiciis.pdf",
+  "source_sha256": "ffa69952b3b8b228c9e112a4df58b683ab8265769844e1dd0f6039a90a426af6",
+  "other_digitization": "Finlands nationalbibliotek / Doria: https://urn.fi/urn:nbn:fi:fv-12206",
+  "source_type": "Originalfaksimil (PDF)",
+  "version": "0.1",
+  "date": "2026-12-24",
+  "transcription_verification": "Q0: två OCR-läsningar jämförda med sidbilderna med AI-stöd; ej slutkorrekturläst",
+  "translation_verification": "Q0: reviderad mot latinet av Claude Opus 5.6; mänsklig slutgranskning återstår",
+  "translation_process": [
+    {
+      "step": "utkast",
+      "model": "gemma3:27b (Ollama)"
+    },
+    {
+      "step": "revision mot latinet, kommentarer och argumentanalys",
+      "model": "Claude Opus 5.6 (Anthropic)"
+    },
+    {
+      "step": "mänsklig slutgranskning",
+      "status": "återstår"
+    }
+  ],
+  "scope": "25 passager, 4428 svenska ord, 32 kommentarer, 33 begrepp, 14 argument",
+  "rights": "Originaltrycket är fritt från upphovsrätt. Transkription, översättning och redaktionella kommentarer publiceras som öppen arbetsutgåva (v0.1, Q0).",
+  "counts": {
+    "passages": 25,
+    "translation_commentaries": 32,
+    "terminology_records": 33,
+    "argument_records": 14,
+    "open_readings": 8,
+    "reading_notes": 27,
+    "swedish_words": 4428,
+    "document_pages": 22
+  },
+  "editorial_conventions": [
+    "Praejudicium återges i § II med förhandsavgörande, dom eller fördom beroende på den juridiska eller filosofiska betydelsen.",
+    "Intellectus återges med förstånd, ratio med förnuft, mens och animus med sinne eller själ efter sammanhanget.",
+    "Originalets noter är samlade i egna passager efter respektive paragraf och har beteckningen H-N.",
+    "Textnära översättning, läsutgåva och kommenterad version bygger på samma svenska grundtext.",
+    "Originalets svenska dikter och dedikationer återges med försiktigt moderniserad stavning; den ursprungliga stavningen finns i källtexten.",
+    "Titelbladets preses och respondent redovisas som roller. De avgör inte vem som skrev texten."
+  ]
+}

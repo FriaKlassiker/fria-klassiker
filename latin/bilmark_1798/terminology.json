@@ -1,0 +1,198 @@
+[
+  {
+    "latin": "honestum",
+    "svenska": "det moraliskt rätta; hedervärdhet / rättskaffenhet",
+    "alternatives": [],
+    "locations": "§§ I–IX, § II",
+    "comment": "Huvudterm i titel och §§ I–IX; i § II uttryckligen likställt med moraliter bonum (med tyngdpunkt på den handlande). Undvik platt 'ärlighet'."
+  },
+  {
+    "latin": "utilitas publica",
+    "svenska": "allmän nytta; allmännytta",
+    "alternatives": [],
+    "locations": "§§ III–IX, § III",
+    "comment": "Huvudterm i titel och §§ III–IX; i § III definierat som att främja allas eller de flestas fördelar utan andras skada. Skilj från skenbar eller kortsiktig statsfördel."
+  },
+  {
+    "latin": "collisio",
+    "svenska": "kollision; plikt- eller lagkonflikt",
+    "alternatives": [],
+    "locations": "§ I",
+    "comment": "Lånat från fysiken (§ I: två fasta kroppars sammanstötning) till moralfilosofin om två naturlagars motstridighet i tillämpningen. Enligt § I alltid blott skenbar (tantummodo apparens)."
+  },
+  {
+    "latin": "Lex Naturalis / Jus Naturale",
+    "svenska": "naturlagen / naturrätten",
+    "alternatives": [],
+    "locations": "§§ I–II, V, IX",
+    "comment": "Normativ grund i §§ I–II, V, IX; behåll naturrättslig terminologi snarare än modern fysikalisk 'naturlag'."
+  },
+  {
+    "latin": "vim obligandi / obligatio",
+    "svenska": "förpliktande kraft / förpliktelse",
+    "alternatives": [],
+    "locations": "§§ I–IV",
+    "comment": "Central i §§ I–IV; vid kollision vilar den svagare lagens förpliktande kraft tillfälligt (interea cesset, suspendatur) men utplånas inte."
+  },
+  {
+    "latin": "officium",
+    "svenska": "plikt; åliggande",
+    "alternatives": [],
+    "locations": "§§ I, III, VIII, IX",
+    "comment": "Plikter som kan kollidera i tillämpningen (§§ I, III, VIII, IX); även i boktiteln De officiis (Cicero)."
+  },
+  {
+    "latin": "moraliter bonum",
+    "svenska": "det moraliskt goda",
+    "alternatives": [],
+    "locations": "§ II",
+    "comment": "I § II satt i nära par med honestum: det förra avser själva handlingen, det senare den handlande."
+  },
+  {
+    "latin": "motiva",
+    "svenska": "bevekelsegrunder; skäl",
+    "alternatives": [],
+    "locations": "§§ I, II, III",
+    "comment": "Avgörande i §§ I, II, III: den förnuftige väljer det som stöds av tyngre bevekelsegrunder (gravioribus motivis). Undvik anakronistisk psykologisering."
+  },
+  {
+    "latin": "intentio / media / finis / effectus",
+    "svenska": "avsikt / medel / ändamål / verkan",
+    "alternatives": [],
+    "locations": "§ II, §§ IV, VIII, IX",
+    "comment": "De fem momenten vid moralisk bedömning av en handling (§ II, tillsammans med motiva) och i kritiken mot att helga dåliga medel med goda ändamål (§§ IV, VIII, IX)."
+  },
+  {
+    "latin": "felicitas (publica / privata)",
+    "svenska": "lycksalighet; välfärd (allmän / enskild)",
+    "alternatives": [],
+    "locations": "§§ II, III, IV",
+    "comment": "Wolffiansk och 1700-talsmoralfilosofisk målterm (§§ II, III, IV); inte bara kortvarig känslomässig 'lycka'."
+  },
+  {
+    "latin": "commoditas / commoda",
+    "svenska": "gagnelighet; förmån / fördelar",
+    "alternatives": [],
+    "locations": "§§ III, IV, V, § IV",
+    "comment": "Det yttre gagn som hör till utilitas (§§ III, IV, V); utan grund i honestum blir den intet värd (§ IV)."
+  },
+  {
+    "latin": "salus publica / salus patriæ",
+    "svenska": "statens väl; det allmänna bästa / fosterlandets räddning",
+    "alternatives": [],
+    "locations": "§§ III och V",
+    "comment": "Politisk formel i §§ III och V (bl.a. salus publica suprema lex och Machiavelli-citatet)."
+  },
+  {
+    "latin": "Ratio Status",
+    "svenska": "statsräson (el. statsnytta)",
+    "alternatives": [],
+    "locations": "§ V",
+    "comment": "Teknisk statsrättslig term i § V (kursiverad i originalet); motståndarna ser den som 'de offentliga angelägenheternas äkta vågskål' och som undantag från naturlagen."
+  },
+  {
+    "latin": "prudentia",
+    "svenska": "klokhet; statsklokhet",
+    "alternatives": [],
+    "locations": "§ V",
+    "comment": "Positiv politisk dygd i § V: följer sanningens ljus likt solen och skiljs skarpt från list."
+  },
+  {
+    "latin": "astutia / calliditas",
+    "svenska": "list / slughet (förslagenhet)",
+    "alternatives": [],
+    "locations": "§ V",
+    "comment": "Negativa motpoler till prudentia i § V; calliditas liknas vid ett irrbloss (ignis fatuus) som förleder ut på fördärvliga avvägar (devia)."
+  },
+  {
+    "latin": "sensus moralis",
+    "svenska": "det moraliska sinnet",
+    "alternatives": [],
+    "locations": "§ IV",
+    "comment": "Specifik 1700-talsterm i § IV (per ipsum sensum moralem, ställt bredvid per cultam rationem, 'odlat förnuft')."
+  },
+  {
+    "latin": "Jus Gentium (sanum Gentium jus)",
+    "svenska": "folkrätten (en sund folkrätt)",
+    "alternatives": [],
+    "locations": "§ IV",
+    "comment": "Mellanstatlig rättsordning i § IV, som binder nationerna samman och rasar om allmännyttan sätts över honestum."
+  },
+  {
+    "latin": "fœdera / pacta",
+    "svenska": "fördrag / avtal",
+    "alternatives": [],
+    "locations": "§§ IV–V",
+    "comment": "Mellanstatliga och rättsliga förbindelser i §§ IV–V, beseglade med 'evighetens sigill' (sigillo perpetuitatis)."
+  },
+  {
+    "latin": "status Hobbesianus",
+    "svenska": "det hobbesianska naturtillståndet",
+    "alternatives": [],
+    "locations": "§ V",
+    "comment": "§ V: allas krig mot alla (bellum omnium in omnes), som texten kallar en fingerad hypotes som hotar att bli verklig om fördrag bryts av statsnytta."
+  },
+  {
+    "latin": "Supremum Numen / Summus Monarcha",
+    "svenska": "det högsta väsendet / den högste härskaren (Gud)",
+    "alternatives": [],
+    "locations": "§§ I, IV, V",
+    "comment": "Teologisk-naturrättslig grund för honestum i §§ I, IV, V; människans beroende av Gud grundar den högsta förpliktelsen."
+  },
+  {
+    "latin": "Politici",
+    "svenska": "statsmän; politiska skriftställare",
+    "alternatives": [],
+    "locations": "§§ III och V o",
+    "comment": "I §§ III och V om dem som töjer begreppet utilitas publica eller hånar akademiska skäl som verklighetsfrämmande."
+  },
+  {
+    "latin": "arcanum dominationis / arcanum politicum",
+    "svenska": "härskarkonst (hemlig maktstrategi) / politisk hemlighet",
+    "alternatives": [],
+    "locations": "§ III o, § VII o",
+    "comment": "§ III om forntida makthavares sätt att vinna medborgarna; § VII om Themistokles hemliga plan mot Spartas flotta."
+  },
+  {
+    "latin": "perduellio",
+    "svenska": "högförräderi",
+    "alternatives": [],
+    "locations": "§ VIII o",
+    "comment": "Teknisk romerskrättslig term i § VIII om Miltiades försök att få sina kolleger att riva bron och förråda perserkungen."
+  },
+  {
+    "latin": "fides (salva fide / Græcam fidem)",
+    "svenska": "tro och heder; trohetslöfte (bevarad trohet / 'grekisk trohet')",
+    "alternatives": [],
+    "locations": "§§ VI, VIII",
+    "comment": "§§ VI, VIII: Camillus seger salva fide; Græcam prodidit fidem är en nedsättande antik kliché för opålitlighet."
+  },
+  {
+    "latin": "epicrisis",
+    "svenska": "kritisk bedömning; slutomdöme",
+    "alternatives": [],
+    "locations": "§ VIII o",
+    "comment": "§ VIII om Cornelius Nepos moraliska omdöme över Miltiades handling."
+  },
+  {
+    "latin": "canon (Moralistarum canon)",
+    "svenska": "grundregel; moralfilosofisk princip",
+    "alternatives": [],
+    "locations": "§ VIII",
+    "comment": "§ VIII: Non facienda sunt mala, ut inde eveniant bona ('man får inte göra det onda för att gott ska komma därav')."
+  },
+  {
+    "latin": "album calculum mereri",
+    "svenska": "förtjäna gillande (eg. en vit röststen)",
+    "alternatives": [],
+    "locations": "§ IX o",
+    "comment": "Antik domstols- och röstningsmetafor i § IX om Zopyrus självstympning; bevara gärna bilden eller förklara i kommentar."
+  },
+  {
+    "latin": "stratagema / facinus",
+    "svenska": "krigslist / illdåd (grov ogärning)",
+    "alternatives": [],
+    "locations": "§ IX o",
+    "comment": "§ IX om Zopyrus plan mot Babylon: även om krigslistens ändamål kallas gott, var medlet ett grovt illdåd (gravissimum facinus) som strider mot naturlagen."
+  }
+]

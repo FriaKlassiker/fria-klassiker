@@ -1,0 +1,17 @@
+{
+  "work_id": "09_Lagus_1804_Kant_De_tempore_I",
+  "short_name": "Lagus 1804",
+  "swedish_title": "Immanuel Kants lära om tiden, I. Metafysisk utredning",
+  "underlag_version": "Fria_Klassiker_Fyra_Oversattningsunderlag_v0.1",
+  "gemma_md_sha256": "4c7e87947eb5a8e04d17e36bb90f786259554712261af689264a914c1795f1a1",
+  "arbetsbas_sha256": "d45b8352b820a9b15dc8284b138f70c414c98496bccbea13d8e2f4529fa12269",
+  "model": "gemma3:27b",
+  "ollama_digest": "6be2e2ba6843",
+  "temperature": 0.1,
+  "num_ctx": 32768,
+  "num_predict": 8192,
+  "chunks_total": 10,
+  "source_words_chunked": 4843,
+  "elapsed_sec": 2573.43,
+  "completed_at_utc": "2026-12-21T12:43:09.481304+00:00"
+}

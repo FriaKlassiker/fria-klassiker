@@ -1,0 +1,340 @@
+De præjudiciis, dissertatio philosophica
+Johan Haartman, preses; Jacob Sirelius, respondent. 12 juni 1730.
+Normaliserad latinsk lästext v0.1. Osäkra läsningar märks [?]; [sic: ] och [tr. ] anger tryckfel.
+
+[H1730-TIT · faksimil p001]
+J. J. S. A. F.
+De
+PRÆJUDICIIS
+DISSERTATIO PHILOSOPHICA,
+Qvam
+Consentiente Ampliss. Facult. Phil. in Regio
+ad Auram Lycæo
+Sub PRÆSIDIO
+VIRI Maxime Reverendi Domini
+M. JOHANNIS HAARTMAN,
+Profess. Phil. Theor. Regii ac Ordin.
+Candidorum examini modeste submittit,
+ALUMNUS REGIUS,
+JACOBUS SIRELIUS J. F.
+Austro-Finlandus,
+Die XII. Junii, loco horisque consuetis
+MDCCXXX.
+ABOÆ, Exc. JOH. KIÄMPE R. Acad. Typ.
+
+[H1730-DED1 · faksimil p002–p003]
+S:æ R:æ M:tis
+MAXIMÆ FIDEI VIRO
+Perillustri atque Generosissimo
+DOMINO,
+OLAO
+CEDERSTRÖM,
+SECRETARIO STATUS
+EMINENTISSIMO,
+Mæcenati Summo.
+
+S:æ R:æ M:tis
+MAXIMÆ FIDEI VIRO
+Perillustri ac Generosissimo BARONI
+& DOMINO,
+BRODERO
+de
+RÅLAMB,
+CHILIARCHÆ VEXILLI NOBILIS
+EXCELLENTISSIMO
+Domino Gratiosissimo.
+
+Perillustres atque Generosissimi
+DOMINI
+Mæcenates Summi
+
+Vos Domini Summi Borealis Lumina gentis,
+Deliciæ Phœbi, Musarum Celsaque Fulcra:
+Vestra quod hæc præsens videat levis atria charta,
+Nominum & insigni Vestrorum luce coruscat,
+Vestri jam quondam meruit placida aura Favoris,
+Tum mihi, tum patriæ domui bene præstita semper:
+
+Quam licet haud calamus, nec mens describere possit;
+Hanc tamen eternum grato sub pectore condam.
+Interea leni vultu, plenoque Favoris,
+VOS Domini Summi levidensis munera chartæ
+Excipite hæc, Vobis submissa mente dicata,
+Ac date Vos Faciles humili Vestroqve clienti.
+Sic mihi dum fervet juvenili in corpore sanguis,
+Vota Deo supplex Summo solennia reddam.
+Vivite Felices Domini jam vivite Summi!
+Vivite Vos Regno, Vestrisque in Nestoris annos!
+Tandem cum Vestræ veniet lux ultima vitæ,
+Carpite victores celestis gaudia Regni!
+
+PERILLUSTRIS VESTRÆ
+GENEROSITATIS
+Devotissimus ac humillimus
+Servus
+JACOBUS SIRELIUS.
+
+[H1730-DED2 · faksimil p004]
+VIRO Maxime Reverendo atque Celeberrimo
+DOMINO,
+Mag. JOHANNI HAARTMAN,
+Phil. Theor. PROFESSORI Regio, Consistorii utriusque ADSESSORI Gravissimo, Ecclesiarum ad Divam Mariam
+ANTISTITI longe Adcuratissimo, MÆCENATI ac PROMOTORI studiorum meorum OPTIMO.
+
+VIRO Admodum Reverendo ac Amplissimo
+DOMINO,
+Mag. GABRIELI HAARTMAN,
+PASTORI in Ingo longe Dignissimo,
+Adjacentisqve districtus PRÆPOSITO
+Adcuratissimo, NUTRITIO meo ut Propensissimo; ita PATRONO ac EVERGETÆ submissa animi reverentia ætatem colendo,
+
+QVod teneras has ingenii mei primitias Nominibus Vestris Mæcenates ac Patroni Optimi, inscribere, ac consecrare ausus sim, Vestra persvasit singularis benevolentia. Suscipite Mæcenates ac Patroni Benignissimi tenuas hasce pagellas sereno vultu, atque ut hctenus [?], ita post hac plusquam Paterno Vestro Favore me amplecti non dedignemini, qui quovis felicitatis voto semper ero.
+
+MAGNORUM NOMINUM VESTRORUM,
+Humillimus Cultor
+J. S.
+
+[H1730-DED3 · faksimil p005]
+Den Edle och Högachtade
+HERREN
+Her JACOB SCHOLT,
+Directeuren öfwer Tiäruhåfwen/
+Min Höggunstige Gynnare.
+
+HElt otacksam jag heta må/
+Om jag ej wiste wisa
+Min skyldighet; när jag kan få
+Herr Directeuren prisa.
+Ty mycket godt HAN ehrtedt har
+Min FADER jämte många/
+Then tid han uti Swergie war
+Stadd under flychten långa.
+Men nu hwad offer bär jag fram
+För en så gunstig HERRE?
+Thet är wäl blott ett pappers kram/
+Af rader störr' och smärre.
+
+Doch tager gunstigt up/ jag ber/
+Nu denna ringa gåfwa;
+Emedan jag än intet EHR
+En annan dristar låfwa.
+Jag önskar I må lefwa säll/
+I många frögde dagar;
+Tils Gud EHR wid EHR lefnadz qwäll
+Til ewig frögd uptager!
+
+Min Höggunstige Herr Directeurs
+Tienst-ödmiuke Tienare
+Jacob Sirelius,
+
+[H1730-DED4 · faksimil p006]
+Plurimum Reverendo atque Doctissimo
+D:no JACOBO SIRELIO,
+SACELLANO in Kimitto Emerito, PARENTI ut Optimo; ita quavis Filii reverentia æternum suspiciendo
+
+QVomodo pro meritis tollam Te laudibus unquam
+Dignis, non video, Mi venerande Pater,
+Tot quia sunt humili per Te bona præstita gnato,
+Sidera quot Cœlum, quot tenet atque Polus.
+Hæc igitur chartæ facili PATER aspice vultu
+Munera, submisse quæ Tibi dona fero.
+Sit licet incultum, sit vile, quod offero munus;
+Hoc tamen in signum suscipe ut officii.
+Interea cedant voto Tibi prospera cuncta,
+Sera dies vitæ; præsto sit usque salus!
+Ac tandem e terra cum Te Tua fata reducent,
+Ascendas felix dulcia Regna Poli!
+
+Honoratissimi Domini Parentis
+Filius officiis atque obsequiis
+obstrictissimus
+I. S.
+
+[H1730-P01 · faksimil p006–p007, tryckt s. 1–3]
+באלהים PROOEMIUM. §. I. QVam necessarium ac utile sit veritatis inqvisitori corruptæ mentis humanæ fontes atqve errorum origines investigare; vel ex hoc patet Poëtæ: Sincerum nisi vas quodcunque infundis, acescit: Mala enim mens ubi est, malus ibi est animus, nec rationem seqvitur. Hinc est, qvod ex ingenio etiam nostro non
+
+raro judicare soleamus. Mens ergo corrigenda est, si judicaturi in devia abripi nolumus. Qvemadmodum enim medicus corporis, si suo recte fungi velit munere, morborum naturam ac originem accurate explorare debet; Ita etiam Medico mentis incumbit, si veritatem attingat, ut non tantum morbos ac nævos suos, qvibus laborat, examinet sed etiam in origines eorum inquirat idque tanto diligentius, quanto animus corpore nobilior existit, quantoqve illius morbi sunt cognitu difficiliores. Hæc caussa est, quod etiam ego, redditurus rationem qualemcunque studiorum meorum, dissertationem de Præjudiciis omnium in animo errorum nascentium scaturiginibus ac fontibus in præsenti pro modulo ingenii ventilandam, fretus summi Numinis favore atque auxilio, susceperim; nullus dubitans, quin Benevole Lector, ut contendimus, Juveniles nostros ausus æqui bonique consulas.
+
+[H1730-P02a · faksimil p007–p008, tryckt s. 3–5]
+§. II. VOci præjudicii originem dedit verbum præjudicare quod idem est, ac antejudicare. Cujus acceptio apud diversos auctores est diversa. Ictis quandoque interlocutoriam denotat sententiam, quæ prius fertur, præliminariter scilicet, quam ad ipsum negotium sive caussam principalem procedere licet, indeque præjudicialis audit actio. Ita apud Plinium Curianus orabat, ut sibi donarent portionem suam, seque præjudicio juvarent [H-N01]: Aliquando ipsis significat sententiam a judice legitimo pronunciatam, quæ deinde pari in caussa judicaturis instar exempli inservire potest: Uti ex oratione Ciceronis pro Cluentio colligitur, qui duobus præjudiciis, uno in Scamandrum, altero in Fabritium eadem veneficii causa factis, Oppianicum damnatum esse demonstrat; dicitur alias præjudicatum. Interdum judicium notat injustum, ante causæ cognitionem latum, quod vel modo vel re injustum est, per synecd:
+
+Gen: Nam, qui statuit aliquid parte inaudita altera, justum licet statuerit, is injustus est. Cujusmodi præjudicium, dicimus domo allatum judicium, non ex rebus ipsis captum. Ab hoc præjudicio nos vult præcautos hocce Apostol. Obtestur [sic: Obtestor], ut hæc custodias sine Præjudicio χωρὶς προκρίματος [H-N02].
+
+[H1730-P02b · faksimil p008–p009, tryckt s. 5–7]
+Hæc ultima vocis acceptio proxime accedit ad eam, quæ in Scholis Philosophorum occurrit. Ad quorum mentem, præjudicium in significatu solenni semper pravum qvid & sinistrum indigitat sive adhibeatur in sensu latiori sive in strictori [H-N03]. In latiori, inqvam, cum præjudicii venit nomine, omne id, quod perceptionem mentis præcurrit debitam, sive per
+
+hoc veritatem attingamus, sive minus: qvandoqvidem statuimus verum esse quod verum est; falsum, quod falsum est; probabile, quod est probabile; minus probabile quod minus est nobis probabile, sed vel nullis, vel levioribus, quam par esset, adducti rationibus. In strictiori, quando præjudicium significet non quodvis temerarium ac præceps judicium, sed qvod simul est erroneum, & non tantum verum ut falsum, atque falsum ut verum apprehendit; sed ita etiam judicat sine prævio examine & maturo adhibito judico [sic: judicio]; unde etiam merito πρῶτον ψεῦδος nuncupari potest [H-N04]. Quæ ultima significatio hujus proprie
+
+est loci, & alias dicitur falsa præconcepta opinio.
+
+[H1730-N1 · faksimil p009, tryckt s. 7]
+[H-N01] lib. VI. Ep. 96. [?]
+
+[H-N02] 1. Tim. V. 21.
+
+[H-N03] Rotenb. Log. §. 2448.
+
+[H-N04] Rict. in disp. hab. Wittenb. sub. præs. Cl. Dni Guhling.
+
+[H1730-P03 · faksimil p009–p010, tryckt s. 7–10]
+§. III. HUjus præjudicii desideras definitionem; sed non facile dixerim, quæ sit commodissima omnium, ex pluribus, quæ occcurrunt [sic: occurrunt] apud Philosophos. D:no Claubergio Præjudicia sunt præcipitatæ opiniones, quæ ætatem maturam, usumque pleniorem rationis nostræ præcurrunt [H-N05]. D:no vero Hamelio praejudicium est anticipatum quoddam judicium ex sensuum impressione ortum [H-N06]. Quod hæ difinitiones minime
+
+nobis sufficere possint, satis patet: illa enim ad præcipitatas infantiæ nostræ opiniones tantum restringitur, antequam intellectus & judicium nobis potuerint maturescere; hæc vero, licet quoque ad provectioris ætatis judicia extendatur, ad ea tamen coarctatur tantum, quæ ex sensuum oriuntur impressionibus. D:no Christ. Thom. [H-N07] Præjudicia nihil aliud sunt, quam falsæ opiniones, quas veras esse absqve ratione sibi quis imaginatur, vel nimia credendi festinatione ab aliis, qvorum auctoritati confiderat, persuasus, vel ex impatientia & hanc secuta præcipitantia, seipsum decipiens. Verum ut cetera taceam, ex solius imaginationis usu perverso, non omnia profluunt præjudicia. Clariss. Syrbii hæc est præjudiciorum definitio: Præjudicia sunt errores temere concepti, aliorum errorum causæ [H-N08]. At licet qvædam præjudicia fateamur esse errores temere conceptos, quæ scilicet in [tr. iu] adultis ante debitum examen pervertunt judicium; omnia esse talia salva veritate dicere non possumus: E. G. falsas opiniones, quas juniores ante judicium vel ex nutricibus, vel ex matribus aliisque suscipimus; nec tantum præjudicia; sed etiam alii errores pariunt errores alios, ita ut unus errorum ex alio necessaria sæpe & evidenti conseqventia pendere === p011_pdf011_S ===
+
+possit. Clarissimo vero Grossero [H-N09] Præjudicium est falsa opinio de re aliqva, ante prævium ejus examen debitum in mente concepta. Quam tamen nec omnibus existimamus esse accommodam. Nobis Præjudicium est falsa de re aliqua opinio ante perceptionem debitam & rectum judicium mente concepta aliis etiam erroribus subministrans ansam.
+
+[H1730-N2 · faksimil p010, tryckt s. 10]
+[H-N05] Prol. Log. §. XXVII.
+
+[H-N06] Metaph. p. 503.
+
+[H-N07] introd. in Log. c. XIII. p. m. 267.
+
+[H-N08] Phil. Ecl. Rat. p. b. [?] cap. V. p. m. 80.
+
+[H-N09] Par. I. pag. 7. Phar. intell.
+
+[H1730-P04 · faksimil p010–p012, tryckt s. 10–12]
+§. IV. INqvisituri jam fontem omnium præjudiciorum proprium atque primum, deprehendemus,
+
+sine omni dubio esse intimam humanæ naturæ depravationem in primis factam parentibus, cujus Philosophus non cognoscit originem & causam, effectum tamen communis hujus mali, necesse est, cognoscat: imbecillitatem scilicet mentis humanæ, in rebus cognoscendis, earumque naturis rite exquirendis; maxime ubi difficiliores sunt inquisitu. Nescit enim quomodo & quare vel cohæreant inter se vel separandæ sint, nescit comparare inter se notiones, nescit servare ordinem. Ex quo non potest non cognitio mutilata, perversa, obscura, confusa, & quod pessimum, erronea existere, ut loquitur Joh. Fran:
+
+Gueil: in disp. de præjud. §. VII. p. 6.
+
+[H1730-P05a · faksimil p012, tryckt s. 12–13]
+§. V. SEd cui mentis facultati, intellectui an voluntati suam, inprimis præjudicia debeant originem, acriter disputatur inter Philosophos. Clarissimus Syrbius inter alios omnium Præjudiciorum primam & genuinam originem non tam in intellectu, quam voluntate quærendam esse docet [H-N10]. Etsi enim cuncta præjudicia ab intellectu formantur & concipiuntur proxime; præter ipsa tamen præjudicia nihil esse putat in eo, quod per se atque proprie præjudiciorum causa esse possit. Deinde tum demum
+
+existimat judicium a veritate aberrare, cum vel non satis attendit ad objectum suum, quod vitium ad solam pertinet voluntatem, ipso quidem judice. Tandem duabus præprimis rationibus nasci Præjudicia innuit; primo, si voluntas rationem præcipitet, nimiaque festinatione abripiat: deinde vero, si voluntas rationem studio quodam ab hoc fine alieno impediat, ut non tam de conformitate cogitationum laboret, quam ut huic studio, sive affectui suo faveant consentiantque omnes.
+
+[H1730-P05b · faksimil p012–p014, tryckt s. 13–17]
+Verum enimvero veniam precamur, si pace tanti viri aperuerimus rotunde, quid sentiamus in hoc puncto. Primum
+
+quidem, quod non videatur nobis absonum, si intellectus etiam cognoscat se ipsum in hoc suo imperfectionis status [sic: statu] suæ imbecillitatis [tr. imbecillitaris], ignorantiæque, atque hinc nati præjudicii esse causam. Quoties advertimus, qvod intellectus noster adeo jam existat imbecillis, ut licet voluntas voluerit, quo ille rectius facultatibus suis uteretur, id tamen sæpius & in omnibus præstare nequierit. Deinde licet vel ideo originem præjudiciorum in voluntate quærat Excellentissimus Syrbius, quia tum demum judicium aberret a veritate cum non satis attendat; in eo tamen fallitur, quod attentionem ad solam voluntatem pertinere dicat: quia
+
+attentionis actus atque operatio certe spectat & referri debet ad intellectum. Imperium vero, ut attentio fiat, ad voluntatem. Et tamen intellectus cum voluntate consentiente attentioni studens, sæpius aberrat in judicando, ut rectissime observavit Hilligerus in Inst. Log. [H-N11]. Præterea, licet concedamus, præjudicia nasci, si voluntas rationem præcipitet, nimiaque festinatione abripiat; ex hoc tamen omnia præjudicia velle derivare neque sensuum, neque imaginationis, quæque aliæ hominem circumstant, rationes admittunt. Nec denique sequitur; voluntas quoad conatum impedit intellectum, quodam a suo fine alieno affectu vel studio, ne de veritate
+
+invenienda sit sollicitus, sed de captanda favoris aura. Ergo intellectus semper voluntatis imperio succumbit. Detrectat intellectus non raro voluntatis imperium, ac boni instar consiliarii dehortatur, conscientia redamante [?]. Intellectu vero hoc suum officium intermittente ac negligente, in qvævis devia ruit voluntas, nec vera ut bona, sed mala sub ratione quadam boni expetit, suaque vi torrentis instar intellectum secum simul abripit, ut eum, undique oppugnatum, & domesticis suis, internisque morbis simul fatiscentem ad ferendum de re judicium, ab ipsius rei natura prorsus abhorrens cogat. Quod res est, ergo dicam, illos nempe rem acu tetigisse, qui veram Præjudiciorum causam in ipsa mentis imbecillitate, partim in intellectu, partim in voluntate simul ponendam existimarunt cum Clarissimo Hilligero [H-N12]: Cum omnia præjudicia ab utroqve animi motu, cogitandi, appetendique vitioso nasci, sit certissimum.
+
+[H1730-N3 · faksimil p014, tryckt s. 17]
+[H-N10] Phil. Rat. par. I. cap. V. §. XII.
+
+[H-N11] part. 1. Sect. II cap. III. §. III. p. m. 93
+
+[H-N12] ibidem.
+
+[H1730-P06 · faksimil p014–p015, tryckt s. 17–19]
+§. VI. AD specialiores præjudiciorum pertinent causas, partim amor sui perversus, cum negligentia & voluptate conjuncta, quæ non facile patiuntur, ut accuratæ rectæqve rerum
+
+trutinæ sese tradat, & quasi immergat; partim ambitio, per quam efferatus homo se suaque omnia excellenter extollit; reliquos præter se non contemnit modo, sed odit [tr. odir], quos imprimis videt, vel contraria suis, vel paria, vel meliora afferre: partim avaritia, cui dulcis amor lucri, aliarum rerum fastidium imponit: partim ira, odium, invidia &c. Sed de his talibus nobis prolixioribus esse non licet; conf. Rotenb. Clericum, auctorem artis cogitandi, Gueilingium aliosque. Quæ volumus & credimus libenter, & quæ sentimus ipsi, reliquos sentire, speramus. His forte suffulciuntur argumentandi modis hæc præjudicia: hoc honorem auget
+
+meum, ingeniique conservat laudem, ergo verum: hoc adversatur mihi, turbat quietem, obest voluptatibus, ergo falsum. Hunc amo, ergo verus; hunc odi, ergo falsus &c.
+
+[H1730-P07a · faksimil p015–p017, tryckt s. 19–22]
+§. VII. EX quibus forte jam patescit, quam incommode loquantur illi, qui præjudicia vel ab intellectu, vel voluntate male informatis dependere ajunt: Cum, ut ostensum est, certissimum sit, omnia Præjudicia ab utroque animi motu, cogitandi, appetendique vitioso simul nasci. Ideoque nec distingui possunt præjudicia in ea, quæ vel a præcipitantia vel affectibus oriuntur [H-N13]. Quandoquidem nullum
+
+præjudicium esse possit, quod non simul ex utroque hoc malo fonte manaverit. Non certe præjudicio laberetur intellectus, nisi eum voluntatis pravæ commotiones præcipitarent & anteverterent, ut loquitur D:nus Gueilingius: quæ etiam ratio obstat, quo minus queamus, cum quodam auctore, dicere: duo esse primaria præjudicia, quæ causa sint errorum omnium; alterum humanæ auctoritatis, alterum præcipitantiæ præjudicium: Vel cum D:no Syrbio, præjudicia esse vel præcipitantiæ vel proprietatis, vel auctoritatis humanæ; cum negari neqveat, præcipitantiam inesse omnibus præjudiciis, horumque esse proprium, in quarto modo, ut loqvuntur logici. Sed nec placet partitio præjudiciorum in voluptatis, ambitionis, ac avaritiæ: vel ex sola hac ratione; quoniam ea imperiti facile in eam adducuntur opinionem, ut errores, existiment, cunctos a perversitate appetitus proficisci; quod falsum esse, cuivis rem penitius examinanti liquet: non enim erraremus si cuncta sciremus [H-N14]. Commodius possent præjudicia forte dispesci ratione objecti in Theologica, Juridica, Medica, Philosophica; ratione durationis, in inveterata & recentius nata; ratione temporis in infantiæ, adolescentiæ, ætatis [tr. atatis] virilis & senilis præjudicia. Sed nec hæc formam attingunt. Quando alia sensuum, alia intellectus dicuntur quibusdam præjudicia: cum vel sensus male sunt dispositi, & bene licet dispositi; male tamen applicantur, vel intellectus citra sensus prave judicat; id tamen itidem, de objecto potius, qvod vel intellectuale est, vel sensuale, est intelligendum; cum sensus nec affirment, nec negent, neque ad illos pertineant proprie præjudicia; sed unice ad judicium & intellectum activum [H-N15].
+
+[H1730-P07b · faksimil p017–p018, tryckt s. 22–25]
+Optima videtur nobis divisio Auctoris Phari intellectus, qui ex conjunctione imbecillitatis utriusque facultatis mentis, Præjudicia, alia, a nimia confidentia, alia à nimia diffidentia derivat [H-N16]. Aut enim nimium confidimus nobis
+
+ipsis & felicis ingenii, judicii, memoriæ, aut etiam sensuum fiducia freti, philautiæ veneno imbuimur, &c. hinc oriuntur præjudicia, temeritatis, securitatis, impatientiæ, inventionis propriæ, status, ordinis, familiæ, nationis & patriæ, experimentorum particularium, terminorum non satis intellectorum, judiciorum fallacium, & quæ sunt plura: aut nimis confidimus aliis; eorumque auctoritate ac existimatione capti, quicquid statuerint, tanqvam ex tripode dictum omni dubitatione majus haurimus; hinc manant præjudicia auctoritatis, hausta ex hujus vel illius personæ nomine, fama, titulis, religione, moderatione, natione, vultu, ordine, societate [tr. socie ate] studiorum, vitæ genere, ætate, antiquitate, pietate, aliisque bonis moribus, nobilitate, divitiis, beneficiis, temperamento, industria, secta, præmiis, sententiæ novitate, plurimorumque in eam consensione, librorum caritate, titulis, magnitudine, methodo, splendore, pretio, stilo &c; aut nimis diffidimus nobis ipsis, ingenioque nostro; unde proficiscuntur præjudicia timoris, pudoris, obseqviositatis, ignaviæ & negligentiæ; aut diffidimus nimis aliis; unde derivantur præjudicia αὐτοδιδαχῆς, λογομαχίας [?], studii novaturiendi, electæ aut receptæ hypothetæseos [sic: hypotheseos], spiritus contradictorii, &
+
+tandem scepticismi: Neque tamen confidentia & diffidentia justo longius a sese invicem distrahantur; siqvidem confidentia in aliis fere semper cum diffidentia nostri conjuncta deprehenditur, & vice versa. Præjudiciorum namque horum hæc est natura, ut non semper unam tantum admittant divisionem, sed sæpius ita inter se cohæreant, ut ex diversis fontibus, ex confidentia & diffidentia erga nos, & alios simul proficiscantur, atque innumeros certe errores, teste experientia, progignant.
+
+[H1730-N4 · faksimil p018, tryckt s. 25]
+[H-N13] Auctor introd. ad Phil. Aul. cap. 6. §. 2.
+
+[H-N14] Introd. in Log. c. 13. p. m. 258.
+
+[H-N15] Syrb. instit. Phil. Rat. p. m. 89.
+
+[H-N16] Par. 1. pag. 7.
+
+[H1730-P08 · faksimil p019–p020, tryckt s. 26–28]
+§. VIII. COmes vero horum Præjudiciorum solet esse pertinacia; tanta quidem, ut excusare ea, quam excutere malimus. Id quod tum maxime contingit, si ea de qvibus præcipitata judicia tulimus, conditioni complexonis [sic: complexionis] nostræ, naturalique affectui magis conveniant, si cum sensibili aut vehementi delectatione sint conjuncta; aut si longo usu, & consvetudine in naturam nostram abiisse videantur: perinde ut gluten recens, primo applicatum, non nisi leviter adstringit, at postquam aliquamdiu hæsit, adeo arcte firmiterque connectit, ut quæ duæ sunt res, non nisi una esse videatur. Recte hinc Claubergius proponit [H-N17]: Studium conservandi ac propagandi se, & omnia sua, cuique homini a natura insitum efficit, ut opiniones suas non abdicare & rejicere, sed tueri, ac defendere, cumque aliis plurimis communicare gaudeat. Inde evenit, ut pro suis opinionibus [tr. opinionihus], quandoque etiam falsis, vel mortem subire parati sint nonnulli; unde quoque tantum quorundam in alios odium est, ut ad prodendas urbes, trucidandos principes, exterminandosque integros populos, magno nisu & ausu ferantur; hac solum de causa, quod hi suas opiniones non sequantur. Et quod in alio exponit loco [H-N18]: Certe sæpius contingit, ut ratio quidem aliter statuendum esse dictitet, ac olim judicavimus: at præjudicata opinio credulitatem nostram occupans, tanquam longo usu & familiaritatis jure sibi devinctam, obstrepit, atque ita quandoque obsistit, ut ne latum quidem unguem a consuetis recedamus. Insuper varios errores, falsasque opiniones præjudicia sequi videmus, ut adeo quiquid [sic: quicquid] ex erroribus & falsitatibus porro nascitur mali & periculi, ad hunc fontem referri debeat, & hunc si quis obstruere queat, omni errandi periculo immunis esse possit [H-N19].
+
+[H1730-N5 · faksimil p020, tryckt s. 28]
+[H-N17] Præf. Lib. de dub. Cart. §. 20.
+
+[H-N18] Ejusdem auct. proleg. in Log. c. 15. §. 39.
+
+[H-N19] Rötenb. Log. §. 2462.
+
+[H1730-P09 · faksimil p020–p022, tryckt s. 29–32]
+§. IX. QVo vero latius serpit hæc anteceptarum opinionum contagio, ac suo pestilentissimo tactu mentes quasi inficit nostras, nos a solida rerum cognitione abstinendo; eo cautius, diligentiusque nobis circumspiciendum, atque elaborandum est, ut non tantum his morbis liberemur; sed etiam posthac nobis cavere discamus. Huc facit maxime, Doctore Rötenb. in Log. [H-N20] si quoties oculis nostris obversantur aliorum, doctissimorum etiam virorum præjudicia, indeque cumulate manantes errores, toties reflexione quadam ad nos facta, eadem vel similia nobis accidere posse cogitemus; deinde si, quemadmodum in bello armilustrium sæpe institui solet; ita nos quoque circa judicia nostra idem præstemus, omnia scilicet, quæ de rebus huc usque incautius tulimus judicia, attenta perlustremus mente, & sub incudem quasi revocemus, certa ab incertis, vera a falsis, quanto fieri potest studio segregantes. Imprimis vero dubitatio sive suspensio judicii nostri, conjuncta cum fundamenti boni inquisitione, saluberrimi instar remedii, contra hanc mentis humanæ luem habetur. Non tamen illa perpetua quæ est apud scepticos; neque illa universalis, quæ contra Cartesium ejusque sectatores atro notatur lapillo; sed sobria ac moderata, quæ in dubiis casibus perceptionem mentis tamdiu suspendit, ac á conclusione removet, donec veritatem e latibulis quasi educat. Stulti enim est, omnia statim absque ullo discrimine credere juxta illud πολυθύλλητον [?]: Qui facile credit, facile decipitur. Sapiens vicissim non quidem de iis dubitat, quæ immediatam habent evidentiam; sed unice de rebus, primo intuitu obscuris, nec cognitu facilibus. Ante tamen omnia, cavendum, ne accidat nobis, quod Dominus Christ. Thomasius Cartesio accidisse notat: [H-N21] Qui, dum præjudicia evitare voluerit, ex nimio vitandi studio, in atrociores inciderit errores, non multum absimilis illi; qui magno nisu eqvum conscendens ex altero latere ab eodem iterum decidat. Hisce claudimus.
+
+Μόνῳ Θεῷ παντοκράτορι δόξα.
+
+[H1730-N6 · faksimil p022, tryckt s. 32]
+[H-N20] §. 2464.
+
+[H-N21] Introd. in Phil. Aul. cap. 6. §. 16. p. m. 124.
+
+[H1730-GR1 · faksimil p022, tryckt s. 32]
+Auctori & Respondenti
+PUlpita castalidum cum tentas scandere Frater,
+Et mentis vires ingeniique probas.
+Ex enimo [sic: animo] cupio, possis contingere metam,
+Ut peragas felix tempora fausta diu!
+Sangvine Proximus
+DANIEL SIRELIUS.
+Austro-Finlandus.
+
+Öfwer sin Wän och Landsman
+Herr JACOB SIRELIUS
+
+I lärde spår,
+Aldrig af wet,
+Ung uti åhr,
+Har han framtedt
+Prof af sin konst:
+Ty wet jag wist,
+At eij omsonst
+Blir, at han mist
+Sömnen hwar natt;
+At han til lön
+Äger sin skatt,
+Skal bli min bön!
+
+Til tienst betygat med litit
+eller
+Intet Rim.
+
+[H1730-GR2 · faksimil p023]
+Viro Juveni,
+Pereximio atque Eruditissimo
+Domino, JACOBO SIRELIO,
+Amico & Populari suo Honoratissimo.
+
+DUm Tu Sireli celsa de sede cathedræ
+Sectarum caussas, ac rerum nomina certis
+Eruis indiciis, vafrique sophismatis uncos,
+Et dubiis contorta plicis quæsita, parato
+Solvis judicio, ac specimen deponis acuti
+Ingenii, scandens prærupta cacumina Pindi;
+Sedulo Te Musis commonstras indigilasse [sic: invigilasse],
+Nec facilem passum, fugere irreparabile tempus
+Perge igitur studiis cœptis, ut pectore læto
+Propositam felix possis contingere metam!
+
+HENRICUS FLEEGE
+Gnatus sic optat ERICI.
+
+Eidem.
+MUsarum cœtus Australis gloria nostri,
+Sinceri cordis portio certa mei,
+Ausus dum mentis cæcæ sub Præsidis umbra
+Magni pertractas scamna per alta σοφῶν,
+
+Gratulor huic operi toto de pectore, & opto,
+Ut maneas Patrii gemma corusca soli!
+Johannis Näslind
+Austro-Finlandus,
+
+SOm jag nu märcker och ser, huru BROR til konster och heder
+Leder sig makliga fram; så önskar jag hiertlig och beder,
+At Ehr sediga flit, dygd, lärdom måtte belönas,
+Och I ändtliga må med en Himmels krona bekrönas!
+
+En trogen Broder
+Gabriel Sirelius,

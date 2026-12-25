@@ -1,0 +1,15 @@
+{
+  "work_id": "11_Bilmark_1798_Honestum_utilitas_publica",
+  "underlag_version": "v0.1",
+  "gemma_md_sha256": "0c79c5058f922e5a69c45d378e3b3d8d749742358a1f8afc29362c0d6ec42b53",
+  "arbetsbas_sha256": "b1c1b64da5eb49dbe3f2f3ee3e253f25968fc2273c6d865a3f0ddd86b9b69192",
+  "model": "gemma3:27b",
+  "ollama_digest": "6be2e2ba6843",
+  "temperature": 0.1,
+  "num_ctx": 32768,
+  "num_predict": 8192,
+  "chunks_total": 6,
+  "source_words_chunked": 2883,
+  "elapsed_sec": 0.0,
+  "completed_at_utc": "2026-12-24T21:12:51.081038+00:00"
+}

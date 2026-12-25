@@ -1,0 +1,1071 @@
+{
+  "work_id": "09_Lagus_1804_Kant_De_tempore_I",
+  "split_pages": 24,
+  "runtime_ppocrv6_s": 0.0,
+  "runtime_catmus_s": 0.0,
+  "inter_model_char_diff_pct": 2.7,
+  "inter_model_word_diff_pct": 11.96,
+  "ppocrv6_long_s_count": 214,
+  "catmus_long_s_count": 0,
+  "top_disagreeing_pages": [
+    {
+      "page": "p014_pdf008_L",
+      "char_diff_pct": 11.17,
+      "word_diff_pct": 30.47,
+      "pp_words": 217,
+      "cat_words": 256
+    },
+    {
+      "page": "p021_pdf011_R",
+      "char_diff_pct": 6.13,
+      "word_diff_pct": 19.07,
+      "pp_words": 221,
+      "cat_words": 236
+    },
+    {
+      "page": "p002_pdf002_L",
+      "char_diff_pct": 5.08,
+      "word_diff_pct": 20.69,
+      "pp_words": 55,
+      "cat_words": 58
+    },
+    {
+      "page": "p023_pdf012_R",
+      "char_diff_pct": 5.05,
+      "word_diff_pct": 23.85,
+      "pp_words": 249,
+      "cat_words": 260
+    },
+    {
+      "page": "p009_pdf005_R",
+      "char_diff_pct": 3.51,
+      "word_diff_pct": 14.29,
+      "pp_words": 194,
+      "cat_words": 203
+    },
+    {
+      "page": "p019_pdf010_R",
+      "char_diff_pct": 3.13,
+      "word_diff_pct": 13.64,
+      "pp_words": 259,
+      "cat_words": 264
+    },
+    {
+      "page": "p003_pdf002_R",
+      "char_diff_pct": 2.9,
+      "word_diff_pct": 12.5,
+      "pp_words": 112,
+      "cat_words": 112
+    },
+    {
+      "page": "p001_pdf001_S",
+      "char_diff_pct": 2.88,
+      "word_diff_pct": 11.11,
+      "pp_words": 54,
+      "cat_words": 54
+    }
+  ],
+  "total_word_disagreements": 293,
+  "word_disagreements": [
+    {
+      "page": "p001_pdf001_S",
+      "ppocrv6": "all akt 14",
+      "catmus": "4c a4ta 4"
+    },
+    {
+      "page": "p001_pdf001_S",
+      "ppocrv6": "proponit",
+      "catmus": "propontt"
+    },
+    {
+      "page": "p001_pdf001_S",
+      "ppocrv6": "mdccciu",
+      "catmus": "mdcccik"
+    },
+    {
+      "page": "p002_pdf002_L",
+      "ppocrv6": "mai tem summa",
+      "catmus": "maitem summae"
+    },
+    {
+      "page": "p002_pdf002_L",
+      "ppocrv6": "aboensis",
+      "catmus": "aroensis"
+    },
+    {
+      "page": "p002_pdf002_L",
+      "ppocrv6": "regiorum",
+      "catmus": "reciorum"
+    },
+    {
+      "page": "p002_pdf002_L",
+      "ppocrv6": "equiti",
+      "catmus": "equrti"
+    },
+    {
+      "page": "p003_pdf002_R",
+      "ppocrv6": "kongl",
+      "catmus": "rongl"
+    },
+    {
+      "page": "p003_pdf002_R",
+      "ppocrv6": "reinh",
+      "catmus": "resnh"
+    },
+    {
+      "page": "p003_pdf002_R",
+      "ppocrv6": "afsigt",
+      "catmus": "affigt"
+    },
+    {
+      "page": "p003_pdf002_R",
+      "ppocrv6": "kanner",
+      "catmus": "hanner"
+    },
+    {
+      "page": "p003_pdf002_R",
+      "ppocrv6": "onskade",
+      "catmus": "onshade"
+    },
+    {
+      "page": "p003_pdf002_R",
+      "ppocrv6": "kunna",
+      "catmus": "hunna"
+    },
+    {
+      "page": "p003_pdf002_R",
+      "ppocrv6": "uirdnadsfull erkansla",
+      "catmus": "uerdnadsfull erhansla"
+    },
+    {
+      "page": "p003_pdf002_R",
+      "ppocrv6": "astadkomma",
+      "catmus": "astadhomma"
+    },
+    {
+      "page": "p003_pdf002_R",
+      "ppocrv6": "sasom",
+      "catmus": "fofom"
+    },
+    {
+      "page": "p003_pdf002_R",
+      "ppocrv6": "tackfamhet",
+      "catmus": "tachfamhet"
+    },
+    {
+      "page": "p003_pdf002_R",
+      "ppocrv6": "stadse",
+      "catmus": "siudse"
+    },
+    {
+      "page": "p003_pdf002_R",
+      "ppocrv6": "odmiukaste",
+      "catmus": "gamiulaste"
+    },
+    {
+      "page": "p004_pdf003_L",
+      "ppocrv6": "att med",
+      "catmus": "ate mad"
+    },
+    {
+      "page": "p005_pdf003_R",
+      "ppocrv6": "metapbysica",
+      "catmus": "metapbyfica"
+    },
+    {
+      "page": "p005_pdf003_R",
+      "ppocrv6": "gua",
+      "catmus": "gu2"
+    },
+    {
+      "page": "p005_pdf003_R",
+      "ppocrv6": "uern",
+      "catmus": "ueru"
+    },
+    {
+      "page": "p005_pdf003_R",
+      "ppocrv6": "imman",
+      "catmus": "iiman"
+    },
+    {
+      "page": "p005_pdf003_R",
+      "ppocrv6": "ie1802",
+      "catmus": "ienae 1802"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "ppocrv6": "cohoerent",
+      "catmus": "cohaerent"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "ppocrv6": "ipfius",
+      "catmus": "ipsius"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "ppocrv6": "ich u i",
+      "catmus": "ichu 3"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "ppocrv6": "darstell",
+      "catmus": "dorstell"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "ppocrv6": "fiehtischen",
+      "catmus": "ficbtiscben"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "ppocrv6": "ingeniosissimus",
+      "catmus": "ingeniosisfimus"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "ppocrv6": "sensibus",
+      "catmus": "fensibus"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "ppocrv6": "ipsius",
+      "catmus": "iplius"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "ppocrv6": "explosum",
+      "catmus": "xplofum"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "ppocrv6": "arbitrium",
+      "catmus": "ar bitrium"
+    },
+    {
+      "page": "p007_pdf004_R",
+      "ppocrv6": "23 1",
+      "catmus": "3"
+    },
+    {
+      "page": "p007_pdf004_R",
+      "ppocrv6": "sereno",
+      "catmus": "fereno"
+    },
+    {
+      "page": "p007_pdf004_R",
+      "ppocrv6": "lemque",
+      "catmus": "demque"
+    },
+    {
+      "page": "p007_pdf004_R",
+      "ppocrv6": "eundem pioducere",
+      "catmus": "cundem ptoducere"
+    },
+    {
+      "page": "p007_pdf004_R",
+      "ppocrv6": "necessitatem",
+      "catmus": "neceslitatem"
+    },
+    {
+      "page": "p007_pdf004_R",
+      "ppocrv6": "necessitatem",
+      "catmus": "necesfitatem"
+    },
+    {
+      "page": "p007_pdf004_R",
+      "ppocrv6": "possit",
+      "catmus": "posfit"
+    },
+    {
+      "page": "p007_pdf004_R",
+      "ppocrv6": "philosopho",
+      "catmus": "philofopho"
+    },
+    {
+      "page": "p007_pdf004_R",
+      "ppocrv6": "absolutam",
+      "catmus": "abfolutam"
+    },
+    {
+      "page": "p007_pdf004_R",
+      "ppocrv6": "praef",
+      "catmus": "prael"
+    },
+    {
+      "page": "p008_pdf005_L",
+      "ppocrv6": "repraefentandi",
+      "catmus": "reprafentandi"
+    },
+    {
+      "page": "p008_pdf005_L",
+      "ppocrv6": "quodam",
+      "catmus": "quodanr"
+    },
+    {
+      "page": "p008_pdf005_L",
+      "ppocrv6": "simulque",
+      "catmus": "fimulque"
+    },
+    {
+      "page": "p008_pdf005_L",
+      "ppocrv6": "fensus",
+      "catmus": "fenfus"
+    },
+    {
+      "page": "p008_pdf005_L",
+      "ppocrv6": "uersatur",
+      "catmus": "uerfatur"
+    },
+    {
+      "page": "p008_pdf005_L",
+      "ppocrv6": "sensus",
+      "catmus": "senfus"
+    },
+    {
+      "page": "p008_pdf005_L",
+      "ppocrv6": "sit",
+      "catmus": "fit"
+    },
+    {
+      "page": "p008_pdf005_L",
+      "ppocrv6": "nisi",
+      "catmus": "nifi"
+    },
+    {
+      "page": "p008_pdf005_L",
+      "ppocrv6": "repraesentari",
+      "catmus": "repraefentari"
+    },
+    {
+      "page": "p008_pdf005_L",
+      "ppocrv6": "prufung",
+      "catmus": "prisfung"
+    },
+    {
+      "page": "p008_pdf005_L",
+      "ppocrv6": "kantischen krit",
+      "catmus": "rantischen rrit"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "ppocrv6": "uniuersalis",
+      "catmus": "uniuerfalis"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "ppocrv6": "ipsius repraesentatio",
+      "catmus": "ipfius repraefentatio"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "ppocrv6": "necessaria",
+      "catmus": "necesfaria"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "ppocrv6": "peruersam",
+      "catmus": "peruerfam"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "ppocrv6": "sine",
+      "catmus": "fine"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "ppocrv6": "repraesentationem",
+      "catmus": "repraefentationem"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "ppocrv6": "sensationibus",
+      "catmus": "senfationibus"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "ppocrv6": "stobaei",
+      "catmus": "stobei"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "ppocrv6": "pby",
+      "catmus": "pbyl"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "ppocrv6": "uernunft",
+      "catmus": "pernunft"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "ppocrv6": "riga",
+      "catmus": "rigae"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "ppocrv6": "kant pbilof",
+      "catmus": "mant philof"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "ppocrv6": "1787",
+      "catmus": "1782"
+    },
+    {
+      "page": "p010_pdf006_L",
+      "ppocrv6": "constat",
+      "catmus": "conftat"
+    },
+    {
+      "page": "p010_pdf006_L",
+      "ppocrv6": "absentiam",
+      "catmus": "abfentiam"
+    },
+    {
+      "page": "p010_pdf006_L",
+      "ppocrv6": "inuersum",
+      "catmus": "inuerfum"
+    },
+    {
+      "page": "p010_pdf006_L",
+      "ppocrv6": "deserere",
+      "catmus": "deferere"
+    },
+    {
+      "page": "p010_pdf006_L",
+      "ppocrv6": "reuersura",
+      "catmus": "reuerfura"
+    },
+    {
+      "page": "p010_pdf006_L",
+      "ppocrv6": "hesiodo",
+      "catmus": "hesiopo"
+    },
+    {
+      "page": "p010_pdf006_L",
+      "ppocrv6": "ipsiusque",
+      "catmus": "ipfiusque"
+    },
+    {
+      "page": "p010_pdf006_L",
+      "ppocrv6": "uersari",
+      "catmus": "uerfari"
+    },
+    {
+      "page": "p010_pdf006_L",
+      "ppocrv6": "tem",
+      "catmus": "temi"
+    },
+    {
+      "page": "p010_pdf006_L",
+      "ppocrv6": "schultz pruf",
+      "catmus": "schuiyz pref"
+    },
+    {
+      "page": "p010_pdf006_L",
+      "ppocrv6": "pensitatis",
+      "catmus": "penfitatis"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "ppocrv6": "repraesentatio mullis",
+      "catmus": "repraefentatio nullis"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "ppocrv6": "circumscripta",
+      "catmus": "cireumscripta"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "ppocrv6": "secundum se",
+      "catmus": "fecandum fe"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "ppocrv6": "obseruandum",
+      "catmus": "obferuandum"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "ppocrv6": "ipsos",
+      "catmus": "ipfos"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "ppocrv6": "insit",
+      "catmus": "infit"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "ppocrv6": "praete",
+      "catmus": "praeter"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "ppocrv6": "leibnitii",
+      "catmus": "leibniti"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "ppocrv6": "repraesentatione",
+      "catmus": "repraefentatione"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "ppocrv6": "quae",
+      "catmus": "que"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "ppocrv6": "senfualitati",
+      "catmus": "fenfualitati"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "ppocrv6": "sensualitatem",
+      "catmus": "senfualitatem"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "ppocrv6": "repraesentatio",
+      "catmus": "repr aefentatio"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "ppocrv6": "ga sendi",
+      "catmus": "gaisendi"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "ppocrv6": "i p 323",
+      "catmus": "l p 325"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "ppocrv6": "simulque",
+      "catmus": "fimulque"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "ppocrv6": "uexo",
+      "catmus": "uero"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "ppocrv6": "ipsum",
+      "catmus": "ipfum"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "ppocrv6": "semper",
+      "catmus": "femper"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "ppocrv6": "futurum",
+      "catmus": "futirum"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "ppocrv6": "pbilosopbiska",
+      "catmus": "philosopbista"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "ppocrv6": "ups",
+      "catmus": "upf"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "ppocrv6": "367",
+      "catmus": "567"
+    },
+    {
+      "page": "p013_pdf007_R",
+      "ppocrv6": "succedentes",
+      "catmus": "fuccedentes"
+    },
+    {
+      "page": "p013_pdf007_R",
+      "ppocrv6": "mensem",
+      "catmus": "menfem"
+    },
+    {
+      "page": "p013_pdf007_R",
+      "ppocrv6": "succedentis",
+      "catmus": "fuccedentis"
+    },
+    {
+      "page": "p013_pdf007_R",
+      "ppocrv6": "seil",
+      "catmus": "scil"
+    },
+    {
+      "page": "p013_pdf007_R",
+      "ppocrv6": "circumscripta considerantur",
+      "catmus": "circumfcripta confiderantur"
+    },
+    {
+      "page": "p013_pdf007_R",
+      "ppocrv6": "dispesei",
+      "catmus": "dispesci"
+    },
+    {
+      "page": "p013_pdf007_R",
+      "ppocrv6": "suos",
+      "catmus": "fuos"
+    },
+    {
+      "page": "p013_pdf007_R",
+      "ppocrv6": "sic",
+      "catmus": "fic"
+    },
+    {
+      "page": "p013_pdf007_R",
+      "ppocrv6": "absolute",
+      "catmus": "abfolute"
+    },
+    {
+      "page": "p013_pdf007_R",
+      "ppocrv6": "da1 dergleiehen grossen",
+      "catmus": "da4 dergleichen grosfen"
+    },
+    {
+      "page": "p013_pdf007_R",
+      "ppocrv6": "fliessende",
+      "catmus": "riessende"
+    },
+    {
+      "page": "p013_pdf007_R",
+      "ppocrv6": "besonders",
+      "catmus": "befonders"
+    },
+    {
+      "page": "p014_pdf008_L",
+      "ppocrv6": "ipsa",
+      "catmus": "ipfa"
+    },
+    {
+      "page": "p014_pdf008_L",
+      "ppocrv6": "infinitum",
+      "catmus": "insinitum"
+    },
+    {
+      "page": "p014_pdf008_L",
+      "ppocrv6": "uidesis",
+      "catmus": "uidefis"
+    },
+    {
+      "page": "p014_pdf008_L",
+      "ppocrv6": "oftenditur",
+      "catmus": "ostenditur"
+    },
+    {
+      "page": "p014_pdf008_L",
+      "ppocrv6": "absu",
+      "catmus": "ablu"
+    },
+    {
+      "page": "p014_pdf008_L",
+      "ppocrv6": "iqq",
+      "catmus": "1qq"
+    },
+    {
+      "page": "p014_pdf008_L",
+      "ppocrv6": "lip",
+      "catmus": "lipl"
+    },
+    {
+      "page": "p014_pdf008_L",
+      "ppocrv6": "ipli uisum",
+      "catmus": "ipui uifum"
+    },
+    {
+      "page": "p014_pdf008_L",
+      "ppocrv6": "reprehensos",
+      "catmus": "reprehenfos"
+    },
+    {
+      "page": "p014_pdf008_L",
+      "ppocrv6": "disceslisse",
+      "catmus": "discesliffe"
+    },
+    {
+      "page": "p014_pdf008_L",
+      "ppocrv6": "infinitam temporis diuisibilitatem",
+      "catmus": "infimtam temporis diuifibilitatem"
+    },
+    {
+      "page": "p014_pdf008_L",
+      "ppocrv6": "statui",
+      "catmus": "ftatui"
+    },
+    {
+      "page": "p014_pdf008_L",
+      "ppocrv6": "luculentissime uero hoc",
+      "catmus": "luculentisfime uerohoc"
+    },
+    {
+      "page": "p014_pdf008_L",
+      "ppocrv6": "uii",
+      "catmus": "ull"
+    },
+    {
+      "page": "p014_pdf008_L",
+      "ppocrv6": "diuisionem",
+      "catmus": "diuifionem"
+    },
+    {
+      "page": "p014_pdf008_L",
+      "ppocrv6": "sed",
+      "catmus": "fed"
+    },
+    {
+      "page": "p014_pdf008_L",
+      "ppocrv6": "luit",
+      "catmus": "uoluit"
+    },
+    {
+      "page": "p014_pdf008_L",
+      "ppocrv6": "gesch",
+      "catmus": "geschi"
+    },
+    {
+      "page": "p014_pdf008_L",
+      "ppocrv6": "pbilof",
+      "catmus": "philos"
+    },
+    {
+      "page": "p014_pdf008_L",
+      "ppocrv6": "iii",
+      "catmus": "ill"
+    },
+    {
+      "page": "p014_pdf008_L",
+      "ppocrv6": "leipz 1201",
+      "catmus": "leipz1201"
+    },
+    {
+      "page": "p014_pdf008_L",
+      "ppocrv6": "et c xiu",
+      "catmus": "ct c xu"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "ppocrv6": "compositum",
+      "catmus": "compostam"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "ppocrv6": "indiuisum",
+      "catmus": "indiuifum"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "ppocrv6": "semper",
+      "catmus": "femper"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "ppocrv6": "fensualitatis",
+      "catmus": "fenfualitatis"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "ppocrv6": "subiicit",
+      "catmus": "subiieit"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "ppocrv6": "sunt",
+      "catmus": "funt"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "ppocrv6": "prorsus",
+      "catmus": "prorfus"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "ppocrv6": "repraesentationum",
+      "catmus": "repraefentationum"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "ppocrv6": "sunt",
+      "catmus": "funt"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "ppocrv6": "sed",
+      "catmus": "fed"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "ppocrv6": "comba pn",
+      "catmus": "comb2 pon"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "ppocrv6": "eberhards pbilo",
+      "catmus": "enerriards pbilat"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "ppocrv6": "sq 9",
+      "catmus": "fq 7"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "ppocrv6": "34 99",
+      "catmus": "54 iqq"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "ppocrv6": "ausc",
+      "catmus": "aukc"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "ppocrv6": "simplicibus",
+      "catmus": "fimplicibus"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "ppocrv6": "compositas",
+      "catmus": "compofitas"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "ppocrv6": "supponit",
+      "catmus": "fupponit"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "ppocrv6": "funt",
+      "catmus": "sunt"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "ppocrv6": "repraesentatio",
+      "catmus": "repraefentatio"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "ppocrv6": "sed",
+      "catmus": "fed"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "ppocrv6": "suo",
+      "catmus": "fuo"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "ppocrv6": "semet",
+      "catmus": "femet"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "ppocrv6": "praedicati",
+      "catmus": "praedieati"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "ppocrv6": "funt",
+      "catmus": "sunt"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "ppocrv6": "insinito",
+      "catmus": "infinito"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "ppocrv6": "worterb",
+      "catmus": "warterb"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "ppocrv6": "pbil",
+      "catmus": "bbil"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "ppocrv6": "i a",
+      "catmus": "la"
+    },
+    {
+      "page": "p017_pdf009_R",
+      "ppocrv6": "certam",
+      "catmus": "eertam"
+    },
+    {
+      "page": "p017_pdf009_R",
+      "ppocrv6": "seriem",
+      "catmus": "feriem"
+    },
+    {
+      "page": "p017_pdf009_R",
+      "ppocrv6": "sed",
+      "catmus": "fed"
+    },
+    {
+      "page": "p017_pdf009_R",
+      "ppocrv6": "tempocis",
+      "catmus": "temposis"
+    },
+    {
+      "page": "p017_pdf009_R",
+      "ppocrv6": "comprehensum",
+      "catmus": "comprehenfum"
+    },
+    {
+      "page": "p017_pdf009_R",
+      "ppocrv6": "fingillatim",
+      "catmus": "singillatim"
+    },
+    {
+      "page": "p017_pdf009_R",
+      "ppocrv6": "necesse",
+      "catmus": "neceffe"
+    },
+    {
+      "page": "p017_pdf009_R",
+      "ppocrv6": "possis",
+      "catmus": "posfis"
+    },
+    {
+      "page": "p017_pdf009_R",
+      "ppocrv6": "ipsius",
+      "catmus": "ipfius"
+    },
+    {
+      "page": "p017_pdf009_R",
+      "ppocrv6": "possit",
+      "catmus": "posfit"
+    },
+    {
+      "page": "p018_pdf010_L",
+      "ppocrv6": "experientia",
+      "catmus": "ex perientia"
+    },
+    {
+      "page": "p018_pdf010_L",
+      "ppocrv6": "posse",
+      "catmus": "posfe"
+    },
+    {
+      "page": "p018_pdf010_L",
+      "ppocrv6": "repraesentatio",
+      "catmus": "repraefentatio"
+    },
+    {
+      "page": "p018_pdf010_L",
+      "ppocrv6": "necessario",
+      "catmus": "necesfario"
+    },
+    {
+      "page": "p018_pdf010_L",
+      "ppocrv6": "fensus",
+      "catmus": "senfus"
+    },
+    {
+      "page": "p018_pdf010_L",
+      "ppocrv6": "repraesentare",
+      "catmus": "repraefentare"
+    },
+    {
+      "page": "p018_pdf010_L",
+      "ppocrv6": "repraesentationem",
+      "catmus": "repraefentationem"
+    },
+    {
+      "page": "p018_pdf010_L",
+      "ppocrv6": "successionem",
+      "catmus": "fuccessionem"
+    },
+    {
+      "page": "p018_pdf010_L",
+      "ppocrv6": "succedunt",
+      "catmus": "suecedunt"
+    },
+    {
+      "page": "p018_pdf010_L",
+      "ppocrv6": "ipsas",
+      "catmus": "ipfas"
+    },
+    {
+      "page": "p018_pdf010_L",
+      "ppocrv6": "bosset",
+      "catmus": "bosser"
+    },
+    {
+      "page": "p019_pdf010_R",
+      "ppocrv6": "succesfionis",
+      "catmus": "fuccesfionis"
+    },
+    {
+      "page": "p019_pdf010_R",
+      "ppocrv6": "sit",
+      "catmus": "fit"
+    },
+    {
+      "page": "p019_pdf010_R",
+      "ppocrv6": "abfolutum",
+      "catmus": "absolutum"
+    },
+    {
+      "page": "p019_pdf010_R",
+      "ppocrv6": "stobaei",
+      "catmus": "srobaei"
+    },
+    {
+      "page": "p019_pdf010_R",
+      "ppocrv6": "uii",
+      "catmus": "uil"
+    },
+    {
+      "page": "p019_pdf010_R",
+      "ppocrv6": "477 cfr",
+      "catmus": "477cfr"
+    },
+    {
+      "page": "p019_pdf010_R",
+      "ppocrv6": "pbilos",
+      "catmus": "pbilof"
+    },
+    {
+      "page": "p019_pdf010_R",
+      "ppocrv6": "pbilos",
+      "catmus": "philos"
+    },
+    {
+      "page": "p019_pdf010_R",
+      "ppocrv6": "crit",
+      "catmus": "grit"
+    },
+    {
+      "page": "p019_pdf010_R",
+      "ppocrv6": "succestione",
+      "catmus": "successione"
+    },
+    {
+      "page": "p019_pdf010_R",
+      "ppocrv6": "schultz",
+      "catmus": "scrultz"
+    },
+    {
+      "page": "p019_pdf010_R",
+      "ppocrv6": "plutarch",
+      "catmus": "plutarcii"
+    },
+    {
+      "page": "p019_pdf010_R",
+      "ppocrv6": "fenserit",
+      "catmus": "senferit"
+    }
+  ]
+}

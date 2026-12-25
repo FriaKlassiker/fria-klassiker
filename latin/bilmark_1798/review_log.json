@@ -1,0 +1,30 @@
+{
+  "work_id": "bilmark_1798",
+  "source_coverage": {
+    "passed": true,
+    "passages": 18,
+    "note": "Passagerna delar den latinska arbetsbasen utan luckor eller överlapp. Det bevisar inte att varje ord är rätt översatt."
+  },
+  "stages": [
+    {
+      "stage": "transkription",
+      "status": "två OCR-modeller, jämförda med faksimil"
+    },
+    {
+      "stage": "utkast",
+      "status": "Gemma 3 27B; ej publiceringsgodkänt"
+    },
+    {
+      "stage": "AI-revision",
+      "status": "genomförd av Claude Opus 5.6, 2026-12-24"
+    },
+    {
+      "stage": "mänsklig slutgranskning",
+      "status": "återstår"
+    },
+    {
+      "stage": "extern fackgranskning",
+      "status": "ej utförd"
+    }
+  ]
+}

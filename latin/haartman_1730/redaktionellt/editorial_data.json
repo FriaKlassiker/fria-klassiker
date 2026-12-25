@@ -1,0 +1,23 @@
+{
+  "pilot_id": "007",
+  "title_swedish": "Om fördomar",
+  "title_latin": "De præjudiciis, dissertatio philosophica",
+  "roles": "Johan Haartman, preses; Jacob Sirelius, respondent",
+  "date_printed": "12 juni 1730",
+  "date_edition": "2026-12-24",
+  "introduction": [
+    "Avhandlingen undersöker vad en fördom är, varifrån fördomar kommer och hur man blir av med dem. Den skiljer mellan fördom i vid mening, ett omdöme utan tillräckliga skäl även om det råkar vara sant, och i snäv mening, ett falskt sådant omdöme (§ II), och prövar fem samtida definitioner innan den ger sin egen (§ III).",
+    "Kärnan är § V, en kritik av Syrbius tes att fördomarna kommer ur viljan. Avhandlingen svarar att uppmärksamhetens akt tillhör förståndet och bara befallningen till uppmärksamhet viljan; därför kräver varje fördom en svaghet i båda. Ur detta följer kritiken av gängse indelningar i § VII.",
+    "Botemedlet i § IX är ett måttfullt tvivel, avgränsat mot både skeptikerna och Descartes. Texten är ett tidigt exempel från Åbo på den upplysningsdebatt om fördomar som Thomasius inledde.",
+    "Underlaget är originalfaksimilen och en latinsk arbetsbas som bygger på två oberoende OCR-läsningar, jämförda med sidbilderna. Ett första svenskt utkast gjordes med Gemma 3 27B. Det innehöll utelämnade och omkastade satser, och texten har därför reviderats i grunden mot latinet, mening för mening, av Claude Opus 5.6 (Anthropic). Utkastet är bevarat oförändrat i mappen redaktionellt/gemma_utkast.",
+    "Kommentarer, argumentanalyser och rubriker är redaktionella tillägg av samma modell. Uppgifter om andra författare i kommentarerna är inte kollationerade mot de citerade verken. Mänsklig slutgranskning återstår."
+  ],
+  "conventions": [
+    "Praejudicium återges i § II med förhandsavgörande, dom eller fördom beroende på den juridiska eller filosofiska betydelsen.",
+    "Intellectus återges med förstånd, ratio med förnuft, mens och animus med sinne eller själ efter sammanhanget.",
+    "Originalets noter är samlade i egna passager efter respektive paragraf och har beteckningen H-N.",
+    "Textnära översättning, läsutgåva och kommenterad version bygger på samma svenska grundtext.",
+    "Originalets svenska dikter och dedikationer återges med försiktigt moderniserad stavning; den ursprungliga stavningen finns i källtexten.",
+    "Titelbladets preses och respondent redovisas som roller. De avgör inte vem som skrev texten."
+  ]
+}

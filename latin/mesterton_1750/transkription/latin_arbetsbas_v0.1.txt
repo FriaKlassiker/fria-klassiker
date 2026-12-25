@@ -1,0 +1,162 @@
+ARBETSBAS FÖR ÖVERSÄTTNING, v0.1, 2026-12-21
+Verk: Carolus Mesterton (preses) / Carolus Jerfvelin (respondent), Specimen academicum de syncretismo philosophico, Åbo 1750 (16 juni 1750, tryckare Joh. Kæmpe).
+Status: preliminär bildkontrollerad arbetsbas för översättning (16 av 16 sidor visuellt kontrollerade mot pages_split/*.jpg, med 2x-detaljbeskärning för svåra fraktur- och antikvatecken). Inte en färdig diplomatisk eller textkritisk utgåva.
+Normalisering: långt ſ återges som s; säkra radavstavningar inom sida har sammanfogats; kustoder, arksignaturer, tryckta sidtal (flyttade till sidhuvudet) och prydnadslister/vinjetter har avlägsnats ur löptexten; radslutscitattecken i Bajerus-citatet på p015_pdf008_R har avlägsnats från ordsluten och ersatts med tydlig citatmarkering. Æ/æ, Œ/œ, & och äldre svensk/latinsk stavning (inkl. originalets tryckformer såsom Revereudissimo, JERFVELIM., ödwiukt, Cpitains, färläna, änskar, Syncrerismi, Cnristiano, exipiunt, acerescere, Antonius Aschalonita i § V, vexisse/vexit, expres, corcordiæ) har bevarats. Ord som delas över sidgräns har kvar bindestreck vid sidslutet och ska sammanfogas vid översättning. Verket har inga tryckta fotnoter; källhänvisningar står löpande i brödtexten. Markörer inom hakparentes är redaktionella och ska inte översättas som originaltext.
+
+=== p001_pdf001_S ===
+[REDAKTION: Titelblad; handskriven samlingssiffra "9" uppe t.h. och biblioteksstämpel nedtill ingår ej i verktexten.]
+Q. B. V.
+SPECIMEN ACADEMICUM
+DE
+SYNCRETISMO
+PHILOSOPHICO,
+QVOD
+CUM CONSENSU AMPLIS. FACULT. PHILOS. IN REGIA
+AD AURAM ACADEMIA
+PRÆSIDE,
+MAG. CAROLO
+MESTERTON
+LOG. & METAPH. PROFESSORE REG. & ORDIN.
+Facult. Philos. h. t. Decano
+PUBLICO BONORUM EXAMINI SUBMITTIT
+CAROLUS JERFVELIN,
+BORGOA-NYLANDUS.
+In auditorio Acad. Aboëns. maximo
+ad diem XVI. Junii H. A. M. S. MDCCL.
+ABOÆ,
+Excud. JOH. KÆMPE, Reg. Acad. Typogr.
+
+=== p002_pdf002_L ===
+[REDAKTION: Onumrerad latinsk dedikation 1, till biskop Johan Nylander i Borgå.]
+S:æ R:æ M:tis
+MAGNÆ FIDEI VIRO,
+Revereudissimo Patri ac Domino,
+DN. JOHANNI
+NYLANDRO,
+Diœceseos Borgoênsis
+EPISCOPO
+Consistorii ibidem
+PRÆSIDI
+Gymnasii Scholarumqve
+EPHORO
+Eminentissimo Gravissimo Adcuratissimo
+MÆCENATI SUMMO.
+
+Opusculum hoc levidense, in grati animi testimonium, & submissæ venerationis documentum, ob insignem favorem, summa animi submissione, dat, dicat & consecrat
+
+REVERENDISSIMI NOMINIS TUI
+Humillimus Cliens
+CAROLUS JERFVELIM.
+
+=== p003_pdf002_R ===
+[REDAKTION: Onumrerad svensk dedikation 1 i fraktur, till kapten Gustaf Silfwerswahn.]
+Kongl. Maj:ts Tro-Tienare och Capitain wid Nylands
+Cavallerie Regemente
+Wählborne HERR
+GUSTAF SILFWERSWAHN,
+Höggunstige Gynnare.
+
+Änteligen framter sig den dagen på hwilken jag får tilfälle, at i liuset framhafwa och för Edra ögon Wälborne Herre, ställa den högachtning och wördnad, som hittils uti mit sine fördold legat. Eder har behagat Wälborne Herre, alt ifrån den tid jag hade äran at få wistas uti Edart förnäma hus, med besynnerlig Höggunst och ynnest mig omfamna; hwarföre jag ständigt både skal och bör wörda en sådan hög gunst, samt wid alla tilfällen wisa den högachtning mit inra hyser för en så stor Gynnare. I anseende hwartil jag ock fördristar mig at upoffra Eder Wälborne Herre, detta mit första Academiska arbete, ödwiukt anhållandes at det gunstigt må blifwa uptagit, och at samma höga gunst och ynnest som Wälborne Herrn härtils mig bewist, än framdeles må mig wederfaras. Hwaremot min innerliga önskan altid skal wara, det den Högsta måtte förunna Wälborne Herrn med hela förnäma Huset så mycken lyksalighet som mit inre ouphörligen af den Högsta skal utbedia.
+
+Wälborne Herr Cpitains
+Ödmiukaste tienare
+CAROLUS JERFVELIN.
+
+=== p004_pdf003_L ===
+[REDAKTION: Onumrerad latinsk dedikation 2, till komminister Andreas Herm. Gylling i Pargas, samt svensk dedikation 2 i fraktur, till handelsmannen Johan Wulfrat i Borgå.]
+Viro Perqvam Reverendo atqve Doctissimo,
+Dn. ANDREÆ HERM. GYLLING,
+Comministro in Pargas laudatissimo, Patrui loco colendo suspiciendo.
+
+Tibi Patrue honoratissime cui prolixe obstrictus sum ob multa favoris & benevolentiae documenta, primitias hasce qvalescunqve studiorum, in signum debitae observantiae, nec non spem ulterioris favoris cum calidissimo voto protua tuorumqve perenni incolumitate & flore devoveo.
+
+Nominis Tui
+Observantissimus cultor
+CAROLUS JERFVELIN.
+
+Handelsmannen uti Borgå, Högwälacktad
+Herr JOHAN WULFRAT,
+Min kiäresta Fader.
+
+Edra min käresta Fader emot mig wista kärleks och wälwiljoghets prof, äro så många at jag dem ei hinner eller kan upräkna. Ty då jag uti mina ännu unga och späda barna år miste min kära Fader, antogen I min huldasta Fader, efter Guds besynnerliga skickelse, hans rum så, at Eeder Faderliga omsorg utplånade all hogkomst af den förra olyckan. I min käresta Fader hafwen intet underlåtit at meddela mig mogna råd, jämte trognaste förmaningar at fliteliga öfwa mig i dygd och bokwett. Ej heller hafwen I min Fader spart dertil nödig kostnad. Men som hos mig ingen ting finnes hwarmed jag alt detta kunde wedergälla, beder jag ödmiukeligen, at I min käreste Fader gunstigt ansen denna min första lärospån, hwilken jag Eder til prof af et ärkänslofult och tacksamt sinne upofrar. För öfrigit skal jag så länge jag lefwer uti et wördsamt minne behålla Edra wälgierningar samt anropa den milda Guden at han wille färläna mina kära Föräldrar mycken sälhet, och låta Eder annalkande ålderdom äga den grönskande åldrens kraft, förmågo och hälsa, samt bekröna Eder med all sälhet, hwilket änskar
+
+Min käreste Faders
+lydigste Son
+CAROLUS JERFVELIN.
+
+=== p005_pdf003_R ===
+[REDAKTION: Tryckt s. [1] (onumrerad), prydnadslist överst avlägsnad; arksignatur A och kustod "re," nedtill avlägsnade.]
+§. I.
+Qvi de Syncretismo Philosophico non nulla Commentari proposui, apprime duxi necessarium, qvid sit Syncretismus in genere præmittere. Syncrerismi vocem a Cretensibus profluxisse notissimum est. Illi enim cum nullum haberent hostem externum, mutuis se invicem bellis lacerarunt, externo vero hoste eos invadente, ad commune periculum propulsandum vires mox conciliaqve consociabant. A re militari, primum ad res Theologicas, deinde & Philosophicas, doctorumqve virorum aliorum sententias inter se conciliare annitentium studia vox ista translata est. In rebus Theologicis hac voce primum usum fuisse Pareum in Irenico suo, sufficiat notasse. Variæ hujus vocis sunt significationes, primo namqve Syncretistarum nomine veniunt, qvi dissentientes tolerandos ferendosqve Svadent, indignum nomine Cnristiano arbitrantes ideo odio aliqvem proseqvi, qvod diversam a nostra foveat sententiam. Sed & hi non unius ejusdemqve generis sunt. Etenim qvidam docent omnes dissentientes qvamcunqve demum foveant opinionem esse tolerandos. Alii contra qvosdam. Sunt etiam qvi tolerantiam ideo svadent, ut Cretensium mo-
+
+=== p006_pdf004_L ===
+[REDAKTION: Tryckt s. 2; felaktig kustod "prio-" nedtill avlägsnad. Sidövergång: mo- + re = more.]
+re, animi & arma conjungentur. Sunt qvi idem in votis habent, ut rerum publicarum tranqvilitati & qvieti ita consulatur. Ast sunt etiam qvi ideo in hanc sententiam pedibus eunt, qvod veritas in abscondito lateat omnisqve opera qvæ in aliorum erroribus redarguendis aut dissentientibus convincendis insumitur pereat fructuqve omni destituatur. Deniqve nonnulli, qvod omnes homines sincero tenerrimoqve amore ex Christi præcepto proseqvantur, religioni sibi ducunt insurgere contra eos, qvi diversas mente de qvibusdam dogmatibus conceperunt opiniones. Altera vocis significatio non ad tolerantiam sed ipsam dogmatum aut sententiarum conciliationem pertinet. Namqve qvibusdam non satis est, tolerare dissentientes, sed in eo omnem operam collocant ut ostendant eorum non discrepare sententias sed unum idemqve eos docere qvamvis revera dissentiant, aut inomnibus aut præcipuis, saltem ipsis principiis, atqve hos præcipue Syncretistarum nomine nunc indigitamus. Cum vero reperiuntur homines qvi in omnibus Divinæ humanæqve eruditionis partibus hoc conciliationis officio fungi voluerunt, posset iste Syncretismus in Criticum, Theologicum, Juridicum, medicum, ac philosophicum dispesci. Nos vero de ultimo illo sive philosophico in præsenti opusculo agere modo constituimus, interim Te B. L. rogamus, velis ea qvæ circa nobilem hanc materiam proferre valemus æqvi Boniqve consulere.
+
+§. II.
+Cum qvidam Philosophos cum Scriptura Sacra, alii vero Philosophos inter se conciliare aggressi sunt, eos in duas classes dispescere possumus. Qvod ad priores attinet, primum forte locum inter illos vin-
+
+=== p007_pdf004_R ===
+[REDAKTION: Tryckt s. 3; arksignatur A 2 och kustod "du-" nedtill avlägsnade. Sidövergång: vin- + dicabunt = vindicabunt.]
+dicabunt sibi Hermetici atqve Chymici. Horum vero nonnulli, ut ostendant cum Physiologia Mosaica accurate sua dogmata convenire, eo usqve progrediuntur, ut mundum a Deo Chymica qvadam ratione productum asserant. Hos exipiunt autores Christiani primitivæ Ecclesiæ, qvorum qvidam Platonem seqvabantur, alii Porticum redolebant, nonnulli Pythagoræ præcepta plurimi faciebant, utqve vel auctoritati horum suorum præceptorum consulerent, vel etiam reliqvos gentiles ad fidem Christianam perducerent, dogmata eorum conciliare cœperunt cum Scriptura Sacra. Sufficiat ex multis unicum adducere Clementem Scilicet Alexandrinum, is ideas Platonicas, materiei æternitatem, continuam & æternam mundorum successionem ex Scriptura Sacra confirmare annititur. Sed nec desunt ex recentioribus qvi hoc ipsum aggressi sunt. Præcipuus autem eorum fuit Cardinalis Bessarion qvi in libro qvem contra calumniatorem Platonis Scripsit, non diffitetur speciem qvandam nostræ religionis in Platone fuisse, Platonemqve in multis cum Scriptura Sacra consencisse. Præter hunc, Livius Galantus viginti libros conscripsit, sub titulo Christianæ Theologiæ cum Platonica comparatio.
+
+§. III.
+Cum vero Platonis autoritas in Scholis decrescere Aristotelis autem acerescere cœpit, in eo omnibus viribus incumbebant asseclæ, qvo, vel ejus perennitati vel autoritati prospicerent, ut eum cum Scriptura Sacra convenire ostenderent. Eos numero multos fuisse testatur tam Theologia qvam Philosophia Scholastica, qvi nihil aliud est qvam confusum Chaos ex permixtione Scripturæ Sacræ & Aristotelis ortum
+
+=== p008_pdf005_L ===
+[REDAKTION: Tryckt s. 4; kustod "mul-" nedtill avlägsnad.]
+ducens. Thomas de Aqvino cæteris viam præivit, qvi Aristoteles verba haud raro ad Ecclesiam vel tolerabilem sensum trahit teste Joh. Bapt. Crispo. Fuerunt etiam nonnulli qvi, dispersis jam tenebris Scholasticis, placitis philosophi nimis addicti, ad conciliandum hunc cum Scriptura Sacra iterum animum adjecerunt. Eminet inter hos Joh. Zeisoldus in Jenensi qvondam Academia Professor haud incelebris, is in Tractatu de Aristotelis in illis qvæ ex lumine naturæ innotescunt, cum Scriptura Sacra consensu ab eoqve apparente dissensu, id maximo Studio agit ut ostendat Aristotelem tam in Theologia naturali qvam Physiologia ea Tractare qvæ Scripturæ Sacræ consentanea sunt. Hinc contendit eum jam suo tempore docuisse qvicqvid Theologi de Dei infinitate omnipræsentia cæterisqve attributis docent:
+
+Nec ignorasse, qvæ de Angelis proferunt, qvia libro VI. Meth. dicit, oportet sane esse substantias immateriales actu. Immo intrepide affirmare ausus est Aristoteli non tantum creationem mundi cognitam fuisse, verum etiam qvemadmodum a mose Gen. I. capite describitur.
+
+§. IV.
+Præter Platonicam atqve Aristotelicam celebres olim maxime fuere Secta Epicurea atqve Stoica. Prior illa cum dogmata impiissima & Scripturæ Sacræ e diametro adversantia in se contineret, paucos inter recentiores habuit, asseclas, & nemo qvidem, qvantum notum est hanc cum Scriptura Sacra conciliare aggressus est, præter nonnullos Neo-Epicureos qvi vestigia doctrinæ atomorum in Mose qværere non dubitarunt. Posteriorem illam seu Stoicam qvod attinet, illam
+
+=== p009_pdf005_R ===
+[REDAKTION: Tryckt s. 5; kustod "Tel-" nedtill avlägsnad.]
+multos habuisse conciliatores vel exinde concludi posse existimaverim, qvod multæ hæreses inveteri Ecclesia ex Stoicæ Philosophiæ cum religione Christiana commixtione ortum duxerint. Unicum tantum hujus conciliationis afferam exemplum. Qvis nescit qvantam adhibuerat curam Justus Lipsius in hac Philosophia ornanda atqve polienda. Cum vero deprehenderet illam dogmata qvædam ejusmodi in se continere qvæ a religionis Christianæ indole plane abhorrerent; remedium huic malo invenit, effataqve Stoicorum in mitiorem sensum trahit. Sic fatum illud Stoicum impietatum Sentinam Lipsius ab ipsa providentia non differre, intempestivo conciliandi Studio abreptus, asserit. Inter recentiores Philosophos Sectarumq; conditores eminet Renatus Cartesius, qvi Multos & Sectatores & adversarios nactus est. Hi ad invidiam novæ huic Philosophiæ conflandam, nunqvam non clamitarunt, nova eam alere monstra, mox eruptura, & cladem haud temere reparandam religioni Christianæ illatura, immo eam Scripturæ Sacræ refragari e diametro. Jam intellexerunt sectatores Cartesii ad istas criminationes repellendas sua interesse, ut evincerent cum Scriptura Sacra qvam optime conspirare novam hanc Philosophiam. Unicum tantum autorem Physiologiam Mosaicam cum Cartesiana conciliare annitentem in medium sistam. Est is Johann. Amerpœl, edidit ille librum titulo, Cartesius Mosaizans, sive evidens & facilis conciliatio Philosophiæ Cartesii cum historia creationis, primo capite Geneseos per Mosen tradita. In qvo libro totum caput percurrit, Mosenqve cum cartesio bellissime convenire ostendere conatur. Possemus adhuc multa dicere de Gvilhelmi Wistoni nova
+
+=== p010_pdf006_L ===
+[REDAKTION: Tryckt s. 6; kustod "telis" nedtill avlägsnad.]
+Telluris theoria, ut & Thomæ Burnetti viri doctissimi, Telluris Theoria Sacra & Archeologia Philosophica, eaqve convenientia qvam uterqve cum Geogonia [OSÄKER: S-IV-01; trycket har tydligt "Geogonia", ovanlig form för jordens uppkomstlära / kosmogoni; ändra inte tyst i källtexten] Mosis sibi pollicetur; Sed non vacat nobis in hæc inqvirere prolixius, ad alia jam Properandum est. Ex hac Scripturæ Sacræ cum Philosophorum Placitis commixtione, non potuit non duplex oriri incommodum. Primo namqve Scripturæ Sacræ verum & genuinum sensum haud raro perverterunt : deinde etiam philosophorum eorum sensum depravarunt ad Scripturam Sacram Philosophiam eorum inflectendo.
+
+§. V.
+Jam pervenimus ad conciliatores Philosophorum inter se. Qvamvis Chemicorum philosophandi ratio ab aliarum sectarum multum differat, non tamen defuerunt qvi illos cum aliarum Sactarum Philosophis in concordiam vocare, annisi sunt. Sic Hypocratem Chymicum Otto Tachenius Scripsit. Qvamvis Sennertus de Chymicorum cum Aristotelicis & Galeno consensu & dissensu se commentaturum esse promiserat; tamen hoc ipso aliorum in se provocavit calamos, qvi eum Chymicorum principiis nimis indulsisse, tamqve infeliciter Aristotelicos & Galenicos cum Chymicis conciliasse contendebant, ut Aristotelicæ atqve Galenicæ doctrinæ fundamenta potius everterit. Inter Græciæ Philosophos Platonici, Aristotelici, Epicurei arqve Stoici maxime celebres fuere & de palma sepius inter se contenderunt. Neminem licet scimus qvi qvatuor hasce Sectas conciliare tentarat: qvamvis de Platonicorum Aristotelicorum & Epicureorum ipsorumqve Chymicorum consensu in principiis rerum naturalium commentatus sit Joh. Bapt. du Hamel, & Antonius Aschalonita primus ille Aristo-
+
+=== p011_pdf006_R ===
+[REDAKTION: Tryckt s. 7; kustod "dis-" nedtill avlägsnad. Sidövergång: Aristo- + telis = Aristotelis.]
+telis atqve Platonis conciliator, Stoicos etiam in concordiæ hujus Philosophicæ Societatem admicerit, non tamen defuere qvi qvosdam horum conciliare aggressi sunt. Epicureos atqve Stoicos qvi maxime distare videbantur in concordiam vocare multi laborarunt. Inter recentiores hoc ausus est Bernhardus a Malincrot, in discursu de summo hominis bono, cujus in frontispicio profitetur præcipuam sibi curam fore, ut Stoicos & Epicureos qvi vel maxime omnium dissidere putentur conciliaret. Id qvidem observamus Stoicorum cum reliqvis imo ipsis Epicureis conciliationem non tam difficilem esse ut qvidem videri possit, cum Stoici, uti eruditis observatum est fuerunt verborum captatores.
+
+§. VI.
+Platonem atqve Aristotelem qvod attinet, fuerunt illi Scholarum sibi invicem admodum repugnantium autores, eos tamen non obstante hoc, perplurimi in concordiam reducere annisi sunt. Primus itaqve uti jam §. præcedenti dictum est Antiochus Aschalonita fuit qvem ambitio ad hoc faciendum coëgit, qvo is dein novæ sectæ auctor haberetur. Platonicorum tamen qvibusdam hæc utriusqve Philosophi conciliatio ita displicuit, ut scriptis eam qvoqve impugnarent. Sic Atticus qvidam qvi sub Nerva vexisse legitur de Platonis atqve Aristotelis dissensu multa disseruit. Taurus qvi vexit tempore Antonii Pii de differentia Platonis & Aristotelis librum scripsit, & alium de discrepantia Platonicorum & Stoicorum, unde colligere possumus fuisse etiam eo tempore qvi & hos inter se conciliare allaboraverint. Adversus Taurum qvidem disputavit Plotinus de Platonicæ & Aristotelicæ Philosophiæ concordia, cui accedit autor vitæ Aristotelis qvi
+
+=== p012_pdf007_L ===
+[REDAKTION: Tryckt s. 8; kustod "Sym-" nedtill avlägsnad.]
+disserte negat Platoni contradicere Aristotelem. Porphyrius qvi erat Plotini discipulus septem libris confirmare conatus est unam esse Platonis atqve Aristotelis Sectam. Cicero primus inter latinos Syncretismi hujus Philosophici auctor haberi potest. Boëtius etiam de Platonis & Aristotelis concordia se scripturum innuit. Per Barbararum gentium incursiones summa rerum omnium ignorantia, & dencissima caligo orbem Christianam invasit: ea vero utcunqve dispelli cœpit, cum infelici fato Theologia atqve Philosophia Scholastica caput erigeret. Floruit tamen ea ætate Bernhardus Carnotensis qvi itidem Peripateticæ atqve Platonicæ Scholæ Syncretismum propagare instituit, paucos tamen nactus approbatores. Scholasticos omnes fuisse Aristotelicos omnibus notum esse existimamus, qvo factum est ut Platonis existimatio eo tempore imminuta fuit donec renascentibus bonis literis, nonnulli fuere qvi Platoni pristinam reddere dignitatem conati sunt, eumqve Aristoteli præferre nulli dubitarunt, reclamantibus magnopere Aristotelicis. Tum novis conciliationibus data fuit occasio. Johannes enim Picus Mirandulæ concordiæqve Comes, in famosis illis thesibus inter alia paradoxa hoc etiam defendendum suscepit, nullum esse qvæsitum naturale aut divinum in qvo Aristoteles & Plato sensu & re non conveniant qvamvis verbis dissentire videantur. Imo librum qvoqve scripsit de concordia Aristotelis cum Platone. Huic a nonnullis adjungitur Paulus Schalichius & Franciscus Cataneus Jecetius qvorum tamen opera cum ipsis consepulta & tenebris tradita sunt. Eidem porro labori inhæserunt Symphorianus Camperius Lugdunensis Gallus insignis medicus, qvi de Platonis cum Aristotele
+
+=== p013_pdf007_R ===
+[REDAKTION: Tryckt s. 9; arksignatur B och kustod "ani-" nedtill avlägsnade.]
+Symphonia commentatus est, & Sebastianus Hispalensis qvi de consensu Platonis & Aristotelis in ea Philosophiæ parte qvæ de natura est librum reliqvit. Cæterum refert Franciscus Piccolomineus multos sua ætate in Italia extitisse horum Philosophorum conciliatores, qvibus Jacobus Thomasius ipsum Piecolomineum addit, qvippe qvi dicere solebat, [CITAT: Piccolomineus, kursiverat i originalet] Platonis & Aristotelis Philosophiam duos qvasi oculos humani aciem intellectus dirigere qvorum alterutro si qvis careat cyclopis instar in hac rerum universitate eum labi necesse sit. [CITAT SLUT]
+
+§. VII.
+Exemplum ejusmodi conciliationum Aristotelis cum Platone ex Sebastiani Foxi Morzilli Hispalensis de natura Philosophiæ, seu de Platonis & Aristotelis consensu librisqvinqve afferre lubet. De natura ipsa disputatum jam pridem inter Philosophos fuit nec spes ulla litis finiendæ affulget. Et Platonem qvidem Foxius observat, naturæ voce ipsam animam mundi significare, qvæ cum singulis rebus sit indita, vim qvandam agendi illis tribuat. Aristoteli autem dicit naturam esse vim intimam rerum singularium qva ipsæ sponte aut moventur ad generationem, interitum, alterationem cæteraqve motionis genera, aut plane qviescunt & consistunt in essentia jam adepta. Has duas sententias seqventem in modum conciliare annititur. Consentire Plato atqve Aristotelici videntur dum mundi animam nominant naturam. Idem enim est naturam rerum singularium initium mutationis & constantiæ earundem nominare, atqve a mundi anima vim hanc rebus insitam participatione qvadam ortam existimare. Ast dubito profecto an auctor ipse intellexerit qvæ heic scripsit, qvis enim tam expres est omnis cognitionis, ut
+
+=== p014_pdf008_L ===
+[REDAKTION: Tryckt s. 10; kustod "tores." nedtill avlägsnad.]
+animam mundi Platonis & vim istam omnibus rebus insitam Aristotelis, unum idemqve esse sibi persvaderi patiatur. Porro: principia rerum naturalium tria asseruit Plato, materiam, ideam, Deum, Aristoteles etiam tria, materiam, formam, privationem, ergo idem docent si numerum principiorum spectes. Sed qvalis hæc est argumentatio, qvi tria diversissima principia statuunt inter se consentiunt, qvia tria diversissima principia statuunt. At existimat hæc principia inter se etiam conciliari posse. Dicit enim, de materia inter eos nulla est dissensio. Formam Aristotelis & ideam Platonis differre concedit, interim tamen cum Aristoteles in secundo Physicorum libro divinam qvandam formam Statuat a qva cæteræ formæ omnes oriantur, qvas eadem ipsa complectatur, non procul eam a sententia Platonis abfuisse putat. Sed Aristoteles ideas Platonicas impugnat qvod non fecisset si idem cum eo sensisset. De tertio inqvit rerum initio minime convenit Aristoteli cum Platone. Nihilosecius tamen conciliationem tentat, disputando an privatio sit principium proprie sic dictum, id qvod tandem negat, Deum autem ab utroqve pro naturæ auctore diverso tamen modo agnosci contendit. Qvantum vero hi Philosophi hac in re dissentiunt a Jacobo Thomasio in oratione de Platonicis ideis exemplaribus, aliisqve eruditis jam pridem ad oculum demonstratum est.
+
+§. VIII.
+Inter recentiores Sectarum Philosophicarum conditores, duo inprimis nobis sese offerunt Petrus nimirum Ramus & Cartesius, qvi utriqve magnum in orbe erudito exitaverunt strepitum, multosqve statim nacti sunt Sectatores & impugnatores immo etiam concilia-
+
+=== p015_pdf008_R ===
+[REDAKTION: Tryckt s. 11; kustod "nus" nedtill avlägsnad. Sidövergång: concilia- + tores = conciliatores. Radslutscitattecken i högermarginalen för Bajerus-citatet har avlägsnats från ordsluten.]
+tores. Qvod ad primum illum attinet, notum est eum in multis ab Aristotele secessum fecisse, qvod qvidem ejus institutum vix innotuit, cum jam certatim magno clamore, veluti hominem seditiosum, novas res molientem eum aggrediebantur propugnatores Aristotelis. Mox pacis & concordiæ amantes in scenam prodierunt Ramumqve cum Aristotele maxime cum Melanctone convenire docebant; Melancton enim erat Philosophiæ Aristotelicæ addictus. Prodierunt jam Pauli Frisii comparationes dialecticæ, Andreæ Libavii Dialectica Philippo Ramea, Heizonis Buscheri Harmonia Logica Philippo Ramea, & infinitæ aliæ. Si enim unqvam de rebus nullius momenti certatum fuit, ab Aristotelicis & Rameis sane hoc factum est. Qvamobrem Johannes Bajerus Recte de Ramea Philosophia judicat, dum inqvit [CITAT: Johannes Bajerus, markerat med radslutscitattecken i originalet] at vero hæc ipsa Rameorum a Peripateticis seu totalis seu partialis avulsio & scissio magni momenti non est. Qvod enim corrigere & perficere voluerunt, qvæ vel male vel insufficienter tradita ab Aristotele sunt id bonum sane fuit propositum. At qvomodo id egerunt? Rerum conceptus ab ipso acceperunt mutuo & alias notiunculas ipsis imposuerunt, alioqve ordine pertractarunt & fusius sermocinari docuerunt: qvo ad cætera tantum ab Aristotele discrepantes, qvantum ab ovo ovum aut a piso pisum: aliqva etiam magis atqve ipse depravaverunt; [CITAT SLUT] in filo Labyrinthi s. Cynosura & luce mentium universali, præf. Isag. Phænom §. 2. [OSÄKER: S-VIII-01; förkortad källhänvisning "præf. Isag. Phænom §. 2." återgiven bokstavstroget, ej bibliografiskt upplöst.] Gravioris momenti fuere qvæ Cartesianos inter & Aristotelicos agitatæ sunt controversiæ, difficilior etiam videbatur conciliatio. Hæc tamen difficcultas non potuit absterre viros alioqvin eruditos Joh. de Raei, Henric. Svicerum, ut & Johannem Christoph. Sturmium, qvo mi-
+
+=== p016_pdf009_S ===
+[REDAKTION: Tryckt s. 12; slutvinjett nedtill avlägsnad. Sidövergång: mi- + nus = minus.]
+nus rationem pacis inter eos constituendæ invenire tentarent. Et Sturmius qvidem qvamvis in Philosophia sua conciliatrice omni opera in id anniti videatur ut cum Cartesio in gratiam redire cogat Aristotelem: hactenus tamen nec Cartesianis, nec Aristotelicis persvadere potuit se serio & ex animi sui sententia ista de utriusqve consensu fuisse commentatum.
+
+§. IX.
+Ex allatis patere existimaverim, propagatores Syncretismi Philosophici orbi erudito nunqvam defuisse. Eos rei literariæ plurimum nocuisse tuto affirmare possumus. Namqve ut dissentientes in concordiam redigerent, aut utriusqve aut alterutrius mentem corruperunt. Præterea in errores gravissimos ipsi se præcipitarunt, & ineptis ac falsis ratiocinationibus caussæ desperatæ consulere laborarunt. Licet amoris atqve concordiæ Studium præ se ferant hoc tamen unice ad fallendos alios esse comparatum. Syncretismum vero dum proscribimus, tolerantiam tamen amorem, atqve corcordiæ studium commendamus. Verbis celeber. Budd. a Fried. Gentzkenio in historia sua Philosophica allatis opusculum hocce concludimus. [CITAT: Buddeus via Gentzken, kursiverat i originalet; inqvit infogat] Sincere, inqvit omnium Philosophorum sententia investiganda & proponenda est, Sineqve affectu approbanda, qvae cum veritate consentiunt; reliqva modeste & sine acerbitate rejicienda. Ita demum & controversiis modus finisque ponetur & veritas simul triumphabit regiaqve via sine impedimentis ad eam contendere licebit. [CITAT SLUT]
+
+S. D. G.

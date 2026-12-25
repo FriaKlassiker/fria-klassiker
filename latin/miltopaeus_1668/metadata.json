@@ -1,0 +1,50 @@
+{
+  "work_id": "miltopaeus_1668",
+  "pilot_id": "006",
+  "original_title": "Dissertatio philosophica de affectibus in genere",
+  "title_swedish": "Filosofisk avhandling om affekterna i allmänhet",
+  "roles_in_swedish": "Mårten Miltopaeus, preses; Georg Prytz, respondent",
+  "date_as_printed": "2 maj 1668",
+  "source_file": "06_Miltopaeus_1668_De_affectibus.pdf",
+  "source_sha256": "4ea8517372db9e075bb392661a97c4fa9311c6f8142bcf447ae549d3a9d5b9ff",
+  "other_digitization": "Finlands nationalbibliotek / Doria: https://www.urn.fi/URN:NBN:fi-fd2014-00004858",
+  "source_type": "Originalfaksimil (PDF)",
+  "version": "0.1",
+  "date": "2026-12-24",
+  "transcription_verification": "Q0: två OCR-läsningar jämförda med sidbilderna med AI-stöd; ej slutkorrekturläst",
+  "translation_verification": "Q0: reviderad mot latinet av Claude Opus 5.6; mänsklig slutgranskning återstår",
+  "translation_process": [
+    {
+      "step": "utkast",
+      "model": "gemma3:27b (Ollama)"
+    },
+    {
+      "step": "revision mot latinet, kommentarer och argumentanalys",
+      "model": "Claude Opus 5.6 (Anthropic)"
+    },
+    {
+      "step": "mänsklig slutgranskning",
+      "status": "återstår"
+    }
+  ],
+  "scope": "24 passager, 3415 svenska ord, 40 kommentarer, 30 begrepp, 15 argument",
+  "rights": "Originaltrycket är fritt från upphovsrätt. Transkription, översättning och redaktionella kommentarer publiceras som öppen arbetsutgåva (v0.1, Q0).",
+  "counts": {
+    "passages": 24,
+    "translation_commentaries": 40,
+    "terminology_records": 30,
+    "argument_records": 15,
+    "open_readings": 4,
+    "reading_notes": 28,
+    "swedish_words": 3415,
+    "document_pages": 18
+  },
+  "editorial_conventions": [
+    "Affectus återges med affekt, passio med påverkan, actio med verksamhet och appetitus sensitivus med den sinnliga begärsförmågan.",
+    "Subjectum återges med bärare, eftersom det moderna subjektet vilseleder.",
+    "Tidens fysiologi (livsandar, kroppsvätskor, temperament) och klimatlärans folkslagsbeskrivningar återges som textens egna påståenden.",
+    "Textnära översättning, läsutgåva och kommenterad version bygger på samma svenska grundtext.",
+    "Originalets svenska dikter och dedikationer återges med försiktigt moderniserad stavning; den ursprungliga stavningen finns i källtexten.",
+    "Titelbladets preses och respondent redovisas som roller. De avgör inte vem som skrev texten."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "pilot_id": "008",
+  "title_swedish": "Om filosofisk synkretism",
+  "title_latin": "Specimen academicum de syncretismo philosophico",
+  "roles": "Karl Mesterton, preses; Karl Jerfvelin, respondent",
+  "date_printed": "16 juni 1750",
+  "date_edition": "2026-12-24",
+  "introduction": [
+    "Avhandlingen är en historia över försöken att visa att oeniga filosofer egentligen är eniga. Den skiljer synkretism som tolerans från synkretism som sammanjämkning av läror (§ I) och gäller bara den senare.",
+    "Först behandlas de som velat förena filosofin med Skriften, från hermetikerna till Descartes anhängare (§§ II–IV), sedan de som förenat filosoferna med varandra (§§ V–VIII). Fox Morzillos jämförelse av Platon och Aristoteles granskas närmare i § VII, avhandlingens mest argumenterande del.",
+    "Slutsatsen i § IX är att synkretismen skadar lärdomen eftersom den förvränger dem som ska förenas, men att detta inte hindrar tolerans. Uppgifterna om äldre filosofer följer tidens handböcker och är inte alltid riktiga; vi anmärker de tydligaste felen.",
+    "Underlaget är originalfaksimilen och en latinsk arbetsbas som bygger på två oberoende OCR-läsningar, jämförda med sidbilderna. Ett första svenskt utkast gjordes med Gemma 3 27B. Det innehöll utelämnade och omkastade satser, och texten har därför reviderats i grunden mot latinet, mening för mening, av Claude Opus 5.6 (Anthropic). Utkastet är bevarat oförändrat i mappen redaktionellt/gemma_utkast.",
+    "Kommentarer, argumentanalyser och rubriker är redaktionella tillägg av samma modell. Uppgifter om andra författare i kommentarerna är inte kollationerade mot de citerade verken. Mänsklig slutgranskning återstår."
+  ],
+  "conventions": [
+    "Conciliatio och conciliare återges med sammanjämkning och sammanjämka, tolerantia med tolerans.",
+    "Secta återges med skola, dogmata med lärosatser, placita och sententia med läromeningar.",
+    "Kända personnamn ges i gängse form. Trycket avviker ibland, och då anges det i kommentaren.",
+    "Textnära översättning, läsutgåva och kommenterad version bygger på samma svenska grundtext.",
+    "Originalets svenska dikter och dedikationer återges med försiktigt moderniserad stavning; den ursprungliga stavningen finns i källtexten.",
+    "Titelbladets preses och respondent redovisas som roller. De avgör inte vem som skrev texten."
+  ]
+}

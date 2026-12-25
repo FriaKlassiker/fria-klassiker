@@ -1,0 +1,242 @@
+[
+  {
+    "id": "M1668-TIT-K01",
+    "passage_id": "M1668-TIT",
+    "anchor": "ad diem 6. Non. Maij",
+    "text": "Det romerska datumet a.d. VI Nonas Maias motsvarar den 2 maj, inte den 6 maj. Siffran sex räknar bakåt från nonae, som i maj infaller den sjunde, med båda ändpunkterna medräknade."
+  },
+  {
+    "id": "M1668-TIT-K02",
+    "passage_id": "M1668-TIT",
+    "anchor": "Arctopoli",
+    "text": "Arctopolis är den lärda namnformen för Björneborg (”björnstaden”), inte för Åbo. Tolkningen stöds av att respondentens far enligt dedikationen är präst i Björneborg och Ulvsby."
+  },
+  {
+    "id": "M1668-TIT-K03",
+    "passage_id": "M1668-TIT",
+    "anchor": "Θεανθρωπογονίας",
+    "text": "Den grekiska dateringsformeln, ”Gudamänniskans födelse”, var olöst i arbetsbasen men är läsbar på faksimilen."
+  },
+  {
+    "id": "M1668-DED-K01",
+    "passage_id": "M1668-DED",
+    "anchor": "Vlfzbyensi",
+    "text": "Ortnamnet är tryckt i fraktur och har lästs mot faksimilen: Ulfzby, det vill säga Ulvsby (finska Ulvila) intill Björneborg."
+  },
+  {
+    "id": "M1668-DED-K02",
+    "passage_id": "M1668-DED",
+    "anchor": "hospiti suo",
+    "text": "Hospes kan betyda både värd och gäst. Eftersom en student riktar sig till en etablerad Åbobo är värd den rimligare läsningen."
+  },
+  {
+    "id": "M1668-DED-K03",
+    "passage_id": "M1668-DED",
+    "anchor": "Oeconomo",
+    "text": "Templi Cathedralis Oeconomus är domkyrkans ekonomiförvaltare, här återgivet med syssloman."
+  },
+  {
+    "id": "M1668-INL1-K01",
+    "passage_id": "M1668-INL1",
+    "anchor": "facultates principes",
+    "text": "Principes syftar på förmågornas ledande ställning. Förstånd och vilja är de överordnade förmågorna; affekterna placeras senare uttryckligen utanför båda."
+  },
+  {
+    "id": "M1668-INL1-K02",
+    "passage_id": "M1668-INL1",
+    "anchor": "in ignorantiæ tenebris gliscentes",
+    "text": "Gliscere betyder glöda eller flamma upp. Bilden hänger ihop med gnistorna (scintillulæ, ζώπυρα) i nästa mening och handlar alltså inte om något som glider bort."
+  },
+  {
+    "id": "M1668-INL1-K03",
+    "passage_id": "M1668-INL1",
+    "anchor": "quibus de meliori luto finxit præcordia Titan",
+    "text": "Anspelning på Juvenalis satir XIV, där Titanen (Prometheus) formar vissa människors bröst av bättre lera."
+  },
+  {
+    "id": "M1668-INL2-K01",
+    "passage_id": "M1668-INL2",
+    "anchor": "Gargaris segetum",
+    "text": "Gargara vid berget Ida var i antiken ett stående exempel på överflödande skördar (jfr Vergilius, Georgica I)."
+  },
+  {
+    "id": "M1668-INL2-K02",
+    "passage_id": "M1668-INL2",
+    "anchor": "chironicis malis & Camarinâ nocentioribus palude",
+    "text": "Cheirons sår var ett ordspråk för det obotliga. Camarina var ett träsk på Sicilien som enligt ordspråket inte borde röras. Orden har inget med ironi att göra."
+  },
+  {
+    "id": "M1668-T01-K01",
+    "passage_id": "M1668-T01",
+    "anchor": "παθολογίαν",
+    "text": "Ordet betecknar här läran om pathe, affekterna. Den moderna sjukdomsbetydelsen av patologi skulle vilseleda."
+  },
+  {
+    "id": "M1668-T01-K02",
+    "passage_id": "M1668-T01",
+    "anchor": "in terminis quidditativis",
+    "text": "Skolastisk fackterm: bestämningar som anger en saks quidditas, vad den är."
+  },
+  {
+    "id": "M1668-T01-K03",
+    "passage_id": "M1668-T01",
+    "anchor": "μεσότητος",
+    "text": "Aristoteles term för mitten mellan ytterligheter. Ordet är svagt tryckt med ligatur för -ος men läsbart på faksimilen."
+  },
+  {
+    "id": "M1668-T02-K01",
+    "passage_id": "M1668-T02",
+    "anchor": "passio animæ sensitivæ",
+    "text": "Passio är här ett tillstånd av att påverkas. ”Lidande” vore för snävt, och ”passion” ger fel moderna associationer."
+  },
+  {
+    "id": "M1668-T02-K02",
+    "passage_id": "M1668-T02",
+    "anchor": "à cognitione objecti excitata",
+    "text": "Kännedomen är affektens orsak, inte affekten själv. Skillnaden utvecklas i tes IX."
+  },
+  {
+    "id": "M1668-T03-K01",
+    "passage_id": "M1668-T03",
+    "anchor": "Subjectum",
+    "text": "Subjectum är det vari affekten har sitt säte, dess bärare. Det moderna medvetna ”subjektet” är inte avsett."
+  },
+  {
+    "id": "M1668-T04-K01",
+    "passage_id": "M1668-T04",
+    "anchor": "tertiæ speciei qualitas",
+    "text": "Anspelning på Aristoteles Kategorierna, kap. 8, där den tredje arten av kvalitet är affektiva kvaliteter och påverkningar. Passio som egen kategori (att påverkas, πάσχειν) utesluts uttryckligen."
+  },
+  {
+    "id": "M1668-T05-K01",
+    "passage_id": "M1668-T05",
+    "anchor": "concupiscibilis … irascibilis",
+    "text": "Den skolastiska uppdelningen av det sinnliga begäret. Den stridande förmågan omfattar även hopp och fruktan (tes XVI), så ”vredesförmågan” vore för snävt."
+  },
+  {
+    "id": "M1668-T05-K02",
+    "passage_id": "M1668-T05",
+    "anchor": "spiritus",
+    "text": "Livsandarna är i tidens fysiologi ett fint ämne som förmedlar kroppens och själens rörelser. I tes XII betyder Spiritus Sanctus däremot den helige Ande."
+  },
+  {
+    "id": "M1668-T06-K01",
+    "passage_id": "M1668-T06",
+    "anchor": "Neutra autem facultatum",
+    "text": "”Ingendera” av de två, det vill säga varken förståndet eller viljan."
+  },
+  {
+    "id": "M1668-T07-K01",
+    "passage_id": "M1668-T07",
+    "anchor": "ἀληθινὸν … φαινόμενον",
+    "text": "Distinktionen mellan det verkligt goda och det som synes gott är aristotelisk. Den gör det möjligt att förklara hur begäret kan riktas mot något ont utan att begära det såsom ont."
+  },
+  {
+    "id": "M1668-T08-K01",
+    "passage_id": "M1668-T08",
+    "anchor": "Eccl. 30: 16",
+    "text": "Hänvisningen gäller Ecclesiasticus, det vill säga Syraks bok, inte Predikaren (Ecclesiastes), som har tolv kapitel."
+  },
+  {
+    "id": "M1668-T09-K01",
+    "passage_id": "M1668-T09",
+    "anchor": "formalis ratio affectuum",
+    "text": "Det som gör affekten till vad den är. ”Formellt resonemang” vore en ren missuppfattning."
+  },
+  {
+    "id": "M1668-T09-K02",
+    "passage_id": "M1668-T09",
+    "anchor": "antecedit, & de ejus Essentiâ non est",
+    "text": "Kännedomen är alltså en orsak som ligger utanför affekten. Texten intar därmed en annan position än teorier som identifierar känslan med omdömet."
+  },
+  {
+    "id": "M1668-T10-K01",
+    "passage_id": "M1668-T10",
+    "anchor": "non statuimus",
+    "text": "Negationen styr hela satsen: avhandlingen avvisar den stoiska ståndpunkten."
+  },
+  {
+    "id": "M1668-T10-K02",
+    "passage_id": "M1668-T10",
+    "anchor": "ἀδιάφορον",
+    "text": "Stoisk term för det som varken är gott eller ont. Avhandlingen vänder termen mot stoikernas egen lära om affekterna."
+  },
+  {
+    "id": "M1668-T10-K03",
+    "passage_id": "M1668-T10",
+    "anchor": "à summo bono naturæ insiti",
+    "text": "Kan läsas ”ingivna av naturens högsta goda” (Gud) eller ”av det högsta goda ingivna i naturen”. Meningen, att affekterna kommer från Gud och därför är goda, är densamma."
+  },
+  {
+    "id": "M1668-T11-K01",
+    "passage_id": "M1668-T11",
+    "anchor": "Non quærimus utrum pius animus",
+    "text": "Citatet är hämtat ur De civitate Dei IX.5. Det återges efter avhandlingens ordalydelse och har inte kollationerats mot en modern utgåva."
+  },
+  {
+    "id": "M1668-T12-K01",
+    "passage_id": "M1668-T12",
+    "anchor": "in sapientiâ illâ æternâ ac Hypostatica",
+    "text": "Kristus förstås som den eviga Visdomen i person (hypostasis). Exemplet är därför ett direkt motexempel till att den vise skulle sakna affekter."
+  },
+  {
+    "id": "M1668-T13-K01",
+    "passage_id": "M1668-T13",
+    "anchor": "Sufficientia enim causarum",
+    "text": "Principen att tillräckliga orsaker nödvändigt ger sin verkan. Den gör frågan om djurens affekter till en fråga om vilka orsaker de har."
+  },
+  {
+    "id": "M1668-T13-K02",
+    "passage_id": "M1668-T13",
+    "anchor": "quasi spe adipiscendi",
+    "text": "Quasi, ”liksom”, är en reservation. Texten tillskriver djuret beteende som liknar hopp men drar ändå slutsatsen att hopp inte kan frånkännas det."
+  },
+  {
+    "id": "M1668-T14-K01",
+    "passage_id": "M1668-T14",
+    "anchor": "inclinant … non necessitant",
+    "text": "Kärnan i tesen: temperamentet förklarar benägenhet men upphäver inte ansvar eller möjligheten till förändring. Formeln är lånad från debatten om stjärnornas inflytande."
+  },
+  {
+    "id": "M1668-T14-K02",
+    "passage_id": "M1668-T14",
+    "anchor": "in Europæis … in Africanis … in Asiaticis",
+    "text": "Folkslagsbeskrivningarna är ett inslag i den antika klimat- och temperamentsläran och återges som textens påståenden. De saknar vetenskapligt stöd och är inte utgåvans uppfattning."
+  },
+  {
+    "id": "M1668-T15-K01",
+    "passage_id": "M1668-T15",
+    "anchor": "nec dum coacta est",
+    "text": "”Inte därmed tvingad.” Viljan kan besegras utan att tvingas; distinktionen räddar ansvaret."
+  },
+  {
+    "id": "M1668-T16-K01",
+    "passage_id": "M1668-T16",
+    "anchor": "Amor, desiderium, lætitia … odium, fuga, tristitia",
+    "text": "Listan med sex och fem affekter är densamma som hos Thomas av Aquino (Summa theologiae I–II, q. 23) och tillhör den skolastiska standardläran."
+  },
+  {
+    "id": "M1668-COR-K01",
+    "passage_id": "M1668-COR",
+    "anchor": "manum de Tabulâ",
+    "text": "Ordspråk efter en anekdot hos Plinius d.ä. om målaren Apelles: konsten att veta när man ska sluta."
+  },
+  {
+    "id": "M1668-COR-K02",
+    "passage_id": "M1668-COR",
+    "anchor": "sanctissimæ mentes, Divinæ Majestatis nocturni diurniq̀; apparitores",
+    "text": "Änglarna, inte fromma människor."
+  },
+  {
+    "id": "M1668-GR2-K01",
+    "passage_id": "M1668-GR2",
+    "anchor": "Alciden … Hydram",
+    "text": "Alkides är Herkules. Dikten gör affekterna till Hydran: hugger man av ett huvud växer nya ut."
+  },
+  {
+    "id": "M1668-GR3-K01",
+    "passage_id": "M1668-GR3",
+    "anchor": "Celano … Aëllo",
+    "text": "De tre harpyjorna, som i dikten står för otyglade affekter. Celano är tryckets form för Celaeno (Kelaino)."
+  }
+]

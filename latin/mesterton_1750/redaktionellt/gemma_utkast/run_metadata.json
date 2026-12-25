@@ -1,0 +1,15 @@
+{
+  "work_id": "08_Mesterton_1750_De_syncretismo_philosophico",
+  "underlag_version": "v0.1",
+  "gemma_md_sha256": "ea5d582067cc23f2c9d6fbd3d145e489b7267777be9b5c10f32b41ea50b2a64b",
+  "arbetsbas_sha256": "6817498ed180eca90518c5bab691014cbebe93a18d5f0e80de270bf8fe4a6040",
+  "model": "gemma3:27b",
+  "ollama_digest": "6be2e2ba6843",
+  "temperature": 0.1,
+  "num_ctx": 32768,
+  "num_predict": 8192,
+  "chunks_total": 6,
+  "source_words_chunked": 3382,
+  "elapsed_sec": 0.0,
+  "completed_at_utc": "2026-12-24T21:12:51.067506+00:00"
+}

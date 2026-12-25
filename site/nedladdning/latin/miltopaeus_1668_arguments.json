@@ -1,0 +1,196 @@
+[
+  {
+    "id": "M1668-INL1-A01",
+    "passage_id": "M1668-INL1",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Filosofins nödvändighet härleds ur syndafallet: förmågorna skadades men inte helt.",
+    "premises": [
+      "Människan skapades med förstånd och vilja i fullkomligt skick.",
+      "Syndafallet gav okunnighet i förståndet och oordning i begäret.",
+      "Gud lät rester av det tidigare tillståndet finnas kvar som botemedel."
+    ],
+    "conclusion": "Resterna måste väckas genom övning, och filosofin är denna övning: teoretisk för förståndet och praktisk för viljan.",
+    "assessment": "Argumentet vilar på teologiska premisser som inte prövas. Det ger ändå ramen för hela avhandlingen: affekterna ska ordnas, inte utrotas."
+  },
+  {
+    "id": "M1668-T01-A01",
+    "passage_id": "M1668-T01",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Affekterna kan studeras under tre begrepp beroende på disciplinens syfte.",
+    "premises": [
+      "Naturvetenskapen frågar efter affekternas principer, egenskaper och verkningar.",
+      "Moralfilosofin frågar hur de ska hållas inom medelmåttan.",
+      "Retoriken frågar hur de kan väckas och stillas."
+    ],
+    "conclusion": "Samma föremål behandlas legitimt på tre olika sätt inom filosofin.",
+    "assessment": "Indelningen är programmatisk snarare än bevisad. Den förklarar varför avhandlingen kan låta fysiologi (V–VI, XIV) och etik (X–XII, XV) stå sida vid sida."
+  },
+  {
+    "id": "M1668-T02-A01",
+    "passage_id": "M1668-T02",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Affekten definieras genom bärare, orsak och riktning.",
+    "premises": [
+      "Affekten är en påverkan i den sinnliga själen.",
+      "Den väcks av att ett föremål uppfattas.",
+      "Den riktar själen mot eller bort från föremålet."
+    ],
+    "conclusion": "En affekt är alltid både beroende av kännedom och riktad mot något.",
+    "assessment": "Definitionen gör kännedom till ett nödvändigt villkor. Den säger inte att bedömningen måste vara sann, vilket tes VII senare utnyttjar."
+  },
+  {
+    "id": "M1668-T05-A01",
+    "passage_id": "M1668-T05",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Hjärtat är affekternas främsta säte.",
+    "premises": [
+      "Affekter kan göra våld på själva livet.",
+      "Det kunde de inte göra om de inte intog livets källa.",
+      "Hjärtat vidgas inför det goda och dras samman inför det onda."
+    ],
+    "conclusion": "Hjärtat är affekternas främsta kroppsliga säte.",
+    "assessment": "Slutsatsen förutsätter att hjärtat är livets källa. De kroppsliga förändringarna visar ett samband men inte i sig att hjärtat är säte snarare än medverkande organ."
+  },
+  {
+    "id": "M1668-T06-A01",
+    "passage_id": "M1668-T06",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Tre argument mot stoikerna: affekterna hör inte hemma i förnuftssjälen.",
+    "premises": [
+      "Affekter sker med kroppslig förändring, medan förståndets och viljans akter i första hand inte gör det.",
+      "Djur har affekter men saknar förnuft och vilja.",
+      "Affekter uppstår ofta mot vår vilja."
+    ],
+    "conclusion": "Varken förstånd eller vilja är affekternas bärare.",
+    "assessment": "Det andra argumentet förutsätter att djurs och människors affekter är av samma slag, vilket stoikerna förnekar (jfr tes XIII). Det tredje utesluter viljan men inte förståndet."
+  },
+  {
+    "id": "M1668-T07-A01",
+    "passage_id": "M1668-T07",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Begäret riktas mot det onda endast under det godas sken.",
+    "premises": [
+      "Begäret rörs bara av något känt.",
+      "Varje ting är böjt för det som passar det.",
+      "Det onda kan framträda i det godas gestalt."
+    ],
+    "conclusion": "När vi eftersträvar något ont gör vi det för att det förefaller gott.",
+    "assessment": "En kunskapsteoretisk förklaring av felriktade affekter. Den lämnar öppet om en människa kan begära något medvetet uppfattat som ont."
+  },
+  {
+    "id": "M1668-T09-A01",
+    "passage_id": "M1668-T09",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Affekten är väsentligen påverkan, inte verksamhet.",
+    "premises": [
+      "Kunskapsförmågans rörelse föregår affekten och ingår inte i den.",
+      "Den kroppsliga rörelsen är ett senare och rent kroppsligt led.",
+      "Rörelsen i begärsförmågan är i förhållande till förmågan själv först påverkan.",
+      "Det är förändringen i förmågan, inte böjelsen, som fullbordar affekten."
+    ],
+    "conclusion": "Affektens väsen är i första hand passio.",
+    "assessment": "Trestegsanalysen skiljer noga mellan kognition, affekt och kroppslig rörelse. Svaret beror på att begärsförmågans eget perspektiv ges företräde framför föremålets."
+  },
+  {
+    "id": "M1668-T10-A01",
+    "passage_id": "M1668-T10",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Affekter är naturligt goda och moraliskt indifferenta; det onda ligger i avvikelsen.",
+    "premises": [
+      "Det som är ingivet av det högsta goda är naturligt gott.",
+      "Moralisk bedömning gäller förhållandet till det rätta förnuftet.",
+      "Att älska eller frukta är inte i sig synd, men att göra det mot fel föremål, vid fel tid eller på fel sätt är det."
+    ],
+    "conclusion": "Affekter är onda bara i den mån de avviker från förnuftets föreskrift.",
+    "assessment": "Skillnaden mellan physice och ethice bär argumentet. Den aristoteliska listan över rätt tid, plats och sätt ersätter det stoiska idealet av affektfrihet."
+  },
+  {
+    "id": "M1668-T11-A01",
+    "passage_id": "M1668-T11",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Den vise har affekter, och det avgörande är deras grund.",
+    "premises": [
+      "Vrede, sorg och fruktan kan ha goda skäl och goda syften.",
+      "Ingen klandrar vid sunt övervägande sådana affekter."
+    ],
+    "conclusion": "Affekter är förenliga med visdom.",
+    "assessment": "Till stor del ett auktoritetsargument. Den sakliga poängen, att frågan om skäl ersätter frågan om förekomst, förbereder tes XII."
+  },
+  {
+    "id": "M1668-T12-A01",
+    "passage_id": "M1668-T12",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Skriften visar att affekter kan finnas utan ofullkomlighet.",
+    "premises": [
+      "Kristus, Visdomen själv, hade sorg, glädje och medlidande.",
+      "Hos Kristus föregriper affekterna inte förnuftet.",
+      "Gud ålägger och den helige Ande väcker affekter hos människor."
+    ],
+    "conclusion": "Affekter som sådana innebär varken ofullkomlighet eller brist på visdom.",
+    "assessment": "Argumentet gäller den som godtar Skriften. Det skärper samtidigt kriteriet: det problematiska är att affekten föregriper förnuftet."
+  },
+  {
+    "id": "M1668-T13-A01",
+    "passage_id": "M1668-T13",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Djur har affekter eftersom de har affekternas orsaker.",
+    "premises": [
+      "Tillräckliga orsaker ger sin verkan.",
+      "Djur har sinnlig själ, begär, föreställningsförmåga och temperament.",
+      "Hundens och hökens beteende varierar med utsikten att lyckas."
+    ],
+    "conclusion": "Djur har affekter, även hopp och förtvivlan.",
+    "assessment": "Förenar ett kausalt och ett empiriskt argument. Det empiriska är en tidig form av slutsats från beteende till inre tillstånd och kan ifrågasättas med just den stoiska distinktion som avvisas."
+  },
+  {
+    "id": "M1668-T14-A01",
+    "passage_id": "M1668-T14",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Temperamentet gör affekter sannolika men inte nödvändiga.",
+    "premises": [
+      "Affekter följer i regel kroppsvätskornas blandning.",
+      "Smak och färg följer temperamentet nödvändigt, affekterna däremot föränderligt.",
+      "Affekter kan ändras genom övning och vana."
+    ],
+    "conclusion": "Man kan inte säkert sluta från temperament till affekt, och affekterna kan stå under förnuftets välde.",
+    "assessment": "Avgörande för etiken: om temperamentet nödvändiggjorde affekterna vore den praktiska filosofins program i inledningen omöjligt."
+  },
+  {
+    "id": "M1668-T15-A01",
+    "passage_id": "M1668-T15",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Affekter kan besegra men inte tvinga viljan.",
+    "premises": [
+      "Om affekter av egen kraft kunde tvinga viljan skulle de alltid göra det.",
+      "Erfarenheten visar att affekter ibland lyder förnuftet.",
+      "Om viljan tvingades vore den som felar under affekt utan skuld, vilket strider mot praxis."
+    ],
+    "conclusion": "Viljan ger efter fritt även när den övervinns.",
+    "assessment": "Första steget är svagt: en kraft kan tvinga i vissa fall utan att göra det alltid. Det andra är ett argument från vår ansvarspraxis och förutsätter att denna är berättigad."
+  },
+  {
+    "id": "M1668-T16-A01",
+    "passage_id": "M1668-T16",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Elva grundaffekter räcker.",
+    "premises": [
+      "Det sinnliga begäret har två förmågor.",
+      "Författarna har genom induktion funnit sex respektive fem affekter.",
+      "Övriga affekter kan föras till dessa."
+    ],
+    "conclusion": "Indelningen i elva slag är tillräcklig.",
+    "assessment": "Induktionen redovisas inte utan åberopas. Tesen är en sammanfattning av läroboksstoff snarare än ett självständigt bevis."
+  },
+  {
+    "id": "M1668-COR-A01",
+    "passage_id": "M1668-COR",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Musiken styr affekterna, vilket visar dess nytta.",
+    "premises": [
+      "Musiken tränger in i själens inre och sätter affekterna i rörelse.",
+      "Den kan både stilla och väcka sinnesrörelser."
+    ],
+    "conclusion": "Musiken är av utomordentlig nytta.",
+    "assessment": "Corollariet tillämpar avhandlingens lära på ett medel att styra affekterna och knyter an till det retoriska begreppet i tes I."
+  }
+]

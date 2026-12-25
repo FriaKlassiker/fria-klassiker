@@ -26,13 +26,15 @@ I fyrtio avsnitt behandlar dissertationen abstraktionens och begreppets funktion
 
 [Läs den svenska arbetsutgåvan](https://friaklassiker.github.io/fria-klassiker/latin.html) · [Skannat original – Filosofia.fi](https://filosofia.fi/sv/arkisto/diss-philosophica-de-abstractione-et-conceptu-eorumque-usu) · [Nationalbibliotekets katalog och digitalisering](https://www.finna.fi/Record/fikka.4178916)
 
+### 1668 – Om affekterna i allmänhet
+
+*Dissertatio philosophica de affectibus in genere.* Åbo, 2 maj 1668. Preses: Mårten Miltopaeus. Respondent: Georg (Georgius Georgii) Prytz.
+
+I sexton teser och ett corollarium om musiken behandlar dissertationen vad affekter är, var de har sitt säte och om de är förenliga med visdom. Mot stoikerna hävdas att affekterna i sig är naturligt goda och att de kan besegra men inte tvinga viljan. Den kan läsas som ett komplement till avhandlingen om abstraktion och begrepp. [5]
+
+[Läs den svenska arbetsutgåvan 1668](https://friaklassiker.github.io/fria-klassiker/latin.html) · [Original och katalogpost – Finlands nationalbibliotek](https://kansalliskirjasto.finna.fi/Record/doria.10024_109596?lng=sv) · [Permanent länk](https://www.urn.fi/URN:NBN:fi-fd2014-00004858)
+
 ## Andra verk och digitaliserade original
-
-### De affectibus in genere (1668)
-
-En filosofisk dissertation om affekterna i allmänhet. Preses: Mårten Miltopaeus. Respondent: Georgius Georgii (Georg) Prytz. Den kan läsas som ett komplement till avhandlingen om abstraktion och begrepp för den som undersöker 1600-talets teorier om människans själsliv. [5]
-
-[Original och katalogpost – Finlands nationalbibliotek](https://kansalliskirjasto.finna.fi/Record/doria.10024_109596?lng=sv) · [Permanent länk](https://www.urn.fi/URN:NBN:fi-fd2014-00004858)
 
 ### De publica juventutis institutione (1671)
 

@@ -1,0 +1,576 @@
+[
+  {
+    "id": "H1730-TIT",
+    "section": "Titelblad",
+    "kind": "title",
+    "facsimile_pages": [
+      "p001"
+    ],
+    "printed_pages": [],
+    "source_reading": "J. J. S. A. F.\nDe\nPRÆJUDICIIS\nDISSERTATIO PHILOSOPHICA,\nQvam\nConsentiente Ampliss. Facult. Phil. in Regio\nad Auram Lycæo\nSub PRÆSIDIO\nVIRI Maxime Reverendi Domini\nM. JOHANNIS HAARTMAN,\nProfess. Phil. Theor. Regii ac Ordin.\nCandidorum examini modeste submittit,\nALUMNUS REGIUS,\nJACOBUS SIRELIUS J. F.\nAustro-Finlandus,\nDie XII. Junii, loco horisque consuetis\nMDCCXXX.\nABOÆ, Exc. JOH. KIÄMPE R. Acad. Typ.",
+    "editorial_heading": "Titelblad",
+    "translation": "J. J. S. A. F.\n\nOm fördomar. Filosofisk avhandling,\n\nsom med samtycke av den högt ansedda filosofiska fakulteten vid det kungliga lärosätet vid Aura\n\nunder presidium av den högt vördade herr magister Johannes Haartman, kunglig och ordinarie professor i teoretisk filosofi,\n\nblygsamt underställs de välvilligas prövning av\n\nden kunglige stipendiaten Jacobus Sirelius, Jakobs son, från Egentliga Finland,\n\nden 12 juni 1730, på vanlig plats och tid.\n\nÅbo, tryckt av Joh. Kiämpe, Kungliga akademiens boktryckare.",
+    "commentary": [
+      "H1730-TIT-K01",
+      "H1730-TIT-K02"
+    ],
+    "open_questions": [],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "H1730-DED1",
+    "section": "Dedikationer till Cederström och Rålamb",
+    "kind": "verse",
+    "facsimile_pages": [
+      "p002",
+      "p003"
+    ],
+    "printed_pages": [],
+    "source_reading": "S:æ R:æ M:tis\nMAXIMÆ FIDEI VIRO\nPerillustri atque Generosissimo\nDOMINO,\nOLAO\nCEDERSTRÖM,\nSECRETARIO STATUS\nEMINENTISSIMO,\nMæcenati Summo.\n\nS:æ R:æ M:tis\nMAXIMÆ FIDEI VIRO\nPerillustri ac Generosissimo BARONI\n& DOMINO,\nBRODERO\nde\nRÅLAMB,\nCHILIARCHÆ VEXILLI NOBILIS\nEXCELLENTISSIMO\nDomino Gratiosissimo.\n\nPerillustres atque Generosissimi\nDOMINI\nMæcenates Summi\n\nVos Domini Summi Borealis Lumina gentis,\nDeliciæ Phœbi, Musarum Celsaque Fulcra:\nVestra quod hæc præsens videat levis atria charta,\nNominum & insigni Vestrorum luce coruscat,\nVestri jam quondam meruit placida aura Favoris,\nTum mihi, tum patriæ domui bene præstita semper:\n\nQuam licet haud calamus, nec mens describere possit;\nHanc tamen eternum grato sub pectore condam.\nInterea leni vultu, plenoque Favoris,\nVOS Domini Summi levidensis munera chartæ\nExcipite hæc, Vobis submissa mente dicata,\nAc date Vos Faciles humili Vestroqve clienti.\nSic mihi dum fervet juvenili in corpore sanguis,\nVota Deo supplex Summo solennia reddam.\nVivite Felices Domini jam vivite Summi!\nVivite Vos Regno, Vestrisque in Nestoris annos!\nTandem cum Vestræ veniet lux ultima vitæ,\nCarpite victores celestis gaudia Regni!\n\nPERILLUSTRIS VESTRÆ\nGENEROSITATIS\nDevotissimus ac humillimus\nServus\nJACOBUS SIRELIUS.",
+    "editorial_heading": "Dedikationer till Cederström och Rålamb",
+    "translation": "Hans kungliga majestäts högst betrodde man, den högvälborne herr Olof Cederström, statssekreterare, den främste mecenat.\n\nHans kungliga majestäts högst betrodde man, den högvälborne baronen och herren Broder de Rålamb, överste för adelsfanan, sin högt gunstige herre.\n\nHögvälborna herrar, främsta mecenater!\n\nNi högsta herrar, ljus för Nordens folk,\nFoibos glädje och musernas höga stöd:\nAtt detta lätta blad här närvarande får se era salar\noch glänser av ljuset från era namn,\ndet har er milda ynnest redan förtjänat,\nden som alltid visats både mig och mitt fädernehem.\nVarken penna eller tanke förmår skildra den,\nmen för evigt ska jag gömma den i ett tacksamt bröst.\nTa därför med milt och gunstigt ansikte, ni högsta herrar,\nemot denna gåva av tunt papper,\nägnad er med ödmjukt sinne,\noch visa er vänliga mot er ringe klient.\nSå ska jag, medan blodet ännu sjuder i den unga kroppen,\nbönfallande frambära högtidliga böner till den högste Guden.\nLev lyckliga, herrar, lev!\nLev för riket och de era till Nestors år!\nOch när ert livs sista ljus till slut kommer,\nskörda då som segrare det himmelska rikets fröjder!\n\nEr höga välborenhets mest tillgivne och ödmjukaste tjänare\nJacobus Sirelius.",
+    "commentary": [
+      "H1730-DED1-K01"
+    ],
+    "open_questions": [],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "H1730-DED2",
+    "section": "Dedikation till Johan och Gabriel Haartman",
+    "kind": "title",
+    "facsimile_pages": [
+      "p004"
+    ],
+    "printed_pages": [],
+    "source_reading": "VIRO Maxime Reverendo atque Celeberrimo\nDOMINO,\nMag. JOHANNI HAARTMAN,\nPhil. Theor. PROFESSORI Regio, Consistorii utriusque ADSESSORI Gravissimo, Ecclesiarum ad Divam Mariam\nANTISTITI longe Adcuratissimo, MÆCENATI ac PROMOTORI studiorum meorum OPTIMO.\n\nVIRO Admodum Reverendo ac Amplissimo\nDOMINO,\nMag. GABRIELI HAARTMAN,\nPASTORI in Ingo longe Dignissimo,\nAdjacentisqve districtus PRÆPOSITO\nAdcuratissimo, NUTRITIO meo ut Propensissimo; ita PATRONO ac EVERGETÆ submissa animi reverentia ætatem colendo,\n\nQVod teneras has ingenii mei primitias Nominibus Vestris Mæcenates ac Patroni Optimi, inscribere, ac consecrare ausus sim, Vestra persvasit singularis benevolentia. Suscipite Mæcenates ac Patroni Benignissimi tenuas hasce pagellas sereno vultu, atque ut hctenus [?], ita post hac plusquam Paterno Vestro Favore me amplecti non dedignemini, qui quovis felicitatis voto semper ero.\n\nMAGNORUM NOMINUM VESTRORUM,\nHumillimus Cultor\nJ. S.",
+    "editorial_heading": "Dedikation till Johan och Gabriel Haartman",
+    "translation": "Till den högt vördade och vittberömde herr magister Johannes Haartman, kunglig professor i teoretisk filosofi, allvarsam assessor i båda konsistorierna, synnerligen noggrann kyrkoherde för församlingarna vid Sankta Maria, sin mecenat och bäste främjare av sina studier;\n\noch till den vördade och högt ansedde herr magister Gabriel Haartman, högst värdig pastor i Ingå och noggrann prost över det omgivande området, sin mest hängivne fosterfader, tillika beskyddare och välgörare, som han hela livet ska ära med undergiven vördnad:\n\nAtt jag har vågat inskriva och helga dessa späda förstlingar av min begåvning åt era namn, mina bästa mecenater och beskyddare, det har er enastående välvilja förmått mig till. Ta, godhjärtade mecenater och beskyddare, emot dessa ringa blad med ljust ansikte, och värdigas, liksom hittills, även hädanefter omfatta mig med er mer än faderliga ynnest, mig som med alla önskningar om lycka alltid ska vara\n\nera höga namns ödmjukaste dyrkare\nJ. S.",
+    "commentary": [
+      "H1730-DED2-K01"
+    ],
+    "open_questions": [
+      "H1730-DED2-Q01"
+    ],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "H1730-DED3",
+    "section": "Svensk dedikationsdikt till Jacob Scholt",
+    "kind": "verse",
+    "facsimile_pages": [
+      "p005"
+    ],
+    "printed_pages": [],
+    "source_reading": "Den Edle och Högachtade\nHERREN\nHer JACOB SCHOLT,\nDirecteuren öfwer Tiäruhåfwen/\nMin Höggunstige Gynnare.\n\nHElt otacksam jag heta må/\nOm jag ej wiste wisa\nMin skyldighet; när jag kan få\nHerr Directeuren prisa.\nTy mycket godt HAN ehrtedt har\nMin FADER jämte många/\nThen tid han uti Swergie war\nStadd under flychten långa.\nMen nu hwad offer bär jag fram\nFör en så gunstig HERRE?\nThet är wäl blott ett pappers kram/\nAf rader störr' och smärre.\n\nDoch tager gunstigt up/ jag ber/\nNu denna ringa gåfwa;\nEmedan jag än intet EHR\nEn annan dristar låfwa.\nJag önskar I må lefwa säll/\nI många frögde dagar;\nTils Gud EHR wid EHR lefnadz qwäll\nTil ewig frögd uptager!\n\nMin Höggunstige Herr Directeurs\nTienst-ödmiuke Tienare\nJacob Sirelius,",
+    "editorial_heading": "Svensk dedikationsdikt till Jacob Scholt",
+    "translation": "[Originalet är på svenska; stavningen är här försiktigt moderniserad.]\n\nDen ädle och högaktade herren, herr Jacob Scholt, direktör över Tjärhoven, min höggunstige gynnare.\n\nHelt otacksam jag heta må,\nom jag ej visste visa\nmin skyldighet, när jag kan få\nherr direktören prisa.\nTy mycket gott han ertett har\nmin fader jämte många,\nden tid han uti Sverige var\nstadd under flykten långa.\nMen nu, vad offer bär jag fram\nför en så gunstig herre?\nDet är väl blott ett papperskram\nav rader större och smärre.\nDock tager gunstigt upp, jag ber,\nnu denna ringa gåva,\nemedan jag än intet er\nen annan dristar lova.\nJag önskar I må leva säll\ni många fröjdedagar,\ntills Gud er vid er levnads kväll\ntill evig fröjd upptager!\n\nMin höggunstige herr direktörs tjänstödmjuke tjänare\nJacob Sirelius.",
+    "commentary": [
+      "H1730-DED3-K01"
+    ],
+    "open_questions": [],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "H1730-DED4",
+    "section": "Dedikationsdikt till fadern",
+    "kind": "verse",
+    "facsimile_pages": [
+      "p006"
+    ],
+    "printed_pages": [],
+    "source_reading": "Plurimum Reverendo atque Doctissimo\nD:no JACOBO SIRELIO,\nSACELLANO in Kimitto Emerito, PARENTI ut Optimo; ita quavis Filii reverentia æternum suspiciendo\n\nQVomodo pro meritis tollam Te laudibus unquam\nDignis, non video, Mi venerande Pater,\nTot quia sunt humili per Te bona præstita gnato,\nSidera quot Cœlum, quot tenet atque Polus.\nHæc igitur chartæ facili PATER aspice vultu\nMunera, submisse quæ Tibi dona fero.\nSit licet incultum, sit vile, quod offero munus;\nHoc tamen in signum suscipe ut officii.\nInterea cedant voto Tibi prospera cuncta,\nSera dies vitæ; præsto sit usque salus!\nAc tandem e terra cum Te Tua fata reducent,\nAscendas felix dulcia Regna Poli!\n\nHonoratissimi Domini Parentis\nFilius officiis atque obsequiis\nobstrictissimus\nI. S.",
+    "editorial_heading": "Dedikationsdikt till fadern",
+    "translation": "Till den högt vördade och mycket lärde herr Jacobus Sirelius, emeriterad kaplan i Kimito, den bäste fader, som sonen i evighet ska se upp till med all vördnad.\n\nHur jag någonsin ska kunna höja dig med värdigt beröm\nefter förtjänst ser jag inte, min vördade fader;\nty du har gjort din ringe son så mycket gott\nsom himlen och polen har stjärnor.\nSe därför, fader, med vänligt ansikte på denna pappersgåva,\nsom jag ödmjukt bär fram till dig.\nMå den gåva jag bjuder vara oslipad och ringa,\nta den ändå som ett tecken på min plikt.\nMå under tiden allt gott foga sig efter din önskan,\nlivets dag bli sen och hälsan alltid nära!\nOch när ditt öde till slut för dig från jorden,\nstig då lycklig upp till himlens ljuva riken!\n\nMin högt ärade herr faders son, genom plikt och lydnad högst förbunden,\nJ. S.",
+    "commentary": [],
+    "open_questions": [],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "H1730-P01",
+    "section": "§ I. Varför fördomarna måste undersökas",
+    "kind": "body",
+    "facsimile_pages": [
+      "p006",
+      "p007"
+    ],
+    "printed_pages": [
+      "1",
+      "2",
+      "3"
+    ],
+    "source_reading": "באלהים PROOEMIUM. §. I. QVam necessarium ac utile sit veritatis inqvisitori corruptæ mentis humanæ fontes atqve errorum origines investigare; vel ex hoc patet Poëtæ: Sincerum nisi vas quodcunque infundis, acescit: Mala enim mens ubi est, malus ibi est animus, nec rationem seqvitur. Hinc est, qvod ex ingenio etiam nostro non\n\nraro judicare soleamus. Mens ergo corrigenda est, si judicaturi in devia abripi nolumus. Qvemadmodum enim medicus corporis, si suo recte fungi velit munere, morborum naturam ac originem accurate explorare debet; Ita etiam Medico mentis incumbit, si veritatem attingat, ut non tantum morbos ac nævos suos, qvibus laborat, examinet sed etiam in origines eorum inquirat idque tanto diligentius, quanto animus corpore nobilior existit, quantoqve illius morbi sunt cognitu difficiliores. Hæc caussa est, quod etiam ego, redditurus rationem qualemcunque studiorum meorum, dissertationem de Præjudiciis omnium in animo errorum nascentium scaturiginibus ac fontibus in præsenti pro modulo ingenii ventilandam, fretus summi Numinis favore atque auxilio, susceperim; nullus dubitans, quin Benevole Lector, ut contendimus, Juveniles nostros ausus æqui bonique consulas.",
+    "editorial_heading": "§ I. Varför fördomarna måste undersökas",
+    "translation": "Med Gud (hebreiska).\n\nInledning. § I.\n\nHur nödvändigt och nyttigt det är för den som söker sanningen att utforska det fördärvade mänskliga sinnets källor och villfarelsernas ursprung framgår redan av skaldens ord: ”Om kärlet inte är rent, surnar allt du häller i det.” Där sinnet är ont är nämligen också själen ond och följer inte förnuftet. Därav kommer det att vi inte sällan dömer efter vår egen läggning. Sinnet måste alltså rättas, om vi inte vill föras på avvägar när vi ska döma.\n\nTy liksom kroppens läkare, om han vill sköta sin uppgift rätt, noggrant måste undersöka sjukdomarnas natur och ursprung, så åligger det också sinnets läkare, om han ska nå sanningen, att inte bara granska de sjukdomar och lyten han själv lider av utan också söka deras ursprung, och det så mycket flitigare som själen är ädlare än kroppen och dess sjukdomar svårare att känna igen. Det är orsaken till att även jag, när jag ska avlägga en redogörelse för mina studier, i förlitan på det högsta väsendets ynnest och hjälp har åtagit mig att efter måttet av min förmåga ventilera en avhandling om fördomarna, upphovet och källan till alla villfarelser som uppstår i själen. Jag tvivlar inte på att du, välvillige läsare, som vi hoppas, tar emot våra ungdomliga försök med rättvisa och godhet.",
+    "commentary": [
+      "H1730-P01-K01",
+      "H1730-P01-K02"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "H1730-P01-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "H1730-P02a",
+    "section": "§ II. Ordets juridiska betydelser",
+    "kind": "body",
+    "facsimile_pages": [
+      "p007",
+      "p008"
+    ],
+    "printed_pages": [
+      "3",
+      "4",
+      "5"
+    ],
+    "source_reading": "§. II. VOci præjudicii originem dedit verbum præjudicare quod idem est, ac antejudicare. Cujus acceptio apud diversos auctores est diversa. Ictis quandoque interlocutoriam denotat sententiam, quæ prius fertur, præliminariter scilicet, quam ad ipsum negotium sive caussam principalem procedere licet, indeque præjudicialis audit actio. Ita apud Plinium Curianus orabat, ut sibi donarent portionem suam, seque præjudicio juvarent [H-N01]: Aliquando ipsis significat sententiam a judice legitimo pronunciatam, quæ deinde pari in caussa judicaturis instar exempli inservire potest: Uti ex oratione Ciceronis pro Cluentio colligitur, qui duobus præjudiciis, uno in Scamandrum, altero in Fabritium eadem veneficii causa factis, Oppianicum damnatum esse demonstrat; dicitur alias præjudicatum. Interdum judicium notat injustum, ante causæ cognitionem latum, quod vel modo vel re injustum est, per synecd:\n\nGen: Nam, qui statuit aliquid parte inaudita altera, justum licet statuerit, is injustus est. Cujusmodi præjudicium, dicimus domo allatum judicium, non ex rebus ipsis captum. Ab hoc præjudicio nos vult præcautos hocce Apostol. Obtestur [sic: Obtestor], ut hæc custodias sine Præjudicio χωρὶς προκρίματος [H-N02].",
+    "editorial_heading": "§ II. Ordets juridiska betydelser",
+    "translation": "§ II.\n\nOrdet praejudicium kommer av verbet praejudicare, som är detsamma som antejudicare, att döma i förväg. Dess betydelse skiftar hos olika författare.\n\nHos juristerna betecknar det ibland ett interlokutoriskt beslut, som fattas tidigare, det vill säga preliminärt, innan man får gå vidare till själva saken eller huvudmålet; därav talar man om prejudiciell talan. Så bad Curianus hos Plinius att man skulle skänka honom sin andel och hjälpa honom genom ett förhandsavgörande [H-N01].\n\nNågon gång betecknar det hos dem en dom som avkunnats av en laglig domare och som sedan kan tjäna som mönster för dem som ska döma i ett likadant mål. Det framgår av Ciceros tal för Cluentius, där han visar att Oppianicus var dömd genom två tidigare avgöranden, ett mot Scamander och ett mot Fabricius, i samma giftmordssak; detta kallas annars praejudicatum.\n\nIbland betecknar det en orättfärdig dom som fälls innan man har tagit reda på saken och som är orättfärdig antingen till sättet eller i själva saken, varvid släktets namn genom synekdoke får stå för arten. Ty den som avgör något utan att ha hört den andra parten är orättfärdig, även om han skulle ha avgjort det rätt. Ett sådant praejudicium kallar vi en dom medförd hemifrån, inte hämtad ur sakerna själva. För detta praejudicium vill aposteln att vi ska akta oss: ”Jag uppmanar dig enträget att hålla detta utan förutfattad dom, χωρὶς προκρίματος” [H-N02].",
+    "commentary": [
+      "H1730-P02a-K01",
+      "H1730-P02a-K02",
+      "H1730-P02a-K03"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "H1730-P02a-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "H1730-P02b",
+    "section": "§ II. Den filosofiska betydelsen i vid och snäv mening",
+    "kind": "body",
+    "facsimile_pages": [
+      "p008",
+      "p009"
+    ],
+    "printed_pages": [
+      "5",
+      "6",
+      "7"
+    ],
+    "source_reading": "Hæc ultima vocis acceptio proxime accedit ad eam, quæ in Scholis Philosophorum occurrit. Ad quorum mentem, præjudicium in significatu solenni semper pravum qvid & sinistrum indigitat sive adhibeatur in sensu latiori sive in strictori [H-N03]. In latiori, inqvam, cum præjudicii venit nomine, omne id, quod perceptionem mentis præcurrit debitam, sive per\n\nhoc veritatem attingamus, sive minus: qvandoqvidem statuimus verum esse quod verum est; falsum, quod falsum est; probabile, quod est probabile; minus probabile quod minus est nobis probabile, sed vel nullis, vel levioribus, quam par esset, adducti rationibus. In strictiori, quando præjudicium significet non quodvis temerarium ac præceps judicium, sed qvod simul est erroneum, & non tantum verum ut falsum, atque falsum ut verum apprehendit; sed ita etiam judicat sine prævio examine & maturo adhibito judico [sic: judicio]; unde etiam merito πρῶτον ψεῦδος nuncupari potest [H-N04]. Quæ ultima significatio hujus proprie\n\nest loci, & alias dicitur falsa præconcepta opinio.",
+    "editorial_heading": "§ II. Den filosofiska betydelsen i vid och snäv mening",
+    "translation": "Denna sista betydelse kommer närmast den som förekommer i filosofernas skolor. Efter deras mening betecknar fördom i egentlig betydelse alltid något förvänt och olycksbådande, vare sig ordet används i vidare eller snävare mening [H-N03].\n\nI vidare mening, säger jag, går under namnet fördom allt det som föregår sinnets vederbörliga uppfattning, vare sig vi därigenom når sanningen eller inte. Vi kan ju slå fast att det sanna är sant, det falska falskt, det sannolika sannolikt och det mindre sannolika mindre sannolikt för oss, men ledda av inga skäl alls eller av svagare skäl än vad som vore tillbörligt.\n\nI snävare mening betecknar fördom inte varje överilat och förhastat omdöme utan ett som dessutom är felaktigt: ett som inte bara uppfattar det sanna som falskt och det falska som sant utan också dömer så utan föregående prövning och utan att ha använt moget omdöme. Därför kan den också med rätta kallas πρῶτον ψεῦδος, det första felet [H-N04]. Denna sista betydelse hör egentligen hemma här, och saken kallas annars falsk förutfattad mening.",
+    "commentary": [
+      "H1730-P02b-K01",
+      "H1730-P02b-K02"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "H1730-P02b-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "H1730-N1",
+    "section": "Originalnoter till § II",
+    "kind": "note",
+    "facsimile_pages": [
+      "p009"
+    ],
+    "printed_pages": [
+      "7"
+    ],
+    "source_reading": "[H-N01] lib. VI. Ep. 96. [?]\n\n[H-N02] 1. Tim. V. 21.\n\n[H-N03] Rotenb. Log. §. 2448.\n\n[H-N04] Rict. in disp. hab. Wittenb. sub. præs. Cl. Dni Guhling.",
+    "editorial_heading": "Originalnoter till § II",
+    "translation": "[H-N01] Bok VI, brev 96.\n[H-N02] 1 Tim. 5:21.\n[H-N03] Rotenbeck, Logica § 2448.\n[H-N04] Richter i en disputation hållen i Wittenberg under presidium av den berömde herr Guhling.",
+    "commentary": [],
+    "open_questions": [
+      "H1730-N1-Q01",
+      "H1730-N1-Q02"
+    ],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "H1730-P03",
+    "section": "§ III. Definitioner av fördom",
+    "kind": "body",
+    "facsimile_pages": [
+      "p009",
+      "p010"
+    ],
+    "printed_pages": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "source_reading": "§. III. HUjus præjudicii desideras definitionem; sed non facile dixerim, quæ sit commodissima omnium, ex pluribus, quæ occcurrunt [sic: occurrunt] apud Philosophos. D:no Claubergio Præjudicia sunt præcipitatæ opiniones, quæ ætatem maturam, usumque pleniorem rationis nostræ præcurrunt [H-N05]. D:no vero Hamelio praejudicium est anticipatum quoddam judicium ex sensuum impressione ortum [H-N06]. Quod hæ difinitiones minime\n\nnobis sufficere possint, satis patet: illa enim ad præcipitatas infantiæ nostræ opiniones tantum restringitur, antequam intellectus & judicium nobis potuerint maturescere; hæc vero, licet quoque ad provectioris ætatis judicia extendatur, ad ea tamen coarctatur tantum, quæ ex sensuum oriuntur impressionibus. D:no Christ. Thom. [H-N07] Præjudicia nihil aliud sunt, quam falsæ opiniones, quas veras esse absqve ratione sibi quis imaginatur, vel nimia credendi festinatione ab aliis, qvorum auctoritati confiderat, persuasus, vel ex impatientia & hanc secuta præcipitantia, seipsum decipiens. Verum ut cetera taceam, ex solius imaginationis usu perverso, non omnia profluunt præjudicia. Clariss. Syrbii hæc est præjudiciorum definitio: Præjudicia sunt errores temere concepti, aliorum errorum causæ [H-N08]. At licet qvædam præjudicia fateamur esse errores temere conceptos, quæ scilicet in [tr. iu] adultis ante debitum examen pervertunt judicium; omnia esse talia salva veritate dicere non possumus: E. G. falsas opiniones, quas juniores ante judicium vel ex nutricibus, vel ex matribus aliisque suscipimus; nec tantum præjudicia; sed etiam alii errores pariunt errores alios, ita ut unus errorum ex alio necessaria sæpe & evidenti conseqventia pendere === p011_pdf011_S ===\n\npossit. Clarissimo vero Grossero [H-N09] Præjudicium est falsa opinio de re aliqva, ante prævium ejus examen debitum in mente concepta. Quam tamen nec omnibus existimamus esse accommodam. Nobis Præjudicium est falsa de re aliqua opinio ante perceptionem debitam & rectum judicium mente concepta aliis etiam erroribus subministrans ansam.",
+    "editorial_heading": "§ III. Definitioner av fördom",
+    "translation": "§ III.\n\nDu efterfrågar en definition av denna fördom, men det är inte lätt att säga vilken som är den lämpligaste av de många som förekommer hos filosoferna.\n\nFör Clauberg är fördomar förhastade åsikter som föregår den mogna åldern och ett fullare bruk av vårt förnuft [H-N05]. För Du Hamel är en fördom ett slags föregripet omdöme, uppkommet ur sinnenas intryck [H-N06]. Att dessa definitioner inte alls kan räcka för oss är tydligt nog. Den förra inskränker sig nämligen till vår barndoms förhastade åsikter, innan förstånd och omdöme har kunnat mogna hos oss. Den senare sträcker sig visserligen också till omdömen i mer framskriden ålder men begränsas till dem som uppstår ur sinnenas intryck.\n\nFör Christian Thomasius [H-N07] är fördomar inget annat än falska åsikter som någon utan skäl inbillar sig vara sanna, antingen därför att han av alltför stor iver att tro har låtit sig övertalas av andra, vilkas auktoritet han litat på, eller därför att han av otålighet och den brådska som följer på den bedrar sig själv. Men för att förbigå annat: alla fördomar flyter inte enbart ur inbillningskraftens förvända bruk.\n\nDen berömde Syrbius definition av fördomarna är denna: Fördomar är villfarelser som fattats på måfå och som är orsaker till andra villfarelser [H-N08]. Vi medger att vissa fördomar är villfarelser som fattats på måfå, nämligen de som hos vuxna förvränger omdömet före vederbörlig prövning. Men att alla är sådana kan vi inte säga utan att kränka sanningen; ta till exempel de falska åsikter som vi i unga år, innan vi har omdöme, övertar från ammor, mödrar och andra. Inte heller är det bara fördomar som föder andra villfarelser, utan det gör också andra villfarelser, så att den ena ofta med nödvändig och uppenbar följd kan bero på den andra.\n\nFör den berömde Grosser slutligen [H-N09] är en fördom en falsk åsikt om någon sak, fattad i sinnet före den vederbörliga föregående prövningen av den. Inte heller denna anser vi passa på alla fall.\n\nFör oss är en fördom en falsk åsikt om någon sak, fattad i sinnet före vederbörlig uppfattning och riktigt omdöme, som dessutom ger anledning till andra villfarelser.",
+    "commentary": [
+      "H1730-P03-K01",
+      "H1730-P03-K02",
+      "H1730-P03-K03"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "H1730-P03-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "H1730-N2",
+    "section": "Originalnoter till § III",
+    "kind": "note",
+    "facsimile_pages": [
+      "p010"
+    ],
+    "printed_pages": [
+      "10"
+    ],
+    "source_reading": "[H-N05] Prol. Log. §. XXVII.\n\n[H-N06] Metaph. p. 503.\n\n[H-N07] introd. in Log. c. XIII. p. m. 267.\n\n[H-N08] Phil. Ecl. Rat. p. b. [?] cap. V. p. m. 80.\n\n[H-N09] Par. I. pag. 7. Phar. intell.",
+    "editorial_heading": "Originalnoter till § III",
+    "translation": "[H-N05] Prolegomena till Logica § XXVII.\n[H-N06] Metaphysica s. 503.\n[H-N07] Introductio in Logicam, kap. XIII, s. 267 i mitt exemplar.\n[H-N08] Philosophia eclectica rationalis, del I, kap. V, s. 80 i mitt exemplar.\n[H-N09] Del I, s. 7, Pharus intellectus.",
+    "commentary": [
+      "H1730-N2-K01"
+    ],
+    "open_questions": [
+      "H1730-N2-Q01"
+    ],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "H1730-P04",
+    "section": "§ IV. Den första källan: naturens fördärv",
+    "kind": "body",
+    "facsimile_pages": [
+      "p010",
+      "p012"
+    ],
+    "printed_pages": [
+      "10",
+      "11",
+      "12"
+    ],
+    "source_reading": "§. IV. INqvisituri jam fontem omnium præjudiciorum proprium atque primum, deprehendemus,\n\nsine omni dubio esse intimam humanæ naturæ depravationem in primis factam parentibus, cujus Philosophus non cognoscit originem & causam, effectum tamen communis hujus mali, necesse est, cognoscat: imbecillitatem scilicet mentis humanæ, in rebus cognoscendis, earumque naturis rite exquirendis; maxime ubi difficiliores sunt inquisitu. Nescit enim quomodo & quare vel cohæreant inter se vel separandæ sint, nescit comparare inter se notiones, nescit servare ordinem. Ex quo non potest non cognitio mutilata, perversa, obscura, confusa, & quod pessimum, erronea existere, ut loquitur Joh. Fran:\n\nGueil: in disp. de præjud. §. VII. p. 6.",
+    "editorial_heading": "§ IV. Den första källan: naturens fördärv",
+    "translation": "§ IV.\n\nNär vi nu ska undersöka alla fördomars egentliga och första källa ska vi utan tvivel finna att den är det djupa fördärv av den mänskliga naturen som skedde i de första föräldrarna. Dess ursprung och orsak känner filosofen inte, men verkan av detta gemensamma onda måste han känna, nämligen det mänskliga sinnets svaghet när det gäller att känna tingen och rätt utforska deras natur, i synnerhet där de är svårare att undersöka. Det vet nämligen inte hur och varför tingen antingen hänger samman eller måste skiljas åt, kan inte jämföra begrepp med varandra och kan inte hålla ordning. Därav måste följa en stympad, förvänd, dunkel, förvirrad och, vad värst är, felaktig kunskap, som Johan Frans Gueiling säger i sin disputation om fördomar, § VII, s. 6.",
+    "commentary": [
+      "H1730-P04-K01"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "H1730-P04-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "H1730-P05a",
+    "section": "§ V. Syrbius: fördomarna kommer ur viljan",
+    "kind": "body",
+    "facsimile_pages": [
+      "p012"
+    ],
+    "printed_pages": [
+      "12",
+      "13"
+    ],
+    "source_reading": "§. V. SEd cui mentis facultati, intellectui an voluntati suam, inprimis præjudicia debeant originem, acriter disputatur inter Philosophos. Clarissimus Syrbius inter alios omnium Præjudiciorum primam & genuinam originem non tam in intellectu, quam voluntate quærendam esse docet [H-N10]. Etsi enim cuncta præjudicia ab intellectu formantur & concipiuntur proxime; præter ipsa tamen præjudicia nihil esse putat in eo, quod per se atque proprie præjudiciorum causa esse possit. Deinde tum demum\n\nexistimat judicium a veritate aberrare, cum vel non satis attendit ad objectum suum, quod vitium ad solam pertinet voluntatem, ipso quidem judice. Tandem duabus præprimis rationibus nasci Præjudicia innuit; primo, si voluntas rationem præcipitet, nimiaque festinatione abripiat: deinde vero, si voluntas rationem studio quodam ab hoc fine alieno impediat, ut non tam de conformitate cogitationum laboret, quam ut huic studio, sive affectui suo faveant consentiantque omnes.",
+    "editorial_heading": "§ V. Syrbius: fördomarna kommer ur viljan",
+    "translation": "§ V.\n\nMen åt vilken av sinnets förmågor, förståndet eller viljan, fördomarna i första hand har att tacka för sitt ursprung, därom tvistas häftigt bland filosoferna. Den berömde Syrbius lär, bland andra, att alla fördomars första och äkta ursprung inte så mycket ska sökas i förståndet som i viljan [H-N10]. Ty även om alla fördomar närmast formas och fattas av förståndet, menar han att det utöver fördomarna själva inte finns något i förståndet som i sig och i egentlig mening kan vara fördomarnas orsak.\n\nVidare anser han att omdömet avviker från sanningen först när det inte är tillräckligt uppmärksamt på sitt föremål, och detta fel tillhör, enligt hans egen bedömning, endast viljan.\n\nSlutligen antyder han att fördomar framför allt föds av två skäl: för det första om viljan driver på förnuftet och rycker det med sig i alltför stor hast; för det andra om viljan genom någon strävan som är främmande för förnuftets ändamål hindrar det, så att det inte bemödar sig så mycket om tankarnas överensstämmelse som om att alla tankar ska gynna och instämma i denna strävan eller affekt.",
+    "commentary": [
+      "H1730-P05a-K01"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "H1730-P05a-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "H1730-P05b",
+    "section": "§ V. Invändning: både förstånd och vilja",
+    "kind": "body",
+    "facsimile_pages": [
+      "p012",
+      "p013",
+      "p014"
+    ],
+    "printed_pages": [
+      "13",
+      "14",
+      "15",
+      "16",
+      "17"
+    ],
+    "source_reading": "Verum enimvero veniam precamur, si pace tanti viri aperuerimus rotunde, quid sentiamus in hoc puncto. Primum\n\nquidem, quod non videatur nobis absonum, si intellectus etiam cognoscat se ipsum in hoc suo imperfectionis status [sic: statu] suæ imbecillitatis [tr. imbecillitaris], ignorantiæque, atque hinc nati præjudicii esse causam. Quoties advertimus, qvod intellectus noster adeo jam existat imbecillis, ut licet voluntas voluerit, quo ille rectius facultatibus suis uteretur, id tamen sæpius & in omnibus præstare nequierit. Deinde licet vel ideo originem præjudiciorum in voluntate quærat Excellentissimus Syrbius, quia tum demum judicium aberret a veritate cum non satis attendat; in eo tamen fallitur, quod attentionem ad solam voluntatem pertinere dicat: quia\n\nattentionis actus atque operatio certe spectat & referri debet ad intellectum. Imperium vero, ut attentio fiat, ad voluntatem. Et tamen intellectus cum voluntate consentiente attentioni studens, sæpius aberrat in judicando, ut rectissime observavit Hilligerus in Inst. Log. [H-N11]. Præterea, licet concedamus, præjudicia nasci, si voluntas rationem præcipitet, nimiaque festinatione abripiat; ex hoc tamen omnia præjudicia velle derivare neque sensuum, neque imaginationis, quæque aliæ hominem circumstant, rationes admittunt. Nec denique sequitur; voluntas quoad conatum impedit intellectum, quodam a suo fine alieno affectu vel studio, ne de veritate\n\ninvenienda sit sollicitus, sed de captanda favoris aura. Ergo intellectus semper voluntatis imperio succumbit. Detrectat intellectus non raro voluntatis imperium, ac boni instar consiliarii dehortatur, conscientia redamante [?]. Intellectu vero hoc suum officium intermittente ac negligente, in qvævis devia ruit voluntas, nec vera ut bona, sed mala sub ratione quadam boni expetit, suaque vi torrentis instar intellectum secum simul abripit, ut eum, undique oppugnatum, & domesticis suis, internisque morbis simul fatiscentem ad ferendum de re judicium, ab ipsius rei natura prorsus abhorrens cogat. Quod res est, ergo dicam, illos nempe rem acu tetigisse, qui veram Præjudiciorum causam in ipsa mentis imbecillitate, partim in intellectu, partim in voluntate simul ponendam existimarunt cum Clarissimo Hilligero [H-N12]: Cum omnia præjudicia ab utroqve animi motu, cogitandi, appetendique vitioso nasci, sit certissimum.",
+    "editorial_heading": "§ V. Invändning: både förstånd och vilja",
+    "translation": "Men vi ber om överseende om vi, med all respekt för en så stor man, rent ut säger vad vi menar på denna punkt.\n\nFör det första tycks det oss inte orimligt att också förståndet erkänner att det självt, i detta sitt tillstånd av ofullkomlighet, är orsak till sin svaghet och okunnighet och därmed till den fördom som föds ur dem. Så ofta märker vi att vårt förstånd nu är så svagt att det, även när viljan vill att det ska använda sina förmågor rättare, oftast och i allt inte kan åstadkomma det.\n\nFör det andra söker den utmärkte Syrbius fördomarnas ursprung i viljan därför att omdömet avviker från sanningen först när det inte är tillräckligt uppmärksamt. Men han misstar sig när han säger att uppmärksamheten endast tillhör viljan, ty uppmärksamhetens akt och verksamhet gäller säkert förståndet och måste föras till det. Befallningen att uppmärksamhet ska ske hör däremot till viljan. Och ändå avviker förståndet, när det med viljans samtycke bemödar sig om uppmärksamhet, ganska ofta när det dömer, som Hilliger mycket riktigt har iakttagit i sina Institutiones logicae [H-N11].\n\nDessutom: även om vi medger att fördomar föds när viljan driver på förnuftet och rycker det med sig i alltför stor hast, tillåter varken sinnenas eller inbillningskraftens beskaffenhet, eller de andra ting som omger människan, att man vill härleda alla fördomar ur detta.\n\nOch slutligen: att viljan, såvitt på den ankommer, genom någon affekt eller strävan som är främmande för förståndets ändamål hindrar det från att bekymra sig om att finna sanningen och i stället får det att fånga gunstens vind, därav följer inte att förståndet alltid ger vika för viljans välde. Inte sällan vägrar förståndet att lyda viljans välde och avråder som en god rådgivare, med samvetets protest. När förståndet däremot avbryter och försummar denna sin uppgift, störtar viljan ut på alla slags avvägar och eftersträvar inte det verkligt goda utan det onda under något sken av gott. Som en strid ström rycker den förståndet med sig och tvingar det, angripet från alla håll och samtidigt försvagat av sina egna inre sjukdomar, att fälla ett omdöme om saken som helt strider mot sakens egen natur.\n\nJag säger alltså som det är: huvudet på spiken har de träffat som med den berömde Hilliger [H-N12] ansett att fördomarnas verkliga orsak ska sökas i själva sinnets svaghet, dels i förståndet, dels i viljan på samma gång. Ty det är fullkomligt säkert att alla fördomar föds ur en felaktig rörelse i båda själsförmågorna, den tänkande och den begärande.",
+    "commentary": [
+      "H1730-P05b-K01",
+      "H1730-P05b-K02"
+    ],
+    "open_questions": [
+      "H1730-P05b-Q01"
+    ],
+    "arguments": [
+      "H1730-P05b-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "H1730-N3",
+    "section": "Originalnoter till § V",
+    "kind": "note",
+    "facsimile_pages": [
+      "p014"
+    ],
+    "printed_pages": [
+      "17"
+    ],
+    "source_reading": "[H-N10] Phil. Rat. par. I. cap. V. §. XII.\n\n[H-N11] part. 1. Sect. II cap. III. §. III. p. m. 93\n\n[H-N12] ibidem.",
+    "editorial_heading": "Originalnoter till § V",
+    "translation": "[H-N10] Philosophia rationalis, del I, kap. V, § XII.\n[H-N11] Del 1, sektion II, kap. III, § III, s. 93 i mitt exemplar.\n[H-N12] På samma ställe.",
+    "commentary": [],
+    "open_questions": [],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "H1730-P06",
+    "section": "§ VI. Särskilda orsaker: egenkärlek och affekter",
+    "kind": "body",
+    "facsimile_pages": [
+      "p014",
+      "p015"
+    ],
+    "printed_pages": [
+      "17",
+      "18",
+      "19"
+    ],
+    "source_reading": "§. VI. AD specialiores præjudiciorum pertinent causas, partim amor sui perversus, cum negligentia & voluptate conjuncta, quæ non facile patiuntur, ut accuratæ rectæqve rerum\n\ntrutinæ sese tradat, & quasi immergat; partim ambitio, per quam efferatus homo se suaque omnia excellenter extollit; reliquos præter se non contemnit modo, sed odit [tr. odir], quos imprimis videt, vel contraria suis, vel paria, vel meliora afferre: partim avaritia, cui dulcis amor lucri, aliarum rerum fastidium imponit: partim ira, odium, invidia &c. Sed de his talibus nobis prolixioribus esse non licet; conf. Rotenb. Clericum, auctorem artis cogitandi, Gueilingium aliosque. Quæ volumus & credimus libenter, & quæ sentimus ipsi, reliquos sentire, speramus. His forte suffulciuntur argumentandi modis hæc præjudicia: hoc honorem auget\n\nmeum, ingeniique conservat laudem, ergo verum: hoc adversatur mihi, turbat quietem, obest voluptatibus, ergo falsum. Hunc amo, ergo verus; hunc odi, ergo falsus &c.",
+    "editorial_heading": "§ VI. Särskilda orsaker: egenkärlek och affekter",
+    "translation": "§ VI.\n\nTill fördomarnas mer särskilda orsaker hör dels den förvända egenkärleken, förenad med försumlighet och njutningslystnad, som inte gärna tillåter att man hänger sig åt och liksom försänker sig i en noggrann och riktig vägning av tingen; dels äregirigheten, genom vilken en övermodig människa upphöjer sig själv och allt sitt i högsta grad och inte bara föraktar andra utan också hatar dem, i synnerhet sådana som hon ser komma med något som är motsatt, likvärdigt med eller bättre än det egna; dels girigheten, som för den ljuva vinningens skull ger leda vid allt annat; dels vrede, hat, avund och så vidare. Men om sådant får vi inte vara för vidlyftiga; jämför Rotenbeck, Le Clerc, författaren till Konsten att tänka, Gueiling och andra.\n\nDet vi vill, det tror vi också gärna, och det vi själva känner hoppas vi att andra ska känna. Kanske stöds dessa fördomar av sådana sätt att argumentera: Detta ökar min heder och bevarar berömmet för min begåvning, alltså är det sant. Detta är emot mig, stör min ro och hindrar mina njutningar, alltså är det falskt. Honom älskar jag, alltså talar han sanning; honom hatar jag, alltså talar han falskt, och så vidare.",
+    "commentary": [
+      "H1730-P06-K01",
+      "H1730-P06-K02"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "H1730-P06-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "H1730-P07a",
+    "section": "§ VII. Felaktiga indelningar av fördomarna",
+    "kind": "body",
+    "facsimile_pages": [
+      "p015",
+      "p016",
+      "p017"
+    ],
+    "printed_pages": [
+      "19",
+      "20",
+      "21",
+      "22"
+    ],
+    "source_reading": "§. VII. EX quibus forte jam patescit, quam incommode loquantur illi, qui præjudicia vel ab intellectu, vel voluntate male informatis dependere ajunt: Cum, ut ostensum est, certissimum sit, omnia Præjudicia ab utroque animi motu, cogitandi, appetendique vitioso simul nasci. Ideoque nec distingui possunt præjudicia in ea, quæ vel a præcipitantia vel affectibus oriuntur [H-N13]. Quandoquidem nullum\n\npræjudicium esse possit, quod non simul ex utroque hoc malo fonte manaverit. Non certe præjudicio laberetur intellectus, nisi eum voluntatis pravæ commotiones præcipitarent & anteverterent, ut loquitur D:nus Gueilingius: quæ etiam ratio obstat, quo minus queamus, cum quodam auctore, dicere: duo esse primaria præjudicia, quæ causa sint errorum omnium; alterum humanæ auctoritatis, alterum præcipitantiæ præjudicium: Vel cum D:no Syrbio, præjudicia esse vel præcipitantiæ vel proprietatis, vel auctoritatis humanæ; cum negari neqveat, præcipitantiam inesse omnibus præjudiciis, horumque esse proprium, in quarto modo, ut loqvuntur logici. Sed nec placet partitio præjudiciorum in voluptatis, ambitionis, ac avaritiæ: vel ex sola hac ratione; quoniam ea imperiti facile in eam adducuntur opinionem, ut errores, existiment, cunctos a perversitate appetitus proficisci; quod falsum esse, cuivis rem penitius examinanti liquet: non enim erraremus si cuncta sciremus [H-N14]. Commodius possent præjudicia forte dispesci ratione objecti in Theologica, Juridica, Medica, Philosophica; ratione durationis, in inveterata & recentius nata; ratione temporis in infantiæ, adolescentiæ, ætatis [tr. atatis] virilis & senilis præjudicia. Sed nec hæc formam attingunt. Quando alia sensuum, alia intellectus dicuntur quibusdam præjudicia: cum vel sensus male sunt dispositi, & bene licet dispositi; male tamen applicantur, vel intellectus citra sensus prave judicat; id tamen itidem, de objecto potius, qvod vel intellectuale est, vel sensuale, est intelligendum; cum sensus nec affirment, nec negent, neque ad illos pertineant proprie præjudicia; sed unice ad judicium & intellectum activum [H-N15].",
+    "editorial_heading": "§ VII. Felaktiga indelningar av fördomarna",
+    "translation": "§ VII.\n\nAv detta framgår kanske redan hur olämpligt de talar som säger att fördomarna beror på antingen ett dåligt danat förstånd eller en dåligt danad vilja. Som visats är det nämligen fullkomligt säkert att alla fördomar föds ur en felaktig rörelse i båda själsförmågorna på samma gång, den tänkande och den begärande. Därför kan fördomarna inte heller indelas i sådana som uppstår ur förhastande och sådana som uppstår ur affekter [H-N13], eftersom ingen fördom kan finnas som inte har flutit ur båda dessa onda källor samtidigt. Förståndet skulle säkert inte halka in i fördom om inte viljans förvända rörelser drev på och föregrep det, som herr Gueiling säger.\n\nDetta skäl hindrar oss också från att med en viss författare säga att det finns två huvudfördomar som är orsak till alla villfarelser, den ena fördomen om mänsklig auktoritet och den andra förhastandets fördom; eller med herr Syrbius att fördomar beror antingen på förhastande eller på egenhet eller på mänsklig auktoritet. Det kan nämligen inte förnekas att förhastande ingår i alla fördomar och är deras egendomlighet på det fjärde sättet, som logikerna säger.\n\nInte heller behagar oss indelningen i njutningslystnadens, äregirighetens och girighetens fördomar, redan av det skälet att okunniga genom den lätt förs till uppfattningen att alla villfarelser härrör ur begärets förvändhet. Att detta är falskt är klart för var och en som granskar saken på djupet: vi skulle ju inte ta miste om vi visste allt [H-N14].\n\nLämpligare kunde fördomarna kanske indelas med hänsyn till föremålet i teologiska, juridiska, medicinska och filosofiska; med hänsyn till varaktigheten i inrotade och nyligen uppkomna; med hänsyn till tiden i barndomens, ungdomens, mannaålderns och ålderdomens fördomar. Men inte heller dessa indelningar rör formen.\n\nNär somliga talar om sinnenas och förståndets fördomar – eftersom sinnena antingen är dåligt disponerade eller, fast väl disponerade, dåligt använda, eller förståndet dömer förvänt utan sinnena – ska också detta snarare förstås om föremålet, som är antingen intellektuellt eller sinnligt. Sinnena varken bejakar eller förnekar nämligen, och fördomarna hör egentligen inte till dem utan endast till omdömet och det verksamma förståndet [H-N15].",
+    "commentary": [
+      "H1730-P07a-K01",
+      "H1730-P07a-K02"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "H1730-P07a-A01",
+      "H1730-P07a-A02",
+      "H1730-P07a-A03"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "H1730-P07b",
+    "section": "§ VII. Den bästa indelningen: tillit och misstro",
+    "kind": "body",
+    "facsimile_pages": [
+      "p017",
+      "p018"
+    ],
+    "printed_pages": [
+      "22",
+      "23",
+      "24",
+      "25"
+    ],
+    "source_reading": "Optima videtur nobis divisio Auctoris Phari intellectus, qui ex conjunctione imbecillitatis utriusque facultatis mentis, Præjudicia, alia, a nimia confidentia, alia à nimia diffidentia derivat [H-N16]. Aut enim nimium confidimus nobis\n\nipsis & felicis ingenii, judicii, memoriæ, aut etiam sensuum fiducia freti, philautiæ veneno imbuimur, &c. hinc oriuntur præjudicia, temeritatis, securitatis, impatientiæ, inventionis propriæ, status, ordinis, familiæ, nationis & patriæ, experimentorum particularium, terminorum non satis intellectorum, judiciorum fallacium, & quæ sunt plura: aut nimis confidimus aliis; eorumque auctoritate ac existimatione capti, quicquid statuerint, tanqvam ex tripode dictum omni dubitatione majus haurimus; hinc manant præjudicia auctoritatis, hausta ex hujus vel illius personæ nomine, fama, titulis, religione, moderatione, natione, vultu, ordine, societate [tr. socie ate] studiorum, vitæ genere, ætate, antiquitate, pietate, aliisque bonis moribus, nobilitate, divitiis, beneficiis, temperamento, industria, secta, præmiis, sententiæ novitate, plurimorumque in eam consensione, librorum caritate, titulis, magnitudine, methodo, splendore, pretio, stilo &c; aut nimis diffidimus nobis ipsis, ingenioque nostro; unde proficiscuntur præjudicia timoris, pudoris, obseqviositatis, ignaviæ & negligentiæ; aut diffidimus nimis aliis; unde derivantur præjudicia αὐτοδιδαχῆς, λογομαχίας [?], studii novaturiendi, electæ aut receptæ hypothetæseos [sic: hypotheseos], spiritus contradictorii, &\n\ntandem scepticismi: Neque tamen confidentia & diffidentia justo longius a sese invicem distrahantur; siqvidem confidentia in aliis fere semper cum diffidentia nostri conjuncta deprehenditur, & vice versa. Præjudiciorum namque horum hæc est natura, ut non semper unam tantum admittant divisionem, sed sæpius ita inter se cohæreant, ut ex diversis fontibus, ex confidentia & diffidentia erga nos, & alios simul proficiscantur, atque innumeros certe errores, teste experientia, progignant.",
+    "editorial_heading": "§ VII. Den bästa indelningen: tillit och misstro",
+    "translation": "Den bästa indelningen tycks oss vara den av författaren till Pharus intellectus, som ur föreningen av svagheten i sinnets båda förmågor härleder vissa fördomar ur alltför stor tillit och andra ur alltför stor misstro [H-N16].\n\nAntingen litar vi nämligen för mycket på oss själva och dricker, i förlitan på vår lyckliga begåvning, vårt omdöme, vårt minne eller till och med våra sinnen, egenkärlekens gift. Därav uppstår dumdristighetens, säkerhetens och otålighetens fördomar, fördomarna om egna uppfinningar, om stånd, klass, familj, nation och fosterland, om enskilda försök, om termer som inte är tillräckligt förstådda, om bedrägliga omdömen och flera.\n\nEller så litar vi för mycket på andra och insuper, fångna av deras auktoritet och anseende, allt vad de har fastställt som vore det sagt från trefoten och höjt över allt tvivel. Härifrån flyter auktoritetens fördomar, hämtade ur den eller den personens namn, rykte, titlar, religion, måttfullhet, nation, ansikte, stånd, studiegemenskap, levnadssätt, ålder, forntida anor, fromhet och andra goda seder, adelskap, rikedomar, välgärningar, temperament, flit, skola och belöningar, ur en menings nyhet och de mångas instämmande i den, ur böckers sällsynthet, titlar, omfång, metod, prakt, pris, stil och så vidare.\n\nEller så misstror vi oss själva och vår begåvning för mycket; ur detta kommer räddhågans, blygselns, eftergivenhetens, lättjans och försumlighetens fördomar.\n\nEller så misstror vi andra för mycket; ur detta härleds självlärdhetens (αὐτοδιδαχῆς) och ordstridernas (λογομαχίας) fördomar, lusten att införa nyheter, fördomen för en vald eller övertagen hypotes, motsägelseandan och till sist skepticismen.\n\nTillit och misstro ska dock inte dras längre isär än vad som är rätt, eftersom tilliten till andra nästan alltid visar sig vara förenad med misstro mot oss själva, och omvänt. Dessa fördomars natur är nämligen sådan att de inte alltid medger bara en indelning, utan de hänger ofta samman så att de på en gång utgår ur skilda källor, ur tillit och misstro mot oss själva och mot andra, och, som erfarenheten vittnar, föder otaliga villfarelser.",
+    "commentary": [
+      "H1730-P07b-K01",
+      "H1730-P07b-K02"
+    ],
+    "open_questions": [
+      "H1730-P07b-Q01"
+    ],
+    "arguments": [
+      "H1730-P07b-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "H1730-N4",
+    "section": "Originalnoter till § VII",
+    "kind": "note",
+    "facsimile_pages": [
+      "p018"
+    ],
+    "printed_pages": [
+      "25"
+    ],
+    "source_reading": "[H-N13] Auctor introd. ad Phil. Aul. cap. 6. §. 2.\n\n[H-N14] Introd. in Log. c. 13. p. m. 258.\n\n[H-N15] Syrb. instit. Phil. Rat. p. m. 89.\n\n[H-N16] Par. 1. pag. 7.",
+    "editorial_heading": "Originalnoter till § VII",
+    "translation": "[H-N13] Författaren till Introductio ad philosophiam aulicam, kap. 6, § 2.\n[H-N14] Introductio in Logicam, kap. 13, s. 258 i mitt exemplar.\n[H-N15] Syrbius, Institutiones philosophiae rationalis, s. 89 i mitt exemplar.\n[H-N16] Del 1, s. 7.",
+    "commentary": [
+      "H1730-N4-K01"
+    ],
+    "open_questions": [],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "H1730-P08",
+    "section": "§ VIII. Fördomarnas följeslagare: halsstarrigheten",
+    "kind": "body",
+    "facsimile_pages": [
+      "p019",
+      "p020"
+    ],
+    "printed_pages": [
+      "26",
+      "27",
+      "28"
+    ],
+    "source_reading": "§. VIII. COmes vero horum Præjudiciorum solet esse pertinacia; tanta quidem, ut excusare ea, quam excutere malimus. Id quod tum maxime contingit, si ea de qvibus præcipitata judicia tulimus, conditioni complexonis [sic: complexionis] nostræ, naturalique affectui magis conveniant, si cum sensibili aut vehementi delectatione sint conjuncta; aut si longo usu, & consvetudine in naturam nostram abiisse videantur: perinde ut gluten recens, primo applicatum, non nisi leviter adstringit, at postquam aliquamdiu hæsit, adeo arcte firmiterque connectit, ut quæ duæ sunt res, non nisi una esse videatur. Recte hinc Claubergius proponit [H-N17]: Studium conservandi ac propagandi se, & omnia sua, cuique homini a natura insitum efficit, ut opiniones suas non abdicare & rejicere, sed tueri, ac defendere, cumque aliis plurimis communicare gaudeat. Inde evenit, ut pro suis opinionibus [tr. opinionihus], quandoque etiam falsis, vel mortem subire parati sint nonnulli; unde quoque tantum quorundam in alios odium est, ut ad prodendas urbes, trucidandos principes, exterminandosque integros populos, magno nisu & ausu ferantur; hac solum de causa, quod hi suas opiniones non sequantur. Et quod in alio exponit loco [H-N18]: Certe sæpius contingit, ut ratio quidem aliter statuendum esse dictitet, ac olim judicavimus: at præjudicata opinio credulitatem nostram occupans, tanquam longo usu & familiaritatis jure sibi devinctam, obstrepit, atque ita quandoque obsistit, ut ne latum quidem unguem a consuetis recedamus. Insuper varios errores, falsasque opiniones præjudicia sequi videmus, ut adeo quiquid [sic: quicquid] ex erroribus & falsitatibus porro nascitur mali & periculi, ad hunc fontem referri debeat, & hunc si quis obstruere queat, omni errandi periculo immunis esse possit [H-N19].",
+    "editorial_heading": "§ VIII. Fördomarnas följeslagare: halsstarrigheten",
+    "translation": "§ VIII.\n\nDessa fördomars följeslagare brukar vara halsstarrigheten, så stor att vi hellre ursäktar fördomarna än skakar dem av oss. Det händer framför allt om det som vi har dömt förhastat om stämmer bättre med vår läggning och naturliga affekt, om det är förenat med en märkbar eller häftig njutning, eller om det genom långt bruk och vana tycks ha övergått i vår natur. Det är som med färskt lim: när det först stryks på fäster det bara lätt, men när det har suttit en tid binder det så hårt och fast att de två tingen ser ut att vara ett.\n\nRiktigt framhåller därför Clauberg [H-N17]: ”Strävan att bevara och fortplanta sig själv och allt sitt, inplantad av naturen i varje människa, gör att hon inte överger och förkastar utan skyddar och försvarar sina åsikter och gläder sig åt att dela dem med så många andra som möjligt. Därav kommer det att somliga är beredda att till och med gå i döden för sina åsikter, ibland även falska. Därav kommer också somligas hat mot andra, så stort att de med stor möda och djärvhet drivs till att förråda städer, mörda furstar och utrota hela folk, bara därför att dessa inte följer deras åsikter.”\n\nOch på ett annat ställe [H-N18]: ”Säkerligen händer det ganska ofta att förnuftet föreskriver att man bör fastslå något annat än vad vi en gång har dömt, men den förutfattade meningen, som har intagit vår godtrogenhet och liksom bundit den vid sig genom långt bruk och förtrolighetens rätt, protesterar och gör ibland sådant motstånd att vi inte ens viker en nagelsbredd från det invanda.”\n\nDessutom ser vi att skilda villfarelser och falska åsikter följer på fördomarna, så att allt ont och all fara som vidare föds ur villfarelser och falskhet måste föras till denna källa. Kunde någon täppa till den, skulle han vara fri från all fara att ta miste [H-N19].",
+    "commentary": [
+      "H1730-P08-K01"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "H1730-P08-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "H1730-N5",
+    "section": "Originalnoter till § VIII",
+    "kind": "note",
+    "facsimile_pages": [
+      "p020"
+    ],
+    "printed_pages": [
+      "28"
+    ],
+    "source_reading": "[H-N17] Præf. Lib. de dub. Cart. §. 20.\n\n[H-N18] Ejusdem auct. proleg. in Log. c. 15. §. 39.\n\n[H-N19] Rötenb. Log. §. 2462.",
+    "editorial_heading": "Originalnoter till § VIII",
+    "translation": "[H-N17] Förordet till boken De dubitatione Cartesiana, § 20.\n[H-N18] Samme författares prolegomena till Logica, kap. 15, § 39.\n[H-N19] Rotenbeck, Logica § 2462.",
+    "commentary": [],
+    "open_questions": [],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "H1730-P09",
+    "section": "§ IX. Botemedlet: måttfullt tvivel",
+    "kind": "body",
+    "facsimile_pages": [
+      "p020",
+      "p021",
+      "p022"
+    ],
+    "printed_pages": [
+      "29",
+      "30",
+      "31",
+      "32"
+    ],
+    "source_reading": "§. IX. QVo vero latius serpit hæc anteceptarum opinionum contagio, ac suo pestilentissimo tactu mentes quasi inficit nostras, nos a solida rerum cognitione abstinendo; eo cautius, diligentiusque nobis circumspiciendum, atque elaborandum est, ut non tantum his morbis liberemur; sed etiam posthac nobis cavere discamus. Huc facit maxime, Doctore Rötenb. in Log. [H-N20] si quoties oculis nostris obversantur aliorum, doctissimorum etiam virorum præjudicia, indeque cumulate manantes errores, toties reflexione quadam ad nos facta, eadem vel similia nobis accidere posse cogitemus; deinde si, quemadmodum in bello armilustrium sæpe institui solet; ita nos quoque circa judicia nostra idem præstemus, omnia scilicet, quæ de rebus huc usque incautius tulimus judicia, attenta perlustremus mente, & sub incudem quasi revocemus, certa ab incertis, vera a falsis, quanto fieri potest studio segregantes. Imprimis vero dubitatio sive suspensio judicii nostri, conjuncta cum fundamenti boni inquisitione, saluberrimi instar remedii, contra hanc mentis humanæ luem habetur. Non tamen illa perpetua quæ est apud scepticos; neque illa universalis, quæ contra Cartesium ejusque sectatores atro notatur lapillo; sed sobria ac moderata, quæ in dubiis casibus perceptionem mentis tamdiu suspendit, ac á conclusione removet, donec veritatem e latibulis quasi educat. Stulti enim est, omnia statim absque ullo discrimine credere juxta illud πολυθύλλητον [?]: Qui facile credit, facile decipitur. Sapiens vicissim non quidem de iis dubitat, quæ immediatam habent evidentiam; sed unice de rebus, primo intuitu obscuris, nec cognitu facilibus. Ante tamen omnia, cavendum, ne accidat nobis, quod Dominus Christ. Thomasius Cartesio accidisse notat: [H-N21] Qui, dum præjudicia evitare voluerit, ex nimio vitandi studio, in atrociores inciderit errores, non multum absimilis illi; qui magno nisu eqvum conscendens ex altero latere ab eodem iterum decidat. Hisce claudimus.\n\nΜόνῳ Θεῷ παντοκράτορι δόξα.",
+    "editorial_heading": "§ IX. Botemedlet: måttfullt tvivel",
+    "translation": "§ IX.\n\nMen ju vidare denna smitta av förutfattade åsikter kryper och med sin pestbringande beröring liksom smittar våra sinnen genom att hålla oss borta från gedigen kunskap om tingen, desto försiktigare och flitigare måste vi se oss om och arbeta, inte bara för att befrias från dessa sjukdomar utan också för att lära oss att akta oss för dem i framtiden.\n\nTill detta bidrar det mest, enligt Rotenbeck i hans logik [H-N20], om vi, så ofta andras fördomar, även de lärdaste mäns, möter våra ögon tillsammans med de villfarelser som i mängd flyter ur dem, lika ofta vänder tanken mot oss själva och betänker att detsamma eller liknande kan hända oss. Vidare, om vi gör med våra omdömen som man ofta gör i krig när man håller vapenmönstring: att vi med uppmärksamt sinne går igenom alla omdömen som vi hittills oförsiktigt har fällt om tingen och liksom lägger dem på städet igen och så noga som möjligt skiljer det säkra från det osäkra och det sanna från det falska.\n\nFramför allt räknas tvivlet, det vill säga att hålla inne med omdömet, förenat med ett sökande efter god grund, som ett hälsosamt botemedel mot denna farsot i människans sinne. Dock inte det ständiga tvivlet, som finns hos skeptikerna, och inte heller det allmänna, som hos Descartes och hans anhängare märks ut med en svart sten, utan det besinningsfulla och måttliga. Detta håller i tvivelaktiga fall sinnets uppfattning svävande och borta från en slutsats ända tills det liksom har lett fram sanningen ur dess gömställe.\n\nDet är nämligen dårens sak att genast tro allt utan någon åtskillnad, enligt det välbekanta ordspråket (πολυθρύλλητον): Den som lätt tror blir lätt bedragen. Den vise däremot tvivlar visserligen inte på det som har omedelbar evidens, men väl på sådant som vid första anblicken är dunkelt och inte lätt att känna.\n\nFramför allt måste vi dock akta oss så att det inte går för oss som herr Christian Thomasius anmärker att det gick för Descartes [H-N21]: när han ville undvika fördomar föll han av alltför stor iver att undvika dem i ännu svårare villfarelser, inte olik den som med stor ansats svingar sig upp på hästen från ena sidan och faller av den på den andra. Därmed slutar vi.\n\nÄra vare Gud allena, den Allsmäktige.",
+    "commentary": [
+      "H1730-P09-K01",
+      "H1730-P09-K02"
+    ],
+    "open_questions": [
+      "H1730-P09-Q01"
+    ],
+    "arguments": [
+      "H1730-P09-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "H1730-N6",
+    "section": "Originalnoter till § IX",
+    "kind": "note",
+    "facsimile_pages": [
+      "p022"
+    ],
+    "printed_pages": [
+      "32"
+    ],
+    "source_reading": "[H-N20] §. 2464.\n\n[H-N21] Introd. in Phil. Aul. cap. 6. §. 16. p. m. 124.",
+    "editorial_heading": "Originalnoter till § IX",
+    "translation": "[H-N20] § 2464.\n[H-N21] Introductio ad philosophiam aulicam, kap. 6, § 16, s. 124 i mitt exemplar.",
+    "commentary": [],
+    "open_questions": [],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "H1730-GR1",
+    "section": "Gratulationer av Daniel Sirelius och ”Intet Rim”",
+    "kind": "verse",
+    "facsimile_pages": [
+      "p022"
+    ],
+    "printed_pages": [
+      "32"
+    ],
+    "source_reading": "Auctori & Respondenti\nPUlpita castalidum cum tentas scandere Frater,\nEt mentis vires ingeniique probas.\nEx enimo [sic: animo] cupio, possis contingere metam,\nUt peragas felix tempora fausta diu!\nSangvine Proximus\nDANIEL SIRELIUS.\nAustro-Finlandus.\n\nÖfwer sin Wän och Landsman\nHerr JACOB SIRELIUS\n\nI lärde spår,\nAldrig af wet,\nUng uti åhr,\nHar han framtedt\nProf af sin konst:\nTy wet jag wist,\nAt eij omsonst\nBlir, at han mist\nSömnen hwar natt;\nAt han til lön\nÄger sin skatt,\nSkal bli min bön!\n\nTil tienst betygat med litit\neller\nIntet Rim.",
+    "editorial_heading": "Gratulationer av Daniel Sirelius och ”Intet Rim”",
+    "translation": "Till författaren och respondenten\n\nNär du, broder, försöker bestiga musernas kateder\noch prövar tankens och begåvningens krafter\nönskar jag av hjärtat att du når målet\noch länge lycklig får leva goda tider!\n\nBlodsförvanten Daniel Sirelius, från Egentliga Finland.\n\n[Följande dikt är på svenska i originalet; stavningen är försiktigt moderniserad.]\n\nÖver sin vän och landsman herr Jacob Sirelius\n\nI lärde spår,\nåldrig av vett,\nung uti år,\nhar han framtett\nprov av sin konst.\nTy vet jag visst\natt ej omsonst\nblir, att han mist\nsömnen var natt;\natt han till lön\näger sin skatt,\nskall bli min bön!\n\nTill tjänst betygat med litet eller Intet Rim.",
+    "commentary": [
+      "H1730-GR1-K01",
+      "H1730-GR1-K02"
+    ],
+    "open_questions": [
+      "H1730-GR1-Q01"
+    ],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "H1730-GR2",
+    "section": "Gratulationer av Fleege, Näslind och Gabriel Sirelius",
+    "kind": "verse",
+    "facsimile_pages": [
+      "p023"
+    ],
+    "printed_pages": [],
+    "source_reading": "Viro Juveni,\nPereximio atque Eruditissimo\nDomino, JACOBO SIRELIO,\nAmico & Populari suo Honoratissimo.\n\nDUm Tu Sireli celsa de sede cathedræ\nSectarum caussas, ac rerum nomina certis\nEruis indiciis, vafrique sophismatis uncos,\nEt dubiis contorta plicis quæsita, parato\nSolvis judicio, ac specimen deponis acuti\nIngenii, scandens prærupta cacumina Pindi;\nSedulo Te Musis commonstras indigilasse [sic: invigilasse],\nNec facilem passum, fugere irreparabile tempus\nPerge igitur studiis cœptis, ut pectore læto\nPropositam felix possis contingere metam!\n\nHENRICUS FLEEGE\nGnatus sic optat ERICI.\n\nEidem.\nMUsarum cœtus Australis gloria nostri,\nSinceri cordis portio certa mei,\nAusus dum mentis cæcæ sub Præsidis umbra\nMagni pertractas scamna per alta σοφῶν,\n\nGratulor huic operi toto de pectore, & opto,\nUt maneas Patrii gemma corusca soli!\nJohannis Näslind\nAustro-Finlandus,\n\nSOm jag nu märcker och ser, huru BROR til konster och heder\nLeder sig makliga fram; så önskar jag hiertlig och beder,\nAt Ehr sediga flit, dygd, lärdom måtte belönas,\nOch I ändtliga må med en Himmels krona bekrönas!\n\nEn trogen Broder\nGabriel Sirelius,",
+    "editorial_heading": "Gratulationer av Fleege, Näslind och Gabriel Sirelius",
+    "translation": "Till den utmärkte och mycket lärde ynglingen herr Jacobus Sirelius, sin högt ärade vän och landsman\n\nNär du, Sirelius, från kateders höga säte\nmed säkra tecken drar fram skolornas skäl och tingens namn\noch med rådigt omdöme löser den listiga sofismens krokar\noch frågor snodda i tvetydiga veck,\noch ger prov på ett skarpt snille när du bestiger Pindos branta toppar,\ndå visar du att du flitigt har vakat för muserna\noch inte låtit den oersättliga tiden fly.\nFortsätt därför med de studier du har börjat,\nså att du lycklig och med glatt hjärta når ditt satta mål!\n\nSå önskar Henricus Fleege, Eriks son.\n\nTill densamme\n\nDu vår sydliga musekörs ära,\nen säker del av mitt uppriktiga hjärta,\nsom under en stor preses skugga vågar behandla\ndet blinda sinnets sak från de visas höga bänkar:\njag lyckönskar dig av hela hjärtat till detta verk och önskar\natt du förblir en strålande ädelsten för fädernejorden!\n\nJohannes Näslind, från Egentliga Finland.\n\n[Följande dikt är på svenska i originalet; stavningen är försiktigt moderniserad.]\n\nSom jag nu märker och ser, huru bror till konster och heder\nleder sig makliga fram, så önskar jag hjärtlig och beder\natt er sediga flit, dygd, lärdom måtte belönas,\noch I äntliga må med en himmelskrona bekrönas!\n\nEn trogen broder,\nGabriel Sirelius.",
+    "commentary": [],
+    "open_questions": [],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  }
+]

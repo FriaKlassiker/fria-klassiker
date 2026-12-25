@@ -1,0 +1,15 @@
+{
+  "work_id": "07_Haartman_1730_De_praejudiciis",
+  "underlag_version": "v0.1",
+  "gemma_md_sha256": "1b769ccc397b693fdc737cae46dde3b8272585b1e174003b20ed6af2cf7d9702",
+  "arbetsbas_sha256": "ac6116c318293d4834e9250b4a1078e98672a4314fd339f995104d851f766404",
+  "model": "gemma3:27b",
+  "ollama_digest": "6be2e2ba6843",
+  "temperature": 0.1,
+  "num_ctx": 32768,
+  "num_predict": 8192,
+  "chunks_total": 7,
+  "source_words_chunked": 4085,
+  "elapsed_sec": 0.0,
+  "completed_at_utc": "2026-12-24T21:12:51.059223+00:00"
+}

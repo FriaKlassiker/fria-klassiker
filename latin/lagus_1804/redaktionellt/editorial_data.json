@@ -1,0 +1,24 @@
+{
+  "pilot_id": "009",
+  "title_swedish": "Immanuel Kants lära om tiden, I",
+  "title_latin": "Immanuëlis Kant de tempore doctrina, breviter dilucidata. I. Expositio metaphysica",
+  "roles": "Anders Johan Lagus, preses; Henrik Arenius, respondent",
+  "date_printed": "17 november 1804",
+  "date_edition": "2026-12-24",
+  "introduction": [
+    "Avhandlingen lägger ut Kants metafysiska utredning av tidsbegreppet i den transcendentala estetiken. Den visar att tiden är en form för sinnligheten, oändlig, kontinuerlig och en enda, och att den varken är ett allmänt eller ett empiriskt begrepp.",
+    "Texten är mer än ett referat. Den försvarar Kant mot Eberhard, Feder och Platner, kritiserar Lockes härledning ur idéernas följd och Leibniz och Wolffs definition av tiden som ordning, och går i not b till angrepp på Fichtes och Höijers idealism. Noterna jämför dessutom med Aristoteles, stoikerna och Epikuros.",
+    "Avhandlingen är märkt med I, men någon fortsättning tycks inte ha utkommit. Kant citeras efter tredje upplagan av Kritik der reinen Vernunft (Riga 1790), vars paginering följer den andra (B).",
+    "Underlaget är originalfaksimilen och en latinsk arbetsbas som bygger på två oberoende OCR-läsningar, jämförda med sidbilderna. Ett första svenskt utkast gjordes med Gemma 3 27B. Det innehöll utelämnade och omkastade satser, och texten har därför reviderats i grunden mot latinet, mening för mening, av Claude Opus 5.6 (Anthropic). Utkastet är bevarat oförändrat i mappen redaktionellt/gemma_utkast.",
+    "Kommentarer, argumentanalyser och rubriker är redaktionella tillägg av samma modell. Uppgifter om andra författare i kommentarerna är inte kollationerade mot de citerade verken. Mänsklig slutgranskning återstår."
+  ],
+  "conventions": [
+    "Repræsentatio återges med föreställning, intuitio med åskådning, phænomenon med framträdelse, perceptio med varseblivning, sensatio med förnimmelse och intellectus med förstånd.",
+    "Ex anticipatione återges med a priori, Lagus latinska motsvarighet.",
+    "Noternas bokstäver börjar om i trycket. Därför anges sidan i hänvisningen när samma bokstav förekommer två gånger.",
+    "De nio grekiska ställen som var olösta i arbetsbasen är lästa från faksimilen. Trycket saknar de flesta accenter, och de har inte lagts till.",
+    "Textnära översättning, läsutgåva och kommenterad version bygger på samma svenska grundtext.",
+    "Originalets svenska dikter och dedikationer återges med försiktigt moderniserad stavning; den ursprungliga stavningen finns i källtexten.",
+    "Titelbladets preses och respondent redovisas som roller. De avgör inte vem som skrev texten."
+  ]
+}

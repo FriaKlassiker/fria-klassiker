@@ -14,7 +14,7 @@ Praktisk filosofi omfattade vid denna tid även historia samt natur- och statsr�
 
 De fritt tillgängliga texterna nedan visar också ämnesområdets bredd. Här finns frågor om uppfostran, dueller, medborgerlig frihet och förhållandet mellan moral och allmän nytta. Det är därför fruktbart att följa enskilda begrepp och argument mellan texterna, samtidigt som både respondent och preses behålls i bibliografin. En sådan jämförelse kan undersöka förändring över tid utan att på förhand förutsätta att materialet uttrycker en enda sammanhängande lära.
 
-## Text i Fria Klassikers arbetsutgåva
+## Texter i Fria Klassikers arbetsutgåva
 
 ### *De bono gustu, in vertendis libris apprime necessario* (1792)
 
@@ -27,6 +27,12 @@ Texten undersöker hur översättaren kan återge en författares mening när en
 **Om upphovet:** Titelbladet anger de akademiska rollerna men fastställer inte ensamt vem som skrev varje del av huvudtexten. Fria Klassiker redovisar därför båda personerna och undviker att utan ytterligare belägg tillskriva Bilmark ensam alla formuleringar och ståndpunkter. I analysen används i första hand uttryck som ”avhandlingen hävdar”.
 
 De tre dedikationssidorna är också värda att läsa. De är undertecknade av Wadell och riktar sig till Axel Johan von Köhler, Erik Reutercrona samt respondentens föräldrar Lars Wadell och Brigitta Fahlström. De förbinder den akademiska texten med familj och beskyddare och ger därmed ingångar till vidare historisk undersökning.[^4]
+
+### *De collisione inter honestum & utilitatem publicam* (1798)
+
+**Svensk titel i arbetsutgåvan 1798:** *Akademisk avhandling om konflikten mellan det moraliskt rätta och den allmänna nyttan.*
+
+Avhandlingen lades fram den **12 april 1798** med **Johan Bilmark som preses** och **Abraham Liljenstrand som respondent**. Den frågar om en stat får göra orätt när det gagnar det allmänna och svarar nej, i dialog med Cicero, Wolff och Machiavelli och med antika exempel från Camillus till Zopyros. [Arkivpost – Filosofia.fi](https://filosofia.fi/sv/arkisto/de-collisione-inter-honestum-utilitatem-publicam).
 
 ### Lars Wadell (1770–1830)
 

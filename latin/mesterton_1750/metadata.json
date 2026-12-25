@@ -1,0 +1,50 @@
+{
+  "work_id": "mesterton_1750",
+  "pilot_id": "008",
+  "original_title": "Specimen academicum de syncretismo philosophico",
+  "title_swedish": "Akademiskt prov om filosofisk synkretism",
+  "roles_in_swedish": "Karl Mesterton, preses; Karl Jerfvelin, respondent",
+  "date_as_printed": "16 juni 1750",
+  "source_file": "08_Mesterton_1750_De_syncretismo_philosophico.pdf",
+  "source_sha256": "1f4ac3488b42518151f9cd54cc5e24cbbeecd00a19e391fe558cb3bd6cc1e4e1",
+  "other_digitization": "Finlands nationalbibliotek / Doria: https://urn.fi/URN:NBN:fi-fd2014-00004606",
+  "source_type": "Originalfaksimil (PDF)",
+  "version": "0.1",
+  "date": "2026-12-24",
+  "transcription_verification": "Q0: två OCR-läsningar jämförda med sidbilderna med AI-stöd; ej slutkorrekturläst",
+  "translation_verification": "Q0: reviderad mot latinet av Claude Opus 5.6; mänsklig slutgranskning återstår",
+  "translation_process": [
+    {
+      "step": "utkast",
+      "model": "gemma3:27b (Ollama)"
+    },
+    {
+      "step": "revision mot latinet, kommentarer och argumentanalys",
+      "model": "Claude Opus 5.6 (Anthropic)"
+    },
+    {
+      "step": "mänsklig slutgranskning",
+      "status": "återstår"
+    }
+  ],
+  "scope": "18 passager, 3805 svenska ord, 28 kommentarer, 29 begrepp, 8 argument",
+  "rights": "Originaltrycket är fritt från upphovsrätt. Transkription, översättning och redaktionella kommentarer publiceras som öppen arbetsutgåva (v0.1, Q0).",
+  "counts": {
+    "passages": 18,
+    "translation_commentaries": 28,
+    "terminology_records": 29,
+    "argument_records": 8,
+    "open_readings": 3,
+    "reading_notes": 41,
+    "swedish_words": 3805,
+    "document_pages": 17
+  },
+  "editorial_conventions": [
+    "Conciliatio och conciliare återges med sammanjämkning och sammanjämka, tolerantia med tolerans.",
+    "Secta återges med skola, dogmata med lärosatser, placita och sententia med läromeningar.",
+    "Kända personnamn ges i gängse form. Trycket avviker ibland, och då anges det i kommentaren.",
+    "Textnära översättning, läsutgåva och kommenterad version bygger på samma svenska grundtext.",
+    "Originalets svenska dikter och dedikationer återges med försiktigt moderniserad stavning; den ursprungliga stavningen finns i källtexten.",
+    "Titelbladets preses och respondent redovisas som roller. De avgör inte vem som skrev texten."
+  ]
+}

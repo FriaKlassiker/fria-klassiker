@@ -1,0 +1,23 @@
+[
+  {
+    "id": "S1750-P04b-Q01",
+    "passage_id": "S1750-P04b",
+    "anchor": "Geogonia",
+    "issue": "Ovanlig form, bildad som kosmogoni. Trycket är tydligt.",
+    "proposal": "Behåll Geogonia i latinet; återge med lära om jordens uppkomst."
+  },
+  {
+    "id": "S1750-P06a-Q01",
+    "passage_id": "S1750-P06a",
+    "anchor": "Adversus Taurum qvidem disputavit Plotinus",
+    "issue": "Uppgiften att Plotinos disputerade mot Tauros är svår att belägga; Tauros var verksam omkring hundra år före Plotinos.",
+    "proposal": "Spåra avhandlingens källa, sannolikt en 1600-talskompilation."
+  },
+  {
+    "id": "S1750-P08a-Q01",
+    "passage_id": "S1750-P08a",
+    "anchor": "præf. Isag. Phænom §. 2.",
+    "issue": "Den förkortade hänvisningen är inte upplöst bibliografiskt.",
+    "proposal": "Identifiera verket Filum labyrinthi sive Cynosura av Johannes Bayer (Košice/Prešov, 1680-talet)."
+  }
+]

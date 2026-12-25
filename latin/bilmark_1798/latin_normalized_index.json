@@ -1,0 +1,179 @@
+[
+  {
+    "id": "C1798-TIT",
+    "facsimile_pages": [
+      "p001"
+    ],
+    "printed_pages": []
+  },
+  {
+    "id": "C1798-PRF",
+    "facsimile_pages": [
+      "p003"
+    ],
+    "printed_pages": []
+  },
+  {
+    "id": "C1798-P01",
+    "facsimile_pages": [
+      "p003",
+      "p004"
+    ],
+    "printed_pages": [
+      "2"
+    ]
+  },
+  {
+    "id": "C1798-P02",
+    "facsimile_pages": [
+      "p004",
+      "p005"
+    ],
+    "printed_pages": [
+      "2",
+      "3"
+    ]
+  },
+  {
+    "id": "C1798-N1",
+    "facsimile_pages": [
+      "p005"
+    ],
+    "printed_pages": [
+      "3"
+    ]
+  },
+  {
+    "id": "C1798-P03",
+    "facsimile_pages": [
+      "p005",
+      "p006",
+      "p007"
+    ],
+    "printed_pages": [
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "id": "C1798-P04",
+    "facsimile_pages": [
+      "p007",
+      "p008"
+    ],
+    "printed_pages": [
+      "5",
+      "6"
+    ]
+  },
+  {
+    "id": "C1798-P05a",
+    "facsimile_pages": [
+      "p008",
+      "p009"
+    ],
+    "printed_pages": [
+      "6",
+      "7"
+    ]
+  },
+  {
+    "id": "C1798-P05b",
+    "facsimile_pages": [
+      "p009",
+      "p010"
+    ],
+    "printed_pages": [
+      "7",
+      "8"
+    ]
+  },
+  {
+    "id": "C1798-N2",
+    "facsimile_pages": [
+      "p010"
+    ],
+    "printed_pages": [
+      "8"
+    ]
+  },
+  {
+    "id": "C1798-P06",
+    "facsimile_pages": [
+      "p010",
+      "p011"
+    ],
+    "printed_pages": [
+      "8",
+      "9"
+    ]
+  },
+  {
+    "id": "C1798-N3",
+    "facsimile_pages": [
+      "p011"
+    ],
+    "printed_pages": [
+      "9"
+    ]
+  },
+  {
+    "id": "C1798-P07",
+    "facsimile_pages": [
+      "p011"
+    ],
+    "printed_pages": [
+      "9"
+    ]
+  },
+  {
+    "id": "C1798-N4",
+    "facsimile_pages": [
+      "p011"
+    ],
+    "printed_pages": [
+      "9"
+    ]
+  },
+  {
+    "id": "C1798-P08a",
+    "facsimile_pages": [
+      "p012"
+    ],
+    "printed_pages": [
+      "10"
+    ]
+  },
+  {
+    "id": "C1798-P08b",
+    "facsimile_pages": [
+      "p012",
+      "p013"
+    ],
+    "printed_pages": [
+      "10",
+      "11"
+    ]
+  },
+  {
+    "id": "C1798-N5",
+    "facsimile_pages": [
+      "p013"
+    ],
+    "printed_pages": [
+      "11"
+    ]
+  },
+  {
+    "id": "C1798-P09",
+    "facsimile_pages": [
+      "p013",
+      "p014"
+    ],
+    "printed_pages": [
+      "11",
+      "12"
+    ]
+  }
+]

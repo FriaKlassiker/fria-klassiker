@@ -1,0 +1,233 @@
+[
+  {
+    "latin": "præjudicium",
+    "svenska": "fördom (i filosofisk bemärkelse); förhandsdom / prejudikat (i juridisk bemärkelse)",
+    "alternatives": [],
+    "locations": "§ II",
+    "comment": "Bärande begrepp. I § II redovisas juridiska betydelser (interlokutorisk dom, prejudikat, orättvis förhandsdom) innan texten avgränsar den filosofiska termen i vid och snäv mening. Översätt inte juridiska exempel i § II slentrianmässigt med 'fördom'."
+  },
+  {
+    "latin": "præjudicare / antejudicare",
+    "svenska": "döma i förväg / förhandsbedöma",
+    "alternatives": [],
+    "locations": "§ II, p007",
+    "comment": "Etymologisk utgångspunkt i § II (p007, s. 3). Bevara kopplingen till omdöme före prövning."
+  },
+  {
+    "latin": "sententia interlocutoria",
+    "svenska": "interlokutorisk dom / mellandom",
+    "alternatives": [],
+    "locations": "§ II, p007",
+    "comment": "Juridisk fackterm (Ictis) i § II (p007, s. 3): ett preliminärt avgörande innan huvudsaken (caussa principalis) tas upp."
+  },
+  {
+    "latin": "actio præjudicialis",
+    "svenska": "prejudiciell talan / förhandsprövningstalan",
+    "alternatives": [],
+    "locations": "§ II, p008",
+    "comment": "Juridisk term i § II (p008, s. 4) med hänvisning till Plinius brev om Curianus."
+  },
+  {
+    "latin": "præjudicatum",
+    "svenska": "prejudikat / tidigare avgjord dom",
+    "alternatives": [],
+    "locations": "§ II, p008",
+    "comment": "Juridisk term i § II (p008, s. 4) i exemplet från Ciceros tal Pro Cluentio (Scamander, Fabritius, Oppianicus)."
+  },
+  {
+    "latin": "domo allatum judicium",
+    "svenska": "hemifrån medfört omdöme",
+    "alternatives": [],
+    "locations": "§ II, p008",
+    "comment": "Idiom i § II (p008, s. 5) i motsats till 'ex rebus ipsis captum' (hämtat ur tingen själva). Behåll kontrasten."
+  },
+  {
+    "latin": "χωρὶς προκρίματος",
+    "svenska": "utan förhandsdom / utan förutfattad mening",
+    "alternatives": [],
+    "locations": "§ II, p008",
+    "comment": "Grekiskt citat ur 1 Tim 5:21 i § II (p008, s. 5), parallellt med 'sine Præjudicio'."
+  },
+  {
+    "latin": "in sensu latiori / in sensu strictiori",
+    "svenska": "i vidare bemärkelse / i snävare bemärkelse",
+    "alternatives": [],
+    "locations": "§ II, p008–p009",
+    "comment": "Central begreppsdistinktion i § II (p008–p009, s. 5–7): i vidare mening varje omdöme före vederbörlig prövning (även om det råkar vara sant); i snävare mening en samtidigt felaktig, förhastad uppfattning."
+  },
+  {
+    "latin": "πρῶτον ψεῦδος",
+    "svenska": "första osanning / grundmisstag",
+    "alternatives": [],
+    "locations": "§ II, p009",
+    "comment": "Grekisk logisk fackterm (ursprungligen aristotelisk) i § II (p009, s. 6) om fördomen i snävare mening."
+  },
+  {
+    "latin": "falsa præconcepta opinio",
+    "svenska": "falsk förutfattad mening",
+    "alternatives": [],
+    "locations": "§ II, p009",
+    "comment": "Avhandlingens sammanfattande synonyma uttryck för fördom i snävare mening i § II (p009, s. 7)."
+  },
+  {
+    "latin": "perceptio mentis debita",
+    "svenska": "vederbörlig mental uppfattning / tillbörlig prövning i förståndet",
+    "alternatives": [],
+    "locations": "§ III, p011, § II, p008",
+    "comment": "Centralt led i avhandlingens egen definition i § III (p011, s. 10) och § II (p008, s. 5). Inte enbart sinnesvarseblivning."
+  },
+  {
+    "latin": "examen prævium (debitum)",
+    "svenska": "föregående (vederbörlig) prövning / granskning",
+    "alternatives": [],
+    "locations": "§§ II–III, p009–p011",
+    "comment": "Kravet på föregående undersökning i §§ II–III (p009–p011, s. 6, 9–10)."
+  },
+  {
+    "latin": "rectum judicium",
+    "svenska": "riktigt omdöme / sund omdömesförmåga",
+    "alternatives": [],
+    "locations": "§ III, p011",
+    "comment": "Kompletterar 'perceptio debita' i den egna definitionen i § III (p011, s. 10)."
+  },
+  {
+    "latin": "depravatio naturæ humanæ",
+    "svenska": "den mänskliga naturens fördärv",
+    "alternatives": [],
+    "locations": "§ IV, p011",
+    "comment": "Teologisk-antropologisk utgångspunkt (syndafallet hos de första föräldrarna) i § IV (p011, s. 11), vars yttersta orsak filosofen inte känner men vars verkan filosofen måste känna."
+  },
+  {
+    "latin": "imbecillitas mentis humanæ",
+    "svenska": "det mänskliga sinnets / förståndets svaghet",
+    "alternatives": [],
+    "locations": "§§ IV–V, VII, p011, p013–p014, p017",
+    "comment": "Fördomarnas första filosofiskt åtkomliga källa i §§ IV–V, VII (p011, p013–p014, p017). Undvik modern psykiatrisk klang ('imbecillitet')."
+  },
+  {
+    "latin": "intellectus / voluntas",
+    "svenska": "förstånd (intellekt) / vilja",
+    "alternatives": [],
+    "locations": "§§ V och VII, p012–p016",
+    "comment": "Själens två huvudförmågor i den stora debatten i §§ V och VII (p012–p016). Haartman/Sirelius argumenterar mot Syrbius att fördomar alltid uppstår ur båda gemensamt."
+  },
+  {
+    "latin": "attentio (actus vs imperium)",
+    "svenska": "uppmärksamhet (själva akten vs befallningen)",
+    "alternatives": [],
+    "locations": "§ V, p013",
+    "comment": "Avgörande distinktion mot Syrbius i § V (p013, s. 15): själva uppmärksamhetsakten tillhör förståndet, medan befallningen att vara uppmärksam tillhör viljan."
+  },
+  {
+    "latin": "conscientia redamante [tr. för reclamante]",
+    "svenska": "med samvetets protest [tryckt: 'redamante']",
+    "alternatives": [],
+    "locations": "§ V, p014",
+    "comment": "Kritiskt ställe i § V (p014, s. 16). Markera öppet att trycket har 'redamante' men sannolikt avser 'reclamante'."
+  },
+  {
+    "latin": "motus animi cogitandi et appetendi vitiosus",
+    "svenska": "felaktig rörelse hos både tänkande- och begärförmågan",
+    "alternatives": [],
+    "locations": "§§ V och VII, p014, p015",
+    "comment": "Återkommande nyckelformel med Hilliger i §§ V och VII (p014, s. 17; p015, s. 19)."
+  },
+  {
+    "latin": "amor sui perversus / philautia",
+    "svenska": "förvänd egenkärlek / självkärlek",
+    "alternatives": [],
+    "locations": "§§ VI–VII, p014, p017",
+    "comment": "Särskild fördomsorsak i §§ VI–VII (p014, s. 17; p017, s. 23, 'philautiæ veneno')."
+  },
+  {
+    "latin": "trutina rerum",
+    "svenska": "tingens vågskål / noggrann vägning av tingen",
+    "alternatives": [],
+    "locations": "§ VI, p014–p015",
+    "comment": "Metafor för noggrann granskning i § VI (p014–p015, s. 17–18)."
+  },
+  {
+    "latin": "præcipitantia",
+    "svenska": "förhastande / överilning",
+    "alternatives": [],
+    "locations": "§§ III och VII, p010, p015–p016",
+    "comment": "En av de viktigaste termerna i §§ III och VII (p010, p015–p016). Texten avvisar att förhastande skulle vara en separat klass av fördomar vid sidan av auktoritet."
+  },
+  {
+    "latin": "proprium in quarto modo",
+    "svenska": "egendomlighet i fjärde betydelsen (det som tillkommer alla och endast ting av arten)",
+    "alternatives": [],
+    "locations": "§ VII, p016",
+    "comment": "Skolastisk-logisk fackterm i § VII (p016, s. 20–21): förhastande tillkommer varje fördom och kan därför inte skilja en klass fördomar från en annan."
+  },
+  {
+    "latin": "auctoritas humana",
+    "svenska": "mänsklig auktoritet",
+    "alternatives": [],
+    "locations": "§§ III och VII, p010, p016–p018, p017",
+    "comment": "Fördomsgrund i §§ III och VII (p010, p016–p018), särskilt 'tanquam ex tripode dictum' ('som ett orakelsvar från trefoten', p017, s. 23)."
+  },
+  {
+    "latin": "sensus / intellectus activus",
+    "svenska": "sinnen / det verksamma förståndet",
+    "alternatives": [],
+    "locations": "§ VII, p017",
+    "comment": "Distinktion i § VII (p017, s. 22): sinnena varken bejakar eller förnekar ('nec affirment, nec negent'), varför fördomar i egentlig mening endast tillhör omdömet och det verksamma förståndet."
+  },
+  {
+    "latin": "nimia confidentia / nimia diffidentia",
+    "svenska": "överdrivet förtroende (tillit) / överdriven misstro",
+    "alternatives": [],
+    "locations": "§ VII, p017–p018",
+    "comment": "Avhandlingens föredragna fyrdelade klassifikation efter Grosser (Pharus intellectus) i § VII (p017–p018, s. 22–25): för mycket tillit till sig själv resp. andra; för stor misstro mot sig själv resp. andra."
+  },
+  {
+    "latin": "αὐτοδιδαχῆς / λογομαχίας",
+    "svenska": "självlärdhetsfördom (egenvillig självlärdhet) / ordstrider",
+    "alternatives": [],
+    "locations": "§ VII, p018",
+    "comment": "Grekiska facktermer under överdriven misstro mot andra i § VII (p018, s. 24)."
+  },
+  {
+    "latin": "studium novaturiendi / spiritus contradictorius",
+    "svenska": "nyhetsbegär (iver att införa nyheter) / motsägelselusta",
+    "alternatives": [],
+    "locations": "§ VII, p018",
+    "comment": "Psykologiska fördomstyper under överdriven misstro mot andra i § VII (p018, s. 24)."
+  },
+  {
+    "latin": "pertinacia",
+    "svenska": "envishet / halsstarrighet",
+    "alternatives": [],
+    "locations": "§ VIII, p019",
+    "comment": "Fördomarnas ständiga följeslagare ('comes') i § VIII (p019, s. 26), illustrerad med färskt lim ('gluten recens') och Clauberg-citat om politiskt och religiöst hat."
+  },
+  {
+    "latin": "armilustrium",
+    "svenska": "vapenmönstring / vapengranskning",
+    "alternatives": [],
+    "locations": "§ IX, p021",
+    "comment": "Militär metafor i § IX (p021, s. 30) för att mönstra alla tidigare omdömen och pröva dem på nytt ('sub incudem revocare', lägga tillbaka på städet)."
+  },
+  {
+    "latin": "dubitatio / suspensio judicii",
+    "svenska": "tvivel / uppskjutande av omdömet",
+    "alternatives": [],
+    "locations": "§ IX, p021",
+    "comment": "Huvudbotemedlet mot fördomar i § IX (p021, s. 30–31), förenat med sökande efter god grund ('fundamenti boni inquisitio')."
+  },
+  {
+    "latin": "dubitatio sobria ac moderata (vs perpetua / universalis)",
+    "svenska": "måttfullt och besinningsfullt tvivel (i motsats till skeptikernas ständiga och Descartes allmänna tvivel)",
+    "alternatives": [],
+    "locations": "§ IX, p021",
+    "comment": "Avgörande avgränsning i § IX (p021, s. 30–31): varken skeptisk pyrrhonism eller cartesianskt universellt tvivel godtas."
+  },
+  {
+    "latin": "immediata evidentia",
+    "svenska": "omedelbar evidens / omedelbar självklarhet",
+    "alternatives": [],
+    "locations": "§ IX, p021",
+    "comment": "Gränsen för det måttfulla tvivlet i § IX (p021, s. 31): den vise tvivlar inte på det som har omedelbar evidens."
+  }
+]

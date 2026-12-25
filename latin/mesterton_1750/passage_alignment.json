@@ -1,0 +1,404 @@
+[
+  {
+    "id": "S1750-TIT",
+    "section": "Titelblad",
+    "kind": "title",
+    "facsimile_pages": [
+      "p001"
+    ],
+    "printed_pages": [],
+    "source_reading": "Q. B. V.\nSPECIMEN ACADEMICUM\nDE\nSYNCRETISMO\nPHILOSOPHICO,\nQVOD\nCUM CONSENSU AMPLIS. FACULT. PHILOS. IN REGIA\nAD AURAM ACADEMIA\nPRÆSIDE,\nMAG. CAROLO\nMESTERTON\nLOG. & METAPH. PROFESSORE REG. & ORDIN.\nFacult. Philos. h. t. Decano\nPUBLICO BONORUM EXAMINI SUBMITTIT\nCAROLUS JERFVELIN,\nBORGOA-NYLANDUS.\nIn auditorio Acad. Aboëns. maximo\nad diem XVI. Junii H. A. M. S. MDCCL.\nABOÆ,\nExcud. JOH. KÆMPE, Reg. Acad. Typogr.",
+    "editorial_heading": "Titelblad",
+    "translation": "Q. B. V.\n\nAkademiskt prov om filosofisk synkretism,\n\nsom med samtycke av den högt ansedda filosofiska fakulteten vid Kungliga akademien vid Aura\n\nunder presidium av magister Carolus Mesterton, kunglig och ordinarie professor i logik och metafysik, för närvarande den filosofiska fakultetens dekanus,\n\nunderställs de godas offentliga prövning av\n\nCarolus Jerfvelin, från Borgå i Nyland.\n\nI Åbo akademis största auditorium den 16 juni 1750, på vanlig förmiddagstid.\n\nÅbo, tryckt av Joh. Kæmpe, Kungliga akademiens boktryckare.",
+    "commentary": [
+      "S1750-TIT-K01"
+    ],
+    "open_questions": [],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "S1750-DED1",
+    "section": "Dedikation till biskop Nylander",
+    "kind": "title",
+    "facsimile_pages": [
+      "p002"
+    ],
+    "printed_pages": [],
+    "source_reading": "S:æ R:æ M:tis\nMAGNÆ FIDEI VIRO,\nRevereudissimo Patri ac Domino,\nDN. JOHANNI\nNYLANDRO,\nDiœceseos Borgoênsis\nEPISCOPO\nConsistorii ibidem\nPRÆSIDI\nGymnasii Scholarumqve\nEPHORO\nEminentissimo Gravissimo Adcuratissimo\nMÆCENATI SUMMO.\n\nOpusculum hoc levidense, in grati animi testimonium, & submissæ venerationis documentum, ob insignem favorem, summa animi submissione, dat, dicat & consecrat\n\nREVERENDISSIMI NOMINIS TUI\nHumillimus Cliens\nCAROLUS JERFVELIM.",
+    "editorial_heading": "Dedikation till biskop Nylander",
+    "translation": "Hans kungliga majestäts högt betrodde man, den högvördigaste fadern och herren, herr Johannes Nylander, Borgå stifts biskop, konsistoriets preses därstädes, gymnasiets och skolornas eforus, den höge, allvarsamme och noggranne, den främste mecenat:\n\nDetta lilla enkla verk ger, tillägnar och helgar jag till vittnesbörd om ett tacksamt sinne och till tecken på undergiven vördnad, för den utmärkta ynnesten, med djupaste undergivenhet.\n\nErt högvördigaste namns ödmjukaste klient\nCarolus Jerfvelin.",
+    "commentary": [],
+    "open_questions": [],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "S1750-DED2",
+    "section": "Svensk dedikation till Gustaf Silfwerswahn",
+    "kind": "body",
+    "facsimile_pages": [
+      "p003"
+    ],
+    "printed_pages": [],
+    "source_reading": "Kongl. Maj:ts Tro-Tienare och Capitain wid Nylands Cavallerie Regemente Wählborne HERR GUSTAF SILFWERSWAHN, Höggunstige Gynnare.\n\nÄnteligen framter sig den dagen på hwilken jag får tilfälle, at i liuset framhafwa och för Edra ögon Wälborne Herre, ställa den högachtning och wördnad, som hittils uti mit sine fördold legat. Eder har behagat Wälborne Herre, alt ifrån den tid jag hade äran at få wistas uti Edart förnäma hus, med besynnerlig Höggunst och ynnest mig omfamna; hwarföre jag ständigt både skal och bör wörda en sådan hög gunst, samt wid alla tilfällen wisa den högachtning mit inra hyser för en så stor Gynnare. I anseende hwartil jag ock fördristar mig at upoffra Eder Wälborne Herre, detta mit första Academiska arbete, ödwiukt anhållandes at det gunstigt må blifwa uptagit, och at samma höga gunst och ynnest som Wälborne Herrn härtils mig bewist, än framdeles må mig wederfaras. Hwaremot min innerliga önskan altid skal wara, det den Högsta måtte förunna Wälborne Herrn med hela förnäma Huset så mycken lyksalighet som mit inre ouphörligen af den Högsta skal utbedia.\n\nWälborne Herr Cpitains Ödmiukaste tienare CAROLUS JERFVELIN.",
+    "editorial_heading": "Svensk dedikation till Gustaf Silfwerswahn",
+    "translation": "[Originalet är på svenska; stavningen är här försiktigt moderniserad.]\n\nKungl. Maj:ts trotjänare och kapten vid Nylands kavalleriregemente, välborne herr Gustaf Silfwerswahn, höggunstige gynnare.\n\nÄntligen framter sig den dagen på vilken jag får tillfälle att i ljuset framhäva och för edra ögon, välborne herre, ställa den högaktning och vördnad som hittills uti mitt sinne fördold legat. Eder har behagat, välborne herre, allt ifrån den tid jag hade äran att få vistas uti edert förnäma hus, med besynnerlig höggunst och ynnest mig omfamna; varför jag ständigt både skall och bör vörda en sådan hög gunst samt vid alla tillfällen visa den högaktning mitt inre hyser för en så stor gynnare. I anseende vartill jag ock fördristar mig att uppoffra eder, välborne herre, detta mitt första akademiska arbete, ödmjukt anhållandes att det gunstigt må bliva upptaget och att samma höga gunst och ynnest som välborne herrn härtills mig bevist än framdeles må mig vederfaras. Varemot min innerliga önskan alltid skall vara, det den Högsta måtte förunna välborne herrn med hela förnäma huset så mycken lycksalighet som mitt inre oupphörligen av den Högsta skall utbedja.\n\nVälborne herr kaptenens ödmjukaste tjänare\nCarolus Jerfvelin.",
+    "commentary": [],
+    "open_questions": [],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "S1750-DED3",
+    "section": "Dedikationer till Gylling och Wulfrat",
+    "kind": "body",
+    "facsimile_pages": [
+      "p004"
+    ],
+    "printed_pages": [],
+    "source_reading": "Viro Perqvam Reverendo atqve Doctissimo, Dn. ANDREÆ HERM. GYLLING, Comministro in Pargas laudatissimo, Patrui loco colendo suspiciendo.\n\nTibi Patrue honoratissime cui prolixe obstrictus sum ob multa favoris & benevolentiae documenta, primitias hasce qvalescunqve studiorum, in signum debitae observantiae, nec non spem ulterioris favoris cum calidissimo voto protua tuorumqve perenni incolumitate & flore devoveo.\n\nNominis Tui Observantissimus cultor CAROLUS JERFVELIN.\n\nHandelsmannen uti Borgå, Högwälacktad Herr JOHAN WULFRAT, Min kiäresta Fader.\n\nEdra min käresta Fader emot mig wista kärleks och wälwiljoghets prof, äro så många at jag dem ei hinner eller kan upräkna. Ty då jag uti mina ännu unga och späda barna år miste min kära Fader, antogen I min huldasta Fader, efter Guds besynnerliga skickelse, hans rum så, at Eeder Faderliga omsorg utplånade all hogkomst af den förra olyckan. I min käresta Fader hafwen intet underlåtit at meddela mig mogna råd, jämte trognaste förmaningar at fliteliga öfwa mig i dygd och bokwett. Ej heller hafwen I min Fader spart dertil nödig kostnad. Men som hos mig ingen ting finnes hwarmed jag alt detta kunde wedergälla, beder jag ödmiukeligen, at I min käreste Fader gunstigt ansen denna min första lärospån, hwilken jag Eder til prof af et ärkänslofult och tacksamt sinne upofrar. För öfrigit skal jag så länge jag lefwer uti et wördsamt minne behålla Edra wälgierningar samt anropa den milda Guden at han wille färläna mina kära Föräldrar mycken sälhet, och låta Eder annalkande ålderdom äga den grönskande åldrens kraft, förmågo och hälsa, samt bekröna Eder med all sälhet, hwilket änskar\n\nMin käreste Faders lydigste Son CAROLUS JERFVELIN.",
+    "editorial_heading": "Dedikationer till Gylling och Wulfrat",
+    "translation": "Till den mycket vördade och lärde herr Andreas Herm. Gylling, högt prisad komminister i Pargas, som jag hedrar och ser upp till i farbrors ställe:\n\nTill dig, högt ärade farbror, som jag är mycket förbunden för många bevis på ynnest och välvilja, helgar jag dessa förstlingar av mina studier, sådana de nu är, till tecken på skyldig aktning och hopp om fortsatt ynnest, med den varmaste önskan om ditt och de dinas ständiga välbefinnande och blomstring.\n\nDitt namns mest hängivne vördare\nCarolus Jerfvelin.\n\n[Följande dedikation är på svenska i originalet; stavningen är försiktigt moderniserad.]\n\nHandelsmannen uti Borgå, högvälaktade herr Johan Wulfrat, min käraste fader.\n\nEdra, min käraste fader, emot mig vista kärleks- och välviljoghetsprov äro så många att jag dem ej hinner eller kan uppräkna. Ty då jag uti mina ännu unga och späda barnaår miste min kära fader, antogen I, min huldaste fader, efter Guds besynnerliga skickelse hans rum så att eder faderliga omsorg utplånade all hågkomst av den förra olyckan. I, min käraste fader, haven intet underlåtit att meddela mig mogna råd, jämte trognaste förmaningar att fliteligen öva mig i dygd och bokvett. Ej heller haven I, min fader, spart därtill nödig kostnad. Men som hos mig ingenting finnes varmed jag allt detta kunde vedergälla, beder jag ödmjukligen att I, min käraste fader, gunstigt ansen denna min första lärospån, vilken jag eder till prov av ett erkänslofullt och tacksamt sinne uppoffrar. För övrigt skall jag så länge jag lever uti ett vördsamt minne behålla edra välgärningar samt anropa den milda Guden att han ville förläna mina kära föräldrar mycken sällhet och låta eder annalkande ålderdom äga den grönskande ålderns kraft, förmåga och hälsa samt bekröna eder med all sällhet, vilket önskar\n\nmin käraste faders lydigste son\nCarolus Jerfvelin.",
+    "commentary": [
+      "S1750-DED3-K01",
+      "S1750-DED3-K02"
+    ],
+    "open_questions": [],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "S1750-P01a",
+    "section": "§ I. Ordets ursprung",
+    "kind": "body",
+    "facsimile_pages": [
+      "p005"
+    ],
+    "printed_pages": [
+      "1"
+    ],
+    "source_reading": "§. I. Qvi de Syncretismo Philosophico non nulla Commentari proposui, apprime duxi necessarium, qvid sit Syncretismus in genere præmittere. Syncrerismi vocem a Cretensibus profluxisse notissimum est. Illi enim cum nullum haberent hostem externum, mutuis se invicem bellis lacerarunt, externo vero hoste eos invadente, ad commune periculum propulsandum vires mox conciliaqve consociabant. A re militari, primum ad res Theologicas, deinde & Philosophicas, doctorumqve virorum aliorum sententias inter se conciliare annitentium studia vox ista translata est. In rebus Theologicis hac voce primum usum fuisse Pareum in Irenico suo, sufficiat notasse.",
+    "editorial_heading": "§ I. Ordets ursprung",
+    "translation": "§ I.\n\nNär jag har föresatt mig att skriva något om den filosofiska synkretismen har jag ansett det högst nödvändigt att först säga vad synkretism är i allmänhet. Att ordet synkretism kommer från kretensarna är väl känt. När de inte hade någon yttre fiende slet de nämligen sönder varandra i inbördes krig, men när en yttre fiende anföll dem förenade de genast krafter och planer för att avvärja den gemensamma faran.\n\nFrån krigsväsendet har ordet först överförts till teologin och därefter till filosofin och till de lärda mäns strävanden som försöker sammanjämka andras läromeningar med varandra. Det må räcka att ha nämnt att Pareus i sitt Irenicum var den förste som använde ordet i teologiska frågor.",
+    "commentary": [
+      "S1750-P01a-K01"
+    ],
+    "open_questions": [],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "S1750-P01b",
+    "section": "§ I. Synkretism som tolerans och som sammanjämkning",
+    "kind": "body",
+    "facsimile_pages": [
+      "p005",
+      "p006"
+    ],
+    "printed_pages": [
+      "1",
+      "2"
+    ],
+    "source_reading": "Variæ hujus vocis sunt significationes, primo namqve Syncretistarum nomine veniunt, qvi dissentientes tolerandos ferendosqve Svadent, indignum nomine Cnristiano arbitrantes ideo odio aliqvem proseqvi, qvod diversam a nostra foveat sententiam. Sed & hi non unius ejusdemqve generis sunt. Etenim qvidam docent omnes dissentientes qvamcunqve demum foveant opinionem esse tolerandos. Alii contra qvosdam. Sunt etiam qvi tolerantiam ideo svadent, ut Cretensium more, animi & arma conjungentur. Sunt qvi idem in votis habent, ut rerum publicarum tranqvilitati & qvieti ita consulatur. Ast sunt etiam qvi ideo in hanc sententiam pedibus eunt, qvod veritas in abscondito lateat omnisqve opera qvæ in aliorum erroribus redarguendis aut dissentientibus convincendis insumitur pereat fructuqve omni destituatur. Deniqve nonnulli, qvod omnes homines sincero tenerrimoqve amore ex Christi præcepto proseqvantur, religioni sibi ducunt insurgere contra eos, qvi diversas mente de qvibusdam dogmatibus conceperunt opiniones. Altera vocis significatio non ad tolerantiam sed ipsam dogmatum aut sententiarum conciliationem pertinet. Namqve qvibusdam non satis est, tolerare dissentientes, sed in eo omnem operam collocant ut ostendant eorum non discrepare sententias sed unum idemqve eos docere qvamvis revera dissentiant, aut inomnibus aut præcipuis, saltem ipsis principiis, atqve hos præcipue Syncretistarum nomine nunc indigitamus. Cum vero reperiuntur homines qvi in omnibus Divinæ humanæqve eruditionis partibus hoc conciliationis officio fungi voluerunt, posset iste Syncretismus in Criticum, Theologicum, Juridicum, medicum, ac philosophicum dispesci. Nos vero de ultimo illo sive philosophico in præsenti opusculo agere modo constituimus, interim Te B. L. rogamus, velis ea qvæ circa nobilem hanc materiam proferre valemus æqvi Boniqve consulere.",
+    "editorial_heading": "§ I. Synkretism som tolerans och som sammanjämkning",
+    "translation": "Ordet har olika betydelser. För det första går under namnet synkretister de som råder till att oliktänkande ska tolereras och fördras, eftersom de anser det ovärdigt det kristna namnet att förfölja någon med hat därför att han hyser en annan mening än vår. Men inte heller dessa är av ett och samma slag. Somliga lär nämligen att alla oliktänkande ska tolereras, vilken åsikt de än hyser, andra däremot bara vissa. Det finns också de som råder till tolerans för att sinnen och vapen ska förenas efter kretensarnas sed. Andra har samma önskan för att därigenom sörja för staternas ro och lugn. Men det finns också de som ansluter sig till denna mening därför att sanningen ligger fördold, så att all möda som läggs på att vederlägga andras villfarelser eller överbevisa oliktänkande är förspilld och helt utan frukt. Slutligen finns det några som, eftersom de enligt Kristi bud omfattar alla människor med uppriktig och öm kärlek, av samvetsskäl drar sig för att resa sig mot dem som i vissa lärosatser har bildat sig andra meningar.\n\nOrdets andra betydelse gäller inte toleransen utan själva sammanjämkningen av lärosatser eller läromeningar. Somliga nöjer sig nämligen inte med att tolerera oliktänkande utan lägger all sin möda på att visa att deras läror inte skiljer sig åt utan att de lär ett och detsamma, fastän de i verkligheten är oeniga, antingen i allt eller i det viktigaste, åtminstone i själva principerna. Det är framför allt dessa vi nu betecknar med namnet synkretister.\n\nEftersom det finns människor som har velat utöva detta sammanjämkningens ämbete i alla delar av gudomlig och mänsklig lärdom kunde synkretismen indelas i kritisk, teologisk, juridisk, medicinsk och filosofisk. I detta lilla verk har vi dock föresatt oss att bara behandla den sista, den filosofiska. Under tiden ber vi dig, välvillige läsare, att med rättvisa och godhet ta emot det som vi förmår framföra i detta ädla ämne.",
+    "commentary": [
+      "S1750-P01b-K01",
+      "S1750-P01b-K02"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "S1750-P01b-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "S1750-P02",
+    "section": "§ II. Skriften och filosoferna: hermetiker och platoniker",
+    "kind": "body",
+    "facsimile_pages": [
+      "p006",
+      "p007"
+    ],
+    "printed_pages": [
+      "2",
+      "3"
+    ],
+    "source_reading": "§. II. Cum qvidam Philosophos cum Scriptura Sacra, alii vero Philosophos inter se conciliare aggressi sunt, eos in duas classes dispescere possumus. Qvod ad priores attinet, primum forte locum inter illos vindicabunt sibi Hermetici atqve Chymici. Horum vero nonnulli, ut ostendant cum Physiologia Mosaica accurate sua dogmata convenire, eo usqve progrediuntur, ut mundum a Deo Chymica qvadam ratione productum asserant. Hos exipiunt autores Christiani primitivæ Ecclesiæ, qvorum qvidam Platonem seqvabantur, alii Porticum redolebant, nonnulli Pythagoræ præcepta plurimi faciebant, utqve vel auctoritati horum suorum præceptorum consulerent, vel etiam reliqvos gentiles ad fidem Christianam perducerent, dogmata eorum conciliare cœperunt cum Scriptura Sacra. Sufficiat ex multis unicum adducere Clementem Scilicet Alexandrinum, is ideas Platonicas, materiei æternitatem, continuam & æternam mundorum successionem ex Scriptura Sacra confirmare annititur. Sed nec desunt ex recentioribus qvi hoc ipsum aggressi sunt. Præcipuus autem eorum fuit Cardinalis Bessarion qvi in libro qvem contra calumniatorem Platonis Scripsit, non diffitetur speciem qvandam nostræ religionis in Platone fuisse, Platonemqve in multis cum Scriptura Sacra consencisse. Præter hunc, Livius Galantus viginti libros conscripsit, sub titulo Christianæ Theologiæ cum Platonica comparatio.",
+    "editorial_heading": "§ II. Skriften och filosoferna: hermetiker och platoniker",
+    "translation": "§ II.\n\nEftersom somliga har försökt sammanjämka filosoferna med den heliga skrift och andra filosoferna med varandra, kan vi dela in dem i två klasser.\n\nVad de förra beträffar gör kanske hermetikerna och kemisterna främst anspråk på den första platsen. För att visa att deras lärosatser noga stämmer med Moses naturlära går några av dem så långt att de påstår att världen frambragts av Gud på ett slags kemiskt sätt. Efter dem kommer de kristna författarna i den första kyrkan. Några av dem följde Platon, andra doftade av Stoan, några satte Pythagoras läror mycket högt. Och för att antingen sörja för sina lärares auktoritet eller leda de övriga hedningarna till den kristna tron började de sammanjämka deras lärosatser med den heliga skrift. Det må räcka att av många anföra en enda, nämligen Clemens av Alexandria: han bemödar sig om att ur den heliga skrift styrka de platonska idéerna, materiens evighet och en oavbruten och evig följd av världar.\n\nInte heller bland de nyare saknas de som har försökt sig på detsamma. Den främste av dem var kardinal Bessarion, som i den bok han skrev mot Platons belackare inte förnekar att det fanns något av vår religion hos Platon och att Platon i mycket stämde överens med den heliga skrift. Utöver honom har Livius Galantus skrivit tjugo böcker under titeln Den kristna teologins jämförelse med den platonska.",
+    "commentary": [
+      "S1750-P02-K01",
+      "S1750-P02-K02"
+    ],
+    "open_questions": [],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "S1750-P03",
+    "section": "§ III. Aristoteles och Skriften: skolastiken och Zeisold",
+    "kind": "body",
+    "facsimile_pages": [
+      "p007",
+      "p008"
+    ],
+    "printed_pages": [
+      "3",
+      "4"
+    ],
+    "source_reading": "§. III. Cum vero Platonis autoritas in Scholis decrescere Aristotelis autem acerescere cœpit, in eo omnibus viribus incumbebant asseclæ, qvo, vel ejus perennitati vel autoritati prospicerent, ut eum cum Scriptura Sacra convenire ostenderent. Eos numero multos fuisse testatur tam Theologia qvam Philosophia Scholastica, qvi nihil aliud est qvam confusum Chaos ex permixtione Scripturæ Sacræ & Aristotelis ortum\n\nducens. Thomas de Aqvino cæteris viam præivit, qvi Aristoteles verba haud raro ad Ecclesiam vel tolerabilem sensum trahit teste Joh. Bapt. Crispo. Fuerunt etiam nonnulli qvi, dispersis jam tenebris Scholasticis, placitis philosophi nimis addicti, ad conciliandum hunc cum Scriptura Sacra iterum animum adjecerunt. Eminet inter hos Joh. Zeisoldus in Jenensi qvondam Academia Professor haud incelebris, is in Tractatu de Aristotelis in illis qvæ ex lumine naturæ innotescunt, cum Scriptura Sacra consensu ab eoqve apparente dissensu, id maximo Studio agit ut ostendat Aristotelem tam in Theologia naturali qvam Physiologia ea Tractare qvæ Scripturæ Sacræ consentanea sunt. Hinc contendit eum jam suo tempore docuisse qvicqvid Theologi de Dei infinitate omnipræsentia cæterisqve attributis docent:\n\nNec ignorasse, qvæ de Angelis proferunt, qvia libro VI. Meth. dicit, oportet sane esse substantias immateriales actu. Immo intrepide affirmare ausus est Aristoteli non tantum creationem mundi cognitam fuisse, verum etiam qvemadmodum a mose Gen. I. capite describitur.",
+    "editorial_heading": "§ III. Aristoteles och Skriften: skolastiken och Zeisold",
+    "translation": "§ III.\n\nNär däremot Platons auktoritet i skolorna började avta och Aristoteles växa, lade anhängarna all kraft på att visa att han stämde överens med den heliga skrift, för att sörja antingen för hans fortbestånd eller för hans auktoritet. Att de var många vittnar både den skolastiska teologin och den skolastiska filosofin om, vilken inte är något annat än ett förvirrat kaos, uppkommet ur en sammanblandning av den heliga skrift och Aristoteles. Thomas av Aquino gick före de andra på vägen; han drar enligt Joh. Bapt. Crispus vittnesbörd inte sällan Aristoteles ord till en kyrklig eller åtminstone godtagbar mening.\n\nDet fanns också några som, när det skolastiska mörkret redan var skingrat men de själva var alltför bundna vid filosofens läromeningar, på nytt vände sin håg till att sammanjämka honom med den heliga skrift. Bland dem utmärker sig Joh. Zeisold, en gång en inte okänd professor vid akademien i Jena. I sin Avhandling om Aristoteles överensstämmelse med den heliga skrift, och hans skenbara avvikelse från den, i det som blir känt genom naturens ljus gör han sig den största möda att visa att Aristoteles både i den naturliga teologin och i naturläran behandlar sådant som är förenligt med den heliga skrift. Därför påstår han att Aristoteles redan på sin tid hade lärt allt det som teologerna lär om Guds oändlighet, allestädesnärvaro och övriga egenskaper. Inte heller skulle han ha varit okunnig om det som de framför om änglarna, eftersom han i sjätte boken av Metafysiken säger att det sannerligen måste finnas immateriella substanser i verklighet. Ja, Zeisold vågade oförfärat hävda att Aristoteles inte bara kände till världens skapelse utan också hur den skildras av Mose i Första Mosebokens första kapitel.",
+    "commentary": [
+      "S1750-P03-K01",
+      "S1750-P03-K02"
+    ],
+    "open_questions": [],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "S1750-P04a",
+    "section": "§ IV. Epikuréer, stoiker och Lipsius",
+    "kind": "body",
+    "facsimile_pages": [
+      "p008",
+      "p009"
+    ],
+    "printed_pages": [
+      "4",
+      "5"
+    ],
+    "source_reading": "§. IV. Præter Platonicam atqve Aristotelicam celebres olim maxime fuere Secta Epicurea atqve Stoica. Prior illa cum dogmata impiissima & Scripturæ Sacræ e diametro adversantia in se contineret, paucos inter recentiores habuit, asseclas, & nemo qvidem, qvantum notum est hanc cum Scriptura Sacra conciliare aggressus est, præter nonnullos Neo-Epicureos qvi vestigia doctrinæ atomorum in Mose qværere non dubitarunt. Posteriorem illam seu Stoicam qvod attinet, illam\n\nmultos habuisse conciliatores vel exinde concludi posse existimaverim, qvod multæ hæreses inveteri Ecclesia ex Stoicæ Philosophiæ cum religione Christiana commixtione ortum duxerint. Unicum tantum hujus conciliationis afferam exemplum. Qvis nescit qvantam adhibuerat curam Justus Lipsius in hac Philosophia ornanda atqve polienda. Cum vero deprehenderet illam dogmata qvædam ejusmodi in se continere qvæ a religionis Christianæ indole plane abhorrerent; remedium huic malo invenit, effataqve Stoicorum in mitiorem sensum trahit. Sic fatum illud Stoicum impietatum Sentinam Lipsius ab ipsa providentia non differre, intempestivo conciliandi Studio abreptus, asserit.",
+    "editorial_heading": "§ IV. Epikuréer, stoiker och Lipsius",
+    "translation": "§ IV.\n\nUtöver den platonska och den aristoteliska var fordom den epikureiska och den stoiska skolan de mest berömda. Eftersom den förra innehöll högst ogudaktiga lärosatser, rakt motsatta den heliga skrift, har den haft få anhängare bland de nyare, och ingen har såvitt känt försökt sammanjämka den med den heliga skrift, utom några nyepikuréer som inte tvekade att söka spår av atomläran hos Mose.\n\nVad den senare, den stoiska, beträffar, tror jag att man redan av detta kan sluta att den har haft många sammanjämkare: att många kätterier i den gamla kyrkan har sitt ursprung i en blandning av den stoiska filosofin med den kristna religionen. Jag ska bara anföra ett enda exempel på denna sammanjämkning. Vem vet inte vilken omsorg Justus Lipsius lade ned på att smycka och putsa denna filosofi? Men när han fann att den innehöll vissa lärosatser som helt stred mot den kristna religionens art, fann han ett botemedel mot detta onda och drar stoikernas utsagor till en mildare mening. Så påstår Lipsius, bortryckt av en otidig iver att sammanjämka, att det stoiska ödet, denna kloak av ogudaktighet, inte skiljer sig från själva försynen.",
+    "commentary": [
+      "S1750-P04a-K01",
+      "S1750-P04a-K02"
+    ],
+    "open_questions": [],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "S1750-P04b",
+    "section": "§ IV. Descartes, Whiston och Burnet; dubbel skada",
+    "kind": "body",
+    "facsimile_pages": [
+      "p009",
+      "p010"
+    ],
+    "printed_pages": [
+      "5",
+      "6"
+    ],
+    "source_reading": "Inter recentiores Philosophos Sectarumq; conditores eminet Renatus Cartesius, qvi Multos & Sectatores & adversarios nactus est. Hi ad invidiam novæ huic Philosophiæ conflandam, nunqvam non clamitarunt, nova eam alere monstra, mox eruptura, & cladem haud temere reparandam religioni Christianæ illatura, immo eam Scripturæ Sacræ refragari e diametro. Jam intellexerunt sectatores Cartesii ad istas criminationes repellendas sua interesse, ut evincerent cum Scriptura Sacra qvam optime conspirare novam hanc Philosophiam. Unicum tantum autorem Physiologiam Mosaicam cum Cartesiana conciliare annitentem in medium sistam. Est is Johann. Amerpœl, edidit ille librum titulo, Cartesius Mosaizans, sive evidens & facilis conciliatio Philosophiæ Cartesii cum historia creationis, primo capite Geneseos per Mosen tradita. In qvo libro totum caput percurrit, Mosenqve cum cartesio bellissime convenire ostendere conatur. Possemus adhuc multa dicere de Gvilhelmi Wistoni nova\n\nTelluris theoria, ut & Thomæ Burnetti viri doctissimi, Telluris Theoria Sacra & Archeologia Philosophica, eaqve convenientia qvam uterqve cum Geogonia [?] Mosis sibi pollicetur; Sed non vacat nobis in hæc inqvirere prolixius, ad alia jam Properandum est. Ex hac Scripturæ Sacræ cum Philosophorum Placitis commixtione, non potuit non duplex oriri incommodum. Primo namqve Scripturæ Sacræ verum & genuinum sensum haud raro perverterunt : deinde etiam philosophorum eorum sensum depravarunt ad Scripturam Sacram Philosophiam eorum inflectendo.",
+    "editorial_heading": "§ IV. Descartes, Whiston och Burnet; dubbel skada",
+    "translation": "Bland de nyare filosoferna och skolgrundarna utmärker sig René Descartes, som har fått många både anhängare och motståndare. För att väcka hat mot denna nya filosofi upphörde motståndarna aldrig att ropa att den närde nya vidunder som snart skulle bryta fram och tillfoga den kristna religionen ett nederlag som inte lätt kunde repareras, ja, att den rakt motsade den heliga skrift. Descartes anhängare insåg då att det låg i deras intresse att avvärja dessa beskyllningar genom att bevisa att den nya filosofin på bästa sätt stämde samman med den heliga skrift. Bara en enda författare ska jag ställa fram som försöker sammanjämka Moses naturlära med den cartesianska: Johann Amerpoel. Han gav ut en bok med titeln Den mosaiserande Descartes, eller en klar och lätt sammanjämkning av Descartes filosofi med skapelseberättelsen, meddelad genom Mose i Första Mosebokens första kapitel. I denna bok går han igenom hela kapitlet och försöker visa att Mose stämmer utmärkt överens med Descartes.\n\nVi kunde säga mycket mer om William Whistons nya teori om jorden, liksom om den mycket lärde Thomas Burnets heliga teori om jorden och filosofiska arkeologi och om den överensstämmelse med Moses lära om jordens uppkomst (Geogonia) som var och en av dem utlovar. Men vi har inte tid att undersöka detta vidlyftigare utan måste skynda till annat.\n\nUr denna sammanblandning av den heliga skrift och filosofernas läromeningar kunde inte annat än en dubbel skada uppstå. Först förvrängde man inte sällan den heliga skrifts sanna och äkta mening; sedan fördärvade man också dessa filosofers mening genom att böja deras filosofi efter den heliga skrift.",
+    "commentary": [
+      "S1750-P04b-K01"
+    ],
+    "open_questions": [
+      "S1750-P04b-Q01"
+    ],
+    "arguments": [
+      "S1750-P04b-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "S1750-P05",
+    "section": "§ V. Filosoferna inbördes: kemister, stoiker, epikuréer",
+    "kind": "body",
+    "facsimile_pages": [
+      "p010",
+      "p011"
+    ],
+    "printed_pages": [
+      "6",
+      "7"
+    ],
+    "source_reading": "§. V. Jam pervenimus ad conciliatores Philosophorum inter se. Qvamvis Chemicorum philosophandi ratio ab aliarum sectarum multum differat, non tamen defuerunt qvi illos cum aliarum Sactarum Philosophis in concordiam vocare, annisi sunt. Sic Hypocratem Chymicum Otto Tachenius Scripsit. Qvamvis Sennertus de Chymicorum cum Aristotelicis & Galeno consensu & dissensu se commentaturum esse promiserat; tamen hoc ipso aliorum in se provocavit calamos, qvi eum Chymicorum principiis nimis indulsisse, tamqve infeliciter Aristotelicos & Galenicos cum Chymicis conciliasse contendebant, ut Aristotelicæ atqve Galenicæ doctrinæ fundamenta potius everterit. Inter Græciæ Philosophos Platonici, Aristotelici, Epicurei arqve Stoici maxime celebres fuere & de palma sepius inter se contenderunt. Neminem licet scimus qvi qvatuor hasce Sectas conciliare tentarat: qvamvis de Platonicorum Aristotelicorum & Epicureorum ipsorumqve Chymicorum consensu in principiis rerum naturalium commentatus sit Joh. Bapt. du Hamel, & Antonius Aschalonita primus ille Aristotelis atqve Platonis conciliator, Stoicos etiam in concordiæ hujus Philosophicæ Societatem admicerit, non tamen defuere qvi qvosdam horum conciliare aggressi sunt. Epicureos atqve Stoicos qvi maxime distare videbantur in concordiam vocare multi laborarunt. Inter recentiores hoc ausus est Bernhardus a Malincrot, in discursu de summo hominis bono, cujus in frontispicio profitetur præcipuam sibi curam fore, ut Stoicos & Epicureos qvi vel maxime omnium dissidere putentur conciliaret. Id qvidem observamus Stoicorum cum reliqvis imo ipsis Epicureis conciliationem non tam difficilem esse ut qvidem videri possit, cum Stoici, uti eruditis observatum est fuerunt verborum captatores.",
+    "editorial_heading": "§ V. Filosoferna inbördes: kemister, stoiker, epikuréer",
+    "translation": "§ V.\n\nNu har vi kommit till dem som sammanjämkar filosoferna med varandra. Även om kemisternas sätt att filosofera skiljer sig mycket från andra skolors har det ändå inte saknats de som har ansträngt sig att föra samman dem i endräkt med filosofer av andra skolor. Så skrev Otto Tachenius en Hippokrates som kemist. Sennert hade visserligen lovat att skriva om kemisternas överensstämmelse med och avvikelse från aristotelikerna och Galenos, men just genom detta väckte han andras pennor mot sig. De påstod att han hade varit alltför eftergiven mot kemisternas principer och att han så olyckligt hade sammanjämkat aristotelikerna och galenikerna med kemisterna att han snarare hade omstörtat den aristoteliska och galeniska lärans grundvalar.\n\nBland Greklands filosofer var platonikerna, aristotelikerna, epikuréerna och stoikerna de mest berömda, och de tävlade ofta med varandra om segerpalmen. Vi känner visserligen ingen som har försökt sammanjämka dessa fyra skolor, även om Joh. Bapt. du Hamel har skrivit om platonikernas, aristotelikernas, epikuréernas och till och med kemisternas överensstämmelse i fråga om naturtingens principer, och Antiochos från Askalon, den förste som sammanjämkade Aristoteles och Platon, också har släppt in stoikerna i detta filosofiska endräktsförbund. Men det har ändå inte saknats de som har försökt sammanjämka några av dem.\n\nMånga har arbetat på att föra samman epikuréerna och stoikerna, som tycktes stå längst ifrån varandra. Bland de nyare vågade sig Bernhard von Malinckrodt på det i sitt samtal om människans högsta goda. På titelbladet förklarar han att det ska vara hans främsta omsorg att sammanjämka stoikerna och epikuréerna, som anses vara de allra mest oeniga. Vi anmärker dock att det inte är så svårt som det kan tyckas att sammanjämka stoikerna med de övriga, ja till och med med epikuréerna, eftersom stoikerna, som lärda har iakttagit, var ordryttare.",
+    "commentary": [
+      "S1750-P05-K01",
+      "S1750-P05-K02"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "S1750-P05-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "S1750-P06a",
+    "section": "§ VI. Platon och Aristoteles i antiken",
+    "kind": "body",
+    "facsimile_pages": [
+      "p011",
+      "p012"
+    ],
+    "printed_pages": [
+      "7",
+      "8"
+    ],
+    "source_reading": "§. VI. Platonem atqve Aristotelem qvod attinet, fuerunt illi Scholarum sibi invicem admodum repugnantium autores, eos tamen non obstante hoc, perplurimi in concordiam reducere annisi sunt. Primus itaqve uti jam §. præcedenti dictum est Antiochus Aschalonita fuit qvem ambitio ad hoc faciendum coëgit, qvo is dein novæ sectæ auctor haberetur. Platonicorum tamen qvibusdam hæc utriusqve Philosophi conciliatio ita displicuit, ut scriptis eam qvoqve impugnarent. Sic Atticus qvidam qvi sub Nerva vexisse legitur de Platonis atqve Aristotelis dissensu multa disseruit. Taurus qvi vexit tempore Antonii Pii de differentia Platonis & Aristotelis librum scripsit, & alium de discrepantia Platonicorum & Stoicorum, unde colligere possumus fuisse etiam eo tempore qvi & hos inter se conciliare allaboraverint. Adversus Taurum qvidem disputavit Plotinus de Platonicæ & Aristotelicæ Philosophiæ concordia, cui accedit autor vitæ Aristotelis qvi\n\ndisserte negat Platoni contradicere Aristotelem. Porphyrius qvi erat Plotini discipulus septem libris confirmare conatus est unam esse Platonis atqve Aristotelis Sectam. Cicero primus inter latinos Syncretismi hujus Philosophici auctor haberi potest. Boëtius etiam de Platonis & Aristotelis concordia se scripturum innuit.",
+    "editorial_heading": "§ VI. Platon och Aristoteles i antiken",
+    "translation": "§ VI.\n\nVad Platon och Aristoteles beträffar var de upphovsmän till skolor som mycket starkt stred mot varandra, men trots detta har väldigt många ansträngt sig att föra dem samman i endräkt. Den förste var alltså, som redan sagts i föregående paragraf, Antiochos från Askalon, som ärelystnaden drev till det för att han sedan skulle räknas som upphovsman till en ny skola.\n\nVissa platoniker ogillade dock denna sammanjämkning av de båda filosoferna så mycket att de också angrep den i skrift. Så skrev en viss Attikos, som sägs ha levt under Nerva, mycket om oenigheten mellan Platon och Aristoteles. Tauros, som levde på Antoninus Pius tid, skrev en bok om skillnaden mellan Platon och Aristoteles och en annan om platonikernas och stoikernas avvikelse från varandra. Därav kan vi sluta att det även på den tiden fanns de som arbetade på att sammanjämka också dessa. Mot Tauros disputerade Plotinos om endräkten mellan den platonska och den aristoteliska filosofin. Till honom ansluter sig författaren till Aristoteles levnad, som uttryckligen förnekar att Aristoteles motsäger Platon. Porfyrios, som var Plotinos lärjunge, försökte i sju böcker styrka att Platons och Aristoteles skola är en enda.\n\nBland latinarna kan Cicero anses som den förste upphovsmannen till denna filosofiska synkretism. Också Boethius antyder att han ämnade skriva om endräkten mellan Platon och Aristoteles.",
+    "commentary": [
+      "S1750-P06a-K01",
+      "S1750-P06a-K02"
+    ],
+    "open_questions": [
+      "S1750-P06a-Q01"
+    ],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "S1750-P06b",
+    "section": "§ VI. Från Bernard av Chartres till Piccolomini",
+    "kind": "body",
+    "facsimile_pages": [
+      "p012",
+      "p013"
+    ],
+    "printed_pages": [
+      "8",
+      "9"
+    ],
+    "source_reading": "Per Barbararum gentium incursiones summa rerum omnium ignorantia, & dencissima caligo orbem Christianam invasit: ea vero utcunqve dispelli cœpit, cum infelici fato Theologia atqve Philosophia Scholastica caput erigeret. Floruit tamen ea ætate Bernhardus Carnotensis qvi itidem Peripateticæ atqve Platonicæ Scholæ Syncretismum propagare instituit, paucos tamen nactus approbatores. Scholasticos omnes fuisse Aristotelicos omnibus notum esse existimamus, qvo factum est ut Platonis existimatio eo tempore imminuta fuit donec renascentibus bonis literis, nonnulli fuere qvi Platoni pristinam reddere dignitatem conati sunt, eumqve Aristoteli præferre nulli dubitarunt, reclamantibus magnopere Aristotelicis. Tum novis conciliationibus data fuit occasio. Johannes enim Picus Mirandulæ concordiæqve Comes, in famosis illis thesibus inter alia paradoxa hoc etiam defendendum suscepit, nullum esse qvæsitum naturale aut divinum in qvo Aristoteles & Plato sensu & re non conveniant qvamvis verbis dissentire videantur. Imo librum qvoqve scripsit de concordia Aristotelis cum Platone. Huic a nonnullis adjungitur Paulus Schalichius & Franciscus Cataneus Jecetius qvorum tamen opera cum ipsis consepulta & tenebris tradita sunt. Eidem porro labori inhæserunt Symphorianus Camperius Lugdunensis Gallus insignis medicus, qvi de Platonis cum Aristotele\n\nSymphonia commentatus est, & Sebastianus Hispalensis qvi de consensu Platonis & Aristotelis in ea Philosophiæ parte qvæ de natura est librum reliqvit. Cæterum refert Franciscus Piccolomineus multos sua ætate in Italia extitisse horum Philosophorum conciliatores, qvibus Jacobus Thomasius ipsum Piecolomineum addit, qvippe qvi dicere solebat, « Platonis & Aristotelis Philosophiam duos qvasi oculos humani aciem intellectus dirigere qvorum alterutro si qvis careat cyclopis instar in hac rerum universitate eum labi necesse sit.»",
+    "editorial_heading": "§ VI. Från Bernard av Chartres till Piccolomini",
+    "translation": "Genom barbariska folks infall kom den djupaste okunnighet om allting och ett tätt mörker över den kristna världen. Det började i någon mån skingras när den skolastiska teologin och filosofin, genom ett olyckligt öde, lyfte huvudet. Under denna tid blomstrade dock Bernard av Chartres, som likaså föresatte sig att föröka synkretismen mellan den peripatetiska och den platonska skolan men fick få som gillade det. Att alla skolastiker var aristoteliker anser vi vara känt för alla. Därför minskade Platons anseende på den tiden, tills det vid de goda vetenskapernas återfödelse fanns några som försökte återge Platon hans forna värdighet och utan tvekan satte honom före Aristoteles, under högljudda protester från aristotelikerna.\n\nDå gavs tillfälle till nya sammanjämkningar. Johannes Pico, greve av Mirandola och Concordia, åtog sig nämligen i sina berömda teser att bland andra paradoxer också försvara att det inte finns någon fråga om naturliga eller gudomliga ting där Aristoteles och Platon inte är eniga i mening och sak, även om de tycks oeniga i ord. Han skrev till och med en bok om Aristoteles endräkt med Platon. Till honom fogar somliga Paulus Schalichius och Franciscus Cataneus Jecetius, vilkas verk dock är begravda med dem själva och överlämnade åt mörkret. Vid samma arbete höll sig vidare den framstående franske läkaren Symphorien Champier från Lyon, som har skrivit om Platons samklang med Aristoteles, och Sebastianus från Sevilla, som har lämnat efter sig en bok om Platons och Aristoteles överensstämmelse i den del av filosofin som handlar om naturen.\n\nI övrigt berättar Francesco Piccolomini att det på hans tid fanns många i Italien som sammanjämkade dessa filosofer. Till dem lägger Jakob Thomasius Piccolomini själv, som ju brukade säga att Platons och Aristoteles filosofi likt två ögon styr det mänskliga förståndets blick, och att den som saknar det ena av dem med nödvändighet måste snubbla fram i denna tingens värld som en kyklop.",
+    "commentary": [
+      "S1750-P06b-K01",
+      "S1750-P06b-K02",
+      "S1750-P06b-K03"
+    ],
+    "open_questions": [],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "S1750-P07a",
+    "section": "§ VII. Fox Morzillo: natur och världssjäl",
+    "kind": "body",
+    "facsimile_pages": [
+      "p013",
+      "p014"
+    ],
+    "printed_pages": [
+      "9",
+      "10"
+    ],
+    "source_reading": "§. VII. Exemplum ejusmodi conciliationum Aristotelis cum Platone ex Sebastiani Foxi Morzilli Hispalensis de natura Philosophiæ, seu de Platonis & Aristotelis consensu librisqvinqve afferre lubet. De natura ipsa disputatum jam pridem inter Philosophos fuit nec spes ulla litis finiendæ affulget. Et Platonem qvidem Foxius observat, naturæ voce ipsam animam mundi significare, qvæ cum singulis rebus sit indita, vim qvandam agendi illis tribuat. Aristoteli autem dicit naturam esse vim intimam rerum singularium qva ipsæ sponte aut moventur ad generationem, interitum, alterationem cæteraqve motionis genera, aut plane qviescunt & consistunt in essentia jam adepta. Has duas sententias seqventem in modum conciliare annititur. Consentire Plato atqve Aristotelici videntur dum mundi animam nominant naturam. Idem enim est naturam rerum singularium initium mutationis & constantiæ earundem nominare, atqve a mundi anima vim hanc rebus insitam participatione qvadam ortam existimare. Ast dubito profecto an auctor ipse intellexerit qvæ heic scripsit, qvis enim tam expres est omnis cognitionis, ut\n\nanimam mundi Platonis & vim istam omnibus rebus insitam Aristotelis, unum idemqve esse sibi persvaderi patiatur.",
+    "editorial_heading": "§ VII. Fox Morzillo: natur och världssjäl",
+    "translation": "§ VII.\n\nSom exempel på sådana sammanjämkningar av Aristoteles med Platon har vi lust att anföra något ur Sebastián Fox Morzillos, från Sevilla, fem böcker om naturens filosofi eller om Platons och Aristoteles överensstämmelse.\n\nOm naturen själv har filosoferna sedan länge disputerat, och inget hopp skymtar om att tvisten ska få ett slut. Platon, anmärker Fox, betecknar med ordet natur själva världssjälen, som är inlagd i varje enskilt ting och ger det en viss kraft att verka. Men enligt Aristoteles, säger han, är naturen en inre kraft hos de enskilda tingen, genom vilken de av sig själva antingen sätts i rörelse till uppkomst, undergång, förändring och övriga slag av rörelse eller helt vilar och består i det väsen som de redan har uppnått.\n\nDessa två läromeningar försöker han sammanjämka på följande sätt. Platon och Aristoteles tycks överensstämma när de kallar världssjälen natur. Det är nämligen detsamma att kalla de enskilda tingens natur upphovet till deras förändring och beständighet och att anse att denna kraft, som är inlagd i tingen, har uppstått från världssjälen genom en viss delaktighet.\n\nMen jag tvivlar verkligen på att författaren själv har förstått det han här skrivit. Ty vem är så blottad på all kunskap att han låter sig övertalas att Platons världssjäl och Aristoteles i alla ting inlagda kraft är ett och detsamma?",
+    "commentary": [
+      "S1750-P07a-K01",
+      "S1750-P07a-K02"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "S1750-P07a-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "S1750-P07b",
+    "section": "§ VII. Fox Morzillo: de tre principerna",
+    "kind": "body",
+    "facsimile_pages": [
+      "p014"
+    ],
+    "printed_pages": [
+      "10"
+    ],
+    "source_reading": "Porro: principia rerum naturalium tria asseruit Plato, materiam, ideam, Deum, Aristoteles etiam tria, materiam, formam, privationem, ergo idem docent si numerum principiorum spectes. Sed qvalis hæc est argumentatio, qvi tria diversissima principia statuunt inter se consentiunt, qvia tria diversissima principia statuunt. At existimat hæc principia inter se etiam conciliari posse. Dicit enim, de materia inter eos nulla est dissensio. Formam Aristotelis & ideam Platonis differre concedit, interim tamen cum Aristoteles in secundo Physicorum libro divinam qvandam formam Statuat a qva cæteræ formæ omnes oriantur, qvas eadem ipsa complectatur, non procul eam a sententia Platonis abfuisse putat. Sed Aristoteles ideas Platonicas impugnat qvod non fecisset si idem cum eo sensisset. De tertio inqvit rerum initio minime convenit Aristoteli cum Platone. Nihilosecius tamen conciliationem tentat, disputando an privatio sit principium proprie sic dictum, id qvod tandem negat, Deum autem ab utroqve pro naturæ auctore diverso tamen modo agnosci contendit. Qvantum vero hi Philosophi hac in re dissentiunt a Jacobo Thomasio in oratione de Platonicis ideis exemplaribus, aliisqve eruditis jam pridem ad oculum demonstratum est.",
+    "editorial_heading": "§ VII. Fox Morzillo: de tre principerna",
+    "translation": "Vidare: Platon påstod att naturtingens principer är tre: materien, idén och Gud. Aristoteles likaså tre: materien, formen och bristen (privatio). Alltså lär de detsamma om man ser till principernas antal. Men vad är detta för en argumentering! De som fastställer tre högst olika principer är överens med varandra, eftersom de fastställer tre högst olika principer.\n\nFox anser emellertid att också dessa principer kan sammanjämkas med varandra. Han säger nämligen: om materien råder ingen oenighet mellan dem. Han medger att Aristoteles form och Platons idé är olika, men eftersom Aristoteles i andra boken av Fysiken fastställer en viss gudomlig form från vilken alla andra former uppstår och som omfattar dem alla, menar han att Aristoteles inte har varit långt från Platons mening. Men Aristoteles angriper Platons idéer, och det skulle han inte ha gjort om han hade menat detsamma.\n\nOm tingens tredje princip, säger han, är Aristoteles inte alls överens med Platon. Inte desto mindre försöker han sig på en sammanjämkning genom att diskutera om bristen är en princip i egentlig mening, vilket han till slut förnekar, och hävdar att Gud erkänns som naturens upphovsman av båda, om än på olika sätt. Men hur mycket dessa filosofer är oeniga i denna sak har för länge sedan visats inför våra ögon av Jakob Thomasius i talet om de platonska urbildsidéerna och av andra lärda.",
+    "commentary": [
+      "S1750-P07b-K01"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "S1750-P07b-A01",
+      "S1750-P07b-A02"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "S1750-P08a",
+    "section": "§ VIII. Ramisterna och Aristoteles",
+    "kind": "body",
+    "facsimile_pages": [
+      "p014",
+      "p015"
+    ],
+    "printed_pages": [
+      "10",
+      "11"
+    ],
+    "source_reading": "§. VIII. Inter recentiores Sectarum Philosophicarum conditores, duo inprimis nobis sese offerunt Petrus nimirum Ramus & Cartesius, qvi utriqve magnum in orbe erudito exitaverunt strepitum, multosqve statim nacti sunt Sectatores & impugnatores immo etiam conciliatores. Qvod ad primum illum attinet, notum est eum in multis ab Aristotele secessum fecisse, qvod qvidem ejus institutum vix innotuit, cum jam certatim magno clamore, veluti hominem seditiosum, novas res molientem eum aggrediebantur propugnatores Aristotelis. Mox pacis & concordiæ amantes in scenam prodierunt Ramumqve cum Aristotele maxime cum Melanctone convenire docebant; Melancton enim erat Philosophiæ Aristotelicæ addictus. Prodierunt jam Pauli Frisii comparationes dialecticæ, Andreæ Libavii Dialectica Philippo Ramea, Heizonis Buscheri Harmonia Logica Philippo Ramea, & infinitæ aliæ. Si enim unqvam de rebus nullius momenti certatum fuit, ab Aristotelicis & Rameis sane hoc factum est. Qvamobrem Johannes Bajerus Recte de Ramea Philosophia judicat, dum inqvit « at vero hæc ipsa Rameorum a Peripateticis seu totalis seu partialis avulsio & scissio magni momenti non est. Qvod enim corrigere & perficere voluerunt, qvæ vel male vel insufficienter tradita ab Aristotele sunt id bonum sane fuit propositum. At qvomodo id egerunt? Rerum conceptus ab ipso acceperunt mutuo & alias notiunculas ipsis imposuerunt, alioqve ordine pertractarunt & fusius sermocinari docuerunt: qvo ad cætera tantum ab Aristotele discrepantes, qvantum ab ovo ovum aut a piso pisum: aliqva etiam magis atqve ipse depravaverunt;» in filo Labyrinthi s. Cynosura & luce mentium universali, præf. Isag. Phænom §. 2. [?]",
+    "editorial_heading": "§ VIII. Ramisterna och Aristoteles",
+    "translation": "§ VIII.\n\nBland de nyare filosofiska skolornas grundare möter oss framför allt två, nämligen Petrus Ramus och Descartes. Båda väckte stort buller i den lärda världen och fick genast många anhängare och angripare, ja också sammanjämkare.\n\nVad den förre beträffar är det känt att han i mycket skilde sig från Aristoteles. Knappt hade hans företag blivit känt förrän Aristoteles förkämpar i kapp och med stort skri angrep honom som en upprorisk människa som stämplade om omstörtning. Snart trädde de som älskade fred och endräkt fram på scenen och lärde att Ramus stämde överens med Aristoteles, och i synnerhet med Melanchthon, ty Melanchthon var tillgiven den aristoteliska filosofin. Då kom Paulus Frisius jämförelser i dialektiken, Andreas Libavius filippo-rameiska dialektik, Heizo Buschers filippo-rameiska logiska harmoni och oändligt många andra.\n\nOm man någonsin har stridit om ting utan någon betydelse, så är det sannerligen vad aristoteliker och ramister har gjort. Därför dömer Johannes Bajerus riktigt om den rameiska filosofin när han säger: ”Men just denna ramisternas hela eller delvisa lösryckning och skilsmässa från peripatetikerna är inte av stor vikt. Att de ville rätta och fullborda det som Aristoteles hade framställt antingen dåligt eller otillräckligt, det var förvisso en god avsikt. Men hur bar de sig åt? Tingens begrepp lånade de från honom själv, satte andra små beteckningar på dem, avhandlade dem i annan ordning och lärde ut hur man talar mångordigare. I övrigt skiljer de sig alltså så mycket från Aristoteles som ett ägg från ett ägg eller en ärta från en ärta. En del har de till och med fördärvat mer än han själv.” (Labyrintens tråd eller Sinnenas polstjärna och universella ljus, förord till Isagoge phaenomenon, § 2.)",
+    "commentary": [
+      "S1750-P08a-K01",
+      "S1750-P08a-K02"
+    ],
+    "open_questions": [
+      "S1750-P08a-Q01"
+    ],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "S1750-P08b",
+    "section": "§ VIII. Cartesianerna och Aristoteles",
+    "kind": "body",
+    "facsimile_pages": [
+      "p015",
+      "p016"
+    ],
+    "printed_pages": [
+      "11",
+      "12"
+    ],
+    "source_reading": "Gravioris momenti fuere qvæ Cartesianos inter & Aristotelicos agitatæ sunt controversiæ, difficilior etiam videbatur conciliatio. Hæc tamen difficcultas non potuit absterre viros alioqvin eruditos Joh. de Raei, Henric. Svicerum, ut & Johannem Christoph. Sturmium, qvo minus rationem pacis inter eos constituendæ invenire tentarent. Et Sturmius qvidem qvamvis in Philosophia sua conciliatrice omni opera in id anniti videatur ut cum Cartesio in gratiam redire cogat Aristotelem: hactenus tamen nec Cartesianis, nec Aristotelicis persvadere potuit se serio & ex animi sui sententia ista de utriusqve consensu fuisse commentatum.",
+    "editorial_heading": "§ VIII. Cartesianerna och Aristoteles",
+    "translation": "Av större vikt var de strider som fördes mellan cartesianerna och aristotelikerna, och sammanjämkningen syntes också svårare. Denna svårighet kunde dock inte avskräcka de för övrigt lärda männen Joh. de Raei, Heinrich Suicer och Johann Christoph Sturm från att försöka finna ett sätt att stifta fred mellan dem. Och även om Sturm i sin Sammanjämkande filosofi tycks lägga all möda på att tvinga Aristoteles att försonas med Descartes, har han hittills varken kunnat övertyga cartesianerna eller aristotelikerna om att han på allvar och av uppriktig övertygelse har skrivit detta om de bådas överensstämmelse.",
+    "commentary": [
+      "S1750-P08b-K01"
+    ],
+    "open_questions": [],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "S1750-P09",
+    "section": "§ IX. Mot synkretism, för tolerans",
+    "kind": "body",
+    "facsimile_pages": [
+      "p016"
+    ],
+    "printed_pages": [
+      "12"
+    ],
+    "source_reading": "§. IX. Ex allatis patere existimaverim, propagatores Syncretismi Philosophici orbi erudito nunqvam defuisse. Eos rei literariæ plurimum nocuisse tuto affirmare possumus. Namqve ut dissentientes in concordiam redigerent, aut utriusqve aut alterutrius mentem corruperunt. Præterea in errores gravissimos ipsi se præcipitarunt, & ineptis ac falsis ratiocinationibus caussæ desperatæ consulere laborarunt. Licet amoris atqve concordiæ Studium præ se ferant hoc tamen unice ad fallendos alios esse comparatum. Syncretismum vero dum proscribimus, tolerantiam tamen amorem, atqve corcordiæ studium commendamus. Verbis celeber. Budd. a Fried. Gentzkenio in historia sua Philosophica allatis opusculum hocce concludimus. « Sincere, inqvit omnium Philosophorum sententia investiganda & proponenda est, Sineqve affectu approbanda, qvae cum veritate consentiunt; reliqva modeste & sine acerbitate rejicienda. Ita demum & controversiis modus finisque ponetur & veritas simul triumphabit regiaqve via sine impedimentis ad eam contendere licebit.»\n\nS. D. G.",
+    "editorial_heading": "§ IX. Mot synkretism, för tolerans",
+    "translation": "§ IX.\n\nAv det anförda framgår, tror jag, att den lärda världen aldrig har saknat män som har spritt den filosofiska synkretismen. Att de har skadat lärdomen mycket kan vi tryggt påstå. Ty för att föra oliktänkande till endräkt har de fördärvat antingen bådas eller den enes mening. Dessutom har de störtat sig själva i de svåraste villfarelser och ansträngt sig att med dåraktiga och falska resonemang hjälpa en förtvivlad sak. Även om de skyltar med iver för kärlek och endräkt är denna ändå endast inrättad för att bedra andra.\n\nMen medan vi bannlyser synkretismen förordar vi ändå tolerans, kärlek och strävan efter endräkt. Med den berömde Buddeus ord, anförda av Friedrich Gentzken i hans Filosofins historia, avslutar vi detta lilla verk: ”Alla filosofers läromeningar”, säger han, ”ska undersökas och framställas uppriktigt. Det som stämmer med sanningen ska godkännas utan partiskhet, det övriga förkastas med måtta och utan bitterhet. Först så ska stridigheterna få både mått och ände, sanningen på samma gång triumfera och det bli möjligt att utan hinder färdas till den på kungsvägen.”\n\nGud allena äran.",
+    "commentary": [
+      "S1750-P09-K01",
+      "S1750-P09-K02"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "S1750-P09-A01",
+      "S1750-P09-A02"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  }
+]

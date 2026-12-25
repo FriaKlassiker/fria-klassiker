@@ -18,6 +18,7 @@ import csv
 import html
 import json
 import re
+import shutil
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -231,6 +232,12 @@ def make_cover_svg(vol: str, year: str, author: str, title_lines: list[str], lat
 </svg>'''
 
 
+ALERT_REVISED = (
+    "<strong>Arbetsutgåva v0.1 (Q0 · Svensk filosofi på latin).</strong> Utkast av Gemma 3 27B, "
+    "reviderat i grunden mot latinet av Claude Opus 5.6. Den latinska texten är jämförd med faksimilen med AI-stöd. "
+    "Ingen extern fackgranskning har utförts."
+)
+
 VOLUMES = [
     {
         "slug": "hartman-1801",
@@ -395,6 +402,151 @@ VOLUMES = [
             ("Underlag JSON", "nedladdning/latin/bilmark_1792_underlag.json"),
         ],
     },
+    {
+        "slug": "miltopaeus-1668",
+        "dir": "miltopaeus_1668",
+        "kind": "full",
+        "vol": "Volym XIII",
+        "year": "1668",
+        "author": "Mårten Miltopaeus",
+        "respondent": "Georg Prytz",
+        "title_sv": "Om affekterna i allmänhet",
+        "full_title_sv": "Filosofisk avhandling om affekterna i allmänhet",
+        "title_la": "Dissertatio philosophica de affectibus in genere",
+        "institution": "Kungliga Akademien i Åbo",
+        "badge": "Volym XIII · Översättning + apparat (Q0)",
+        "cover_tag": "ÖVERSÄTTNING + APPARAT · Q0",
+        "accent": "#5a3a26",
+        "cover_lines": ["Om affekterna", "i allmänhet"],
+        "cover_sub": "De affectibus in genere (1668)",
+        "alert": ALERT_REVISED,
+        "summary": "Är affekter sjukdomar i själen, kan den vise ha dem och har djuren dem? Sexton teser i 1600-talets affektlära, riktade mot stoikerna, och ett corollarium om musikens makt. Arbetsutgåva (L0–L4) med originalskanning, 24 passager, 30 begrepp, 15 argument, 4 öppna frågor och 28 läsnoter.",
+        "downloads": [
+            ("Kommenterad PDF", "nedladdning/latin/Miltopaeus_Prytz_1668_kommenterad_oversattning_v0.1.pdf"),
+            ("Kommenterad DOCX", "nedladdning/latin/Miltopaeus_Prytz_1668_kommenterad_oversattning_v0.1.docx"),
+            ("Original PDF (L0)", "nedladdning/latin/miltopaeus_1668_original.pdf"),
+            ("Svensk MD (L4)", "nedladdning/latin/miltopaeus_1668_svenska_lasutgava.md"),
+            ("Latin TXT (L2)", "nedladdning/latin/miltopaeus_1668_latin_normalized.txt"),
+            ("Begrepp JSON", "nedladdning/latin/miltopaeus_1668_terminology.json"),
+            ("Argument JSON", "nedladdning/latin/miltopaeus_1668_arguments.json"),
+        ],
+    },
+    {
+        "slug": "haartman-1730",
+        "dir": "haartman_1730",
+        "kind": "full",
+        "vol": "Volym XIV",
+        "year": "1730",
+        "author": "Johan Haartman",
+        "respondent": "Jacob Sirelius",
+        "title_sv": "Om fördomar",
+        "full_title_sv": "Om fördomar. Filosofisk avhandling",
+        "title_la": "De præjudiciis, dissertatio philosophica",
+        "institution": "Kungliga Akademien i Åbo",
+        "badge": "Volym XIV · Översättning + apparat (Q0)",
+        "cover_tag": "ÖVERSÄTTNING + APPARAT · Q0",
+        "accent": "#27414a",
+        "cover_lines": ["Om fördomar"],
+        "cover_sub": "De præjudiciis (1730)",
+        "alert": ALERT_REVISED,
+        "summary": "Vad är en fördom, kommer den ur förståndet eller viljan och hur blir man av med den? Tidig upplysningsfilosofi från Åbo i dialog med Clauberg, Thomasius, Syrbius och Descartes. Arbetsutgåva (L0–L4) med originalskanning, 25 passager, 33 begrepp, 14 argument, 8 öppna frågor och 27 läsnoter.",
+        "downloads": [
+            ("Kommenterad PDF", "nedladdning/latin/Haartman_Sirelius_1730_kommenterad_oversattning_v0.1.pdf"),
+            ("Kommenterad DOCX", "nedladdning/latin/Haartman_Sirelius_1730_kommenterad_oversattning_v0.1.docx"),
+            ("Original PDF (L0)", "nedladdning/latin/haartman_1730_original.pdf"),
+            ("Svensk MD (L4)", "nedladdning/latin/haartman_1730_svenska_lasutgava.md"),
+            ("Latin TXT (L2)", "nedladdning/latin/haartman_1730_latin_normalized.txt"),
+            ("Begrepp JSON", "nedladdning/latin/haartman_1730_terminology.json"),
+            ("Argument JSON", "nedladdning/latin/haartman_1730_arguments.json"),
+        ],
+    },
+    {
+        "slug": "mesterton-1750",
+        "dir": "mesterton_1750",
+        "kind": "full",
+        "vol": "Volym XV",
+        "year": "1750",
+        "author": "Karl Mesterton",
+        "respondent": "Karl Jerfvelin",
+        "title_sv": "Om filosofisk synkretism",
+        "full_title_sv": "Akademiskt prov om filosofisk synkretism",
+        "title_la": "Specimen academicum de syncretismo philosophico",
+        "institution": "Kungliga Akademien i Åbo",
+        "badge": "Volym XV · Översättning + apparat (Q0)",
+        "cover_tag": "ÖVERSÄTTNING + APPARAT · Q0",
+        "accent": "#3a4028",
+        "cover_lines": ["Om filosofisk", "synkretism"],
+        "cover_sub": "De syncretismo philosophico (1750)",
+        "alert": ALERT_REVISED,
+        "summary": "Kan Platon och Aristoteles, eller filosofin och Skriften, göras eniga? En kritisk historia över försöken att sammanjämka oeniga läror, och ett försvar för tolerans utan falsk endräkt. Arbetsutgåva (L0–L4) med originalskanning, 18 passager, 29 begrepp, 8 argument, 3 öppna frågor och 41 läsnoter.",
+        "downloads": [
+            ("Kommenterad PDF", "nedladdning/latin/Mesterton_Jerfvelin_1750_kommenterad_oversattning_v0.1.pdf"),
+            ("Kommenterad DOCX", "nedladdning/latin/Mesterton_Jerfvelin_1750_kommenterad_oversattning_v0.1.docx"),
+            ("Original PDF (L0)", "nedladdning/latin/mesterton_1750_original.pdf"),
+            ("Svensk MD (L4)", "nedladdning/latin/mesterton_1750_svenska_lasutgava.md"),
+            ("Latin TXT (L2)", "nedladdning/latin/mesterton_1750_latin_normalized.txt"),
+            ("Begrepp JSON", "nedladdning/latin/mesterton_1750_terminology.json"),
+            ("Argument JSON", "nedladdning/latin/mesterton_1750_arguments.json"),
+        ],
+    },
+    {
+        "slug": "lagus-1804",
+        "dir": "lagus_1804",
+        "kind": "full",
+        "vol": "Volym XVI",
+        "year": "1804",
+        "author": "Anders Johan Lagus",
+        "respondent": "Henrik Arenius",
+        "title_sv": "Immanuel Kants lära om tiden, I",
+        "full_title_sv": "Immanuel Kants lära om tiden, i korthet belyst. I. Metafysisk utredning",
+        "title_la": "Immanuëlis Kant de tempore doctrina, breviter dilucidata. I",
+        "institution": "Kungliga Akademien i Åbo",
+        "badge": "Volym XVI · Översättning + apparat (Q0)",
+        "cover_tag": "ÖVERSÄTTNING + APPARAT · Q0",
+        "accent": "#2c3354",
+        "cover_lines": ["Immanuel Kants", "lära om tiden, I"],
+        "cover_sub": "Immanuëlis Kant de tempore doctrina (1804)",
+        "alert": ALERT_REVISED,
+        "summary": "Tidig nordisk Kantreception: tiden som sinnlighetens rena form, försvarad mot Eberhard, Locke, Leibniz och Fichte, med noter om Aristoteles, stoikerna och Epikuros. Arbetsutgåva (L0–L4) med originalskanning, 25 passager, 35 begrepp, 17 argument, 5 öppna frågor och 36 läsnoter.",
+        "downloads": [
+            ("Kommenterad PDF", "nedladdning/latin/Lagus_Arenius_1804_kommenterad_oversattning_v0.1.pdf"),
+            ("Kommenterad DOCX", "nedladdning/latin/Lagus_Arenius_1804_kommenterad_oversattning_v0.1.docx"),
+            ("Original PDF (L0)", "nedladdning/latin/lagus_1804_original.pdf"),
+            ("Svensk MD (L4)", "nedladdning/latin/lagus_1804_svenska_lasutgava.md"),
+            ("Latin TXT (L2)", "nedladdning/latin/lagus_1804_latin_normalized.txt"),
+            ("Begrepp JSON", "nedladdning/latin/lagus_1804_terminology.json"),
+            ("Argument JSON", "nedladdning/latin/lagus_1804_arguments.json"),
+        ],
+    },
+    {
+        "slug": "bilmark-1798",
+        "dir": "bilmark_1798",
+        "kind": "full",
+        "vol": "Volym XVIII",
+        "year": "1798",
+        "author": "Johan Bilmark",
+        "respondent": "Abraham Liljenstrand",
+        "title_sv": "Det moraliskt rätta och den allmänna nyttan",
+        "full_title_sv": "Akademisk avhandling om konflikten mellan det moraliskt rätta och den allmänna nyttan",
+        "title_la": "De collisione inter honestum & utilitatem publicam",
+        "institution": "Kungliga Akademien i Åbo",
+        "badge": "Volym XVIII · Översättning + apparat (Q0)",
+        "cover_tag": "ÖVERSÄTTNING + APPARAT · Q0",
+        "accent": "#54303a",
+        "cover_lines": ["Det moraliskt", "rätta och den", "allmänna nyttan"],
+        "cover_sub": "De collisione inter honestum & utilitatem",
+        "alert": ALERT_REVISED,
+        "summary": "Får staten göra orätt för det allmännas bästa? En naturrättslig uppgörelse med Machiavelli och statsräsonen, prövad på Camillus, Aristides, Miltiades och Zopyros. Arbetsutgåva (L0–L4) med originalskanning, 18 passager, 28 begrepp, 14 argument, 2 öppna frågor och 25 läsnoter.",
+        "downloads": [
+            ("Kommenterad PDF", "nedladdning/latin/Bilmark_Liljenstrand_1798_kommenterad_oversattning_v0.1.pdf"),
+            ("Kommenterad DOCX", "nedladdning/latin/Bilmark_Liljenstrand_1798_kommenterad_oversattning_v0.1.docx"),
+            ("Original PDF (L0)", "nedladdning/latin/bilmark_1798_original.pdf"),
+            ("Svensk MD (L4)", "nedladdning/latin/bilmark_1798_svenska_lasutgava.md"),
+            ("Latin TXT (L2)", "nedladdning/latin/bilmark_1798_latin_normalized.txt"),
+            ("Begrepp JSON", "nedladdning/latin/bilmark_1798_terminology.json"),
+            ("Argument JSON", "nedladdning/latin/bilmark_1798_arguments.json"),
+        ],
+    },
 ]
 
 PLANNED_VOLUMES = [
@@ -404,12 +556,7 @@ PLANNED_VOLUMES = [
     ("Volym X", "1737", "Johan Wallenius / Gustav Haartman", "Filosofisk avhandling om definitioner", "Commentatio philosophica de definitionibus", "Under arbete · Definitioner, begreppsanalys och logik (Åbo)"),
     ("Volym XI", "1736", "Henrik Hassel / Johan Bergstedt", "Om sanningskriteriet", "De criterio veritatis", "Planerad · Sanningskriterier och kunskapssäkerhet (Åbo)"),
     ("Volym XII", "1744", "Henrik Hassel / Jonas Dahlgren", "Om friheten att filosofera, del I", "De libertate philosophandi I", "Planerad · Filosofins och tänkandets frihet (Åbo)"),
-    ("Volym XIII", "1668", "Mårten Miltopaeus / Georg Prytz", "Filosofisk avhandling om affekterna i allmänhet", "Dissertatio philosophica de affectibus in genere", "Under arbete · Affektlära, själsliv och 1600-talets filosofiska psykologi (Åbo)"),
-    ("Volym XIV", "1730", "Johan (Jakob) Haartman / Jakob Sirelius", "Om fördomar", "De praejudiciis, dissertatio philosophica", "Planerad · Fördomar, omdömesbildning och kunskap (Åbo)"),
-    ("Volym XV", "1750", "Karl Mesterton / Karl Jerfvelin", "Om filosofisk synkretism", "De syncretismo philosophico", "Planerad · Sammanförande av filosofiska system (Åbo)"),
-    ("Volym XVI", "1804", "Anders Johan Lagus / Henrik Arenius", "Immanuel Kants lära om tiden, I. Metafysisk utredning", "Immanuëlis Kant de tempore doctrina, breviter dilucidata I", "Under arbete · Tidig nordisk Kantreception och tidsbegreppet (Åbo)"),
     ("Volym XVII", "1810", "Anders Johan Lagus / Fredrik Bergbom", "Representation som kunskapens yttersta princip", "Dissertatio metaphysica de repraesentatione originaria, principio cognoscendi ultimo", "Planerad · Jämförelseverk från den gemensamma akademiska traditionen i Åbo"),
-    ("Volym XVIII", "1798", "Johan Bilmark / Abraham Liljenstrand", "Om konflikten mellan det moraliskt rätta och den allmänna nyttan", "De collisione inter honestum & utilitatem publicam", "Planerad · Etik: moralisk rättskaffenhet och allmännytta (Åbo)"),
     ("Volym XIX", "1778", "Johan Bilmark / Abraham Erik Arckenholtz", "Om medborgerlig frihet", "De libertate civili", "Planerad · Politisk filosofi och medborgerlig frihet (Åbo)"),
     ("Volym XX", "1798", "Frans Mikael Franzén / Karl Henrik Forssman", "Om den yttersta principen för människans plikter", "De principio ultimo officiorum hominis", "Planerad · Människans plikter och moralens grund (Åbo)"),
     ("Volym XXI", "1745", "Johan Browallius / Gabriel Holmudd", "Om sambandet mellan intellektuella och moraliska dygder", "Dissertatio philosophica de nexu inter virtutes intellectuales & morales", "Planerad · Förhållandet mellan intellektuella och moraliska dygder (Åbo)"),
@@ -430,6 +577,25 @@ def generate_covers():
             v["cover_sub"], v["cover_tag"], v["accent"]
         )
         (DL_DIR / f"{v['slug']}-omslag.svg").write_text(svg, encoding="utf-8")
+
+
+def sync_downloads():
+    """Copy public files from latin/<work>/ to site/nedladdning/latin/ for volumes with an original scan in kalla/."""
+    for v in VOLUMES:
+        if v.get("alert") is not ALERT_REVISED:
+            continue
+        w = LATIN_DIR / v["dir"]
+        d = v["dir"]
+        for f in w.glob("*_kommenterad_oversattning_v0.1.*"):
+            shutil.copyfile(f, DL_DIR / f.name)
+        shutil.copyfile(next((w / "kalla").glob("*.pdf")), DL_DIR / f"{d}_original.pdf")
+        for src, dst in (
+            ("svenska_lasutgava.md", "svenska_lasutgava.md"),
+            ("latin_normalized.txt", "latin_normalized.txt"),
+            ("terminology.json", "terminology.json"),
+            ("philosophical_arguments.json", "arguments.json"),
+        ):
+            shutil.copyfile(w / src, DL_DIR / f"{d}_{dst}")
 
 
 def latin_card_html(v: dict, base: str = "") -> str:
@@ -458,12 +624,12 @@ def latin_homepage_section_html() -> str:
  <div class="section-heading"><div><div class="eyebrow">Ny avdelning · 1650–1850</div><h2>Svensk filosofi på latin</h2></div>
  <p>Akademiska dissertationer på nylatin från det svenska riket — med början i Kungliga Akademien i Åbo. Byggda som öppna femlagersutgåvor (L0–L4) med parallelltext, begreppsdatabas och argumentregister.</p></div>
  <div class="latin-intro-strip">
-  <div><strong>6 kompletta arbetsutgåvor i v0.1</strong> · Miltopaeus (1665), Hasselbom (1732), Bilmark (1792) samt Hartman (1801, 1804 &amp; 1808) — samtliga med latinsk originaltext, svensk översättning, parallellvisning, begreppsdatabas och argumentanalys.</div>
+  <div><strong>{len(VOLUMES)} kompletta arbetsutgåvor i v0.1</strong> · Miltopaeus (1665 &amp; 1668), Haartman (1730), Hasselbom (1732), Mesterton (1750), Bilmark (1792 &amp; 1798), Lagus (1804) samt Hartman (1801, 1804 &amp; 1808) — samtliga med latinsk originaltext, svensk översättning, parallellvisning, begreppsdatabas och argumentanalys.</div>
   <a class="btn btn-primary" href="latin.html">Utforska hela avdelningen &amp; begreppsdatabasen ↗</a>
  </div>
  <div class="book-grid latin-grid">{cards}</div>
- <div class="latin-upcoming"><h3>Kommande i utgivningsserien ({len(PLANNED_VOLUMES)} volymer · Volym VII–XXVII)</h3>
-  <p style="margin:0 0 12px;color:#554b44">Åbo akademi och Uppsala universitet (1666–1810) — varav 5 under arbete. <a href="latin.html#kommande">Se hela tabellen på samlingssidan ↗</a></p>
+ <div class="latin-upcoming"><h3>Kommande i utgivningsserien ({len(PLANNED_VOLUMES)} volymer inom Volym VII–XXVII)</h3>
+  <p style="margin:0 0 12px;color:#554b44">Åbo akademi och Uppsala universitet (1666–1810) — varav {sum('Under arbete' in p[5] for p in PLANNED_VOLUMES)} under arbete. <a href="latin.html#kommande">Se hela tabellen på samlingssidan ↗</a></p>
   <ul>{planned_items}</ul>
  </div>
 </div></section>'''
@@ -587,6 +753,9 @@ def render_arguments_cards(args: list[dict], show_work: bool = False) -> str:
     return "".join(cards)
 
 
+DEFAULT_ALERT = '<strong>Arbetsutgåva v0.1 (Q0 · Svensk filosofi på latin).</strong> Maskinassisterad översättning utan extern fackgranskning. Originaltrycket och den tillhandahållna latinska transkriptionen har ännu inte kollationerats oberoende.'
+
+
 def build_hartman_page(v: dict):
     wdir = LATIN_DIR / v["dir"]
     meta = json.loads((wdir / "metadata.json").read_text(encoding="utf-8"))
@@ -658,7 +827,7 @@ def build_hartman_page(v: dict):
 <link rel="stylesheet" href="../stil.css"><link rel="stylesheet" href="../portal.css">
 <script defer src="../portal.js"></script></head>
 <body class="reader-page latin-reader-page">
-{site_alert(f'<strong>Arbetsutgåva v0.1 (Q0 · Svensk filosofi på latin).</strong> Maskinassisterad översättning utan extern fackgranskning. Originaltrycket och den tillhandahållna latinska transkriptionen har ännu inte kollationerats oberoende.')}
+{site_alert(v.get('alert') or DEFAULT_ALERT)}
 {site_header('../', active='latin')}
 <main class="reader-main latin-wide-main">
  <a class="reader-crumb" href="../latin.html">← Till Svensk filosofi på latin (1650–1850)</a>
@@ -944,12 +1113,12 @@ def build_latin_hub():
     doc = f'''<!doctype html>
 <html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Svensk filosofi på latin (1650–1850) – Fria klassiker</title>
-<meta name="description" content="Öppet femlagersbibliotek för svensk akademisk filosofi på nylatin 1650–1850: Hartman, Hasselbom, Miltopaeus och Kungliga Akademien i Åbo.">
+<meta name="description" content="Öppet femlagersbibliotek för svensk akademisk filosofi på nylatin 1650–1850: Miltopaeus, Haartman, Hasselbom, Mesterton, Bilmark, Hartman, Lagus och Kungliga Akademien i Åbo.">
 <link rel="icon" type="image/svg+xml" href="assets/brand-mark.svg">
 <link rel="stylesheet" href="stil.css"><link rel="stylesheet" href="portal.css">
 <script defer src="portal.js"></script></head>
 <body class="home-page latin-hub-page">
-{site_alert('<strong>Svensk filosofi på latin (1650–1850) · Pilotserie v0.1.</strong> Samtliga sex volymer publiceras som öppna arbetsutgåvor (Q0) med transparent redovisning av källor, parallella textlager (L0–L4) och öppna tolkningsfrågor.')}
+{site_alert('<strong>Svensk filosofi på latin (1650–1850) · Pilotserie v0.1.</strong> Samtliga elva volymer publiceras som öppna arbetsutgåvor (Q0) med transparent redovisning av källor, parallella textlager (L0–L4) och öppna tolkningsfrågor.')}
 {site_header('', active='latin')}
 <main id="innehall">
  <section class="hero latin-hero"><div class="site-container" style="padding:72px 0 64px">
@@ -966,19 +1135,19 @@ def build_latin_hub():
  </div></section>
 
  <div class="stats-band"><div class="site-container stats-inner stats-4">
-  <div class="stat"><b>6</b><span>kompletta arbetsutgåvor (1665–1808)</span></div>
+  <div class="stat"><b>{len(VOLUMES)}</b><span>kompletta arbetsutgåvor (1665–1808)</span></div>
   <div class="stat"><b>{len(all_terms)}</b><span>registrerade filosofiska begrepp</span></div>
   <div class="stat"><b>{len(all_args)}</b><span>rekonstruerade filosofiska argument</span></div>
   <div class="stat"><b>L0–L4</b><span>parallella textlager</span></div>
  </div></div>
 
  <section class="site-container section-pad" id="volymer">
-  <div class="section-heading"><div><div class="eyebrow">Utgivningsserien</div><h2>Volym I–VI</h2></div>
-  <p>Samtliga sex volymer — Hartman (1801, 1804 &amp; 1808), Bilmark/Wadell (1792), Hasselbom/Lundmarck (1732) och Miltopaeus/Platinus (1665) — publiceras med komplett svensk översättning, parallellvisning, begreppsdatabas och argumentanalys.</p></div>
+  <div class="section-heading"><div><div class="eyebrow">Utgivningsserien</div><h2>Volym I–VI, XIII–XVI och XVIII</h2></div>
+  <p>Samtliga elva volymer publiceras med komplett svensk översättning, parallellvisning, begreppsdatabas och argumentanalys. Volymnumren följer den tidigare publicerade planen, och därför finns luckor i serien.</p></div>
   <div class="book-grid latin-grid">{cards}</div>
 
   <div class="latin-upcoming" id="kommande" style="margin-top:42px">
-   <h3>Kommande volymer i pilotserien (Volym VII–XXVII · {len(PLANNED_VOLUMES)} verk)</h3>
+   <h3>Kommande volymer i pilotserien (inom Volym VII–XXVII · {len(PLANNED_VOLUMES)} verk)</h3>
    <div class="latin-table-wrap"><table class="latin-table">
     <thead><tr><th>Volym</th><th>År</th><th>Preses / Respondent</th><th>Verk</th><th>Status</th></tr></thead>
     <tbody>{planned_rows}</tbody>
@@ -988,14 +1157,14 @@ def build_latin_hub():
 
  <section class="method-section" id="begrepp"><div class="site-container section-pad">
   <div class="section-heading"><div><div class="eyebrow">Historisk begreppsdatabas</div><h2>Latinska och svenska nyckelbegrepp</h2></div>
-  <p>Samtliga {len(all_terms)} registrerade begrepp ur Volym I–VI (1665–1808) — med vald översättning, alternativ och kontextuella kommentarer för att motverka lexikal och semantisk homogenisering.</p></div>
+  <p>Samtliga {len(all_terms)} registrerade begrepp ur seriens utgåvor (1665–1808) — med vald översättning, alternativ och kontextuella kommentarer för att motverka lexikal och semantisk homogenisering.</p></div>
   <div class="panel-search-row"><label class="search-box"><input type="search" class="table-filter" data-target="#hub-terms" placeholder="Sök begrepp (t.ex. cognitio, notio, medvetande)…" aria-label="Sök i begreppsdatabasen"></label></div>
   <div id="hub-terms">{render_terminology_table(all_terms, show_work=True)}</div>
  </div></section>
 
  <section class="site-container section-pad" id="argument">
   <div class="section-heading"><div><div class="eyebrow">Filosofisk argumentgranskning</div><h2>Argumentregister ({len(all_args)} poster)</h2></div>
-  <p>Strukturerade rekonstruktioner av premisser, slutledningar, slutsatser och bedömningar ur Volym I–V (1665–1808, redaktionell arbetsanalys).</p></div>
+  <p>Strukturerade rekonstruktioner av premisser, slutledningar, slutsatser och bedömningar ur seriens utgåvor (1665–1808, redaktionell arbetsanalys).</p></div>
   <div class="panel-search-row"><label class="search-box"><input type="search" class="card-filter" data-target="#hub-args" placeholder="Sök i argumentregister (t.ex. kausalitet, tecken, Kant)…" aria-label="Sök i argumentregistret"></label></div>
   <div id="hub-args">{render_arguments_cards(all_args, show_work=True)}</div>
  </section>
@@ -1073,11 +1242,13 @@ def build_filosofregister():
             "years": "1728–1801",
             "role": "Historiker och professor i historia och praktisk filosofi vid Kungliga Akademien i Åbo",
             "topics": "Praktisk filosofi, historia, estetik, översättning, naturrätt och pedagogik",
-            "count": 1,
+            "count": 2,
             "editions": [
                 ("1792 – Om den goda smaken, särskilt nödvändig vid översättning av böcker", "verk/bilmark-1792.html"),
+                ("1798 – Om konflikten mellan det moraliskt rätta och den allmänna nyttan", "verk/bilmark-1798.html"),
             ],
             "replacements": [
+                ("**Svensk titel i arbetsutgåvan 1798:** *Akademisk avhandling om konflikten mellan det moraliskt rätta och den allmänna nyttan.*", "**Svensk titel i arbetsutgåvan:** *Akademisk avhandling om konflikten mellan det moraliskt rätta och den allmänna nyttan.* — [Läs den svenska arbetsutgåvan (Volym XVIII)](../verk/bilmark-1798.html)"),
                 (
                     "**Svensk titel i arbetsutgåvan:** *Om den goda smaken, särskilt nödvändig vid översättning av böcker.*",
                     "**Svensk titel i arbetsutgåvan:** *Om den goda smaken, särskilt nödvändig vid översättning av böcker.* — [Läs den svenska arbetsutgåvan (Volym VI)](../verk/bilmark-1792.html)",
@@ -1107,15 +1278,53 @@ def build_filosofregister():
             "years": "1631–1679",
             "role": "Professor i vältalighet vid Kungliga Akademien i Åbo",
             "topics": "Abstraktion, begreppsbildning, förstånd, själslära, affekter och pedagogik",
-            "count": 1,
+            "count": 2,
             "editions": [
                 ("1665 – Om abstraktion och begrepp samt deras användning", "verk/miltopaeus-1665.html"),
+                ("1668 – Om affekterna i allmänhet", "verk/miltopaeus-1668.html"),
             ],
             "replacements": [
+                ("[Läs den svenska arbetsutgåvan 1668](https://friaklassiker.github.io/fria-klassiker/latin.html)", "[Läs den svenska arbetsutgåvan (Volym XIII)](../verk/miltopaeus-1668.html)"),
                 (
                     "[Läs den svenska arbetsutgåvan](https://friaklassiker.github.io/fria-klassiker/latin.html)",
                     "[Läs den svenska arbetsutgåvan (Volym IV)](../verk/miltopaeus-1665.html)",
                 ),
+            ],
+        },
+        {
+            "slug": "haartman",
+            "name": "Johan Haartman",
+            "years": "1682–1737",
+            "role": "Professor i teoretisk filosofi, senare i teologi, vid Kungliga Akademien i Åbo",
+            "topics": "Fördomar, omdömeslära, tolkningslära och logik",
+            "count": 1,
+            "editions": [("1730 – Om fördomar", "verk/haartman-1730.html")],
+            "replacements": [
+                ("[Läs den svenska arbetsutgåvan](https://friaklassiker.github.io/fria-klassiker/latin.html)", "[Läs den svenska arbetsutgåvan (Volym XIV)](../verk/haartman-1730.html)"),
+            ],
+        },
+        {
+            "slug": "mesterton",
+            "name": "Karl Mesterton",
+            "years": "1715–1773",
+            "role": "Professor i logik och metafysik, senare i teologi, vid Kungliga Akademien i Åbo",
+            "topics": "Metafysik, logik, filosofihistoria, kunskapsteori, wolffianism",
+            "count": 1,
+            "editions": [("1750 – Om filosofisk synkretism", "verk/mesterton-1750.html")],
+            "replacements": [
+                ("[Läs den svenska arbetsutgåvan](https://friaklassiker.github.io/fria-klassiker/latin.html)", "[Läs den svenska arbetsutgåvan (Volym XV)](../verk/mesterton-1750.html)"),
+            ],
+        },
+        {
+            "slug": "lagus",
+            "name": "Anders Johan Lagus",
+            "years": "1772–1831",
+            "role": "Filosof och teolog vid Kungliga Akademien i Åbo",
+            "topics": "Kantreception, tidsbegreppet, kunskapsteori, praktisk filosofi",
+            "count": 1,
+            "editions": [("1804 – Immanuel Kants lära om tiden, I", "verk/lagus-1804.html")],
+            "replacements": [
+                ("[Läs den svenska arbetsutgåvan](https://friaklassiker.github.io/fria-klassiker/latin.html)", "[Läs den svenska arbetsutgåvan (Volym XVI)](../verk/lagus-1804.html)"),
             ],
         },
     ]
@@ -1193,7 +1402,7 @@ def build_filosofregister():
     hub_doc = f'''<!doctype html>
 <html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Filosofregister – Fria klassiker</title>
-<meta name="description" content="Fria klassikers filosofregister över historiska svenska och finländska filosofer vid Kungliga Akademien i Åbo: Gabriel Israel Hartman, Nils Hasselbom och Mårten Miltopaeus.">
+<meta name="description" content="Fria klassikers filosofregister över historiska svenska och finländska filosofer vid Kungliga Akademien i Åbo: Mårten Miltopaeus, Johan Haartman, Nils Hasselbom, Karl Mesterton, Johan Bilmark, Gabriel Israel Hartman och Anders Johan Lagus.">
 <link rel="icon" type="image/svg+xml" href="assets/brand-mark.svg">
 <link rel="stylesheet" href="stil.css"><link rel="stylesheet" href="portal.css">
 <script defer src="portal.js"></script></head>
@@ -1207,13 +1416,13 @@ def build_filosofregister():
   <p class="hero-lead" style="max-width:680px">En ingång till den filosofiska litteratur som tillkom vid de historiska svenska och finländska lärosätena — med personpresentationer, direktlänkar till Fria klassikers svenska arbetsöversättningar, digitaliserade original och bibliografiska resurser.</p>
   <div class="hero-actions">
    <a class="btn btn-primary" href="#profiler">Bläddra i profilerna ↗</a>
-   <a class="btn btn-quiet" href="latin.html">Alla latinska avhandlingar (Vol. I–VI)</a>
+   <a class="btn btn-quiet" href="latin.html">Alla latinska avhandlingar</a>
   </div>
  </div></section>
 
  <section class="site-container section-pad" id="profiler">
-  <div class="section-heading"><div><div class="eyebrow">Personöversikt</div><h2>Fyra filosofer vid Kungliga Akademien i Åbo</h2></div>
-  <p>De första fyra profilerna anknyter till Kungliga Akademien i Åbo (grundad 1640) från 1600-talets skolastik via 1700-talets wolffianism och praktiska filosofi till 1800-talets Kantreception. Registret utvidgas successivt.</p></div>
+  <div class="section-heading"><div><div class="eyebrow">Personöversikt</div><h2>Sju filosofer vid Kungliga Akademien i Åbo</h2></div>
+  <p>De första sju profilerna anknyter till Kungliga Akademien i Åbo (grundad 1640) från 1600-talets skolastik via 1700-talets wolffianism och praktiska filosofi till 1800-talets Kantreception. Registret utvidgas successivt.</p></div>
 
   <div class="latin-table-wrap" style="margin-bottom:32px"><table class="latin-table">
    <thead><tr><th>Person</th><th>Levnadsår</th><th>Ämnen</th><th style="text-align:right">Utgåvor hos Fria klassiker</th></tr></thead>
@@ -1234,6 +1443,7 @@ def build_filosofregister():
 
 def build_all():
     generate_covers()
+    sync_downloads()
     for v in VOLUMES:
         if v["kind"] == "full":
             build_hartman_page(v)

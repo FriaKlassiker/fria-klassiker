@@ -1,0 +1,212 @@
+[
+  {
+    "latin": "affectus",
+    "svenska": "affekt; vid behov sinnesrörelse som förklaring",
+    "alternatives": [],
+    "locations": "Titel och tes II–XVI",
+    "comment": "Överordnad term, inte enbart stark eller okontrollerad känsla. Titel och tes II–XVI."
+  },
+  {
+    "latin": "passio",
+    "svenska": "passiv förändring / ett tillstånd av att påverkas",
+    "alternatives": [],
+    "locations": "",
+    "comment": "I definitionen kan ”affektion” användas med förklaring. IV utesluter passio som egen kategori och anger i stället en kvalitet av tredje slaget; IX behandlar affektens passiva sida. Undvik rutinmässigt ”lidande”."
+  },
+  {
+    "latin": "actio",
+    "svenska": "verksamhet eller aktiv påverkan",
+    "alternatives": [],
+    "locations": "Tes IX",
+    "comment": "Står i teknisk motsättning till passio. Inte automatiskt en avsiktlig moralisk handling. Tes IX."
+  },
+  {
+    "latin": "anima sensitiva",
+    "svenska": "den sinnliga själen / sinnessjälen",
+    "alternatives": [],
+    "locations": "Tes II, XIII",
+    "comment": "Den förmågenivå som här tillskrivs också djur. Inte ”den känsliga själen” i personlighetsspråk. Tes II, XIII."
+  },
+  {
+    "latin": "anima rationalis",
+    "svenska": "förnuftssjälen",
+    "alternatives": [],
+    "locations": "Tes VI",
+    "comment": "Författaren skiljer denna från den sinnliga nivån. Tes VI."
+  },
+  {
+    "latin": "intellectus",
+    "svenska": "förståndet",
+    "alternatives": [],
+    "locations": "p003",
+    "comment": "En av de två överordnade förmågorna i inledningen. Håll åtskild från vilja och sinnligt begär. p003."
+  },
+  {
+    "latin": "voluntas",
+    "svenska": "viljan",
+    "alternatives": [],
+    "locations": "",
+    "comment": "Affekt får inte översättas som viljeakt; viljan kan ge efter utan att vara tvingad. Inledningen samt VI, XII, XV."
+  },
+  {
+    "latin": "appetitus sensitivus",
+    "svenska": "den sinnliga begärsförmågan",
+    "alternatives": [],
+    "locations": "Tes V–VI",
+    "comment": "”Begär” kan användas kort, men får inte ge intrycket av enbart hunger eller sexuellt begär. Tes V–VI."
+  },
+  {
+    "latin": "facultas appetens / appetitiva",
+    "svenska": "begärsförmågan",
+    "alternatives": [],
+    "locations": "Tes II, IX, XIII",
+    "comment": "Samma förmågefält. Skilj från föremålet som eftersträvas. Tes II, IX, XIII."
+  },
+  {
+    "latin": "appetitus concupiscibilis / potentia concupiscens",
+    "svenska": "den eftersträvande begärsförmågan",
+    "alternatives": [],
+    "locations": "Tes V, XVI",
+    "comment": "Förklara som inriktad mot gynnsamt och bort från skadligt. Håll kvar som teknisk grupp, även om den innehåller aversion. Tes V, XVI."
+  },
+  {
+    "latin": "appetitus irascibilis / potentia irascens vel aversans",
+    "svenska": "den stridande begärsförmågan",
+    "alternatives": [],
+    "locations": "Tes V, XVI",
+    "comment": "Förmågan som möter hinder; innehåller hopp och fruktan jämte vrede. ”Vredesförmågan” ensam blir för snävt. Tes V, XVI."
+  },
+  {
+    "latin": "cognitio / notitia / facultas cognoscens",
+    "svenska": "uppfattning eller kännedom / kunskapsförmågan",
+    "alternatives": [],
+    "locations": "Tes II, VII, IX",
+    "comment": "Här är uppfattandet en förutsättning för affekten. Kräv inte sann eller säker kunskap där texten tillåter ett skenbart gott. Tes II, VII, IX."
+  },
+  {
+    "latin": "existimatio / judicium",
+    "svenska": "bedömning / omdöme",
+    "alternatives": [],
+    "locations": "Tes II, IX–X",
+    "comment": "Ett föremål bedöms som gott eller ont. Håll isär från både själva föremålet och den affekt som följer. Tes II, IX–X."
+  },
+  {
+    "latin": "objectum",
+    "svenska": "föremål",
+    "alternatives": [],
+    "locations": "Tes II, V, VII, IX",
+    "comment": "Det som uppfattas och eftersträvas eller undviks. Inte nödvändigtvis en fysisk sak. Tes II, V, VII, IX."
+  },
+  {
+    "latin": "subjectum",
+    "svenska": "bärare / det vari något har sitt säte",
+    "alternatives": [],
+    "locations": "Tes III, V–VI",
+    "comment": "Förmågan eller det kroppsliga sätet, inte ett modernt medvetet ”subjekt”. Tes III, V–VI."
+  },
+  {
+    "latin": "cor / cerebrum",
+    "svenska": "hjärtat / hjärnan",
+    "alternatives": [],
+    "locations": "Tes V",
+    "comment": "Återge den faktiska fysiologiska lokaliseringen. Gör den inte till en ren metafor. Tes V."
+  },
+  {
+    "latin": "spiritus / spirituum",
+    "svenska": "livsandar",
+    "alternatives": [],
+    "locations": "Tes V–VI",
+    "comment": "I kroppsfysiologin. Spiritus Sanctus i tes XII ska däremot vara ”den helige Ande”. Tes V–VI respektive XII."
+  },
+  {
+    "latin": "bonum / malum; verum / apparens",
+    "svenska": "gott / ont; verkligt / skenbart",
+    "alternatives": [],
+    "locations": "Tes VII",
+    "comment": "Det ont som eftersträvas sägs framträda under sken av gott. Bevara denna kvalifikation. Tes VII."
+  },
+  {
+    "latin": "formalis ratio affectus",
+    "svenska": "affektens väsentliga bestämning",
+    "alternatives": [],
+    "locations": "Tes IX",
+    "comment": "Alternativt ”vad affekten till sitt väsen är”. Inte ”affektens formella resonemang”. Tes IX."
+  },
+  {
+    "latin": "finis remotus / proximus",
+    "svenska": "avlägset / närmast ändamål",
+    "alternatives": [],
+    "locations": "Tes VIII",
+    "comment": "Ändamål i förklaringen, inte en persons avsikt. Tes VIII."
+  },
+  {
+    "latin": "recta ratio",
+    "svenska": "det rätta förnuftet",
+    "alternatives": [],
+    "locations": "Tes X, XIV–XV",
+    "comment": "Normerande förnuft. ”Rationellt tänkande” kan vara för svagt. Tes X, XIV–XV."
+  },
+  {
+    "latin": "physice; ethice et moraliter",
+    "svenska": "i naturligt avseende; i etiskt och moraliskt avseende",
+    "alternatives": [],
+    "locations": "Tes X",
+    "comment": "Återge den skilda bedömningsgrunden. ”Fysiskt bra men psykiskt dåligt” är missvisande. Tes X."
+  },
+  {
+    "latin": "ἀδιάφορον",
+    "svenska": "moraliskt indifferent",
+    "alternatives": [],
+    "locations": "Tes X",
+    "comment": "Varken gott eller ont i det avseende som anges; inte ointressant eller likgiltig som känsla. Tes X."
+  },
+  {
+    "latin": "temperamentum / humores / temperies",
+    "svenska": "temperament eller kroppslig blandning / kroppsvätskor / balanserad blandning",
+    "alternatives": [],
+    "locations": "Tes XIII–XIV",
+    "comment": "Förklara textens kroppsliga modell. Översätt inte humores med humor eller moderna hormoner. Tes XIII–XIV."
+  },
+  {
+    "latin": "inclinant … non necessitant",
+    "svenska": "ger en böjelse … gör det inte nödvändigt",
+    "alternatives": [],
+    "locations": "Tes XIV",
+    "comment": "Lås negationen. Textens poäng är uttryckligen att temperamentet inte nödvändiggör affekterna. Tes XIV."
+  },
+  {
+    "latin": "assvefactio / assuetudo / exercitium",
+    "svenska": "tillvänjning / vana / övning",
+    "alternatives": [],
+    "locations": "Tes XIV",
+    "comment": "Sammanhängande svenska behövs när besläktade uttryck beskriver hur affekter kan formas. Tes XIV."
+  },
+  {
+    "latin": "παθολογία / μεσότης",
+    "svenska": "läran om affekterna / medelväg eller rätt mått",
+    "alternatives": [],
+    "locations": "Tes I",
+    "comment": "”Patologi” i nutida sjukdomsbetydelse blir fel. Termen μεσότητος är läst mot faksimilen. Tes I."
+  },
+  {
+    "latin": "amor, desiderium, lætitia, odium, fuga, tristitia",
+    "svenska": "kärlek, begär eller längtan, glädje, hat, undvikande eller flyktimpuls, sorg",
+    "alternatives": [],
+    "locations": "Tes XVI",
+    "comment": "Första gruppens sex poster. Fuga får inte sammanblandas med aversans i den andra gruppens benämning; det är inte en extra sjunde affekt. Tes XVI."
+  },
+  {
+    "latin": "spes, desperatio, audacia, timor vel metus, ira",
+    "svenska": "hopp, förtvivlan, djärvhet, fruktan, vrede",
+    "alternatives": [],
+    "locations": "Tes XVI",
+    "comment": "Andra gruppens fem poster; timor/metus är samma post. Tes XVI."
+  },
+  {
+    "latin": "patriota / affinis / hospes",
+    "svenska": "landsman / släkting genom giftermål / värd eller gäst beroende på relationen",
+    "alternatives": [],
+    "locations": "p002, p011–p012",
+    "comment": "Tilltal och relationer i dedikation och gratulationer. Patriota är inte automatiskt politisk patriot. Hospiti suo i dedikationen bör läsas i mottagarrelationen, inte mekaniskt som gästen. p002 och p011–p012."
+  }
+]

@@ -1,0 +1,101 @@
+[
+  {
+    "id": "S1750-P01b-A01",
+    "passage_id": "S1750-P01b",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Synkretism som tolerans skiljs från synkretism som sammanjämkning.",
+    "premises": [
+      "Man kan fördra oliktänkande utan att påstå att de är eniga.",
+      "Sammanjämkaren påstår att verkligt oeniga läror säger detsamma."
+    ],
+    "conclusion": "Bara det senare är synkretism i avhandlingens mening.",
+    "assessment": "Distinktionen gör det möjligt att i § IX fördöma synkretismen och samtidigt förorda tolerans. Att oenigheten är verklig (revera) ligger redan i definitionen, vilket gör synkretismen felaktig per definition."
+  },
+  {
+    "id": "S1750-P04b-A01",
+    "passage_id": "S1750-P04b",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Sammanjämkning med Skriften skadar båda parter.",
+    "premises": [
+      "Den som vill visa enighet mellan oeniga texter måste ändra meningen hos minst en av dem.",
+      "Skriftens mening har förvrängts.",
+      "Filosofernas mening har förvrängts."
+    ],
+    "conclusion": "Sammanblandningen har gett en dubbel skada.",
+    "assessment": "Ett hermeneutiskt argument som inte beror på om någon av lärorna är sann. Det generaliseras i § IX till förhållandet mellan filosoferna."
+  },
+  {
+    "id": "S1750-P05-A01",
+    "passage_id": "S1750-P05",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Stoikernas oenighet med andra är delvis verbal.",
+    "premises": [
+      "Stoikerna fäste stor vikt vid nya ord.",
+      "Den som skiljer sig i ord behöver inte skilja sig i sak."
+    ],
+    "conclusion": "Stoikerna är lättare att sammanjämka än det ser ut.",
+    "assessment": "Avhandlingen medger här att sammanjämkning ibland kan vara riktig, nämligen där oenigheten bara är skenbar. Det nyanserar den generella domen i § IX."
+  },
+  {
+    "id": "S1750-P07a-A01",
+    "passage_id": "S1750-P07a",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Mot Fox: skilda principer blir inte identiska genom att ha samma namn.",
+    "premises": [
+      "Platon kallar världssjälen natur.",
+      "Aristoteles kallar tingens inre kraft natur.",
+      "Fox identifierar dem genom att härleda den senare ur den förra."
+    ],
+    "conclusion": "Överensstämmelsen gäller bara ordet natur, inte saken.",
+    "assessment": "Invändningen framförs retoriskt men är saklig: Fox lägger till en delaktighetsrelation som Aristoteles inte godtar."
+  },
+  {
+    "id": "S1750-P07b-A01",
+    "passage_id": "S1750-P07b",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Samma antal principer är inte samma principer.",
+    "premises": [
+      "Platon och Aristoteles har vardera tre principer.",
+      "Principerna är till innehållet olika."
+    ],
+    "conclusion": "Att antalet stämmer visar ingen läromässig enighet.",
+    "assessment": "Reductio genom att formulera om slutledningen: den bevisar enighet ur olikhet."
+  },
+  {
+    "id": "S1750-P07b-A02",
+    "passage_id": "S1750-P07b",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Aristoteles kritik av idéerna visar verklig oenighet.",
+    "premises": [
+      "Aristoteles angriper Platons idéer.",
+      "Ingen angriper en lära som han själv delar."
+    ],
+    "conclusion": "Aristoteles menade inte detsamma som Platon om idéerna.",
+    "assessment": "Rimligt men inte tvingande: man kan angripa en lära som man har missförstått, vilket sammanjämkarna ofta hävdade om Aristoteles."
+  },
+  {
+    "id": "S1750-P09-A01",
+    "passage_id": "S1750-P09",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Synkretismen skadar lärdomen och ska förkastas.",
+    "premises": [
+      "Sammanjämkarna har förvrängt den ena eller båda parternas mening.",
+      "De har själva hamnat i svåra villfarelser.",
+      "Deras endräktsiver är bedräglig."
+    ],
+    "conclusion": "Synkretismen ska avvisas.",
+    "assessment": "De två första premisserna stöds av exemplen i §§ II–VIII; den tredje är en misstanke om motiv. Att stoikernas fall i § V delvis medgavs visar att domen är för generell."
+  },
+  {
+    "id": "S1750-P09-A02",
+    "passage_id": "S1750-P09",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Tolerans förutsätter inte att läror är eniga.",
+    "premises": [
+      "Synkretism gäller läror, tolerans gäller personer.",
+      "Falska läror kan förkastas med måtta och utan bitterhet."
+    ],
+    "conclusion": "Man kan avvisa synkretismen och ändå förorda tolerans och kärlek.",
+    "assessment": "Avhandlingens viktigaste positiva resultat: respekt för den oliktänkande kräver att skillnaden erkänns, inte att den döljs."
+  }
+]

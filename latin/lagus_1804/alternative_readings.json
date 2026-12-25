@@ -1,0 +1,37 @@
+[
+  {
+    "id": "L1804-TIT-Q01",
+    "passage_id": "L1804-TIT",
+    "anchor": "Bor.",
+    "issue": "Förkortningen anger respondentens nation eller hemtrakt (troligen Borea, ”den norra”) men är inte säkert upplöst och lämnas därför oöversatt.",
+    "proposal": "Kontrollera Henric Arenius i universitetsmatrikeln."
+  },
+  {
+    "id": "L1804-P06-Q01",
+    "passage_id": "L1804-P06",
+    "anchor": "ut ne intra fines includatur",
+    "issue": "Ordagrant ”så att den inte innesluts mellan gränser”. Meningen är sannolikt att det inte ens finns en minsta del som inte själv har gränser och därmed är tid.",
+    "proposal": "Jämför KrV B 211: varje del av tiden är själv en tid."
+  },
+  {
+    "id": "L1804-Nn-Q01",
+    "passage_id": "L1804-Nn",
+    "anchor": "L.I. Chap XIV.",
+    "issue": "Lockes kapitel om varaktigheten är II.14, inte I.14.",
+    "proposal": "Kontrollera om Bossets förkortade utgåva har annan bokindelning."
+  },
+  {
+    "id": "L1804-Nz-Q01",
+    "passage_id": "L1804-Nz",
+    "anchor": "Ου Στωικοι χρονου ουσιας",
+    "issue": "Trycket har Ου och ουσιας, uppenbara tryckfel för Οἱ Στωϊκοὶ χρόνου οὐσίαν αὐτὴν τὴν κίνησιν.",
+    "proposal": "Översättningen följer den rättade läsningen; kollationera mot Placita I.22."
+  },
+  {
+    "id": "L1804-Nd-Q01",
+    "passage_id": "L1804-Nd",
+    "anchor": "Epicurus … συμβεβηκως τισιν",
+    "issue": "Slutordet är svagt tryckt: συμβεβηκως eller συμβεβηκος.",
+    "proposal": "Kollationera mot Sextus Empiricus, Adversus mathematicos X.219–227."
+  }
+]

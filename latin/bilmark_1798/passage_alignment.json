@@ -1,0 +1,407 @@
+[
+  {
+    "id": "C1798-TIT",
+    "section": "Titelblad",
+    "kind": "title",
+    "facsimile_pages": [
+      "p001"
+    ],
+    "printed_pages": [],
+    "source_reading": "D. O. D.\nDISSERTATIO ACADEMICA\nDe\nCollisione inter Honestum & Utilitatem Publicam,\nQUAM\nConsensu Amplissimæ Facultatis Philosophicæ in Regia Academia Aboënsi,\nPRÆSIDE,\nMag. JOHANNE BILMARK,\nHistoriar. ac Philos. Pract. Professore Reg. & Ordin.\nPRO GRADU\nPublice Examinandam proponit\nABRAHAMUS LILJENSTRAND,\nStip. Reg. Nyland.\nIn Auditorio Majori die 12 April. An. 1798.\nHoris a. m. consvetis.\n\nABOÆ\nIn Officina FRENCKELLIANA.",
+    "editorial_heading": "Titelblad",
+    "translation": "D. O. D.\n\nAkademisk avhandling om konflikten mellan det moraliskt rätta och den allmänna nyttan,\n\nsom med samtycke av den högt ansedda filosofiska fakulteten vid Kungliga akademien i Åbo\n\nunder presidium av magister Johan Bilmark, kunglig och ordinarie professor i historia och praktisk filosofi,\n\nför graden framläggs till offentlig prövning av\n\nAbraham Liljenstrand, kunglig stipendiat från Nyland.\n\nI det större auditoriet den 12 april 1798, på vanlig förmiddagstid.\n\nÅbo, i Frenckells tryckeri.",
+    "commentary": [
+      "C1798-TIT-K01",
+      "C1798-TIT-K02"
+    ],
+    "open_questions": [],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "C1798-PRF",
+    "section": "Förord",
+    "kind": "body",
+    "facsimile_pages": [
+      "p003"
+    ],
+    "printed_pages": [],
+    "source_reading": "PRÆFATIO.\n\nCircumspicienti mihi, alterum specimen Academicum nunc edituro, argumentum quoddam Philosophicum, in quo elucubrando ingenii vires, quas tenues mihi fuisse concessas profiteor, periclitari possem, inter alia perplacuit illud, quod præfert dissertationis hujus rubrum de collisione inter honestum & utilitatem publicam, cum propter suam gravitatem, tum propter exemplorum, illud illustrantium & a nobis breviter examinandorum, memoriam. Ante vero quam huic me accingo operi, B. Lectorem omni, qua par est, verborum observantia rogatum venio, velit pro eo, quo in Litteras amore fertur, disquisitionem hanc in meliorem partem interpretari.",
+    "editorial_heading": "Förord",
+    "translation": "Förord.\n\nNär jag nu ska ge ut ett andra akademiskt prov och såg mig om efter något filosofiskt ämne på vilket jag vid utarbetandet kunde pröva min begåvnings krafter, som jag erkänner är ringa, föll mig bland annat det i smaken som anges i avhandlingens rubrik: konflikten mellan det moraliskt rätta och den allmänna nyttan. Det skedde både för ämnets vikt och för minnet av de exempel som belyser det och som vi kort ska granska. Men innan jag tar mig an detta verk vänder jag mig med all tillbörlig aktning till den välvillige läsaren med bön att han av den kärlek han hyser till vetenskaperna vill tolka denna undersökning i bästa mening.",
+    "commentary": [],
+    "open_questions": [],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "C1798-P01",
+    "section": "§ I. Kollision mellan naturlagar",
+    "kind": "body",
+    "facsimile_pages": [
+      "p003",
+      "p004"
+    ],
+    "printed_pages": [
+      "2"
+    ],
+    "source_reading": "§. I.\n\nQvum homines, in theatrum hujus mundi progressi, facultatibusque animæ suæ a Supremo Numine concessis uti incipientes, & sensualibus primum adsvescant ideis, & verba, quæ illis cum aliis communicandis adhibent, in & per se, hoc est, naturaliter nihil, sed tantum ex hominum conventione aliquid significent; factum est, ut propter animadversam inter res naturales & alias, morales præsertim, analogiam, his eadem imponerent nomina, atque ita farrago terminorum proprie physicorum in disciplinam moralem sensim admitteretur. Inter hos referimus Collisionem, qua sicut Physici designant duorum corporum solidorum, contraria directione motorum, in se invicem incursum, quo fit, ut vel ambo sistantur, vel alterum, utpote majori vi præditum, alterum, mutata hujus directione, secum abripiat; ita idem vocabulum, in disciplinam moralem introductum, contrarietatem duarum Legum Naturalium in exsecutione indigitat; quæ efficit, ut dum utrisque eodem tempore satisfacere non possumus, unius obligandi vis interea cesset, dum altera, utpote validior, obligat. Hæc igitur Legum collisio non eo valet, ut cessans Lex vim obligandi suam plane amittat; sed quum hominis vires sint limitatæ, pluribus eisdemque diversis officiis simul præstandis haud sufficit; ac proinde, dum sapit, ad id se determinat, ad quod pluribus ac magis momentosis sollicitatur motivis. Omnis proinde Legum Naturalium collisio est tantummodo apparens, ex casus emergentis concursu, quo fit, ut unum officium præstetur, alterum vero non tam violetur, quam suspendatur, proveniens, utraque Lege intimam vim obligandi suam ut ante, ita post collisionem, retinente.",
+    "editorial_heading": "§ I. Kollision mellan naturlagar",
+    "translation": "§ I.\n\nNär människorna träder ut på denna världens skådeplats och börjar använda de själsförmögenheter som det högsta väsendet har gett dem, vänjer de sig först vid sinnliga idéer, och de ord som de använder för att meddela dem till andra betyder i och för sig, det vill säga av naturen, ingenting, utan bara något genom människors överenskommelse. Därför kom de, på grund av den analogi som de märkte mellan de naturliga tingen och andra, i synnerhet moraliska, att ge de senare samma namn, och så släpptes en blandning av egentligen fysiska termer så småningom in i moralläran.\n\nTill dessa räknar vi kollision. Med det ordet betecknar fysikerna sammanstötningen av två fasta kroppar som rör sig i motsatt riktning, varvid antingen båda stannar eller den ena, försedd med större kraft, rycker den andra med sig och ändrar dess riktning. När samma ord har förts in i moralläran betecknar det en motsättning mellan två naturlagar vid deras tillämpning. När vi inte kan uppfylla båda på samma gång gör den att den enas förpliktande kraft vilar så länge, medan den andra, som är starkare, förpliktar.\n\nDenna kollision mellan lagar innebär alltså inte att den vilande lagen helt förlorar sin förpliktande kraft. Men eftersom människans krafter är begränsade räcker de inte till för att på en gång uppfylla flera skilda plikter, och därför bestämmer hon sig, om hon är förståndig, för det som hon drivs till av fler och viktigare bevekelsegrunder. All kollision mellan naturlagar är följaktligen bara skenbar. Den kommer av hur ett uppkommet fall råkar sammanfalla, så att den ena plikten fullgörs medan den andra inte så mycket kränks som skjuts upp. Båda lagarna behåller sin inre förpliktande kraft efter kollisionen liksom före.",
+    "commentary": [
+      "C1798-P01-K01",
+      "C1798-P01-K02"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "C1798-P01-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "C1798-P02",
+    "section": "§ II. Vad är det moraliskt rätta?",
+    "kind": "body",
+    "facsimile_pages": [
+      "p004",
+      "p005"
+    ],
+    "printed_pages": [
+      "2",
+      "3"
+    ],
+    "source_reading": "§. II.\n\nAlterum rubri propositi vocabulum, ab ambiguitate eo magis vindicandum, quod eidem diversum Eruditi tribuere soleant significatum, est honestum, quo veteres Philosophi, ad etymologiam vocis respicientes, quicquid in actionibus humanis censebatur eximium, indigitabant.\n\nAsserit igitur CICERO, honestum conflari ex pulchritudine, constantia & ordine in consiliis factisque, tum ne quid indecore, effeminateve fiat, idemque valere, quamvis non sit nobilitatum; imo honestum oriri ex aliqua virtutum, a Stoicis inter præcipuas habitarum, nimirum perspicientia veri, justitia, fortitudine ac temperantia [B-N01]. Accuratius vero ad tenorem regularum Logicarum honestum dicitur quicquid obligationi ac juri Naturali convenit, seu quo præstatur id, quod naturaliter debitum est & licitum [B-N02]. Honestum latiori hoc significatu heic sumimus, nullumque adeo discrimen inter honestum & moraliter bonum admittimus, nisi quod illud ad agentem, hoc autem ad ipsam actionem magis referatur. Et quum in moralitate actionis humanæ æstimanda plura in censum veniant momenta, quorum præcipua sunt intentio agentis, hujusque motiva, actionisque media, finis & effectus; ad honestum conflandum requiritur, ut singulis hisce nulla, quantum humana fert conditio, vitii macula adhæreat. Quibus addere liceat, quum honestum se exserat studio promovendæ felicitatis, & quidem majoris præ minori, adeoque si inter publicam & privatam felicitatem ulla forte intercederet collisio, firmiter tenendam esse regulam Juris Naturalis, jubentis, ut ex pluribus in nostra potestate positis id agamus, quod ex gravioribus se commendet motivis, proindeque illam esse huic præferendam.",
+    "editorial_heading": "§ II. Vad är det moraliskt rätta?",
+    "translation": "§ II.\n\nDet andra ordet i rubriken måste befrias från tvetydighet så mycket mer som de lärda brukar ge det olika betydelse. Det är honestum, det moraliskt rätta, varmed de gamla filosoferna med hänsyn till ordets etymologi betecknade allt som ansågs framstående i mänskliga handlingar.\n\nCicero påstår därför att det moraliskt rätta bildas av skönhet, beständighet och ordning i beslut och handlingar och av att ingenting sker ovärdigt eller vekligt, och att det har samma värde även om det inte blir uppmärksammat. Ja, att det uppstår ur någon av de dygder som stoikerna räknade till de främsta: insikt i det sanna, rättvisa, tapperhet och måttfullhet [B-N01].\n\nNoggrannare och efter de logiska reglernas lydelse kallas moraliskt rätt allt som stämmer med den naturliga förpliktelsen och rätten, eller det varigenom man fullgör det som av naturen är skyldigt och tillåtet [B-N02]. Det moraliskt rätta tar vi här i denna vidare betydelse och medger därför ingen annan skillnad mellan det moraliskt rätta och det moraliskt goda än att det förra mer gäller den som handlar, det senare mer själva handlingen.\n\nOch eftersom flera moment räknas in när moraliteten i en mänsklig handling ska bedömas, varav de främsta är den handlandes avsikt och bevekelsegrunder samt handlingens medel, ändamål och verkan, krävs det för det moraliskt rätta att ingen fläck av något fel häftar vid någon av dem, så långt det mänskliga villkoret tillåter.\n\nTill detta kan läggas att det moraliskt rätta visar sig i strävan att främja lyckan, och den större framför den mindre. Om det alltså någon gång skulle uppstå en kollision mellan allmän och enskild lycka måste man stadigt hålla fast vid naturrättens regel, som bjuder att vi av flera ting i vår makt gör det som har de tyngre bevekelsegrunderna för sig, och följaktligen att den allmänna lyckan ska sättas före den enskilda.",
+    "commentary": [
+      "C1798-P02-K01",
+      "C1798-P02-K02",
+      "C1798-P02-K03"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "C1798-P02-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "C1798-N1",
+    "section": "Originalnoter till § II",
+    "kind": "note",
+    "facsimile_pages": [
+      "p005"
+    ],
+    "printed_pages": [
+      "3"
+    ],
+    "source_reading": "[B-N01] Vid. Libr. I. de Officiis Cap. IV. fin. & Cap. V. init.\n\n[B-N02] Vid. Ch. Wolffii Phil. Pract. Universal. Part. I. §. 171.",
+    "editorial_heading": "Originalnoter till § II",
+    "translation": "[B-N01] Se Om plikterna, bok I, slutet av kap. IV och början av kap. V.\n[B-N02] Se Chr. Wolff, Philosophia practica universalis, del I, § 171.",
+    "commentary": [],
+    "open_questions": [],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "C1798-P03",
+    "section": "§ III. Vad är allmän nytta?",
+    "kind": "body",
+    "facsimile_pages": [
+      "p005",
+      "p006",
+      "p007"
+    ],
+    "printed_pages": [
+      "3",
+      "4",
+      "5"
+    ],
+    "source_reading": "§. III.\n\nQuid sibi velit utilitas publica, quam cum honesto subinde collidere ponimus, fugere forte potest neminem; attamen nec hoc vocabulum, cujus notionem late admodum extendere solent Politici, sine aliqua prætereundum est explicatione. Ad utilia igitur referimus res omnes sive physicas sive civiles, ex quarum fruitione & usu commoditas ac felicitas vitæ humanæ obtinetur; quæ porro utilitas censetur publica, si per easdem vel omnium, vel saltem plurimorum Nationis membrorum commoda sine cæterorum dispendio & incommodo promoventur. Non igitur adfirmare audemus, publicam utilitatem tunc obtineri, si Nationi quid contingat fortunæ munus, ex. gr. auctus provinciarum numerus, quo tamen efficitur, ut plerique civium in deteriorem, quam antea fuerunt, redigantur conditionem, propterea quod ad has tuendas tributa, solitis majora, in ærarium conferre deinceps teneantur. Et ne quid dissimulemus, difficile est, utilitatem publicam ex æquo æstimare, quum quod de veritate dicitur, eam esse temporis filiam, de utilitate publica, suam indolem non nisi lustrorum successu prodente, pariter valeat. Nec hoc reticendum erit loco, veteres tantum non omnes Philosophos, obligationem erga Patriam omni alia majorem esse & sanctiorem docuisse; cujus opinionis consequens fuit, obligationem promovendi publicam utilitatem, alii cuicunque officio prævalere; a qua persuasione parum absunt contendentes, salutem publicam esse supremam legem; quorum sententia non prorsus est improbanda, si veram, non externam & apparentem intellexerint utilitatem; nihil igitur utile censentes, nisi quod simul honestum sit, humana tamen Divinis, uti par est, subordinantes. Addere licet, veteres illos Philosophos salutem & utilitatem publicam tanti fecisse, partim per superstitionem, jura natalis soli ac civitatis inter se confundentes, ipsamque religionem amori in patriam subordinantes, partim per arcanum quoddam dominationis, ut illi, qui ad imperii clavum sederunt, specioso aut libertatis aut amoris in patriam prætextu, studia suorum civium eo magis sibi conciliarent, quod ex alterutro vel utroque horum motivorum cuncta in republica agere viderentur.",
+    "editorial_heading": "§ III. Vad är allmän nytta?",
+    "translation": "§ III.\n\nVad allmän nytta vill säga, som vi menar ibland kolliderar med det moraliskt rätta, kan väl knappast undgå någon. Ändå får inte heller detta ord, vars begrepp statsmännen brukar utsträcka mycket vitt, förbigås utan någon förklaring.\n\nTill det nyttiga för vi alla ting, fysiska eller medborgerliga, genom vilkas åtnjutande och bruk det mänskliga livets bekvämlighet och lycka vinns. Denna nytta räknas vidare som allmän om de främjar fördelarna för alla eller åtminstone för de flesta av nationens medlemmar utan förlust och olägenhet för de övriga. Vi vågar alltså inte påstå att allmän nytta har vunnits när en lyckans gåva faller på nationens lott, till exempel ett ökat antal provinser, men detta gör att de flesta medborgare hamnar i ett sämre läge än förut, eftersom de sedan måste betala större skatter än vanligt till statskassan för att försvara dem.\n\nOch för att inget dölja: det är svårt att bedöma den allmänna nyttan rättvist, eftersom det som sägs om sanningen, att den är tidens dotter, gäller lika mycket om den allmänna nyttan, som visar sin art först när många år har gått.\n\nInte heller får det här förtigas att nästan alla gamla filosofer lärde att förpliktelsen mot fosterlandet är större och heligare än varje annan. Följden av denna åsikt var att förpliktelsen att främja den allmänna nyttan har företräde framför varje annan plikt. Från denna övertygelse skiljer sig de föga som hävdar att det allmännas väl är den högsta lagen. Deras mening ska inte helt förkastas, om de med det har förstått den sanna nyttan och inte den yttre och skenbara, och alltså inte har ansett något vara nyttigt som inte samtidigt är moraliskt rätt, och ändå, som sig bör, har underordnat det mänskliga det gudomliga.\n\nDet kan tilläggas att dessa gamla filosofer skattade det allmännas väl och nytta så högt dels av vidskepelse, eftersom de blandade samman födelsejordens och medborgarskapets rätt och underordnade själva religionen kärleken till fosterlandet; dels på grund av en viss hemlig härskarkonst, så att de som satt vid rikets roder under skenfager förevändning av frihet eller fosterlandskärlek så mycket lättare skulle vinna medborgarnas tillgivenhet, eftersom de då såg ut att göra allt i staten av det ena eller båda av dessa skäl.",
+    "commentary": [
+      "C1798-P03-K01",
+      "C1798-P03-K02",
+      "C1798-P03-K03"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "C1798-P03-A01",
+      "C1798-P03-A02"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "C1798-P04",
+    "section": "§ IV. Det moraliskt rätta har alltid företräde",
+    "kind": "body",
+    "facsimile_pages": [
+      "p007",
+      "p008"
+    ],
+    "printed_pages": [
+      "5",
+      "6"
+    ],
+    "source_reading": "§. IV.\n\nSicut ab externa rei cujuspiam forma ad internam ejus qualitatem argumentari non licet, non omne enim quod micat, ideo est aurum; ita quoque nec omne, quod utilitatis publicæ speciem præ se fert, fructiferum reapse continet nucleum, aut honesto, cujus benefica indoles citius serius se prodit, plane convenit; quare inter honestum & utilitatem publicam collisionem subinde existere, necesse est. Utroque autem ad rationis stateram rite expenso, quodnam alteri præponderet, cordato ambiguum obvenire potest nemini. Sumus equidem, quotquot nomen civium tuemur, ad utilitatem publicam etiam cum nostro dispendio, si illa aliter obtineri nequeat, promovendam, maxime obligati; ei tamen intentis haud sufficit bonum sibi propositum habere finem, sed mediis quoque legitimis ad hunc perveniendi, utemur, intime persuasi, quod alioquin utilitas, quantacunque nobis obveniat, ut honesto, ita veræ felicitati, sit adversa. Ad honestum autem in singulis nostris actionibus servandum, vi nostræ a Summo Numine dependentiæ ita sumus obligati, ut sicuti ab hac nullo nos exsolvere possumus modo; ita obligatio hinc emergens est alia quacunque major, ac cæteris proinde præferenda. Imo quid, quæso, magis foret impium & absonum, quam in suum inducere velle animum, illud ad utilitatem publicam spectare, quod sanctissimi & Summi cœli terræque Monarchæ provocet indignationem, respublicas igitur ob spreta justitiæ & honesti præcepta, suamque ita læsam Majestatem, gravissimis pœnis sæpissime mulctantis. Honestum propterea semper & ubique est absolute necessarium, utilitas vero propter speratam valet commoditatem, quæ nisi in honesto fundetur, est nulla; hanc igitur illi in nodis collisionum cedere debere, quis est, qui dubitet? Quid? quod nulla sit vafrities, nullumque fere scelus, quod utilitatis publicæ larva tegi non potest; quæ igitur si honesto palmam præripere legitime posset, in negotiis humanis nihil amplius sanctum aut stabile unquam foret. Imo utilitate etiam publica honesto prævalente, quid fieret de pactis, quid de fœderibus, quid denique de sano Gentium jure, quo omnes Nationes tamquam firmissimo continentur vinculo? Profecto confusum tunc existeret negotiorum quorumvis chaos, funus quoddam exspirantis dignitatis publicæ; imperium pacatum & tranquillum in turbidum, civilibus motibus obnoxium & cæteris gentibus infestum tunc commutaretur. Quibus addimus, quod qvum nullus, nisi frontis forte perfrictæ, detur, qui suam utilitatem per nefaria facta aperte promovere nitatur, sed fucum perverso studio ex honesto quærat; evidens sit, per ipsum sensum moralem, multoque magis per cultam rationem nos duci ad honestum utilitati cuicunque in casu collisionis præferendum.",
+    "editorial_heading": "§ IV. Det moraliskt rätta har alltid företräde",
+    "translation": "§ IV.\n\nMan får inte sluta sig från en saks yttre form till dess inre beskaffenhet; inte allt som glimmar är ju guld. Inte heller har allt som bär den allmänna nyttans utseende i verkligheten en fruktbar kärna eller stämmer helt med det moraliskt rätta, vars välgörande art förr eller senare röjer sig. Därför måste det ibland uppstå en kollision mellan det moraliskt rätta och den allmänna nyttan. Men när båda har vägts rätt på förnuftets våg kan det inte vara tvivelaktigt för någon förståndig vilket som väger tyngre.\n\nAlla vi som bär medborgares namn är visserligen i högsta grad förpliktade att främja den allmänna nyttan, även med egen förlust om den inte kan vinnas på annat sätt. Men för den som strävar efter detta räcker det inte att ha ett gott ändamål för ögonen, utan vi ska också använda rättmätiga medel för att nå det, djupt övertygade om att nyttan annars, hur stor den än blir, är motsatt både det moraliskt rätta och den sanna lyckan.\n\nAtt bevara det moraliskt rätta i var och en av våra handlingar är vi däremot, i kraft av vårt beroende av det högsta väsendet, så förpliktade att liksom vi inte på något sätt kan lösa oss från detta beroende, så är den förpliktelse som följer av det större än varje annan och ska därför sättas före de övriga. Ja, vad vore mer gudlöst och orimligt än att vilja intala sig att något gagnar den allmänna nyttan som väcker den allraheligaste och högste himmelens och jordens konungs vrede, han som mycket ofta straffar staterna med de svåraste straff för att de har föraktat rättvisans och det rättas bud och därmed kränkt hans majestät?\n\nDet moraliskt rätta är därför alltid och överallt absolut nödvändigt. Nyttan däremot gäller för den fördel man hoppas på, och den är ingen om den inte grundas på det moraliskt rätta. Vem kan då tvivla på att nyttan i kollisionens knutar måste vika för det moraliskt rätta? Och vad mer är: det finns ingen skurkaktighet och nästan inget brott som inte kan döljas under den allmänna nyttans mask. Om alltså nyttan rättmätigt kunde rycka segerpalmen från det moraliskt rätta skulle ingenting någonsin mer vara heligt eller fast i mänskliga angelägenheter.\n\nJa, om också bara den allmänna nyttan gick före det moraliskt rätta, vad skulle det bli av avtalen, vad av fördragen, vad slutligen av en sund folkrätt, som håller samman alla nationer likt det starkaste band? Sannerligen skulle det då bli ett förvirrat kaos i alla angelägenheter, ett slags begravning av den döende offentliga värdigheten. Ett fredligt och lugnt rike skulle då förvandlas till ett oroligt, utsatt för inbördes resningar och fientligt mot andra folk.\n\nTill detta lägger vi att ingen, om han inte är fullständigt skamlös, försöker främja sin nytta öppet genom nidingsdåd utan med förvänd iver söker ett sken av det moraliskt rätta. Därför är det uppenbart att vi genom själva det moraliska sinnet, och ännu mycket mer genom ett odlat förnuft, leds till att i kollisionsfall sätta det moraliskt rätta före varje nytta.",
+    "commentary": [
+      "C1798-P04-K01",
+      "C1798-P04-K02",
+      "C1798-P04-K03"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "C1798-P04-A01",
+      "C1798-P04-A02",
+      "C1798-P04-A03"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "C1798-P05a",
+    "section": "§ V. Mot Machiavelli och statsräsonen",
+    "kind": "body",
+    "facsimile_pages": [
+      "p008",
+      "p009"
+    ],
+    "printed_pages": [
+      "6",
+      "7"
+    ],
+    "source_reading": "§. V.\n\nRationes hactenus a nobis allatas pro vindicanda honesti præ publica utilitate in casu utriusque collisionis, præcedentia, ridebunt forte Politicorum non pauci, caussantes, easdem tenebris Scholarum & umbraculis Academiarum, quam negotiorum publicorum splendore, esse digniores. Hi proinde sunt, qui regulam, a MACHIAVELLO in Discursu in Livium propositam, observare soleant, ita se habentem: Quando de salute patriæ agitur, nihil esse debet, quod animos nostros in aliam sententiam trahere queat; neque ab hoc scopo avertere quemquam debet justi vel injusti, crudelitatis aut misericordiæ, non denique laudis vel ignominiæ consideratio [B-N03]. Enimvero sicut in legem Naturalem peccat quicunque opulentiæ suæ compendium, cum alterius quærit dispendio; ita eandem legem violat sive Natio, sive Princeps, qui vel cum alterius Nationis vel innocentis civis sui vexatione publicam augere nititur utilitatem; docente experientia, multa in præsenti utilia, in posterum esse noxia. Quem vero ictum sibi imminentem declinaturi adversarii, ad Rationem Status, quam genuinam negotiorum publicorum bilancem esse opinantur, provocant, per Rationem modo nominatam intelligentes vel publicam utilitatem vel exceptionem a lege Naturæ generaliori, ob salutem reipublicæ, in casu collisionis faciendam; in proficuis proinde casibus quidquam interdum, honesto & æquitati adversum committere, non modo licitum, sed etiam honorificum, censentes. Sed horum auctoritate, quantacunque eadem fuerit, ab adsumta nos dimoveri sententia non patimur. Verum quidem est, Politicum in salutem civitatis publicam seu Rationem Status intentum esse debere; sed ita tamen, ut dum suo inservit Principi, Supremum Monarcham, honesti violatione, non offendat. Maximam, qua pollet, adhibens prudentiam, ab astutia & calliditate sit alienus. Prudentia unicam tantummodo sequitur lucem, quam præfert veritas & isthæc lux, ad instar solis, numquam est ambigua; calliditate e contrario ad modum ignis cujusdam fatui se habente, visum distorquentis & in devia maxime exitiosa plerumque seducentis.",
+    "editorial_heading": "§ V. Mot Machiavelli och statsräsonen",
+    "translation": "§ V.\n\nDe skäl som vi hittills har anfört för att hävda det moraliskt rättas företräde framför den allmänna nyttan när de kolliderar kommer kanske inte få statsmän att skratta åt, under förevändning att de passar bättre för skolornas mörker och akademiernas skugga än för de offentliga angelägenheternas glans. De är alltså sådana som brukar följa den regel som Machiavelli har framställt i sina Samtal om Livius och som lyder: När det gäller fosterlandets räddning ska ingenting finnas som kan dra våra sinnen till en annan mening, och ingen hänsyn till rätt eller orätt, till grymhet eller barmhärtighet, och slutligen inte till beröm eller vanära ska avleda någon från detta mål [B-N03].\n\nMen liksom den som söker vinst för sin egen rikedom genom en annans förlust syndar mot naturlagen, så kränker samma lag den nation eller furste som strävar att öka den allmänna nyttan genom att plåga en annan nation eller sin egen oskyldige medborgare. Och erfarenheten lär att mycket som är nyttigt för stunden är skadligt för framtiden.\n\nFör att undgå det slag som hotar dem åberopar motståndarna statsräsonen, som de anser vara de offentliga angelägenheternas äkta våg. Med detta uttryck förstår de antingen den allmänna nyttan eller ett undantag från den allmännare naturlagen, som för statens räddning ska göras i kollisionsfall. De anser därför att det i fördelaktiga fall inte bara är tillåtet utan till och med ärofullt att ibland begå något som strider mot det moraliskt rätta och rättvisan.\n\nMen av deras auktoritet, hur stor den än må vara, låter vi oss inte rubbas från den mening vi har antagit. Det är sant att en statsman ska vara inriktad på statens allmänna väl, det vill säga på statsräsonen, men så att han inte, medan han tjänar sin furste, förolämpar den högste härskaren genom att kränka det moraliskt rätta. Han ska använda den största klokhet han äger men vara främmande för list och slughet. Klokheten följer bara det ljus som sanningen bär fram, och det ljuset är, likt solen, aldrig tvetydigt. Slugheten är däremot som ett irrbloss, som förvränger synen och oftast förleder ut på de mest fördärvliga avvägar.",
+    "commentary": [
+      "C1798-P05a-K01",
+      "C1798-P05a-K02"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "C1798-P05a-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "C1798-P05b",
+    "section": "§ V. Fördragens helgd",
+    "kind": "body",
+    "facsimile_pages": [
+      "p009",
+      "p010"
+    ],
+    "printed_pages": [
+      "7",
+      "8"
+    ],
+    "source_reading": "Nihilo tamen minus recentiori etjam ævo fuisse Politicos supremi subsellii novimus, coram cultioris Europæ facie asserere non\n\ndubitantes, fœdera quævis diutius non esse servanda, quam salus & utilitas publica permitteret. Enimvero qvum fœdera sigillo perpetuitatis sollenniter sint munita; nihil fere esset iniquius, quam eadem rumpere, spe majoris vel commoditatis vel fructus se aliunde offerente. Hoc admisso, metuendum foret, ne status ille Hobbesianus, quem sub ficta hypothesi induxit, & pro jure fundamentali venditavit, realem tunc sortiretur existentiam, & bellum foret non simpliciter, sed omnium in omnes.",
+    "editorial_heading": "§ V. Fördragens helgd",
+    "translation": "Inte desto mindre vet vi att det även i nyare tid har funnits statsmän av första rang som inför det bildade Europas ögon inte har tvekat att påstå att fördrag inte ska hållas längre än det allmännas väl och nytta tillåter. Men eftersom fördragen högtidligen är försedda med evighetens sigill skulle nästan ingenting vara orättfärdigare än att bryta dem i hopp om en större fördel eller vinst som erbjuder sig på annat håll. Medgav man det, måste man frukta att det hobbesianska tillstånd som Hobbes införde under en påhittad hypotes och utgav för grundläggande rätt då skulle få verklig existens, och att det skulle bli krig, inte bara krig helt enkelt utan allas krig mot alla.",
+    "commentary": [
+      "C1798-P05b-K01"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "C1798-P05b-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "C1798-N2",
+    "section": "Originalnot till § V",
+    "kind": "note",
+    "facsimile_pages": [
+      "p010"
+    ],
+    "printed_pages": [
+      "8"
+    ],
+    "source_reading": "[B-N03] Vid. Libr. III. Cap. XLI.",
+    "editorial_heading": "Originalnot till § V",
+    "translation": "[B-N03] Se bok III, kap. XLI.",
+    "commentary": [],
+    "open_questions": [],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "C1798-P06",
+    "section": "§ VI. Camillus och skolläraren i Falerii",
+    "kind": "body",
+    "facsimile_pages": [
+      "p010",
+      "p011"
+    ],
+    "printed_pages": [
+      "8",
+      "9"
+    ],
+    "source_reading": "§. VI.\n\nHisce expensis, promissi, in præfantiuncula dati, memores, Historiarum jam evolvamus monumenta, & per Theatrum hoc tam bonarum, quam malarum actionum oculos animumque circumferamus; satisque patebit, veros Heroas honestum cuivis utilitati prætulisse, ambitiosos autem sub publicæ utilitatis peplo suam texisse passionem. Quocirca illustre imprimis est Romanorum Dictatoris CAMILLI exemplum, qui dum Faliscorum urbem obsideret, & pædagogus juventutis obsessæ urbis, a nemine licet sollicitatus, Optimatum liberos, suæ institutioni commissos, extra mœnia a se eductos ita disposuerat, ut in Romanorum pervenirent potestatem, insecuturæ deditionis obsides futuros, improbam hominis perfidiam, qua in publicam utilitatem, non tamen sine honesti violatione, uti potuisset, prorsus detestatus, perfidum Ludimagistrum virgis ad urbem usque cædendum pueris tradidit, eam, ceu refert Historicus, veram esse victoriam dicens, quæ salva fide & integra dignitate pararetur [B-N04]. Plura huic similia, si id nunc solum ageretur, proferre possemus eorum exempla, qui honesto utilitatem publicam ita posthabuerunt, ut dissentientes non egregiorum virorum, sed plane latronum loco haberent.",
+    "editorial_heading": "§ VI. Camillus och skolläraren i Falerii",
+    "translation": "§ VI.\n\nNär detta är övervägt vill vi, i minnet av det löfte vi gav i det lilla förordet, nu slå upp historiens minnesmärken och låta blick och tanke vandra över denna skådeplats för både goda och onda handlingar. Det ska visa sig tydligt nog att sanna hjältar har satt det moraliskt rätta före varje nytta, medan ärelystna har dolt sin lidelse under den allmänna nyttans mantel.\n\nSärskilt lysande är därför den romerske diktatorn Camillus exempel. När han belägrade faliskernas stad hade läraren för den belägrade stadens ungdom, utan att någon bett honom, fört ut de förnämas barn, anförtrodda åt hans undervisning, utanför murarna och ordnat så att de skulle komma i romarnas våld och bli gisslan för den kapitulation som skulle följa. Camillus kunde ha använt mannens skändliga trolöshet till den allmänna nyttan, om än inte utan att kränka det moraliskt rätta. Men han avskydde den helt och överlämnade den trolöse skolmästaren åt pojkarna att piskas med spön ända in i staden, och sade, som historikern berättar, att den är en sann seger som vinns med bevarad tro och oförminskad värdighet [B-N04].\n\nOm det nu bara gällde detta kunde vi anföra flera liknande exempel på dem som i den grad satte den allmänna nyttan efter det moraliskt rätta att de inte räknade oliktänkande som framstående män utan rent av som rövare.",
+    "commentary": [
+      "C1798-P06-K01"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "C1798-P06-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "C1798-N3",
+    "section": "Originalnot till § VI",
+    "kind": "note",
+    "facsimile_pages": [
+      "p011"
+    ],
+    "printed_pages": [
+      "9"
+    ],
+    "source_reading": "[B-N04] Vid. Livii Histor. Rom. Libr. V. Cap. XXVII. & Flori Histor. Rom. Libr. I. Cap. XII. §. 6.",
+    "editorial_heading": "Originalnot till § VI",
+    "translation": "[B-N04] Se Livius, Roms historia, bok V, kap. XXVII, och Florus, Roms historia, bok I, kap. XII, § 6.",
+    "commentary": [],
+    "open_questions": [],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "C1798-P07",
+    "section": "§ VII. Themistokles och Aristides",
+    "kind": "body",
+    "facsimile_pages": [
+      "p011"
+    ],
+    "printed_pages": [
+      "9"
+    ],
+    "source_reading": "§. VII.\n\nExemplo jam allato aliud ejusdem tenoris, sed memoria eo magis dignum adjungere placet, quod characterem non singularis hominis, sed Nationis quondam illustris, in casu collisionis inter honestum & utilitatem publicam, luculenter exprimat. Scilicet ex Historia constat, THEMISTOCLEM, Atheniensem, in concionem populi prodiisse, suisque significasse civibus, se habere consilium Reipublicæ salutare, quod vero qvum publice indicare non posset, petiit, ut fidus sibi daretur collega, quicum sua communicare posset molimina. Gestus est ei mos, datusque ARISTIDES, quo integriorem Athenienses tunc habuerunt neminem. Aristides vero, cognito Themistoclis consilio, in concionem magna exspectatione veniens, civibus edixit, perutile quidem esse consilium, quod Themistocles afferret, sed minime honestum. Quare Athenienses, quid ageretur adhuc inscii, (consistebat autem hoc arcanum politicum in eo, ut cives sui classem Lacedæmoniorum, quæ ad Gytheum in littore Attico erat subducta, & securam ibi stationem vi pacis, inter vicinas has civitates vigentis, sibi pollicebatur, clam comburerent), quod honestum non esset, id ne quidem utile putantes, totam eam rem, Auctore Aristide, repudiaverunt.",
+    "editorial_heading": "§ VII. Themistokles och Aristides",
+    "translation": "§ VII.\n\nTill det redan anförda exemplet vill vi foga ett annat av samma innehåll men så mycket mer värt att minnas som det tydligt uttrycker karaktären hos inte en enskild människa utan en fordom lysande nation i en kollision mellan det moraliskt rätta och den allmänna nyttan.\n\nAv historien är det nämligen känt att atenaren Themistokles trädde fram inför folkförsamlingen och förklarade för sina medborgare att han hade en plan som var hälsosam för staten. Men eftersom han inte kunde yppa den offentligt bad han att få en pålitlig medhjälpare som han kunde meddela sina planer. Man gjorde honom till viljes och gav honom Aristides, den oförvitligaste man som atenarna då hade. När Aristides hade fått veta Themistokles plan kom han till församlingen under stor förväntan och förklarade för medborgarna att den plan som Themistokles kom med visserligen var mycket nyttig men alls inte moraliskt rätt. Därför förkastade atenarna, som ännu inte visste vad det gällde, på Aristides inrådan hela saken, eftersom de ansåg att det som inte var moraliskt rätt inte heller var nyttigt. (Denna politiska hemlighet bestod i att deras medborgare i hemlighet skulle bränna spartanernas flotta, som hade dragits upp vid Gytheion på den attiska kusten och där lovade sig en trygg hamn i kraft av den fred som rådde mellan dessa grannstater.)",
+    "commentary": [
+      "C1798-P07-K01",
+      "C1798-P07-K02"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "C1798-P07-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "C1798-N4",
+    "section": "Originalnot till § VII",
+    "kind": "note",
+    "facsimile_pages": [
+      "p011"
+    ],
+    "printed_pages": [
+      "9"
+    ],
+    "source_reading": "[B-N05] Vid. Ciceronis Libr. III. de officiis Cap. XI.",
+    "editorial_heading": "Originalnot till § VII",
+    "translation": "[B-N05] Se Cicero, Om plikterna, bok III, kap. XI.",
+    "commentary": [],
+    "open_questions": [],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "C1798-P08a",
+    "section": "§ VIII. Miltiades och Nepos omdöme",
+    "kind": "body",
+    "facsimile_pages": [
+      "p012"
+    ],
+    "printed_pages": [
+      "10"
+    ],
+    "source_reading": "§. VIII.\n\nAliam vero fuisse CORNELII NEPOTIS, egregii cæteroquin Historici, in casu non multum dissimili mentem invenimus. Memoriæ scilicet prodit, quod MILTIADES, qui in fidem Persarum Regis XERXIS se dederat, ab hoc inter cætera stipendia dominatum urbis sibi concreditum habens, Rege contra Scythas expeditionem bellicam suscipiente, rem vero infeliciter gerente, Collegis suis persuadere tentaverit, ut pontem, quem in Istro flumine Rex fecerat, dissolverent; prædicens, Regem ita, aditu in patriam occluso, vel hostium ferro, vel inopia paucis diebus interiturum. De quo consilio tale Historicus fert judicium: Cujus ratio etsi non valuit, tamen magnopere est laudanda, quod amicior omnium libertati, quam suæ fuerit dominationi [B-N06]. Nihil nos movet, quod factum hoc paulo aliter proponat HERODOTUS [B-N07], qvum nostra animadversio tantum stringat epicrisin Historici Romani de facto hoc, qua tali.",
+    "editorial_heading": "§ VIII. Miltiades och Nepos omdöme",
+    "translation": "§ VIII.\n\nAtt Cornelius Nepos, annars en framstående historiker, har varit av annan mening i ett fall som inte är mycket olikt finner vi däremot. Han berättar nämligen att Miltiades, som hade ställt sig under perserkungen Xerxes beskydd och av honom bland annat hade fått herraväldet över sin stad som förläning, försökte övertala sina ämbetsbröder att bryta ned den bro som kungen hade byggt över floden Ister, när kungen företog ett krigståg mot skyterna och saken gick olyckligt. Han förutsade att kungen, avskuren från vägen till fosterlandet, inom några dagar skulle gå under antingen för fiendens svärd eller av brist. Om denna plan fäller historikern detta omdöme: ”Även om hans förslag inte vann gehör är det ändå mycket berömvärt, eftersom han var mer vän av allas frihet än av sitt eget herravälde” [B-N06].\n\nAtt Herodotos framställer denna gärning något annorlunda [B-N07] rör oss inte, eftersom vår anmärkning bara gäller den romerske historikerns slutomdöme om denna gärning som sådan.",
+    "commentary": [
+      "C1798-P08a-K01",
+      "C1798-P08a-K02"
+    ],
+    "open_questions": [],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "C1798-P08b",
+    "section": "§ VIII. Kritiken av Nepos: ändamålet helgar inte medlet",
+    "kind": "body",
+    "facsimile_pages": [
+      "p012",
+      "p013"
+    ],
+    "printed_pages": [
+      "10",
+      "11"
+    ],
+    "source_reading": "In confesso igitur est Miltiadem Regi Persarum suam obstrinxisse fidem, & ab hoc multis magnisque muneribus fuisse ornatum; qui vero vicissim & sui officii & honesti plane immemor Græcam prodidit fidem, quod non solum Regi, de se optime merito, pessime cuperet, sed etiam inclinatis Persarum rebus, Collegas in societatem perduellionis sollicitare non dubitaret. Nec ullam meretur excusationem, nedum laudem, quod amore libertatis Græciæ ista machinaretur [B-N08], siquidem contra probatum Moralistarum canonem: Non facienda sunt mala, ut inde eveniant bona, egerit; fini ex sua opinione bono obtinendo pravum immo pessimum adhibens medium. Nec sufficit, credulo antiquitatis errore, levitatem, perfidiam, proditionem, & si quid pejus est, excusare, dum publicæ ita consulere liceat utilitati. Si igitur præmisso facto convenienter suum Historicus formare voluisset judicium, ita inferre debuisset: Laudanda est Miltiadis ratio, quod amicior fuerit publicæ utilitati, quam honestati, & amorem in patriam ipsa religione habuerit sanctiorem: qualis vero conclusio Philosophiam non sanam, sed barbara deteriorem sapit.",
+    "editorial_heading": "§ VIII. Kritiken av Nepos: ändamålet helgar inte medlet",
+    "translation": "Det är alltså ostridigt att Miltiades hade bundit sin tro vid perserkungen och av honom hade hedrats med många och stora gåvor. Men i gengäld glömde han helt både sin plikt och det moraliskt rätta och förrådde den grekiska tron, eftersom han inte bara önskade en kung som hade gjort honom det bästa det värsta utan också, när persernas sak vacklade, inte tvekade att locka sina ämbetsbröder till delaktighet i högförräderi.\n\nInte heller förtjänar det någon ursäkt, ännu mindre beröm, att han stämplade detta av kärlek till Greklands frihet [B-N08]. Han handlade nämligen mot moralfilosofernas beprövade regel: Man får inte göra det onda för att gott ska komma därav. För att vinna ett ändamål som var gott efter hans egen mening använde han ett förvänt, ja uselt medel. Det räcker inte att, genom forntidens godtrogna misstag, ursäkta lättsinne, trolöshet, förräderi och vad värre är, bara man därigenom får sörja för den allmänna nyttan.\n\nHade historikern velat forma sitt omdöme i överensstämmelse med den nämnda gärningen, borde han alltså ha slutit så här: Berömvärt är Miltiades förslag, eftersom han var mer vän av den allmänna nyttan än av det moraliskt rätta och höll kärleken till fosterlandet heligare än själva religionen. Men en sådan slutsats smakar inte av sund filosofi utan av en som är värre än barbarisk.",
+    "commentary": [
+      "C1798-P08b-K01",
+      "C1798-P08b-K02"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "C1798-P08b-A01",
+      "C1798-P08b-A02"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "C1798-N5",
+    "section": "Originalnoter till § VIII",
+    "kind": "note",
+    "facsimile_pages": [
+      "p013"
+    ],
+    "printed_pages": [
+      "11"
+    ],
+    "source_reading": "[B-N06] Vid. Cornel. Nepotis Vit. Miliadis Cap. III.\n\n[B-N07] Vid. HERODOTI libr. VI.\n\n[B-N08] Sententiam Nepotis defendit LAMBINUS, in suis ad hunc locum Annotationibus, ita scribens: Atqui nonne fidem violabat Miltiades, & ita non est ejus ratio laudanda? Respondeo: nullam fidem antiquiorem esse habendam pietate in patriam &c. melius tamen fecisset Miltiades, si fidem Persis non dedisset.",
+    "editorial_heading": "Originalnoter till § VIII",
+    "translation": "[B-N06] Se Cornelius Nepos, Miltiades levnad, kap. III.\n[B-N07] Se Herodotos, bok VI.\n[B-N08] Lambinus försvarar Nepos mening i sina anmärkningar till detta ställe och skriver: ”Men kränkte inte Miltiades sin tro, och bör hans förslag alltså inte prisas? Jag svarar: ingen trohet ska hållas högre än fromheten mot fosterlandet och så vidare. Miltiades hade dock gjort bättre om han inte hade gett perserna sin tro.”",
+    "commentary": [
+      "C1798-N5-K01"
+    ],
+    "open_questions": [
+      "C1798-N5-Q01"
+    ],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "C1798-P09",
+    "section": "§ IX. Zopyros självstympning",
+    "kind": "body",
+    "facsimile_pages": [
+      "p013",
+      "p014"
+    ],
+    "printed_pages": [
+      "11",
+      "12"
+    ],
+    "source_reading": "§. IX.\n\nQuamvis denique multorum admirationem expresserit singulare ZOPYRI, Nobilis Persæ, factum, publicam utilitatem saluti suæ præferentis; attamen qvum idem honestati non fuerit conveniens, nec album meretur calculum. Scilicet dum Persarum Rex DARIUS in obsidione urbis Babylonis, quam Assyrii defectione facta occupaverant, hæreret, nec spes esset urbis hujus recuperandæ, Zopyrus domi se lacerari toto corpore jussit, nec non nasum, aures & labia sibi præcidi, ut ab hoste facilius pro transfuga, qui nihil magis quam vindictam in crudelem Regem, tantæ mutilationis auctorem, spiraret, reciperetur; qui obsessorum tacilitate ita abusus, conscio Regi urbem hoc stratagemate reddidit, eventu conamini suo ex voto respondente. Quod ad moralitatem voluntariæ hujus mutilationis attinet, sciendum est, eam principiis Legis Naturalis, adeoque etjam honestati fuisse contrariam; qvum nemini in sua membra, nisi pro corporis\n\nconservatione jus competat, qualis necessitatis casus heic non adfuit. Esto etjam, utilitatem publicam ita promotam, finemque hujus stratagematis fuisse bonum; attamen qvum huic obtinendo gravissimum adhiberetur facinus, nec ille eatenus erit probandus, imo qvum Zopyrus hoc non ex sensu officii, sed ex vesana egerit ambitione, ipse quoque Darius vulnera Zopyri improbavit, fidelitatem ejus laudans.\n\nS. D. G.",
+    "editorial_heading": "§ IX. Zopyros självstympning",
+    "translation": "§ IX.\n\nFastän slutligen den ädle persern Zopyros enastående gärning, när han satte den allmänna nyttan före sin egen välfärd, har väckt mångas beundran, förtjänar den ändå ingen vit röststen, eftersom den inte stämde med det moraliskt rätta.\n\nNär nämligen perserkungen Dareios låg fast vid belägringen av staden Babylon, som assyrierna hade besatt genom avfall, och det inte fanns något hopp om att återta staden, lät Zopyros hemma sarga hela sin kropp och skära av sig näsa, öron och läppar. Så skulle han lättare tas emot av fienden som en överlöpare som inte andades något annat än hämnd på den grymme konungen, upphovsman till en sådan stympning. Med kungens vetskap missbrukade han så de belägrades godtrogenhet och gav genom denna krigslist kungen staden tillbaka, med ett utfall som svarade mot hans önskan.\n\nVad moraliteten i denna frivilliga stympning beträffar ska man veta att den stred mot naturlagens principer och därmed också mot det moraliskt rätta. Ingen har nämligen rätt över sina lemmar annat än för att bevara kroppen, och ett sådant nödfall förelåg inte här. Må det också vara så att den allmänna nyttan därigenom främjades och att krigslistens ändamål var gott; men eftersom ett ytterst svårt illdåd användes för att nå det, kan inte heller ändamålet i så måtto gillas. Och eftersom Zopyros gjorde detta inte av pliktkänsla utan av vansinnig ärelystnad, ogillade också Dareios själv Zopyros sår, medan han prisade hans trohet.\n\nGud allena äran.",
+    "commentary": [
+      "C1798-P09-K01"
+    ],
+    "open_questions": [
+      "C1798-P09-Q01"
+    ],
+    "arguments": [
+      "C1798-P09-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  }
+]

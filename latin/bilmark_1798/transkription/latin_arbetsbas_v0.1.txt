@@ -1,0 +1,141 @@
+ARBETSBAS FÖR ÖVERSÄTTNING, v0.1, 2026-12-21
+Verk: Johan Bilmark (preses) / Abraham Liljenstrand (respondent), Dissertatio academica de collisione inter honestum & utilitatem publicam, Kungliga akademien i Åbo, 12 april 1798.
+Status: preliminär bildkontrollerad lästext från samtliga 14 delade faksimilsidor (p001_pdf001_S–p014_pdf008_S). Inte en färdig diplomatisk eller textkritisk utgåva; ingen jämförelse med andra exemplar har gjorts.
+Källor: delade faksimilbilder p001_pdf001_S.jpg–p014_pdf008_S.jpg; jämförelseunderlag PP-OCRv6 och CATMuS samt disagreement_report.json.
+Normalisering: långt s (ſ) återges s, säkra radslutsavstavningar inom sida sammanförs, radbrytningar inom stycken avlägsnas. Æ/æ, Œ/œ, ë, & och tidstypiska stavningar (qvum, heic, etjam, caussantes, consvetis, adsvescant, sollenniter) behålls. Sidövergång mitt i ett ord markeras med bindestreck i sidslutet och ska sammanfogas vid översättning. Kustoder, arksignaturer (A, A 2, A 3, B, B 2) och kolumntitlar/pagineringssiffror ( ) 2 ( – ) 12 ( ) återges inte som löptext utan redovisas i sidhuvudet. Tryckets egna sättningsfel (præfantiuncula p010, Miliadis p013, tacilitate p013) behålls i källtexten och förklaras i underlaget. Originalnoter har unika redaktionella ID (B-N01–B-N08) även där trycket börjar om på (a) i varje paragraf; trycket placerar noterna i slutet av respektive paragraf snarare än längst ned på sidan där hänvisningen står. Markörer inom hakparentes är redaktionella och ska inte översättas som originaltext.
+
+=== p001_pdf001_S ===
+[SIDINFO: Titelblad, onumrerat; blyertsanteckningar "dubbl" och "218" samt reliefstämpel "KONGL. BIBLIOTHEKET STOCKHOLM" ingår inte i originaltexten]
+
+D. O. D.
+DISSERTATIO ACADEMICA
+De
+Collisione inter Honestum & Utilitatem Publicam,
+QUAM
+Consensu Amplissimæ Facultatis Philosophicæ in Regia Academia Aboënsi,
+PRÆSIDE,
+Mag. JOHANNE BILMARK,
+Historiar. ac Philos. Pract. Professore Reg. & Ordin.
+PRO GRADU
+Publice Examinandam proponit
+ABRAHAMUS LILJENSTRAND,
+Stip. Reg. Nyland.
+In Auditorio Majori die 12 April. An. 1798.
+Horis a. m. consvetis.
+
+ABOÆ
+In Officina FRENCKELLIANA.
+
+=== p002_pdf002_L ===
+[REDAKTION: Blank sida (titelbladets baksida med genomslag från p001 och reliefstämpel från Kungliga biblioteket; ingen egen brödtext).]
+
+=== p003_pdf002_R ===
+[SIDINFO: Onumrerad första brödtextsida, [s. 1]; överst blommig slut-/inledningsvinjett; nederst arksignatur A och kustod "tum" utelämnade]
+
+PRÆFATIO.
+
+Circumspicienti mihi, alterum specimen Academicum nunc edituro, argumentum quoddam Philosophicum, in quo elucubrando ingenii vires, quas tenues mihi fuisse concessas profiteor, periclitari possem, inter alia perplacuit illud, quod præfert dissertationis hujus rubrum de collisione inter honestum & utilitatem publicam, cum propter suam gravitatem, tum propter exemplorum, illud illustrantium & a nobis breviter examinandorum, memoriam. Ante vero quam huic me accingo operi, B. Lectorem omni, qua par est, verborum observantia rogatum venio, velit pro eo, quo in Litteras amore fertur, disquisitionem hanc in meliorem partem interpretari.
+
+§. I.
+
+Qvum homines, in theatrum hujus mundi progressi, facultatibusque animæ suæ a Supremo Numine concessis uti incipientes, & sensualibus primum adsvescant ideis, & verba, quæ illis cum aliis communicandis adhibent, in & per se, hoc est, naturaliter nihil, sed tan-
+
+=== p004_pdf003_L ===
+[SIDINFO: Tryckt s. 2; "tan-" + "tum" = tantum; nederst kustod "Asse-" utelämnad]
+
+tum ex hominum conventione aliquid significent; factum est, ut propter animadversam inter res naturales & alias, morales præsertim, analogiam, his eadem imponerent nomina, atque ita farrago terminorum proprie physicorum in disciplinam moralem sensim admitteretur. Inter hos referimus Collisionem, qua sicut Physici designant duorum corporum solidorum, contraria directione motorum, in se invicem incursum, quo fit, ut vel ambo sistantur, vel alterum, utpote majori vi præditum, alterum, mutata hujus directione, secum abripiat; ita idem vocabulum, in disciplinam moralem introductum, contrarietatem duarum Legum Naturalium in exsecutione indigitat; quæ efficit, ut dum utrisque eodem tempore satisfacere non possumus, unius obligandi vis interea cesset, dum altera, utpote validior, obligat. Hæc igitur Legum collisio non eo valet, ut cessans Lex vim obligandi suam plane amittat; sed quum hominis vires sint limitatæ, pluribus eisdemque diversis officiis simul præstandis haud sufficit; ac proinde, dum sapit, ad id se determinat, ad quod pluribus ac magis momentosis sollicitatur motivis. Omnis proinde Legum Naturalium collisio est tantummodo apparens, ex casus emergentis concursu, quo fit, ut unum officium præstetur, alterum vero non tam violetur, quam suspendatur, proveniens, utraque Lege intimam vim obligandi suam ut ante, ita post collisionem, retinente.
+
+§. II.
+
+Alterum rubri propositi vocabulum, ab ambiguitate eo magis vindicandum, quod eidem diversum Eruditi tribuere soleant significatum, est honestum, quo veteres Philosophi, ad etymologiam vocis respicientes, quicquid in actionibus humanis censebatur eximium, indigitabant.
+
+=== p005_pdf003_R ===
+[SIDINFO: Tryckt s. 3; nederst arksignatur A 2 och kustod "nem;" utelämnade]
+
+Asserit igitur CICERO, honestum conflari ex pulchritudine, constantia & ordine in consiliis factisque, tum ne quid indecore, effeminateve fiat, idemque valere, quamvis non sit nobilitatum; imo honestum oriri ex aliqua virtutum, a Stoicis inter præcipuas habitarum, nimirum perspicientia veri, justitia, fortitudine ac temperantia [NOT B-N01]. Accuratius vero ad tenorem regularum Logicarum honestum dicitur quicquid obligationi ac juri Naturali convenit, seu quo præstatur id, quod naturaliter debitum est & licitum [NOT B-N02]. Honestum latiori hoc significatu heic sumimus, nullumque adeo discrimen inter honestum & moraliter bonum admittimus, nisi quod illud ad agentem, hoc autem ad ipsam actionem magis referatur. Et quum in moralitate actionis humanæ æstimanda plura in censum veniant momenta, quorum præcipua sunt intentio agentis, hujusque motiva, actionisque media, finis & effectus; ad honestum conflandum requiritur, ut singulis hisce nulla, quantum humana fert conditio, vitii macula adhæreat. Quibus addere liceat, quum honestum se exserat studio promovendæ felicitatis, & quidem majoris præ minori, adeoque si inter publicam & privatam felicitatem ulla forte intercederet collisio, firmiter tenendam esse regulam Juris Naturalis, jubentis, ut ex pluribus in nostra potestate positis id agamus, quod ex gravioribus se commendet motivis, proindeque illam esse huic præferendam.
+
+[ORIGINALNOT B-N01 | tryckt (a)] Vid. Libr. I. de Officiis Cap. IV. fin. & Cap. V. init.
+[ORIGINALNOT B-N02 | tryckt (b)] Vid. Ch. Wolffii Phil. Pract. Universal. Part. I. §. 171.
+
+§. III.
+
+Quid sibi velit utilitas publica, quam cum honesto subinde collidere ponimus, fugere forte potest nemi-
+
+=== p006_pdf004_L ===
+[SIDINFO: Tryckt s. 4; "nemi-" + "nem;" = neminem; nederst kustod "nis," utelämnad]
+
+nem; attamen nec hoc vocabulum, cujus notionem late admodum extendere solent Politici, sine aliqua prætereundum est explicatione. Ad utilia igitur referimus res omnes sive physicas sive civiles, ex quarum fruitione & usu commoditas ac felicitas vitæ humanæ obtinetur; quæ porro utilitas censetur publica, si per easdem vel omnium, vel saltem plurimorum Nationis membrorum commoda sine cæterorum dispendio & incommodo promoventur. Non igitur adfirmare audemus, publicam utilitatem tunc obtineri, si Nationi quid contingat fortunæ munus, ex. gr. auctus provinciarum numerus, quo tamen efficitur, ut plerique civium in deteriorem, quam antea fuerunt, redigantur conditionem, propterea quod ad has tuendas tributa, solitis majora, in ærarium conferre deinceps teneantur. Et ne quid dissimulemus, difficile est, utilitatem publicam ex æquo æstimare, quum quod de veritate dicitur, eam esse temporis filiam, de utilitate publica, suam indolem non nisi lustrorum successu prodente, pariter valeat. Nec hoc reticendum erit loco, veteres tantum non omnes Philosophos, obligationem erga Patriam omni alia majorem esse & sanctiorem docuisse; cujus opinionis consequens fuit, obligationem promovendi publicam utilitatem, alii cuicunque officio prævalere; a qua persuasione parum absunt contendentes, salutem publicam esse supremam legem; quorum sententia non prorsus est improbanda, si veram, non externam & apparentem intellexerint utilitatem; nihil igitur utile censentes, nisi quod simul honestum sit, humana tamen Divinis, uti par est, subordinantes. Addere licet, veteres illos Philosophos salutem & utilitatem publicam tanti fecisse, partim per superstitionem, jura natalis soli ac civitatis inter se confundentes, ipsamque religionem amori in patriam subordinantes, partim per arcanum quoddam dominatio-
+
+=== p007_pdf004_R ===
+[SIDINFO: Tryckt s. 5; "dominatio-" + "nis," = dominationis; nederst arksignatur A 3 och kustod "stitiæ" utelämnade]
+
+nis, ut illi, qui ad imperii clavum sederunt, specioso aut libertatis aut amoris in patriam prætextu, studia suorum civium eo magis sibi conciliarent, quod ex alterutro vel utroque horum motivorum cuncta in republica agere viderentur.
+
+§. IV.
+
+Sicut ab externa rei cujuspiam forma ad internam ejus qualitatem argumentari non licet, non omne enim quod micat, ideo est aurum; ita quoque nec omne, quod utilitatis publicæ speciem præ se fert, fructiferum reapse continet nucleum, aut honesto, cujus benefica indoles citius serius se prodit, plane convenit; quare inter honestum & utilitatem publicam collisionem subinde existere, necesse est. Utroque autem ad rationis stateram rite expenso, quodnam alteri præponderet, cordato ambiguum obvenire potest nemini. Sumus equidem, quotquot nomen civium tuemur, ad utilitatem publicam etiam cum nostro dispendio, si illa aliter obtineri nequeat, promovendam, maxime obligati; ei tamen intentis haud sufficit bonum sibi propositum habere finem, sed mediis quoque legitimis ad hunc perveniendi, utemur, intime persuasi, quod alioquin utilitas, quantacunque nobis obveniat, ut honesto, ita veræ felicitati, sit adversa. Ad honestum autem in singulis nostris actionibus servandum, vi nostræ a Summo Numine dependentiæ ita sumus obligati, ut sicuti ab hac nullo nos exsolvere possumus modo; ita obligatio hinc emergens est alia quacunque major, ac cæteris proinde præferenda. Imo quid, quæso, magis foret impium & absonum, quam in suum inducere velle animum, illud ad utilitatem publicam spectare, quod sanctissimi & Summi cœli terræque Monarchæ provocet indignationem, respublicas igitur ob spreta ju-
+
+=== p008_pdf005_L ===
+[SIDINFO: Tryckt s. 6; "ju-" + "stitiæ" = justitiæ; nederst kustod "leant," utelämnad]
+
+stitiæ & honesti præcepta, suamque ita læsam Majestatem, gravissimis pœnis sæpissime mulctantis. Honestum propterea semper & ubique est absolute necessarium, utilitas vero propter speratam valet commoditatem, quæ nisi in honesto fundetur, est nulla; hanc igitur illi in nodis collisionum cedere debere, quis est, qui dubitet? Quid? quod nulla sit vafrities, nullumque fere scelus, quod utilitatis publicæ larva tegi non potest; quæ igitur si honesto palmam præripere legitime posset, in negotiis humanis nihil amplius sanctum aut stabile unquam foret. Imo utilitate etiam publica honesto prævalente, quid fieret de pactis, quid de fœderibus, quid denique de sano Gentium jure, quo omnes Nationes tamquam firmissimo continentur vinculo? Profecto confusum tunc existeret negotiorum quorumvis chaos, funus quoddam exspirantis dignitatis publicæ; imperium pacatum & tranquillum in turbidum, civilibus motibus obnoxium & cæteris gentibus infestum tunc commutaretur. Quibus addimus, quod qvum nullus, nisi frontis forte perfrictæ, detur, qui suam utilitatem per nefaria facta aperte promovere nitatur, sed fucum perverso studio ex honesto quærat; evidens sit, per ipsum sensum moralem, multoque magis per cultam rationem nos duci ad honestum utilitati cuicunque in casu collisionis præferendum.
+
+§. V.
+
+Rationes hactenus a nobis allatas pro vindicanda honesti præ publica utilitate in casu utriusque collisionis, præcedentia, ridebunt forte Politicorum non pauci, caussantes, easdem tenebris Scholarum & umbraculis Academiarum, quam negotiorum publicorum splendore, esse digniores. Hi proinde sunt, qui regulam, a MACHIAVELLO in Discursu in Livium propositam, observare so-
+
+=== p009_pdf005_R ===
+[SIDINFO: Tryckt s. 7; "so-" + "leant," = soleant,; nothänvisningen [NOT B-N03] trycks i slutet av § V på p010; nederst kustod "dubi-" utelämnad]
+
+leant, ita se habentem: Quando de salute patriæ agitur, nihil esse debet, quod animos nostros in aliam sententiam trahere queat; neque ab hoc scopo avertere quemquam debet justi vel injusti, crudelitatis aut misericordiæ, non denique laudis vel ignominiæ consideratio [NOT B-N03]. Enimvero sicut in legem Naturalem peccat quicunque opulentiæ suæ compendium, cum alterius quærit dispendio; ita eandem legem violat sive Natio, sive Princeps, qui vel cum alterius Nationis vel innocentis civis sui vexatione publicam augere nititur utilitatem; docente experientia, multa in præsenti utilia, in posterum esse noxia. Quem vero ictum sibi imminentem declinaturi adversarii, ad Rationem Status, quam genuinam negotiorum publicorum bilancem esse opinantur, provocant, per Rationem modo nominatam intelligentes vel publicam utilitatem vel exceptionem a lege Naturæ generaliori, ob salutem reipublicæ, in casu collisionis faciendam; in proficuis proinde casibus quidquam interdum, honesto & æquitati adversum committere, non modo licitum, sed etiam honorificum, censentes. Sed horum auctoritate, quantacunque eadem fuerit, ab adsumta nos dimoveri sententia non patimur. Verum quidem est, Politicum in salutem civitatis publicam seu Rationem Status intentum esse debere; sed ita tamen, ut dum suo inservit Principi, Supremum Monarcham, honesti violatione, non offendat. Maximam, qua pollet, adhibens prudentiam, ab astutia & calliditate sit alienus. Prudentia unicam tantummodo sequitur lucem, quam præfert veritas & isthæc lux, ad instar solis, numquam est ambigua; calliditate e contrario ad modum ignis cujusdam fatui se habente, visum distorquentis & in devia maxime exitiosa plerumque seducentis. Nihilo tamen minus recentiori etjam ævo fuisse Politicos supremi subsellii novimus, coram cultioris Europæ facie asserere non
+
+=== p010_pdf006_L ===
+[SIDINFO: Tryckt s. 8; fortsätter meningen "asserere non" + "dubitantes"; nothänvisningen [NOT B-N04] trycks i slutet av § VI på p011; nederst kustod "nesto" utelämnad]
+
+dubitantes, fœdera quævis diutius non esse servanda, quam salus & utilitas publica permitteret. Enimvero qvum fœdera sigillo perpetuitatis sollenniter sint munita; nihil fere esset iniquius, quam eadem rumpere, spe majoris vel commoditatis vel fructus se aliunde offerente. Hoc admisso, metuendum foret, ne status ille Hobbesianus, quem sub ficta hypothesi induxit, & pro jure fundamentali venditavit, realem tunc sortiretur existentiam, & bellum foret non simpliciter, sed omnium in omnes.
+
+[ORIGINALNOT B-N03 | tryckt (a), hör till Machiavelli-citatet på p009] Vid. Libr. III. Cap. XLI.
+
+§. VI.
+
+Hisce expensis, promissi, in præfantiuncula dati, memores, Historiarum jam evolvamus monumenta, & per Theatrum hoc tam bonarum, quam malarum actionum oculos animumque circumferamus; satisque patebit, veros Heroas honestum cuivis utilitati prætulisse, ambitiosos autem sub publicæ utilitatis peplo suam texisse passionem. Quocirca illustre imprimis est Romanorum Dictatoris CAMILLI exemplum, qui dum Faliscorum urbem obsideret, & pædagogus juventutis obsessæ urbis, a nemine licet sollicitatus, Optimatum liberos, suæ institutioni commissos, extra mœnia a se eductos ita disposuerat, ut in Romanorum pervenirent potestatem, insecuturæ deditionis obsides futuros, improbam hominis perfidiam, qua in publicam utilitatem, non tamen sine honesti violatione, uti potuisset, prorsus detestatus, perfidum Ludimagistrum virgis ad urbem usque cædendum pueris tradidit, eam, ceu refert Historicus, veram esse victoriam dicens, quæ salva fide & integra dignitate pararetur [NOT B-N04]. Plura huic similia, si id nunc solum ageretur, proferre possemus eorum exempla, qui ho-
+
+=== p011_pdf006_R ===
+[SIDINFO: Tryckt s. 9; "ho-" + "nesto" = honesto; nederst arksignatur B och kustod "§. VIII." utelämnade]
+
+nesto utilitatem publicam ita posthabuerunt, ut dissentientes non egregiorum virorum, sed plane latronum loco haberent.
+
+[ORIGINALNOT B-N04 | tryckt (a), hör till Camillus-exemplet på p010] Vid. Livii Histor. Rom. Libr. V. Cap. XXVII. & Flori Histor. Rom. Libr. I. Cap. XII. §. 6.
+
+§. VII.
+
+Exemplo jam allato aliud ejusdem tenoris, sed memoria eo magis dignum adjungere placet, quod characterem non singularis hominis, sed Nationis quondam illustris, in casu collisionis inter honestum & utilitatem publicam, luculenter exprimat. Scilicet ex Historia constat, THEMISTOCLEM, Atheniensem, in concionem populi prodiisse, suisque significasse civibus, se habere consilium Reipublicæ salutare, quod vero qvum publice indicare non posset, petiit, ut fidus sibi daretur collega, quicum sua communicare posset molimina. Gestus est ei mos, datusque ARISTIDES, quo integriorem Athenienses tunc habuerunt neminem. Aristides vero, cognito Themistoclis consilio, in concionem magna exspectatione veniens, civibus edixit, perutile quidem esse consilium, quod Themistocles afferret, sed minime honestum. Quare Athenienses, quid ageretur adhuc inscii, (consistebat autem hoc arcanum politicum in eo, ut cives sui classem Lacedæmoniorum, quæ ad Gytheum in littore Attico erat subducta, & securam ibi stationem vi pacis, inter vicinas has civitates vigentis, sibi pollicebatur, clam comburerent), quod honestum non esset, id ne quidem utile putantes, totam eam rem, Auctore Aristide, repudiaverunt.
+
+[ORIGINALNOT B-N05 | tryckt (a); ingen motsvarande (a)-markör i brödtexten till § VII, avser hela Themistokles-Aristides-episoden] Vid. Ciceronis Libr. III. de officiis Cap. XI.
+
+=== p012_pdf007_L ===
+[SIDINFO: Tryckt s. 10; nothänvisningarna [NOT B-N06]–[NOT B-N08] trycks i slutet av § VIII på p013; nederst kustod "ricus" utelämnad]
+
+§. VIII.
+
+Aliam vero fuisse CORNELII NEPOTIS, egregii cæteroquin Historici, in casu non multum dissimili mentem invenimus. Memoriæ scilicet prodit, quod MILTIADES, qui in fidem Persarum Regis XERXIS se dederat, ab hoc inter cætera stipendia dominatum urbis sibi concreditum habens, Rege contra Scythas expeditionem bellicam suscipiente, rem vero infeliciter gerente, Collegis suis persuadere tentaverit, ut pontem, quem in Istro flumine Rex fecerat, dissolverent; prædicens, Regem ita, aditu in patriam occluso, vel hostium ferro, vel inopia paucis diebus interiturum. De quo consilio tale Historicus fert judicium: Cujus ratio etsi non valuit, tamen magnopere est laudanda, quod amicior omnium libertati, quam suæ fuerit dominationi [NOT B-N06]. Nihil nos movet, quod factum hoc paulo aliter proponat HERODOTUS [NOT B-N07], qvum nostra animadversio tantum stringat epicrisin Historici Romani de facto hoc, qua tali. In confesso igitur est Miltiadem Regi Persarum suam obstrinxisse fidem, & ab hoc multis magnisque muneribus fuisse ornatum; qui vero vicissim & sui officii & honesti plane immemor Græcam prodidit fidem, quod non solum Regi, de se optime merito, pessime cuperet, sed etiam inclinatis Persarum rebus, Collegas in societatem perduellionis sollicitare non dubitaret. Nec ullam meretur excusationem, nedum laudem, quod amore libertatis Græciæ ista machinaretur [NOT B-N08], siquidem contra probatum Moralistarum canonem: Non facienda sunt mala, ut inde eveniant bona, egerit; fini ex sua opinione bono obtinendo pravum immo pessimum adhibens medium. Nec sufficit, credulo antiquitatis errore, levitatem, perfidiam, proditionem, & si quid pejus est, excusare, dum publicæ ita consulere liceat utilitati. Si igitur præmisso facto convenienter suum Histo-
+
+=== p013_pdf007_R ===
+[SIDINFO: Tryckt s. 11; "Histo-" + "ricus" = Historicus; nederst arksignatur B 2 och kustod "con-" utelämnade]
+
+ricus formare voluisset judicium, ita inferre debuisset: Laudanda est Miltiadis ratio, quod amicior fuerit publicæ utilitati, quam honestati, & amorem in patriam ipsa religione habuerit sanctiorem: qualis vero conclusio Philosophiam non sanam, sed barbara deteriorem sapit.
+
+[ORIGINALNOT B-N06 | tryckt (a), hör till Nepos-citatet på p012; tryckform "Miliadis" för Miltiadis] Vid. Cornel. Nepotis Vit. Miliadis Cap. III.
+[ORIGINALNOT B-N07 | tryckt (b), hör till Herodotus på p012] Vid. HERODOTI libr. VI.
+[ORIGINALNOT B-N08 | tryckt (c), hör till "machinaretur" på p012] Sententiam Nepotis defendit LAMBINUS, in suis ad hunc locum Annotationibus, ita scribens: Atqui nonne fidem violabat Miltiades, & ita non est ejus ratio laudanda? Respondeo: nullam fidem antiquiorem esse habendam pietate in patriam &c. melius tamen fecisset Miltiades, si fidem Persis non dedisset.
+
+§. IX.
+
+Quamvis denique multorum admirationem expresserit singulare ZOPYRI, Nobilis Persæ, factum, publicam utilitatem saluti suæ præferentis; attamen qvum idem honestati non fuerit conveniens, nec album meretur calculum. Scilicet dum Persarum Rex DARIUS in obsidione urbis Babylonis, quam Assyrii defectione facta occupaverant, hæreret, nec spes esset urbis hujus recuperandæ, Zopyrus domi se lacerari toto corpore jussit, nec non nasum, aures & labia sibi præcidi, ut ab hoste facilius pro transfuga, qui nihil magis quam vindictam in crudelem Regem, tantæ mutilationis auctorem, spiraret, reciperetur; qui obsessorum tacilitate ita abusus, conscio Regi urbem hoc stratagemate reddidit, eventu conamini suo ex voto respondente. Quod ad moralitatem voluntariæ hujus mutilationis attinet, sciendum est, eam principiis Legis Naturalis, adeoque etjam honestati fuisse contrariam; qvum nemini in sua membra, nisi pro corporis
+
+=== p014_pdf008_S ===
+[SIDINFO: Tryckt s. 12; fortsätter meningen "nisi pro corporis" + "conservatione"; nederst blommig slutvinjett]
+
+conservatione jus competat, qualis necessitatis casus heic non adfuit. Esto etjam, utilitatem publicam ita promotam, finemque hujus stratagematis fuisse bonum; attamen qvum huic obtinendo gravissimum adhiberetur facinus, nec ille eatenus erit probandus, imo qvum Zopyrus hoc non ex sensu officii, sed ex vesana egerit ambitione, ipse quoque Darius vulnera Zopyri improbavit, fidelitatem ejus laudans.
+
+S. D. G.

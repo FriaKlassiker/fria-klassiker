@@ -1,0 +1,495 @@
+[
+  {
+    "id": "M1668-TIT",
+    "section": "Titelblad",
+    "kind": "title",
+    "facsimile_pages": [
+      "p001"
+    ],
+    "printed_pages": [],
+    "source_reading": "Q. F. F. Q. V. SS T. S. L.\nDISSERTATIO PHILOSOPHICA\n\nDe\nAFFECTIBUS IN\nGENERE:\nQuam\nDivinâ disponente Providentiâ\nEx præscripto constitutionum Academicarum, nec non\nAmplissimæ Facultatis Philosophicæ suffragio,\nIN REGIA AC ILLUSTRI ACADEMIA ABOENSI\nSUB PRÆSIDIO\nVIRI Præclarissimi\nDN. M. MARTINI MILTOPÆI,\nEloq. Prof. Publ. celeberr. Præceptoris, Promotoris atq́; Fautoris sui plurimum honorandi;\nPro Gradu, & Privilegijs Studiorum Philosophicorum legitimè obtinendis, loco Examinis publici, humaniori disserentium disquisitioni sistit\nGEORGIUS GEORGII PRYTZ,\nArctopoli Finl.\nIn Auditorio superiori & Maximo, ad diem 6. Non. Maij,\nAnno Θεανθρωπογονίας M DC LXVIII horis ab 8. antemerid.\nABOÆ,\nExcusa à PETRO HANSONIO Acad. Typ.",
+    "editorial_heading": "Titelblad",
+    "translation": "Q. F. F. Q. V. SS. T. S. L.\n\nFilosofisk avhandling om affekterna i allmänhet, som med den gudomliga försynens bistånd, enligt de akademiska konstitutionernas föreskrift och med den högt ansedda filosofiska fakultetens samtycke, vid Kungliga och lysande Akademien i Åbo,\n\nunder presidium av den högt berömde herr magister Martinus Miltopaeus, vida känd offentlig professor i vältalighet, hans högt vördade lärare, promotor och gynnare,\n\nför att lagligen vinna graden och privilegierna för filosofiska studier, i stället för en offentlig examen, framläggs till de disputerandes välvilliga prövning av\n\nGeorgius Georgii Prytz från Björneborg i Finland.\n\nI det övre och största auditoriet den 2 maj, i året 1668 efter Gudamänniskans födelse, från klockan 8 på förmiddagen.\n\nÅbo, tryckt av Petrus Hansonius, akademiens boktryckare.",
+    "commentary": [
+      "M1668-TIT-K01",
+      "M1668-TIT-K02",
+      "M1668-TIT-K03"
+    ],
+    "open_questions": [],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "M1668-DED",
+    "section": "Dedikation",
+    "kind": "title",
+    "facsimile_pages": [
+      "p002"
+    ],
+    "printed_pages": [],
+    "source_reading": "Admodum Reverendo atq; Eminentissimo in Christo Patri ac\nDOMINO,\nDN. JOHANNI GEZELIO S.S. Th.\nDoctori Excellentissimo, Amplissimæ Diœcesios\nAboënsis Episcopo Celeberrimo, Regiæ Academiæ Auraicæ Pro-Cancellario permagnifico,\nnec non Ven: Cons: Eccl: Antistiti laudatissimo,\nMecœnati ac Patrono suo humilimâ animi veneratione ætatèm suspiciendo:\nSimul ac Plurimum Reverendis atq́ Præclarissimis VIRIS\nCONSISTORII ECCL. DNN. ADSESSO-\nRIBUS Gravissimis, Promotoribus atq́; Fautoribus officiosa mentis observantiâ jugitèr prosequendis:\nNEC NON\nReverendis, Eruditione, ac vita integritate conspicuis VIRIS;\nDN. GUDMUNDO J. ROTHOVIO, Templi\nCathedralis Aboënsis Oeconomo, ac Consist,\nEccl. Notario accuratissimo, Affini ac hospiti suo\ndebitis grati animi studiis officiose colendo:\nDN. GEORGIO N. Prytz/ verbi Divini Præconi\nin Eccl. Biörneburg. & Vlfzbyensi vigilantissimo, Patri charissimo, obsequiosâ reverentia perpetîm\nhonorando:\nDisputationem hanc solennem, debitum reverentiæ ac gratitudinis affectum declaraturus, ulterioremq sui promotionem ac favorem conciliaturus,\nSubmisse\nReverenter\natq\nPerofficiosè D. D. D.\nGEORG. Prytz.",
+    "editorial_heading": "Dedikation",
+    "translation": "Till den högvördigaste och högst framstående fadern i Kristus, herr doktor Johannes Gezelius, den heliga teologins utmärkte doktor, det vidsträckta Åbo stifts vittberömde biskop, Kungliga Åbo akademis högt ärade prokansler och det vördnadsvärda domkapitlets högt prisade ordförande, sin mecenat och beskyddare, som han hela livet ska se upp till med ödmjuk vördnad;\n\noch på samma gång till de högt vördade och högt berömda herrarna i domkapitlet, dess allvarsamma assessorer, sina främjare och gynnare, som han ständigt ska möta med tjänstvillig aktning;\n\nliksom till de vördade männen, framstående genom lärdom och ett oförvitligt liv: herr Gudmundus J. Rothovius, syssloman vid Åbo domkyrka och domkapitlets noggranne notarie, sin släkting och värd, som han pliktskyldigast hedrar med tacksamt sinne; och herr Georgius N. Prytz, det gudomliga ordets mycket vaksamme förkunnare i Björneborgs och Ulvsby församling, sin högt älskade far, som han för alltid ska hedra med lydig vördnad:\n\nFör att visa skyldig vördnad och tacksamhet och för att vinna deras fortsatta stöd och ynnest ger, tillägnar och helgar han dem ödmjukt, vördnadsfullt och högst tjänstvilligt denna högtidliga disputation.\n\nGeorg. Prytz.",
+    "commentary": [
+      "M1668-DED-K01",
+      "M1668-DED-K02",
+      "M1668-DED-K03"
+    ],
+    "open_questions": [],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "M1668-INL1",
+    "section": "Inledning: förståndet, viljan och syndafallet",
+    "kind": "body",
+    "facsimile_pages": [
+      "p003"
+    ],
+    "printed_pages": [],
+    "source_reading": "Εἴσοδος. Divina immensæ bonitatis sapientia, Homini (operum visibilium præstantissimo) quem Plato θαῦμα θαυμάτων ac Mercurius Trismegistus, miraculum magnum non minus scitè quam verè salutarunt, insigni præcellentes nobilitate, facultates principes indidit duas; ne hisce splendidissima Divinitatis imago orbata, ignorantiæ nebulis obscurata, & errorum caligine obruta infra bestiarum videretur dejecta sortem. Harum una Intellectus, Voluntas altera audit; ille primis auspiciis perfectissima rerum æternarum nec non caducarum pollebat notitia: hæc ad sanctissimum creatoris arbitrium & nutum se totum componebat ac accommodabat. Sed, proh dolor, ἄγνοιαν veri in illo, in hac appetitus ἀταξίαν labes peccati à primo parente contracti & in posteros derivati infelicissimè produxit, hacq́; rerum facie asperrimâ concreatæ primitus homini vires vel in deterius mutatæ vel penitus prostratæ jacuissent, nisi ineffabilis supremi Numinis subvenisset benignitas, quæ amissæ felicioris conditionis reliquias, in ignorantiæ tenebris gliscentes, in hujus morbi remedium residuas esse voluisset. Has ipsas Divinæ similitudinis scintillulas, Platoni ζώπυρα æternitatis, & Philosophiæ nunquam satis celebratæ semina ii, quibus de meliori luto finxit præcordia Titan, crebris excitanda exercitiis, inq́; pleniorem atq́; perfectiorem deducenda actum facilè animadvertunt: ideoq́; ad sacratiora Philosophiæ adyta toto impetu properare adnituntur, inæstimabili ejusdem utilitate, jucunditate, ac necessitate commoti, quippe quæ inscitiæ fuliginem ab Intellectu discutiendo, & Voluntatem actione honestá imbuendo, suos egregiè exornat alumnos. Illud Theoretica hoc Practica Philosophia præstat.",
+    "editorial_heading": "Inledning: förståndet, viljan och syndafallet",
+    "translation": "Den gudomliga visdomen, vars godhet är omätlig, har i människan, det förnämsta av de synliga verken, som Platon kallade θαῦμα θαυμάτων (undrens under) och Mercurius Trismegistus lika kunnigt som sant hälsade som ett stort mirakel, lagt ned två ledande förmågor av framstående adel. Detta för att gudomlighetens strålande avbild inte skulle berövas dem och då, fördunklad av okunnighetens dimmor och begravd i villfarelsernas mörker, synas nedstörtad under djurens lott. Den ena av dem heter förståndet, den andra viljan. Förståndet ägde från första början fullkomlig kännedom om både eviga och förgängliga ting; viljan rättade och fogade sig helt efter Skaparens heliga gottfinnande och vink.\n\nMen ack! Syndens fläck, som ådrogs av den första människan och gick i arv till efterkommande, frambragte högst olyckligt okunnighet (ἄγνοια) om det sanna i förståndet och oordning (ἀταξία) i begäret i viljan. I denna ytterst hårda belägenhet hade de krafter som från början skapats med människan legat antingen förvända till det sämre eller helt slagna till marken, om inte det högsta väsendets outsägliga godhet hade kommit till hjälp. Den ville att resterna av det förlorade lyckligare tillståndet, som glöder i okunnighetens mörker, skulle finnas kvar som botemedel mot denna sjukdom.\n\nDessa små gnistor av likhet med Gud, för Platon evighetens glödande kol (ζώπυρα) och filosofins aldrig nog prisade frön, märker de lätt som Titanen har format av bättre lera att de måste väckas genom täta övningar och föras till en fylligare och fullkomligare verklighet. Därför strävar de att med all kraft skynda till filosofins heligare inre rum, drivna av dess ovärderliga nytta, behag och nödvändighet. Ty den pryder sina lärjungar på ett utmärkt sätt genom att skingra okunnighetens sot från förståndet och genomdränka viljan med hedervärt handlande. Det förra åstadkommer den teoretiska filosofin, det senare den praktiska.",
+    "commentary": [
+      "M1668-INL1-K01",
+      "M1668-INL1-K02",
+      "M1668-INL1-K03"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "M1668-INL1-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "M1668-INL2",
+    "section": "Inledning: den praktiska filosofins nödvändighet",
+    "kind": "body",
+    "facsimile_pages": [
+      "p003",
+      "p004"
+    ],
+    "printed_pages": [],
+    "source_reading": "Generalis autem\n\nPracticæ Philosophiæ partis necessitatem nullo non tempore, eruditus agnovit orbis, nullius quippe honestæ societatis tuta absq́; illâ erit felicitas, vitæ siquidem normam subministrando, agenda atq́; omittenda salutaritèr monstrando, moresq́; hominum dirigendo, suæ satis superq́; præfert insignia præstantiæ. Hac sublata vitiorum copiosior quam Gargaris segetum sese ingeret cumulus, liberrimoq́; sordidioris vitæ libidines vagabuntur passu, vinculo pene Vulcanio magis infucata vitia innocentissimum virtutum invadent chorum: perditissimi insuper mores sibi optimorum coronam morum poscere non erubescent. His inquam chironicis malis & Camarinâ nocentioribus palude nobilissimum Ethica antidoton præparat. Hæc affectus intra honestatis cancellos coërcet, & quod vitiosum ac exuberans est, castigat. Hujus igitur Materiæ eximiâ utilitate & dignitate allectus, Amplissimæ Facultatis Philosophicæ mandato obsequens, Divino subveniẽte auxilio διάσκεψιν de Affectibus, publico examini committere non dubitavi: obtestatus Candidi Lectoris æquanimitatem, ut illa quæ studio honesti, & animo proficiendi in melius, subitâ cura scripseram, benignè accipiat & in meliorem partem interpretetur. Aspiret facilis celso de culmine cœli Aura meis studiis, Castalidumq; favor.",
+    "editorial_heading": "Inledning: den praktiska filosofins nödvändighet",
+    "translation": "Nödvändigheten av den praktiska filosofins allmänna del har den lärda världen erkänt i alla tider. Ty utan den är inget hedervärt samhälles lycka trygg: genom att ge livet en norm, på ett hälsosamt sätt visa vad som ska göras och vad som ska undvikas och styra människornas seder bär den mer än väl fram kännetecknen på sin förträfflighet. Om den tas bort kommer en hop av laster att tränga sig på, rikare än Gargaras skördar, och ett smutsigt livs begär kommer att ströva omkring helt fritt. Laster, mer utsmyckade än av Vulcanus band, kommer att anfalla dygdernas oskyldiga kör, och de mest fördärvade seder kommer inte ens att rodna över att kräva de bästa sedernas krona för egen del.\n\nMot dessa onda ting, svårbotliga som Cheirons sår och skadligare än Camarinas träsk, bereder etiken det ädlaste motgift. Den håller affekterna inom det hedervärdas skrank och tuktar det som är lastbart och överdrivet. Lockad av detta ämnes utomordentliga nytta och värde och i lydnad för den högt ansedda filosofiska fakultetens uppdrag har jag därför, med Guds hjälp, inte tvekat att överlämna en undersökning (διάσκεψις) om affekterna till offentlig prövning. Jag vädjar till den välvillige läsarens jämnmod att han vänligt tar emot och i bästa mening tolkar det som jag i hast har skrivit av iver för det hedervärda och i avsikt att göra framsteg mot det bättre.\n\nMå en gynnsam vind från himlens höga topp och Castalidernas ynnest fläkta över mina studier.",
+    "commentary": [
+      "M1668-INL2-K01",
+      "M1668-INL2-K02"
+    ],
+    "open_questions": [
+      "M1668-INL2-Q01"
+    ],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "M1668-T01",
+    "section": "Tes I. Tre sätt att behandla affekterna",
+    "kind": "body",
+    "facsimile_pages": [
+      "p004",
+      "p005"
+    ],
+    "printed_pages": [],
+    "source_reading": "THESIS I. Doctrinam non minus utilitate eximiam, quam jucunditate insignem, παθολογίαν, viâ non incommodâ aggressurus, operæ pretium me facturum non ambigo, si in limine, affectuum quâ intra Philosophiæ limites considerandi veniunt, conceptus, evolvam. Hos in circo Philosophico triplices præcipuè offendimus. I. Scientificum & in terminis quidditativis, quo Naturalis scientia eorum tractationem suis includit cancellis, in eorum principia, Essentiales proprietates, nec non naturales effectus inquirendo. 2. Practicum quo moralis eos persequitur Philosophia prout motus cordis in se indeterminati, ac intra μεσότητος termines coërcendi, & ad virtutis normam dirigendi sunt. 3. Oratorium, quo artis dicendi periti eos nunc cient, nunc sedant, prout argumenti ratio admittit vel requirit. Et licet affectus diversimode à diversis definiantur, mihi non inconcinna videtur hæc sequens definitio:",
+    "editorial_heading": "Tes I. Tre sätt att behandla affekterna",
+    "translation": "När jag nu på en inte oframkomlig väg ska ta itu med läran om affekterna (παθολογία), en lära lika framstående för sin nytta som för sitt behag, tvivlar jag inte på att det lönar mödan om jag redan på tröskeln utvecklar de begrepp under vilka affekterna betraktas inom filosofins gränser. På filosofins fält möter vi framför allt tre.\n\n1. Ett vetenskapligt, i termer som anger vad saken är. Så innesluter naturvetenskapen behandlingen av affekterna inom sina skrank genom att undersöka deras principer, väsentliga egenskaper och naturliga verkningar.\n2. Ett praktiskt. Så följer moralfilosofin dem, i den mån de är rörelser i hjärtat som i sig är obestämda och som ska hållas inom medelmåttans (μεσότητος) gränser och styras efter dygdens norm.\n3. Ett retoriskt. Så väcker de i talekonsten förfarna dem ibland och stillar dem ibland, allteftersom ämnets art tillåter eller kräver.\n\nOch även om olika författare definierar affekterna på olika sätt, tycks mig den följande definitionen inte oäven.",
+    "commentary": [
+      "M1668-T01-K01",
+      "M1668-T01-K02",
+      "M1668-T01-K03"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "M1668-T01-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "M1668-T02",
+    "section": "Tes II. Definitionen av affekt",
+    "kind": "body",
+    "facsimile_pages": [
+      "p005"
+    ],
+    "printed_pages": [],
+    "source_reading": "II. Affectus est passio animæ sensitivæ à cognitione objecti excitata, quâ illud aut prosequitur aut fugit. Vel illa clariss. Vendelin. Appen. II. c. 36. Affectus est commotio facultatis appetentis ex boni aut mali existimatione orta, ad persequendum vel fugiendum aliquid.",
+    "editorial_heading": "Tes II. Definitionen av affekt",
+    "translation": "En affekt är en påverkan (passio) i den sinnliga själen, väckt av kännedom om ett föremål, genom vilken själen antingen eftersträvar föremålet eller flyr det. Eller med den berömde Vendelins definition (Appendix II, kap. 36): En affekt är en rörelse i begärsförmågan, uppkommen ur bedömningen att något är gott eller ont, som syftar till att eftersträva eller fly något.",
+    "commentary": [
+      "M1668-T02-K01",
+      "M1668-T02-K02"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "M1668-T02-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "M1668-T03",
+    "section": "Tes III. Namnen på affekterna",
+    "kind": "body",
+    "facsimile_pages": [
+      "p005"
+    ],
+    "printed_pages": [],
+    "source_reading": "III. Affectus dicuntur ab afficiendo: variè namq́; ipsum Subjectum afficiunt atq́; alterant, peculiares ipsi commotiones inferendo. Insigniuntur & aliis Nominibus, ut sunt passiones, perpessiones, motus animi, perturbationes, πάθη καὶ ὁρμαί.",
+    "editorial_heading": "Tes III. Namnen på affekterna",
+    "translation": "Affekterna har sitt namn av att påverka (afficere), ty de påverkar och förändrar på olika sätt själva bäraren genom att framkalla särskilda rörelser i den. De betecknas också med andra namn, såsom passioner, påverkningar, sinnesrörelser, sinnesoro, πάθη καὶ ὁρμαί (affekter och drifter).",
+    "commentary": [
+      "M1668-T03-K01"
+    ],
+    "open_questions": [],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "M1668-T04",
+    "section": "Tes IV. Affektens genus",
+    "kind": "body",
+    "facsimile_pages": [
+      "p005"
+    ],
+    "printed_pages": [],
+    "source_reading": "IV. Genus affectus est passio, non illa quæ classem rerum peculiarem continet, sed quæ tertiæ speciei qualitas est.",
+    "editorial_heading": "Tes IV. Affektens genus",
+    "translation": "Affektens genus är passio, dock inte den som omfattar en särskild klass av ting, utan den som är en kvalitet av den tredje arten.",
+    "commentary": [
+      "M1668-T04-K01"
+    ],
+    "open_questions": [],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "M1668-T05",
+    "section": "Tes V. Affekternas bärare: begäret och hjärtat",
+    "kind": "body",
+    "facsimile_pages": [
+      "p005",
+      "p006"
+    ],
+    "printed_pages": [],
+    "source_reading": "V. Subjectum affectuum est appetitus sensitivus, tam concupiscibilis quam irascibilis, quorum illo animalia ad sibi proficua sectanda, & noxia avertenda incitantur, hoc verò objecti consequendi remoras atq̀; impedimenta summovere adnituntur. Primarium autem subjectum in quo sedem habent est ipsum cor. Ut enim nimia animi attentio, quæ cerebri opus est, insaniam adfert; ita affectus animi, vim inferunt vitæ, quod non fieret, nisi commotiones istæ fontem vitæ occuparent. Idipsum nihilo secius ex appetitus motibus colligere licet, cum quibus mutatio cordis quam maximè conjuncta est. Cor enim ad bonum objectum spiritus extrorsum fundendo se dilatat; Contra verò ad malum\n\neosdem introrsum recipiendo se constringit. Appetitus etjam sensitivus causa efficiens affectus excitans statuitur, quo quæ nobis obiiciuntur prosequimur vel fugimus.",
+    "editorial_heading": "Tes V. Affekternas bärare: begäret och hjärtat",
+    "translation": "Affekternas bärare är den sinnliga begärsförmågan, både den eftersträvande (concupiscibilis) och den stridande (irascibilis). Genom den förra drivs de levande varelserna att söka det som gagnar dem och avvärja det skadliga; genom den senare strävar de efter att röja undan fördröjningar och hinder för att nå föremålet.\n\nDen främsta bäraren, där affekterna har sitt säte, är själva hjärtat. Ty liksom alltför stor uppmärksamhet i sinnet, som är hjärnans verk, leder till vansinne, så gör sinnets affekter våld på livet, och det skulle inte ske om inte dessa rörelser intog livets källa. Detsamma kan man inte desto mindre sluta sig till av begärets rörelser, med vilka hjärtats förändring är mycket nära förbunden. Hjärtat vidgar sig nämligen inför ett gott föremål genom att gjuta ut livsandarna, men inför ett ont drar det sig samman genom att ta in dem. Den sinnliga begärsförmågan anses också vara den verkande orsak som väcker affekterna, och genom den eftersträvar eller flyr vi det som möter oss.",
+    "commentary": [
+      "M1668-T05-K01",
+      "M1668-T05-K02"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "M1668-T05-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "M1668-T06",
+    "section": "Tes VI. Affekterna tillhör inte förnuftssjälen",
+    "kind": "body",
+    "facsimile_pages": [
+      "p006"
+    ],
+    "printed_pages": [],
+    "source_reading": "VI. Neutra autem facultatum animæ rationalis, ut Stoici existimant affectuum subjectum est constituendum. Affectus enim cum motione sanguinis, spirituum & alicujus partis corporeæ alteratione fiunt. Motus vero voluntatis vel mentis nullus cum mutatione corporis primo fit: Nam anima rationalis ut sine instrumento corporeo intelligit, ita absq̀; ejusdem passione appetit. Affectus etiam in bruta, ratione & voluntate destituta cadunt, ideoq̀; quod homini cum brutis commune est, frustra in animâ rationali residere statuitur. Huc facit & quod affectus sæpè nobis invitis insurgant, quod non possent si in voluntate sedem haberent.",
+    "editorial_heading": "Tes VI. Affekterna tillhör inte förnuftssjälen",
+    "translation": "Ingendera av förnuftssjälens förmågor ska däremot, som stoikerna menar, anses vara affekternas bärare. Affekter uppstår nämligen med rörelse i blodet och livsandarna och med förändring av någon kroppsdel. Men ingen rörelse i viljan eller förståndet sker i första hand med en förändring i kroppen: liksom förnuftssjälen förstår utan kroppsligt redskap, så begär den också utan att kroppen påverkas. Affekter förekommer dessutom hos djuren, som saknar förnuft och vilja, och därför är det fåfängt att hävda att det som människan har gemensamt med djuren har sitt säte i förnuftssjälen. Hit hör också att affekterna ofta reser sig mot vår vilja, vilket de inte skulle kunna om de hade sitt säte i viljan.",
+    "commentary": [
+      "M1668-T06-K01"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "M1668-T06-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "M1668-T07",
+    "section": "Tes VII. Föremålet: verkligt och skenbart gott",
+    "kind": "body",
+    "facsimile_pages": [
+      "p006"
+    ],
+    "printed_pages": [],
+    "source_reading": "VII. Objectum affectuum est vel Bonum vel Malum idq; cognitum, absq̀; notitià enim appetitus moveri nequit. Duos è diametro oppositos in nobis offendimus alterandi modos, unum quo objectum appetimus, alterum quo illud ipsum vitamus. Circa utrumq; affectus sunt occupati. Circa bonum quidem, nam una quæq̀; rerum inclinatur ad aliquod sibi conveniens. Ad malum autem non quâ tale, sed quã fucatam boni præfert faciem, appetitus fertur. Præterea utrumq; tam bonum quam malum est vel ἀληθινὸν vel φαινόμενον, nam voluptates non semper ex bono illo, sed quandoq; etiam ex hoc capiuntur, quoniam malum sub forma boni nobis quandoq; offertur. Sic lætitia sæpè afficimur, non propter bonum verum sed etiam apparens, cum sæpenumero nobis bonum quod revera tamen non est, appareat.",
+    "editorial_heading": "Tes VII. Föremålet: verkligt och skenbart gott",
+    "translation": "Affekternas föremål är antingen ett gott eller ett ont, och det som sådant känt; ty utan kännedom kan begäret inte sättas i rörelse. I oss finner vi två rakt motsatta sätt att förändras: ett genom vilket vi begär föremålet, ett annat genom vilket vi undviker just detta. Affekterna rör sig kring båda. Kring det goda, ty varje ting är böjt för något som passar det. Mot det onda förs begäret däremot inte såsom ont, utan för så vitt det bär det godas förfalskade ansikte.\n\nDessutom är både det goda och det onda antingen verkligt (ἀληθινόν) eller skenbart (φαινόμενον). Njutningar hämtas nämligen inte alltid ur det förra goda utan ibland också ur det senare, eftersom det onda ibland möter oss i det godas gestalt. Så gripes vi ofta av glädje inte bara på grund av ett verkligt utan också på grund av ett skenbart gott, eftersom något ofta förefaller oss gott som i verkligheten inte är det.",
+    "commentary": [
+      "M1668-T07-K01"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "M1668-T07-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "M1668-T08",
+    "section": "Tes VIII. Affekternas ändamål",
+    "kind": "body",
+    "facsimile_pages": [
+      "p006",
+      "p007"
+    ],
+    "printed_pages": [],
+    "source_reading": "VIII. Finis ob quem natura affectibus animum instruxit est vel Remotus vel Proximus. Ille, qua intra mediocritatis sese continet limites, salus & incolumitas animalis est, sacris idipsum monstrantibus pandectis, ut Prov. 15: 13. Cor gaudens faciem exhilarat: nec non Eccl. 30: 16. Non est oblectatio supra cordis gaudium. Hic est motus ad bonum, seu boni consecutio. Nam re aliquâ sub ratione grati & jucundi cognitâ excitatur affectus ad illam obtinendam, vicissim sub ratione mali ingrati & molesti oblatà, ad illam fugiendam.",
+    "editorial_heading": "Tes VIII. Affekternas ändamål",
+    "translation": "Det ändamål för vilket naturen har utrustat sinnet med affekter är antingen avlägset eller närmast. Det avlägsna är, så länge affekten håller sig inom måttlighetens gränser, den levande varelsens hälsa och välbefinnande. Det visar de heliga skrifterna, såsom Ordspråksboken 15:13: ”Ett glatt hjärta gör ansiktet ljust”, och Syrak 30:16: ”Ingen glädje går upp mot hjärtats glädje.” Det närmaste är rörelsen mot det goda, det vill säga att uppnå det goda. Ty när en sak uppfattas som angenäm och glädjande väcks en affekt för att nå den, och när den däremot möter som något ont, otacksamt och besvärligt, för att fly den.",
+    "commentary": [
+      "M1668-T08-K01"
+    ],
+    "open_questions": [
+      "M1668-T08-Q01"
+    ],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "M1668-T09",
+    "section": "Tes IX. Består affekten i verksamhet eller påverkan?",
+    "kind": "body",
+    "facsimile_pages": [
+      "p007"
+    ],
+    "printed_pages": [],
+    "source_reading": "IX. Solent alias quærere, utrum formalis ratio affectuum consistat in actione vel passione? In quâ inquirendâ triplex hic concurrens motus accuratè notandus est. α. Facultatis cognoscentis quæ ab objecto movetur, affectumq̀; antecedit, & de ejus Essentiâ non est. β. Facultatis appetentis quæ â judicio movetur, & affectus essentiam ingreditur, ac pro diversâ consideratione rationem induit actionis vel passionis; respectu namq̀; objecti cogniti actio, facultatis vero appetentis respectu primò est passio, paulo post verò actio. γ. Totius animalis à facultate appetente per media moti, qui motus plane est corporeus. His positis respondemus formalem affectus rationem in passione potius quam in actione consistere: nam accuratè loquendo, actualis propensio ad fugiendum aliquid vel prosequendum non absolvit rationem affectus: sed ipsa mutatio quæ ex hac inclinatione oritur in facultate appetente. Vid. Vendel. I. 1. App. 2. c. 36. q. 1.",
+    "editorial_heading": "Tes IX. Består affekten i verksamhet eller påverkan?",
+    "translation": "Man brukar i övrigt fråga om affekternas väsentliga bestämning består i verksamhet (actio) eller påverkan (passio). Vid undersökningen av detta måste tre rörelser som här löper samman noga beaktas.\n\nα. Rörelsen i kunskapsförmågan, som sätts i rörelse av föremålet. Den föregår affekten och hör inte till dess väsen.\n\nβ. Rörelsen i begärsförmågan, som sätts i rörelse av omdömet. Den ingår i affektens väsen och får, beroende på synsätt, karaktären av verksamhet eller påverkan: i förhållande till det uppfattade föremålet är den verksamhet, men i förhållande till begärsförmågan är den först påverkan och strax därefter verksamhet.\n\nγ. Rörelsen i hela den levande varelsen, som av begärsförmågan sätts i rörelse genom mellanled. Denna rörelse är helt och hållet kroppslig.\n\nMed detta fastställt svarar vi att affektens väsentliga bestämning består i påverkan snarare än i verksamhet. Ty strängt taget är det inte den faktiska böjelsen att fly eller eftersträva något som fullbordar vad affekten är, utan själva den förändring som uppstår i begärsförmågan ur denna böjelse. Se Vendelin l. 1, App. 2, kap. 36, fråga 1.",
+    "commentary": [
+      "M1668-T09-K01",
+      "M1668-T09-K02"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "M1668-T09-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "M1668-T10",
+    "section": "Tes X. Är affekterna sjukdomar i själen?",
+    "kind": "body",
+    "facsimile_pages": [
+      "p007",
+      "p008"
+    ],
+    "printed_pages": [],
+    "source_reading": "X. Omnes affectus, ad morborum animi censum simpliciter esse referendos, atq̀; malos dicendos cum Stoicis non statuimus; cum physicè in se & per se bonitate sc. naturali boni sint, quippe à summo bono naturæ insiti. Attamen secundum quid Ethicè & Moralitèr spectati, non tam quâ Affectus, eatenus enim ἀδιάφορον, sed quà à rectæ rationis deviant præscripto, aut minus rectè á judicio hominis compescuntur ac refrænantur, mali judicantur. Nam amare & odisse simpliciter peccata non sunt, sed amare & odisse id\n\nquod non debes. Pari ratione timere, dolere, irasci, vitia non sunt, nifi injusto tempore, inconvenienti loco, ac indebito modo, timeas, doleas, irascaris &c.",
+    "editorial_heading": "Tes X. Är affekterna sjukdomar i själen?",
+    "translation": "Att alla affekter utan vidare ska räknas till själens sjukdomar och kallas onda, som stoikerna gör, hävdar vi inte, eftersom de i naturligt avseende är goda i och genom sig själva, nämligen med en naturlig godhet, ingivna som de är av naturens högsta goda. I ett visst avseende däremot, etiskt och moraliskt betraktade, bedöms de som onda; inte så mycket såsom affekter, för såtillvida är de moraliskt indifferenta (ἀδιάφορον), utan i den mån de avviker från det rätta förnuftets föreskrift eller inte rätt tyglas och hålls tillbaka av människans omdöme. Att älska och hata är nämligen inte utan vidare synder, men det är det att älska och hata det du inte bör. På samma sätt är det inte laster att frukta, sörja och vredgas, om du inte fruktar, sörjer, vredgas och så vidare vid orätt tid, på olämplig plats och på otillbörligt sätt.",
+    "commentary": [
+      "M1668-T10-K01",
+      "M1668-T10-K02",
+      "M1668-T10-K03"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "M1668-T10-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "M1668-T11",
+    "section": "Tes XI. Kan den vise ha affekter?",
+    "kind": "body",
+    "facsimile_pages": [
+      "p008"
+    ],
+    "printed_pages": [],
+    "source_reading": "XI. In questione illa multæ inter Philosophos Stoicos & Peripateticos contentionis, An in sapientem cadere affectus possint? ab horum stamus partibus qui sapientes etiam affectibus obnoxios esse dicunt. In quam rem affabrè B. August. lib. 9. de civit. Dei, hæc reliquit verba: Non quærimus utrum pius animus irascatur, sed quare irascatur? nec utrum sit tristis, sed unde sit tristis? nec utrum timeat, sed quid timeat? Irâsci enim peccanti ut corrigatur, contristari pro afflicto ut liberetur; Timere periclitanti ne pereat; nescio utrum quisquam sanâ consideratione reprehendat?",
+    "editorial_heading": "Tes XI. Kan den vise ha affekter?",
+    "translation": "I den mycket omstridda frågan mellan stoiska och peripatetiska filosofer, om affekter kan drabba den vise, står vi på deras sida som säger att även de visa är underkastade affekter. I denna sak har den helige Augustinus träffande lämnat efter sig dessa ord i nionde boken av Om Guds stad: ”Vi frågar inte om ett fromt sinne vredgas utan varför det vredgas, inte om det är sorgset utan varför det är sorgset, inte om det fruktar utan vad det fruktar. Ty att vredgas på den som syndar för att han ska bättra sig, att sörja med den lidande för att han ska befrias, att frukta för den som är i fara så att han inte går under – jag vet inte om någon vid sunt övervägande skulle klandra det.”",
+    "commentary": [
+      "M1668-T11-K01"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "M1668-T11-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "M1668-T12",
+    "section": "Tes XII. Affekter hos Kristus och bud om affekter",
+    "kind": "body",
+    "facsimile_pages": [
+      "p008"
+    ],
+    "printed_pages": [],
+    "source_reading": "XII. Hanc sententiam confirmat sacra pagina, dum in sapientià illâ æternâ ac Hypostatica Christo Salvatore nostro affectus repertos fuisse testatur, utpote tristatum fuisse ob mortem Lazari Joh. 11. Lætatum de successu Evangelii, Luc. 10. Misericordiâ motum ob inediam populi, Matth. 15. Affectus autem hic intelligimus nullam implicantes pravitatem vel imperfectionem, qui in nobis esse possunt & rationem antevertentes, voluntatem in consensum trahunt, quod de Christo cogitare impium est. Quin imò ipse Jehovah quosdam hominibus injungit affectus, utpote amorem boni & odium mali, lætitiam, tristitiam, misericordiam, &c. Imò in cordibus fidelium à spiritu Sancto excitantur, & propterea in sacris commendatur Pinehas Num. 25.",
+    "editorial_heading": "Tes XII. Affekter hos Kristus och bud om affekter",
+    "translation": "Denna mening bekräftas av den heliga skrift, när den vittnar om att affekter har funnits hos den eviga och hypostatiska Visdomen, Kristus vår frälsare: att han sörjde över Lasaros död (Joh. 11), gladdes över evangeliets framgång (Luk. 10) och greps av medlidande över folkets hunger (Matt. 15). Med affekter avser vi här sådana som inte innebär någon förvändhet eller ofullkomlighet; hos oss kan det finnas sådana som föregriper förnuftet och drar viljan till samtycke, vilket det vore gudlöst att tänka om Kristus. Ja, Jehova själv ålägger människorna vissa affekter, såsom kärlek till det goda och hat till det onda, glädje, sorg, medlidande och så vidare. De väcks till och med i de troendes hjärtan av den helige Ande, och därför prisas Pinehas i den heliga skrift (4 Mos. 25).",
+    "commentary": [
+      "M1668-T12-K01"
+    ],
+    "open_questions": [
+      "M1668-T12-Q01"
+    ],
+    "arguments": [
+      "M1668-T12-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "M1668-T13",
+    "section": "Tes XIII. Djurens affekter",
+    "kind": "body",
+    "facsimile_pages": [
+      "p008",
+      "p009"
+    ],
+    "printed_pages": [],
+    "source_reading": "XIII. IIlud etiam Stoicorum, solum hominem (cujus ratio & opinio sunt) affectuum esse capacem, bestias verò rationis & opinionis expertes de iis non participare contendentium, non approbamus, cum ab aliis rectius utrumq; asseratur. Sufficientia enim causarum in operando effectum producit.\n\nBrutis ergo cum causæ non desint, animâ enim gaudent sensitivâ, & sic facultate appetitivà cum requisitis affectuum necessariis, utpote motione appetitus, imaginatione, temperamento &c. affectus competere non diffitemur. Experientia etiam suum addit calculum, non voluptatem solum & dolorem, perpetuos affectuum comites, sed etiam amorem, odium spem, & metum, brutis animantibus competere testata. V. g. Canis è longinquo leporem, accipiter avem videns, non persequitur, de capiendo dubitans; de propinquo autem aspiciens quasi spe adipiscendi ad sectandum festinat. Ex his igitur quæ visui animalis bruti obiiciuntur, movetur ejus appetitus, vel ad persequendum vel vitandum, ideoq̀ spem & desperationem iisdem denegare non possumus.",
+    "editorial_heading": "Tes XIII. Djurens affekter",
+    "translation": "Inte heller godtar vi stoikernas påstående att endast människan, som har förnuft och mening, är mottaglig för affekter, medan djuren, som saknar förnuft och mening, inte har del i dem. Andra hävdar med bättre skäl att båda har det. Tillräckliga orsaker ger nämligen, när de verkar, sin verkan. Eftersom djuren inte saknar orsakerna – de har ju en sinnlig själ och därmed en begärsförmåga med det som krävs för affekter, såsom begärets rörelse, föreställningsförmåga, temperament och så vidare – förnekar vi inte att de har affekter.\n\nOckså erfarenheten lägger sin röst till, då den vittnar om att inte bara lust och smärta, affekternas ständiga följeslagare, utan också kärlek, hat, hopp och fruktan tillkommer djuren. En hund som ser en hare på långt håll, eller en hök som ser en fågel, förföljer den till exempel inte, eftersom den tvivlar på att kunna fånga den; men när den ser den på nära håll skyndar den att jaga, liksom i hopp om att få den. Av det som möter djurets syn sätts alltså dess begär i rörelse, antingen att förfölja eller att undvika, och därför kan vi inte frånkänna dem hopp och förtvivlan.",
+    "commentary": [
+      "M1668-T13-K01",
+      "M1668-T13-K02"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "M1668-T13-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "M1668-T14",
+    "section": "Tes XIV. Temperament, vana och folkslag",
+    "kind": "body",
+    "facsimile_pages": [
+      "p009"
+    ],
+    "printed_pages": [],
+    "source_reading": "XIV. Affectus quoqͥ; ut plurimum, corporis sequi temperamentum, veritati videtur consonum: excessum namq; & temperiem qualitatum & humorum sequi deprehenduntur, qui vicissim ab affectibus turbantur atqͥ: agitantur. Hinc ad lætitiam sanguinei, ad iram biliosi, ad tristitiam Melancholici, ad metum phlegmatici procliviores sunt. Hinc præterea diversos in distinctis & climatum intervallo disjunctis populis pro temperamentorum varietate offendimus affectus, utpote in Europæis ob caloris interni excessum audaciam; in Africanis ob defectum, timiditatem, in Asiaticis utriusq; moderationem, ob caloris temperiem. Interim infallibile ex temperamento de affectibus indicium non est, siquidem inclinant temperamenta non necessitant, (ut loquuntur) frequentiq̀; assvefactione & exercitio, sub rationis imperio detineri affectus non detrectant. Duplicis igitur illa quæ temperamenta sequuntur dicimus esse conditionis; alia immutabilitèr & necessariò, ex illis oriuntur ut sapores odores, colores, & aliæ qualitates; alia contingenter & mutabiliter, ut perturbationes, quæ variè studio & assuetudine emendari & mutari possunt.",
+    "editorial_heading": "Tes XIV. Temperament, vana och folkslag",
+    "translation": "Det förefaller också stämma med sanningen att affekterna för det mesta följer kroppens temperament. Man finner nämligen att de följer övermått och jämvikt i kvaliteter och kroppsvätskor, vilka i sin tur störs och upprörs av affekterna. Därför är sangvinikerna mer böjda för glädje, kolerikerna för vrede, melankolikerna för sorg och flegmatikerna för fruktan. Därav kommer vidare att vi finner olika affekter hos skilda folk, åtskilda av klimatens avstånd, efter temperamentens olikhet: djärvhet hos européerna på grund av övermått av inre värme, räddhågsenhet hos afrikanerna på grund av brist på den, måttfullhet i båda avseendena hos asiaterna på grund av en väl avvägd värme.\n\nNågon ofelbar slutsats om affekterna utifrån temperamentet finns dock inte. Temperamenten ger nämligen, som man säger, en böjelse men gör inget nödvändigt, och genom trägen tillvänjning och övning motsätter sig affekterna inte att hållas under förnuftets välde. Det som följer temperamenten är alltså enligt oss av två slag: somt uppstår ur dem oföränderligt och nödvändigt, såsom smaker, lukter, färger och andra kvaliteter; annat uppstår tillfälligt och föränderligt, såsom sinnesrörelserna, som genom flit och vana på olika sätt kan förbättras och förändras.",
+    "commentary": [
+      "M1668-T14-K01",
+      "M1668-T14-K02"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "M1668-T14-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "M1668-T15",
+    "section": "Tes XV. Kan affekterna tvinga viljan?",
+    "kind": "body",
+    "facsimile_pages": [
+      "p010"
+    ],
+    "printed_pages": [],
+    "source_reading": "XV. Voluntas sicut impelli ac cogi nequit, ita etiam affectus eam cogere non possunt, nam si id per se possent, semper idipsum essent acturi. Experientiæ potius suffragium de affectuum obsequio rectæ rationi nonnunquam præstito testatur. Voluntas verò licet sæpè ab affectibus superata succumbat, nec dum coacta est. quippe liberè sine ulla eorundem coactione, statione suâ desertâ hosti cedit; alias affectuum impetu si delinqueret à culpà immunis foret, quod quia praxi repugnat, falsum esse, nullus non videt",
+    "editorial_heading": "Tes XV. Kan affekterna tvinga viljan?",
+    "translation": "Liksom viljan inte kan drivas och tvingas, så kan inte heller affekterna tvinga den. Ty om de kunde det av egen kraft, skulle de alltid göra just det. Erfarenheten vittnar snarare om att affekterna ibland lyder det rätta förnuftet. Även om viljan ofta ger vika, besegrad av affekterna, är den inte därmed tvingad: den överger fritt sin post och viker för fienden utan något tvång från dem. Annars skulle den, om den felade under affekternas anstormning, vara fri från skuld, och eftersom detta strider mot praxis ser var och en att det är falskt.",
+    "commentary": [
+      "M1668-T15-K01"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "M1668-T15-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "M1668-T16",
+    "section": "Tes XVI. Affekternas antal och indelning",
+    "kind": "body",
+    "facsimile_pages": [
+      "p010"
+    ],
+    "printed_pages": [],
+    "source_reading": "XVI. Affectuum numerum constituenti, diversæ Philosophorum circa eundem occurrunt opiniones, quibus recensendis supersedeo. Vulgò affectus secundum duas appetitus sensitivi potentias, concupiscentem & irascentem vel aversantem dividuntur: Ad illam referuntur 6. Amor, desiderium, lætitia, & eorum contraria, odium, fuga, tristitia. Ad hanc 5. spes, desperatio, audacia, timor vel metus & ira. Numeri hujus sufficientiam non operosè jam probatum eo, inductione illam collegêre Authores, alios affectus ad hæc genera referentes. Horum Definitionibus immorari prolixum est, quas apud Philosophos, passim invenies.",
+    "editorial_heading": "Tes XVI. Affekternas antal och indelning",
+    "translation": "Den som ska fastställa affekternas antal möter skilda meningar hos filosoferna, och dem avstår jag från att räkna upp. Vanligen indelas affekterna efter det sinnliga begärets två förmågor, den eftersträvande och den stridande eller avvärjande. Till den förra räknas sex: kärlek, begär, glädje och deras motsatser hat, flykt och sorg. Till den senare fem: hopp, förtvivlan, djärvhet, fruktan eller rädsla, och vrede. Att detta antal räcker är utan möda bevisat redan därigenom att författarna har kommit fram till det genom induktion och för de övriga affekterna till dessa slag. Att uppehålla sig vid definitionerna av dem vore för vidlyftigt; du finner dem överallt hos filosoferna.",
+    "commentary": [
+      "M1668-T16-K01"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "M1668-T16-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "M1668-COR",
+    "section": "Corollarium: om musiken",
+    "kind": "body",
+    "facsimile_pages": [
+      "p010",
+      "p011"
+    ],
+    "printed_pages": [],
+    "source_reading": "COROLLARIUM. Colophonis loco specimini occasionis lege coarctato summam impositurus manum, hanc appono coronidem. Musicam, svavissimam illam animorum moderatricem, pereximiæ esse utilitatis atq̀; jucunditatis, vel hinc elucet, quod interiora animorum penetrando, ipsos etiam affectus commoveat: ad mærorem enim sedandum, mores mitigandos, animiq̀; motus leniendos atqͥ; concitandos plurimum valet, nihilo etiam secius ad fallendos labores, animiq̀; curam ac tristitiam arcendam, defatigatamq; naturam recreandam. Hæc ab\n\nipsis orbis incunabulis, per multa secula ad supremi Numinis gloriam celebrandam, Divinaq; opera ac beneficia decantanda est adhibita. Hujus, numerosæ varietatis Heroës ac viri pietate ac virtutibus celebres, amore ducti, magnum non exiguis sumptibus Musicorum aluêre numerum Quid! imò sanctissimæ mentes, Divinæ Majestatis nocturni diurniq̀; apparitores, Musicâ delectantur liberali, omnisq̀ illa svavisono aures feriens modulamine harmonia, præsertim cum affectu piæ voluptatis conjuncta, ipsis accidit gratissima. Hæc ad nunquam finienda, continuanda erit secula, dum præconia summo rerum Moderatori, beatorum chorus decantare non desinet. Sed jam manum de Tabulâ. Sit Nomen Domini benedictũ, ex hoc, nunc, & usq; in seculũ.",
+    "editorial_heading": "Corollarium: om musiken",
+    "translation": "När jag nu ska lägga sista handen vid detta prov, som tillfällets lag har hållit kort, fogar jag i slutskriftens ställe till denna krona. Att musiken, denna ljuvaste styresman över sinnena, är av utomordentlig nytta och behag framgår redan av att den tränger in i själarnas inre och sätter själva affekterna i rörelse. Den förmår nämligen mycket när det gäller att lindra sorg, mildra seder och både stilla och väcka sinnets rörelser, och inte mindre att få oss att glömma mödor, hålla sinnets bekymmer och sorg borta och vederkvicka en uttröttad natur.\n\nÄnda från världens vagga har den genom många århundraden brukats för att prisa det högsta väsendets ära och besjunga Guds verk och välgärningar. Hjältar och män berömda för fromhet och dygder har av kärlek till dess rika mångfald underhållit ett stort antal musiker till betydande kostnad. Än mer: de heligaste andar, som natt och dag uppvaktar det gudomliga majestätet, gläder sig åt den fria musiken, och all samklang som träffar öronen med ljuv melodi är dem högst välkommen, i synnerhet när den är förenad med en from glädjes känsla. Den ska fortsätta genom ändlösa tider, så länge de saligas kör inte upphör att sjunga lov till alltings högste styresman. Men nu handen från tavlan!\n\nVälsignat vare Herrens namn, från nu och till evig tid.",
+    "commentary": [
+      "M1668-COR-K01",
+      "M1668-COR-K02"
+    ],
+    "open_questions": [],
+    "arguments": [
+      "M1668-COR-A01"
+    ],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "M1668-GR1",
+    "section": "Lyckönskan av Petrus Bång",
+    "kind": "title",
+    "facsimile_pages": [
+      "p011"
+    ],
+    "printed_pages": [],
+    "source_reading": "Præstantissimo Candidato\nGEORGIO Prytz/ pro gradu disputaturo,\nAffectus moderari, prudentiæ civilis pars est haud postrema. Doctè Tu illorum naturam explicas ornatissime PREu TZI: Fecerimus\nigitur operæ pretium, si prævia singularum circumstantiarum, consultatione debita, illos jam constringere, jam laxare, didicerimus\nac meminerimus. Vale.\nL. Mq; scripsi\nPETRUS Bång D. & Prof.",
+    "editorial_heading": "Lyckönskan av Petrus Bång",
+    "translation": "Till den utmärkte kandidaten Georg Prytz, som ska disputera för graden\n\nAtt behärska affekterna är inte den ringaste delen av den medborgerliga klokheten. Lärt förklarar du deras natur, högt värderade Prytz. Vi har därför gjort något som lönar mödan om vi, efter att först ha rådgjort som sig bör om varje omständighet, lär oss och minns att än hålla dem hårt, än släppa efter. Lev väl.\n\nI hast skrivet av Petrus Bång, doktor och professor.",
+    "commentary": [],
+    "open_questions": [
+      "M1668-GR1-Q01"
+    ],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "M1668-GR2",
+    "section": "Gratulationsdikt av Mårten Miltopaeus",
+    "kind": "verse",
+    "facsimile_pages": [
+      "p011",
+      "p012"
+    ],
+    "printed_pages": [],
+    "source_reading": "Humanissimo JUVENI\nDN. GEORGIO Prytz/ Philosophiæ Candidato doctiss.\nPatriota & amico honorando, felices studiorum progressus merito gratulari volui:\nAlciden memorant factis insignibus olim\nIllustrem veteres Hellados historiæ.\nAffectus rexisse suos sapienter, honesti\n\nLegibus & justi; viribus Herculeis\nNon erit inferius. Quos si correxeris, Hydram\nMultiplici monstrum conficies capite.\nHinc amor, inde furor, dolor, indignatio, falsa\nGaudia, spes vanæ, tristitia, invidià,\n\nPerturbant hominum mentes: Si fræna relaxes\nVictus eris: ratio & sensibus obruitur.\nPugna frequens: ne sit nobis victoria rara\n\nProderit affectus noscere, corrigere.\nHæc tibi digna fuit, victrici fronde decore,\nDiscursus PRTZI, materies sophici.\nRectè agis: applausu probat hoc studiosa juventus;\nEt tibi nobiscum mitia fata vovet.\nSymphonicis assvete choris, rationis & illam\nHarmoniam sensus perficis atq; doces.\nSic tibi Castalias lauros, exculta coronam\nDat sophia in terris, inter & astra Deus.\nLicet occupatus, animo tamen lubenti,\nMARTINUS MILTOPÆUS E. P.P.",
+    "editorial_heading": "Gratulationsdikt av Mårten Miltopaeus",
+    "translation": "Till den högst bildade ynglingen herr Georg Prytz, mycket lärd filosofie kandidat, sin ärade landsman och vän, ville jag efter förtjänst lyckönska till studiernas goda framgång:\n\nGreklands gamla berättelser minns Alkides,\nfordom lysande genom märkliga bragder.\nAtt visligt ha styrt sina affekter efter det hedervärdas\noch det rättas lagar är inte ringare än Herkules krafter.\nTuktar du dem, fäller du Hydran,\nodjuret med de många huvudena.\nHärifrån kommer kärlek, därifrån raseri, smärta, harm,\nfalska fröjder, fåfänga förhoppningar, sorg och avund\noch upprör människornas sinnen. Släpper du tyglarna\nblir du besegrad, och förnuftet dränks av sinnena.\nStriden är tät; för att segern inte ska bli oss sällsynt\ngagnar det att känna affekterna och tukta dem.\nDetta ämne för en filosofisk avhandling var dig värdigt, Prytz,\ndu som pryds av segerns löv.\nDu gör rätt. Den studerande ungdomen gillar det med bifall\noch önskar tillsammans med oss att ödet ska vara dig milt.\nDu som är van vid samklangens körer fullkomnar och lär ut\nockså förnuftets och sinnenas harmoni.\nSå må den odlade visdomen ge dig Castalias lager på jorden\noch Gud en krona bland stjärnorna.\n\nFastän upptagen, dock med villigt sinne,\nMartinus Miltopaeus, offentlig professor i vältalighet.",
+    "commentary": [
+      "M1668-GR2-K01"
+    ],
+    "open_questions": [],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  },
+  {
+    "id": "M1668-GR3",
+    "section": "Gratulationsdikt av Johannes Salmenius",
+    "kind": "verse",
+    "facsimile_pages": [
+      "p012"
+    ],
+    "printed_pages": [],
+    "source_reading": "Affectum Phineus dum non compescuit, ipsum\nVexabant superûm jussu Stymphalia monstra,\nÆternâ justè damnatum lumina nocte;\nAst cum deposuit rabiem, cum fercula lauta\nPræbuit Æsonidis, Zetes Calaisq́ volucrum\nAgmina & harpyias gladio occidêre minaci.\nQueis ergo affectus nimium dominantur acerbi;\nIllos tartareæ sævo clangore volucres\nInfestant, placidi rapiuntq; levamina somni.\nAt tibi, mi Prytzi, non dira nocere Celano,\nOcypeteq; potest, lacerat nec pectus Aëllo,\nId monstrat studij specimen, tua docta Minerva:\nComprobat & Candor multa cum laude canendas.\nErgo tuis faveat cæli Clementia cæptis!\nLonga, precor supplex, concedat stamina vitæ!\nIta Præstantiss. Dn. Candidato, affini & amico suo charissimo, non infucatà mente applaudit,\nJOHANNES SALMENIUS. Phil,Cand.",
+    "editorial_heading": "Gratulationsdikt av Johannes Salmenius",
+    "translation": "Så länge Fineus inte tyglade sin affekt\nplågade honom de stymfaliska vidundren på gudarnas befallning,\noch med rätta dömdes hans ögon till evig natt.\nMen när han lade av sitt raseri och bjöd Aisons son\npå präktiga rätter, fällde Zetes och Kalais\nfåglarnas skaror och harpyjorna med hotande svärd.\nDem som alltför bittra affekter behärskar\nansätter alltså Tartaros fåglar med vilda skrin\noch rövar den stilla sömnens lindring.\nMen dig, min Prytz, kan den hemska Kelaino och Okypete\ninte skada, och Aello sliter inte ditt bröst.\nDet visar detta studieprov, din lärda Minerva,\noch din redlighet bekräftar det, värd att besjungas med mycket beröm.\nMå därför himlens mildhet gynna dina företag!\nMå den, ber jag bönfallande, unna dig livets långa trådar!\n\nSå hyllar med osminkat sinne den utmärkte herr kandidaten, sin mycket kära släkting och vän,\nJohannes Salmenius, filosofie kandidat.",
+    "commentary": [
+      "M1668-GR3-K01"
+    ],
+    "open_questions": [],
+    "arguments": [],
+    "status": "Q0 / Q0 · AI-reviderad"
+  }
+]

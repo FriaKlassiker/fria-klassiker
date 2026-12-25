@@ -1,0 +1,51 @@
+{
+  "work_id": "lagus_1804",
+  "pilot_id": "009",
+  "original_title": "Immanuëlis Kant de tempore doctrina, breviter dilucidata. I. Expositio metaphysica",
+  "title_swedish": "Immanuel Kants lära om tiden, i korthet belyst. I. Metafysisk utredning",
+  "roles_in_swedish": "Anders Johan Lagus, preses; Henrik Arenius, respondent",
+  "date_as_printed": "17 november 1804",
+  "source_file": "09_Lagus_1804_Kant_De_tempore_I.pdf",
+  "source_sha256": "a318fd308eb1b18f35aaacf7079add4af8501199189b9d70c000bcb6e5247a7a",
+  "other_digitization": "Finlands nationalbibliotek / Doria: https://urn.fi/URN:NBN:fi-fd2014-00005602",
+  "source_type": "Originalfaksimil (PDF)",
+  "version": "0.1",
+  "date": "2026-12-24",
+  "transcription_verification": "Q0: två OCR-läsningar jämförda med sidbilderna med AI-stöd; ej slutkorrekturläst",
+  "translation_verification": "Q0: reviderad mot latinet av Claude Opus 5.6; mänsklig slutgranskning återstår",
+  "translation_process": [
+    {
+      "step": "utkast",
+      "model": "gemma3:27b (Ollama)"
+    },
+    {
+      "step": "revision mot latinet, kommentarer och argumentanalys",
+      "model": "Claude Opus 5.6 (Anthropic)"
+    },
+    {
+      "step": "mänsklig slutgranskning",
+      "status": "återstår"
+    }
+  ],
+  "scope": "25 passager, 5518 svenska ord, 32 kommentarer, 35 begrepp, 17 argument",
+  "rights": "Originaltrycket är fritt från upphovsrätt. Transkription, översättning och redaktionella kommentarer publiceras som öppen arbetsutgåva (v0.1, Q0).",
+  "counts": {
+    "passages": 25,
+    "translation_commentaries": 32,
+    "terminology_records": 35,
+    "argument_records": 17,
+    "open_readings": 5,
+    "reading_notes": 37,
+    "swedish_words": 5518,
+    "document_pages": 22
+  },
+  "editorial_conventions": [
+    "Repræsentatio återges med föreställning, intuitio med åskådning, phænomenon med framträdelse, perceptio med varseblivning, sensatio med förnimmelse och intellectus med förstånd.",
+    "Ex anticipatione återges med a priori, Lagus latinska motsvarighet.",
+    "Noternas bokstäver börjar om i trycket. Därför anges sidan i hänvisningen när samma bokstav förekommer två gånger.",
+    "De nio grekiska ställen som var olösta i arbetsbasen är lästa från faksimilen. Trycket saknar de flesta accenter, och de har inte lagts till.",
+    "Textnära översättning, läsutgåva och kommenterad version bygger på samma svenska grundtext.",
+    "Originalets svenska dikter och dedikationer återges med försiktigt moderniserad stavning; den ursprungliga stavningen finns i källtexten.",
+    "Titelbladets preses och respondent redovisas som roller. De avgör inte vem som skrev texten."
+  ]
+}

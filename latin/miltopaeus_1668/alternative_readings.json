@@ -1,0 +1,30 @@
+[
+  {
+    "id": "M1668-INL2-Q01",
+    "passage_id": "M1668-INL2",
+    "anchor": "vinculo pene Vulcanio magis infucata vitia",
+    "issue": "Frasens syntax är oklar. Vulcanus band kan syfta på nätet kring Mars och Venus eller allmänt på en oupplöslig boja, och infucata kan betyda sminkad, färgad eller utsmyckad.",
+    "proposal": "Pröva mot parallellställen i samtida nylatin; översättningen är här provisorisk."
+  },
+  {
+    "id": "M1668-T08-Q01",
+    "passage_id": "M1668-T08",
+    "anchor": "Hic est motus ad bonum",
+    "issue": "Hic (”detta senare”) har tolkats som det närmaste ändamålet i motsats till Ille, det avlägsna. Trycket upprepar inte ordet proximus.",
+    "proposal": "Behåll tolkningen; den följer av ställningen vel Remotus vel Proximus. Ille … Hic."
+  },
+  {
+    "id": "M1668-T12-Q01",
+    "passage_id": "M1668-T12",
+    "anchor": "nullam implicantes pravitatem vel imperfectionem, qui in nobis esse possunt",
+    "issue": "Relativsatsens korrelat är oklart. Den kan syfta på affekter i allmänhet eller på dem som innebär ofullkomlighet. Översättningen har valt det senare, eftersom meningen annars motsäger sig själv.",
+    "proposal": "Pröva mot dogmatiska paralleller om Kristi affekter (propatheiai) i samtida luthersk teologi."
+  },
+  {
+    "id": "M1668-GR1-Q01",
+    "passage_id": "M1668-GR1",
+    "anchor": "L. Mq; scripsi",
+    "issue": "Förkortningen är inte säkert upplöst; ”i hast” är en gissning efter liknande underskriftsformler (lubens meritoque är också möjligt).",
+    "proposal": "Jämför med Bångs andra gratulationer i Åbotryck från 1660-talet."
+  }
+]

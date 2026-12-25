@@ -1,0 +1,42 @@
+Plats	PP-OCRv6 / tidigare läsning	CATMuS	Vald läsning	Anmärkning
+p001_pdf001_S	B.V	B.V	Q. B. V.	Återställer den traditionella akademiska inledningsformeln på titelbladet.
+p001_pdf001_S	NERET	tuciiit	SYNCRETISMO	Avgörande: båda OCR-modellerna förlorade verkets huvudtitelord.
+p001_pdf001_S	Qvon	qyon	QVOD	Återställer korrekt relativpronomen i titelbladets grammatiska sats.
+p001_pdf001_S	Mag. / MESTERTC	mas / tiesteiro	MAG. / MESTERTON	Avgörande: båda modellerna skadade preses namn Mesterton.
+p001_pdf001_S	SuBMITTIT / BORGOA-NTLANDUS.	submiitit / ntlanous	SUBMITTIT / BORGOA-NYLANDUS.	Korrigerar respondentens hemortsbeteckning.
+p001_pdf001_S	Aboëni.	Aboëns.	Aboëns.	Återställer korrekt förkortning för Åbo akademi.
+p002_pdf002_L	Sæ Ræ Mitis / NTLANDRO	mtis / NYLANDRO	S:æ R:æ M:tis / NYLANDRO	Återställer korrekt kunglig titelformel och namnet på biskop Johan Nylander i Borgå.
+p002_pdf002_L	Pusculum / testimoniume	Opusculum / teq stimonium	Opusculum / testimonium	Återställer inledningsordet och eliminerar OCR-skräp vid radavstavning.
+p002_pdf002_L	Cliens	clieus	Cliens	Korrigerar n/u-förväxling i dedikationens underskrift.
+p003_pdf002_R	Kongl. / wid Nhlands / Wahlborne ZERR	pongl / mib splanos / idablbotne eaerr	Kongl. / wid Nylands / Wählborne HERR	Återställer korrekt militär tillhörighet och adlig tilltalstitel för Gustaf Silfwerswahn.
+p003_pdf002_R	Nteligen / at 1 / framhaswa / isran / heͤgachtning	Anteligen / at i / framhafwa / ifran / högachtning	Änteligen / at i / framhafwa / ifrån / högachtning	Eliminerar systematiska frakturfel i den svenska dedikationen.
+p003_pdf002_R	oͤduiukt anhållandes	obuiiuft onbaslonbes	ödwiukt anhållandes	Bevarar verifierad 1750-talstryckform samtidigt som båda OCR-modellernas korrupta strängar rättas.
+p004_pdf003_L	Viro Perquam / Doctisfimo / laud tissimo / ibi / abservantiae	tiro pergam / doflilimo / laudatissimo / Tibi / obseruantiae	Viro Perqvam / Doctissimo / laudatissimo / Tibi / observantiae	Återställer korrekt latin i dedikationen till komminister Andreas Herm. Gylling i Pargas.
+p004_pdf003_L	Hoͤgwalacktad / F Dra / dem et hinner / ester / soͤrmaningar / aͤrkaͤnslosult / uposrar	zogmaladtao / Edra / dem ei hinner / efter / förmaningar / ärkänslofult / upofror	Högwälacktad / Edra / dem ei hinner / efter / förmaningar / ärkänslofult / upofrar	Avgörande: PP-OCRv6 tappade negationen 'ei' -> 'et' och läste f som s i flera centrala ord.
+p004_pdf003_L	behaͤlla / faͤrlaͤna / aͤnskar	behalla / forlana / onskar	behålla / färläna / änskar	Skiljer verifierad tryckform från OCR-fel och ger översättaren säker grund.
+p005_pdf003_R	ooocooooυoocoooooo. / Vi / propolui	o00c0000000cooo000 s l / Qvi / proposui	[prydnadslist avlägsnad] / Qvi / proposui	Tar bort prydnadsbrus och återställer inledningen av § I.
+p005_pdf003_R	eos	ens	eos	Filosofiskt/logiskt avgörande: CATMuS 'ens' (varande) skulle ha förvanskat kretensarexemplet till ett metafysiskt ord.
+p005_pdf003_R	Irenico	frenico	Irenico	Korrigerar egennamn/verktitel som dokumenterar termens första teologiska bruk.
+p005_pdf003_R	fententias / fententiam	sententias / sententiam	sententias / sententiam	Korrigerar återkommande ſ/f-förväxling i nyckeltermen sententia.
+p006_pdf004_L	sintero / fibi / diuerlas / led	sincero / fibt / diuersas / sed	sincero / sibi / diversas / sed	Återställer korrekt adjektiv, pronomen och adversativ konjunktion ('non satis est ... sed').
+p006_pdf004_L	Theodogicum / dispefci	theonogicum / phisosophicum dispesci	Theologicum / philosophicum dispesci	Avgörande: båda OCR-modellerna förvanskade 'Theologicum' i verkets femdelade indelning av synkretism.
+p006_pdf004_L	S11 / Um / vinprio-	§. II. / Cum / vin- prio-	§. II. / Cum / vin- [kustod 'prio-' avlägsnad]	Förhindrar korrupt sammanslagning ('vinprio-') och återställer 'vindicabunt' över sidgränsen.
+p007_pdf004_R	fuir	fuit	fuit	Korrigerar verbform om kardinal Bessarion.
+p007_pdf004_R	eum eum	eum cum	eum cum	Logiskt/grammatiskt avgörande: dubbelt 'eum' förstör satsens konstruktion; 'cum' anger vad Aristoteles sammanjämkas med.
+p008_pdf005_L	praiuit / Profellor / dissenlu / ignorafle / esle / aulus / fuene	praeiuit / professor / dissensu / ignorasle / esse / ausus / fuere	præivit / Professor / dissensu / ignorasse / esse / ausus / fuere	Avgörande: 'ausus est' (vågade hävda) blev 'aulus' i PP-OCRv6; korrigerar Zeisolds tes om Aristoteles och skapelsen.
+p008_pdf005_L	DRæter / cum	Præter / eum	Præter / cum	Återställer början av § IV och kausalkonjunktionen 'cum'.
+p009_pdf005_R	impieratum / afferit	impietatum / assetit	impietatum / asserit	Filosofiskt avgörande: Lipsius påstår ('asserit') att det stoiska ödet inte skiljer sig från försynen; 'afferit' ändrar verbet.
+p009_pdf005_R	conffandam / ecam / lam / fistam	conflandam / eam / iam / sistam	conflandam / eam / Jam / sistam	Återställer pronomen ('eam' = den nya filosofin) och verbet 'in medium sistam'.
+p009_pdf005_R	Nörum	librum	librum	Avgörande: PP-OCRv6 skapade det obegripliga spökordet 'Nörum' i stället för 'librum' (bok).
+p009_pdf005_R	pereurrit / Poflemus adhuc / Gvilhelmi Wistoni nova	percurrit / postemus adiuc / uirtoni poue	percurrit / Possemus adhuc / Gvilhelmi Wistoni nova	Bevarar namnet på William Whiston och korrekt konjunktivform.
+p010_pdf006_L	hæe / senfum / Am / Philolophis / ipiorumqve	haec / sensum / Jam / philotophis / ipsorumque	hæc / sensum / Jam / Philosophis / ipsorumqve	Återställer övergången till § V och korrekt pluralform.
+p010_pdf006_L	atqve	arque	arqve	Dokumenterar originalets tryckform så översättaren vet att 'arqve' betyder 'och' (atqve).
+p011_pdf006_R	DLatonem / Articus / disleruit	Platonem / attieus / disseruit	Platonem / Atticus / disseruit	Avgörande egennamn: båda OCR-modellerna skadade namnet på den antike platonikern Atticus.
+p012_pdf007_L	Boẽtius / le scripturum / uidcantur / seripsit / Huie	Boëtius / se scripturum / uideantur / scripsit / Huic	Boëtius / se scripturum / videantur / scripsit / Huic	Återställer reflexivpronomen 'se' och konjunktiven 'videantur' i Picos tes om Platon och Aristoteles.
+p013_pdf007_R	bumani / fignificare	humani / significare	humani / significare	Rättar PP-OCRv6:s 'bumani' i det kursiverade citatet om det mänskliga intellektets skärpa.
+p014_pdf008_L	infitam / esle / asleruit / diffensio / cateræ / fententia / senfisset	rebusinfitam / esse / asseruit / dissensio / caeterae / sententia / sensisset	insitam / esse / asseruit / dissensio / cæteræ / sententia / sensisset	Korrigerar nyckeltermer i kritiken av Fox Morzillos sammanjämkning av Platon och Aristoteles.
+p014_pdf008_L	C.VIII. / Nter / arbe erudito	§. VIII. / inter / orbe crudito	§. VIII. / Inter / orbe erudito	Avgörande: båda OCR-modellerna hade fel på varsitt ord i uttrycket 'in orbe erudito' (den lärda världen).
+p015_pdf008_R	fecisle / (um Aristotele / lane	fecisse / cum Aristotele / sane	fecisse / cum Aristotele / sane	Korrigerar trasig preposition '(um' -> 'cum' och 'lane' -> 'sane'.
+p015_pdf008_R	Recte“ / hæc' / partialis' / male' / bonumc / tanc / ovume / depra o / Graviorisc	Recte / haect / partialis / malet / bonumt / tan / ovum / depra / grauiorist	Recte / hæc / partialis / male / bonum / tan-tum / ovum / depra-vaverunt / Gravioris	Systematiskt avgörande: förklarar och rensar 11 ordskador i Bajerus-citatet och nästföljande mening.
+p016_pdf009_S	Philolophia / 5IX. / defuis. se.	philosophia / six ux / defuiste	Philosophia / §. IX. / defuisse.	Avgörande: båda OCR-modellerna förlorade slutparagrafens rubrik § IX.
+p016_pdf009_S	Philosopborum / 8 / sine / contreversiis / triumpbabit / cam contendere	Philosophorum / & / fine / controuersiis / triumphabit / eam contenatre	Philosophorum / & / sine / controversiis / triumphabit / eam contendere	Logiskt avgörande: CATMuS 'fine impedimentis' vänder 'utan hinder' till 'med slut på hinder'; båda OCR-modellerna skadade slutfrasen 'ad eam contendere'.

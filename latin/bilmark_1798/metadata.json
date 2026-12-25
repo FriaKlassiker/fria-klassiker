@@ -1,0 +1,50 @@
+{
+  "work_id": "bilmark_1798",
+  "pilot_id": "010",
+  "original_title": "Dissertatio academica de collisione inter honestum & utilitatem publicam",
+  "title_swedish": "Akademisk avhandling om konflikten mellan det moraliskt rätta och den allmänna nyttan",
+  "roles_in_swedish": "Johan Bilmark, preses; Abraham Liljenstrand, respondent",
+  "date_as_printed": "12 april 1798",
+  "source_file": "11_Bilmark_1798_Honestum_utilitas_publica.pdf",
+  "source_sha256": "fadbfaf36b44ea9d6c4d284f3c16826dd50f69681dfbde041572317b63fcd641",
+  "other_digitization": "Filosofia.fi: https://filosofia.fi/sv/arkisto/de-collisione-inter-honestum-utilitatem-publicam",
+  "source_type": "Originalfaksimil (PDF)",
+  "version": "0.1",
+  "date": "2026-12-24",
+  "transcription_verification": "Q0: två OCR-läsningar jämförda med sidbilderna med AI-stöd; ej slutkorrekturläst",
+  "translation_verification": "Q0: reviderad mot latinet av Claude Opus 5.6; mänsklig slutgranskning återstår",
+  "translation_process": [
+    {
+      "step": "utkast",
+      "model": "gemma3:27b (Ollama)"
+    },
+    {
+      "step": "revision mot latinet, kommentarer och argumentanalys",
+      "model": "Claude Opus 5.6 (Anthropic)"
+    },
+    {
+      "step": "mänsklig slutgranskning",
+      "status": "återstår"
+    }
+  ],
+  "scope": "18 passager, 3284 svenska ord, 25 kommentarer, 28 begrepp, 14 argument",
+  "rights": "Originaltrycket är fritt från upphovsrätt. Transkription, översättning och redaktionella kommentarer publiceras som öppen arbetsutgåva (v0.1, Q0).",
+  "counts": {
+    "passages": 18,
+    "translation_commentaries": 25,
+    "terminology_records": 28,
+    "argument_records": 14,
+    "open_readings": 2,
+    "reading_notes": 25,
+    "swedish_words": 3284,
+    "document_pages": 15
+  },
+  "editorial_conventions": [
+    "Honestum återges genomgående med det moraliskt rätta, utilitas publica med den allmänna nyttan.",
+    "Collisio återges med kollision i den tekniska diskussionen och med konflikt i titeln.",
+    "Lex Naturalis återges med naturlag i moralisk mening, Ratio Status med statsräson, motiva med bevekelsegrunder.",
+    "Textnära översättning, läsutgåva och kommenterad version bygger på samma svenska grundtext.",
+    "Originalets svenska dikter och dedikationer återges med försiktigt moderniserad stavning; den ursprungliga stavningen finns i källtexten.",
+    "Titelbladets preses och respondent redovisas som roller. De avgör inte vem som skrev texten."
+  ]
+}

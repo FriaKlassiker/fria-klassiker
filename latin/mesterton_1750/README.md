@@ -1,0 +1,26 @@
+# Akademiskt prov om filosofisk synkretism
+
+Fria klassiker, pilot 008, arbetsversion 0.1. Karl Mesterton, preses; Karl Jerfvelin, respondent. 16 juni 1750.
+
+*Specimen academicum de syncretismo philosophico*
+
+## Innehåll
+
+- `kalla/`: originalfaksimilen (L0).
+- `latin_diplomatic.txt`: radtrogen OCR-läsning, ej korrekturläst (L1).
+- `latin_normalized.txt` och `latin_normalized_index.json`: normaliserad lästext per passage (L2).
+- `svenska_textnara.md`, `svenska_lasutgava.md`, `svenska_kommenterad.md`: svensk text (L3–L4) och kommenterad utgåva.
+- `Mesterton_Jerfvelin_1750_kommenterad_oversattning_v0.1.docx` och `.pdf`: samma innehåll som läsbart dokument (17 sidor).
+- `passage_alignment.json`: latin och svenska passage för passage.
+- `terminology.json`, `translation_commentary.json`, `alternative_readings.json`, `philosophical_arguments.json`.
+- `transkription/`: arbetsbas och OCR-jämförelse.
+- `redaktionellt/`: läsnoter, sidkarta, argument och begrepp, läsrättelser samt det ursprungliga Gemma-utkastet.
+- `metadata.json` och `review_log.json`: proveniens och granskningsstatus.
+
+## Omfattning
+
+18 passager, 3805 svenska ord, 28 kommentarer, 29 begrepp, 8 argument och 3 öppna frågor.
+
+## Status
+
+Arbetsutgåva (Q0). Utkast av Gemma 3 27B, reviderat mot latinet av Claude Opus 5.6. Mänsklig slutgranskning återstår. Annat digitaliserat exemplar: Finlands nationalbibliotek / Doria: https://urn.fi/URN:NBN:fi-fd2014-00004606

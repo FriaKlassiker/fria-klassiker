@@ -1,0 +1,214 @@
+[
+  {
+    "id": "L1804-P01-A01",
+    "passage_id": "L1804-P01",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Materian är föränderlig och formen oföränderlig.",
+    "premises": [
+      "Det givna innehållet kan öka och minska medan föremålet förblir detsamma.",
+      "Formen åtföljer nödvändigt varje åskådning."
+    ],
+    "conclusion": "Formen utgår från sinnet, inte från föremålen.",
+    "assessment": "Exemplet med seglaren visar att innehållet växlar. Att formen kommer från sinnet följer bara om det som är nödvändigt inte kan komma från föremålen, en premiss som förutsätts."
+  },
+  {
+    "id": "L1804-P02-A01",
+    "passage_id": "L1804-P02",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Tiden är form för alla framträdelser, även yttre.",
+    "premises": [
+      "Tiden är det inre sinnets form.",
+      "Varje föreställning, även om yttre ting, är en förändring i oss.",
+      "Förändringar i oss är föremål för det inre sinnet."
+    ],
+    "conclusion": "Yttre framträdelser föreställs medelbart i tiden.",
+    "assessment": "Följer Kant nära. Steget från att föreställningen är i tiden till att det föreställda är det är den klassiskt omdiskuterade punkten."
+  },
+  {
+    "id": "L1804-P03-A01",
+    "passage_id": "L1804-P03",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Tidens nödvändighet är inte psykologiskt tvång.",
+    "premises": [
+      "Vi varseblir ofta utan att tänka på tiden.",
+      "Ändå kan ingen föreställa sig att tiden inte finns eller är omvänd."
+    ],
+    "conclusion": "Nödvändigheten gäller vad som kan föreställas, inte vad som faktiskt åtföljer varje tanke.",
+    "assessment": "En viktig distinktion mot Feder. Likställandet med den runda triangeln är tveksamt: en rund triangel är en begreppslig motsägelse, medan tidens frånvaro enligt Kant är omöjlig att åskåda men inte självmotsägande."
+  },
+  {
+    "id": "L1804-P04-A01",
+    "passage_id": "L1804-P04",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Tiden är en ren föreställning, varken egenskap hos tingen eller relation mellan dem.",
+    "premises": [
+      "Alla ting kan tänkas bort, men inte tiden.",
+      "Det som hör till tingen eller deras relationer försvinner när tingen tänks bort."
+    ],
+    "conclusion": "Tiden hör till föreställningen och är oberoende av varseblivning.",
+    "assessment": "Argumentet visar i bästa fall att tidsföreställningen inte är hämtad från tingen. Att tiden därför inte också kan tillhöra tingen är den lucka som senare kallats Trendelenburgs försummade alternativ."
+  },
+  {
+    "id": "L1804-P05-A01",
+    "passage_id": "L1804-P05",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Föreställningen om oändlig tid kan inte bildas genom att gränser tas bort.",
+    "premises": [
+      "Att ta bort en gräns förutsätter att man föreställer sig något bortom den.",
+      "Detta bortom är redan oändlig tid."
+    ],
+    "conclusion": "Den oändliga tiden är en ren åskådning a priori.",
+    "assessment": "Samma struktur som Descartes argument om det oändliga i tredje meditationen. En empirist svarar att obegränsad upprepning av ett steg räcker för idén om det obegränsade (Locke II.17)."
+  },
+  {
+    "id": "L1804-P06-A01",
+    "passage_id": "L1804-P06",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Tiden består inte av enkla delar.",
+    "premises": [
+      "Varje del av tiden ligger mellan två gränser.",
+      "Det som ligger mellan gränser är själv en tid och kan delas."
+    ],
+    "conclusion": "Det finns ingen minsta tidsdel.",
+    "assessment": "Giltigt om tidens kontinuitet är given. Kontinuiteten hävdas som klar a priori och bevisas inte, men not m hänvisar till Aristoteles bevis utifrån rörelsen."
+  },
+  {
+    "id": "L1804-P07-A01",
+    "passage_id": "L1804-P07",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Tiden kan inte bestå av Eberhards enkla element.",
+    "premises": [
+      "Enkla föreställningar i tiden måste vara ögonblickliga.",
+      "Ögonblick är gränser, och ingenting kan sättas samman av gränser.",
+      "Det som består av enkla delar är inte delbart i oändlighet, men tiden är det."
+    ],
+    "conclusion": "Tiden är inte sammansatt av enkla element.",
+    "assessment": "Två oberoende argument. Med dagens mängdlära kan ett kontinuum förstås som en mängd av punkter, så satsen att inget kan sättas samman av punkter gäller ändlig sammansättning, inte varje form av den."
+  },
+  {
+    "id": "L1804-P08-A01",
+    "passage_id": "L1804-P08",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Tiden är en åskådning, inte ett allmänt begrepp.",
+    "premises": [
+      "Ett allmänt begrepp gäller flera föremål genom gemensamma kännetecken.",
+      "Det finns bara en tid, och ”tider” är delar av den.",
+      "Delar av tiden kan inte tänkas utanför den."
+    ],
+    "conclusion": "Föreställningen om tiden är föreställningen om något individuellt, det vill säga åskådning.",
+    "assessment": "Kants fjärde tidsargument (B 47). Att det bara finns en tid är den avgörande premissen; den försvaras genom vad fantasin inte förmår."
+  },
+  {
+    "id": "L1804-P09-A01",
+    "passage_id": "L1804-P09",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "I fråga om tiden föregår helheten delarna.",
+    "premises": [
+      "I sammansatta ting föregår föreställningen om delarna helheten.",
+      "Tidens delar uppstår bara genom att gränser sätts i den enda tiden."
+    ],
+    "conclusion": "Föreställningen om hela tiden är ursprunglig och är alltså inte sammansatt ur begrepp.",
+    "assessment": "Tar upp Kants argument från B 48. Elefanten visar kontrasten men är tveksam som psykologi: man kan se en helhetsgestalt före delarna."
+  },
+  {
+    "id": "L1804-P10-A01",
+    "passage_id": "L1804-P10",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Lockes härledning av tiden är cirkulär.",
+    "premises": [
+      "Varaktighet kan bara föreställas som övergång från ett tidsögonblick till ett annat.",
+      "Idéernas följd är en följd i tiden."
+    ],
+    "conclusion": "Tidsföreställningen kan inte härledas ur varaktighet eller följd.",
+    "assessment": "Argumentet träffar en definition av tiden genom följd. Det är mindre klart att det träffar en psykologisk teori om hur vi förvärvar tidsbegreppet."
+  },
+  {
+    "id": "L1804-P11-A01",
+    "passage_id": "L1804-P11",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Tiden är inte härledd ur samtidighet och följd.",
+    "premises": [
+      "Samtidigt är det som är i samma tid.",
+      "Efter varandra är det som är i olika tider."
+    ],
+    "conclusion": "Begreppen förutsätter tiden och kan inte grundlägga den.",
+    "assessment": "Kants första tidsargument (B 46). Det visar begreppslig prioritet; att tiden därför är en subjektiv form är ett ytterligare steg."
+  },
+  {
+    "id": "L1804-P11-A02",
+    "passage_id": "L1804-P11",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Förändring är möjlig bara genom tiden.",
+    "premises": [
+      "Förändring är att samma ting har oförenliga bestämningar.",
+      "Det är motsägelsefullt utom om de följer på varandra."
+    ],
+    "conclusion": "Utan tid a priori är förändring och rörelse obegripliga.",
+    "assessment": "Löser Zenons typ av motsägelse genom att tidsindexera predikaten. Tidens aprioritet följer om begreppet följd inte själv kan vinnas empiriskt."
+  },
+  {
+    "id": "L1804-P12-A01",
+    "passage_id": "L1804-P12",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Leibniz definition av tiden är cirkulär.",
+    "premises": [
+      "Tiden definieras genom ordning, följd och serie.",
+      "Följd kan utan tid också betyda rang eller läge.",
+      "Den avsedda följden är just den tidsliga."
+    ],
+    "conclusion": "Definitionen förutsätter det som ska definieras.",
+    "assessment": "Skarpt formulerat genom exemplet med kejsarna. En leibnizian kan svara att den tidsliga ordningen ska förklaras genom grund och följd, inte genom tid."
+  },
+  {
+    "id": "L1804-P13-A01",
+    "passage_id": "L1804-P13",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Tiden är sinnlighetens rena form a priori.",
+    "premises": [
+      "Föreställningen om tiden föregår varje varseblivning.",
+      "Det som föregår varseblivningen kan inte vara dess materia.",
+      "Föreställningen är en åskådning, inte ett begrepp."
+    ],
+    "conclusion": "Tiden är en ren inre åskådningsform och har sitt ursprung i vår förmåga att åskåda.",
+    "assessment": "Sammanfattar P02–P12. Slutsatsen att tiden bara är subjektiv vilar på att den varken är egenskap, relation eller självständigt ting (P04, not i) och delar den luckan."
+  },
+  {
+    "id": "L1804-Na-A01",
+    "passage_id": "L1804-Na",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Förnimmelsens tvång talar mot Fichtes idealism.",
+    "premises": [
+      "Förnimmelser uppstår oberoende av vårt godtycke, till exempel kanondånet.",
+      "En egen handling borde stå under vår makt.",
+      "Att kalla handlingen stelnad förklarar inte tvånget."
+    ],
+    "conclusion": "Till grund för framträdelserna ligger något utanför sinnet.",
+    "assessment": "Argumentet liknar Fichtekritikens ”tinget i sig”. Det slår fast en okänd grund men säger att den inte kan utforskas. Därmed möter det Jacobis invändning att orsaksbegreppet används utanför erfarenheten."
+  },
+  {
+    "id": "L1804-Ng-A01",
+    "passage_id": "L1804-Ng",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "Kants tid är inte Leibniz.",
+    "premises": [
+      "Ordning är enligt Leibniz ett förståndsbegrepp.",
+      "Förståndsbegrepp består även utan sinnlighet.",
+      "Enligt Kant försvinner tiden med sinnligheten."
+    ],
+    "conclusion": "Platner har fel om att teorierna liknar varandra.",
+    "assessment": "Ett tydligt test för att skilja teorierna åt: frågan om vad som återstår om sinnligheten tas bort."
+  },
+  {
+    "id": "L1804-Nh-A01",
+    "passage_id": "L1804-Nh",
+    "status": "Redaktionell rekonstruktion; inte del av originalet",
+    "summary": "A priori betyder inte medfött före all erfarenhet.",
+    "premises": [
+      "Utan förnimmelse får vi inga föreställningar alls.",
+      "Med förnimmelsen får vi också föreställningar som inte kommer ur den.",
+      "Dessa har sin grund i föreställningsförmågan."
+    ],
+    "conclusion": "A priori anger föreställningens grund och möjlighet, inte att den uppstår tidigare.",
+    "assessment": "Kiesewetter avvärjer den psykologiska läsningen (medfödda idéer) och stödjer P03. Citatet är Lagus valda svar på hur tidens aprioritet ska förstås."
+  }
+]

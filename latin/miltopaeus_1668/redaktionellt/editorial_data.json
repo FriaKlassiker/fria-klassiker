@@ -1,0 +1,23 @@
+{
+  "pilot_id": "006",
+  "title_swedish": "Om affekterna i allmänhet",
+  "title_latin": "Dissertatio philosophica de affectibus in genere",
+  "roles": "Mårten Miltopaeus, preses; Georg Prytz, respondent",
+  "date_printed": "2 maj 1668",
+  "date_edition": "2026-12-24",
+  "introduction": [
+    "Avhandlingen är en kort lärobok i affektlära i sexton teser. Den definierar affekten som en påverkan i den sinnliga själen, väckt av att ett föremål uppfattas som gott eller ont (tes II), och placerar den i begärsförmågan och hjärtat snarare än i förnuftet (V–VI).",
+    "Huvudmotståndaren är stoikerna. Mot dem hävdas att affekter i sig är naturligt goda och moraliskt indifferenta (X), att också den vise och Kristus har haft affekter (XI–XII) och att djuren har dem (XIII). Temperamentet ger en böjelse men inget tvång (XIV), och affekterna kan besegra men inte tvinga viljan (XV).",
+    "Slutet om musikens makt över affekterna följs av tre lyckönskningar, varav en av preses.",
+    "Underlaget är originalfaksimilen och en latinsk arbetsbas som bygger på två oberoende OCR-läsningar, jämförda med sidbilderna. Ett första svenskt utkast gjordes med Gemma 3 27B. Det innehöll utelämnade och omkastade satser, och texten har därför reviderats i grunden mot latinet, mening för mening, av Claude Opus 5.6 (Anthropic). Utkastet är bevarat oförändrat i mappen redaktionellt/gemma_utkast.",
+    "Kommentarer, argumentanalyser och rubriker är redaktionella tillägg av samma modell. Uppgifter om andra författare i kommentarerna är inte kollationerade mot de citerade verken. Mänsklig slutgranskning återstår."
+  ],
+  "conventions": [
+    "Affectus återges med affekt, passio med påverkan, actio med verksamhet och appetitus sensitivus med den sinnliga begärsförmågan.",
+    "Subjectum återges med bärare, eftersom det moderna subjektet vilseleder.",
+    "Tidens fysiologi (livsandar, kroppsvätskor, temperament) och klimatlärans folkslagsbeskrivningar återges som textens egna påståenden.",
+    "Textnära översättning, läsutgåva och kommenterad version bygger på samma svenska grundtext.",
+    "Originalets svenska dikter och dedikationer återges med försiktigt moderniserad stavning; den ursprungliga stavningen finns i källtexten.",
+    "Titelbladets preses och respondent redovisas som roller. De avgör inte vem som skrev texten."
+  ]
+}
