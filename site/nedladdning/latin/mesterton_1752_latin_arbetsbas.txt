@@ -1,0 +1,139 @@
+ARBETSBAS FÖR ÖVERSÄTTNING, v0.1, 2026-12-21
+Verk: Mesterton / Sven M. Algeér, De utilitate et necessitate metaphysicæ, pars prior, Åbo 1752.
+Status: preliminär AI-granskad lästext från faksimil. Inte en färdig diplomatisk eller textkritisk utgåva.
+Källor: titelbild p001_pdf001_S; fulla originaluppslag p002.jpg–p006.jpg samt slutsida p007.jpg; vid behov återfogade högupplösta bildpar. De ursprungliga PP-OCR-filerna täcker endast p001–p009. Äldre raw_transcript.json har betydande textförvanskningar och används inte som bas för de saknade sidorna.
+Normalisering: långt s återges s, vanliga radslutsavstavningar sammanförs, radbrytningar inom stycken avlägsnas. Æ/æ och & behålls. Sidövergång i ett ord visas med bindestreck och ska sammanfogas vid översättning. Kustoder och arksignaturer återges inte som löptext. Originalnoter har unika redaktionella ID även när trycket återanvänder notbokstav. Markörer inom hakparentes är redaktionella och ska inte översättas som originaltext.
+
+[PAGE p001_pdf001_S | titelblad]
+[BLOCK M-TITEL | latin]
+B. C. D.
+DISSERTATIO PHILOSOPHICA, DE UTILITATE ET NECESSITATE METAPHYSICÆ, CUJUS PARTEM PRIOREM, Divina adspirante gratia Et Consentiente Ampliss. Facult. Philosoph. in Reg. Acad. Aboënsi, Sub PRÆSIDIO MAXIME REVER. atque AMPLISSIMI VIRI, Dn. Mag. CAROLI MESTERTON, Log. & Metaph. PROFESS. Reg. & Ord. Publico bonorum examini submittit SVEN M. ALGEÉR, SMOLANDUS. In Audit. Acad. Majori S. D. V. Die XXVIII. Mart. MDCCLII. Horis ante meridiem solitis. ABOÆ, impressit DIRECT. & Typogr. Reg. Magn. Duc. Finland. JACOB. MERCKELL.
+
+[PAGE p002_pdf002_L | onumrerad latinsk dedikation, början]
+[BLOCK M-DED-LAT-1 | latin]
+VIRO Admodum Reverendo atque Præclarissimo,
+Dn. Mag. ANDREÆ ROGBERG,
+Ecclesiæ, quæ in Åsheda colligitur PASTORI Vigilantissimo,
+Sincero animi adfectu jugiter Venerando.
+
+VIRO Plurimum Reverendo atque Præclarissimo,
+Dn. Mag. JOHANNI ROGBERG,
+Regii Gymnasii, quod Wexioniæ floret ADJUNCTO Dexterrimo, ut olim PRÆCEPTORI Fidelissimo;
+Ita nunc PROMOTORI Benignissimo,
+Quovis observantiæ cultu suspiciendo.
+
+Plurimum Reverendo & Doctissimo VIRO,
+Dn. CAROLO AGERTHIN,
+COMMINISTRO in Åsheda, Meritissimo,
+FAUTORI & BENEFACTORI singulari,
+Multis nominibus semper venerando.
+
+Omnes ferme scientias a quibusdam gentibus nullo non tempore dispari modo excultas & magni æstimatas; contra vero ab aliis quasi exstinctas, vel saltem depravatas & despectui habitas esse, nemo, qui, vel a limine disciplinas salutaverit, dubitat: id quod etiam de Scientia Metaphysica, quæ usque a tempore Aristotelis sinistris obnoxia fuit judiciis, nec adhuc a calumniis omnino libera esse videtur. Quapropter mihi forsan audaciæ verti posset, qui tam mutilis verbis conari ausus
+
+[PAGE p003_pdf002_R | latinsk dedikation, fortsättning]
+[BLOCK M-DED-LAT-2 | latin, samma mening fortsätter]
+sim, aliquid de Necessitate Metaphysices, ejusque Utilitate, quam omnibus reliquis illa adfert scientiis, ostendere. Hoc in caussa fuit, cur diu dubius hæsi an tale meum conamen, sine opprobrio notum facere, & magis, an opusculum hoc levidense Nominibus Vestris adscribere auderem. Cum autem nonnulla tantummodo illorum beneficiorum, quæ, sicut a teneris annis ad hunc usque diem in me collata sunt; ita & innumera, perpenderem, animum meum faciebat audaculum benevolentia Vestra, quæ in illo tam altas egit radices, ut eidem eradicandæ nullum par sit tempus. Optatus itaque mihi elucescit dies, quo occasio gratissimi & venerabundi erga Vos animi munusculo hocce publice declarandi, sese obtulit; quod tamen, ut palam fatear, ne vel unico præstitorum beneficiorum, neque voto meo respondet. Sed cum nullum majus & melius specimen gratæ mentis edere valeam, spero & humillimus oro, ut Vos, tanquam æquissimi Censores hoc serena fronte excipiatis, meque in posterum benigno adfectu amplecti haud dedignemini, quo adflicta mea fortuna asylum quoddam inveniat. Pro perenni Vestra incolumitate vota ad Supremum Numen fundere calidissima nunquam intermittam. Summa animi veneratione ad cineres usque permansurus
+
+Admodum atque Plurimum Reverendorum Nominum VESTRORUM,
+cultor humillimus, observantissimus
+SVEN ALGEÉR.
+
+[PAGE p004_pdf003_L | tysk dedikation]
+[BLOCK M-DED-DE | tyska; preliminär läsning]
+Dem Großachtbaren Kauffman,
+In der berühmten See- und Handels-Stadt ÅBO,
+Herrn JACOB BREMER,
+Seinem Hochgeschätzten Gönner.
+
+Mich verpflichten viele Ursachen, Ew. Großachtbaren diesen meinen ersten Academischen Entwurff des Nutzes und der Nothwändigkeit der Metaphysique in übrigen Wissenschafften zu zueignen; insonderheit erfordert solches, die Beobachtung meiner schuldigkeit, die mit aufrichtigem Ausdruck meiner estime, gegen Ew. Großachtbaren Person immer begleitet und verknüpffet ist. Nun weil sich viele Leute finden, deren einige so viel von der Metaphysique machen, daß sie darbey eine Bigoterie zu begehen scheinen; andere wiederum so gestaltet sind, daß sie auch das gantze Metaphysische Studium als dem Menschlichem Geschlechte sehr verderblich auszuschreyen kein bedencken tragen; also da ich in jetziger Abhandlung dessen wahren Nutzen und desselben vernünfftigen Gebrauch darzuthun mir vorgenommen habe; so hoffe zu gleicher Zeit Ew. Großachtbaren belieben dieses mein unternehmen gütigst zu billigen. Eine gründliche Erkäntnis der Wissenschafften wird in der Metaphysique als in ihrem ersten Stofft [OSÄKER M-D04-01: läsningen Stofft behöver en andra kontroll] eingehalten; und die allgemeine Begriffe der Dinge, die im gemeinem leben oder sonsten nur unausführlich und undeutlich uns vorkommen, werden ebenfals in derselben aus den richtigen Gründen am deutlichsten erkläret. Dieses ist die Bewandtnis meines Vorhabens; ausser diesem aber sind Ew. Großachtbaren mir erzeigte große Güte und Wohlthaten die kräftigste Bewegungs-Gründe geworden, warum ich zu bezeigung meines danckbahren Gemüths habe Ew. Großachtbaren dieses Werck dediciren, und um fernerhin in Ew. Großachtbaren geneigtes andencken empfohlen zu seyn, Ew. Großachtbaren und derselben lieben Angehörigen alles ersprießliches Leibes und Seelen Heil, samt prosperité anwünschen wollen. Verbleibe mit meiner Hochachtung
+
+Wohlverdienter Gönner,
+Dero
+ergebenster Diener,
+SVEN ALGEÉR.
+
+[PAGE p005_pdf003_R | tryckt s. 1]
+[BLOCK M-I-A | § I, latin]
+I. N. J.
+§. I.
+Nullum omnino scientiarum genus est, cujus prima principia ex philosophiæ primæ fontibus non sunt petenda. Interim tamen, si aliqua philosophiæ pars laceretur, Metaphysica sane erit, a plerisque stultitia, Doctorumque umbraticorum quisquiliæ dicta. A Metaphysica commendari inquit Ill. PUFFENDORFFIUS [NOT M-N01], valde pedanticam laudem esse, & cum eloquentiæ tam in ecclesia, quam republica maximus sit splendor, exquisitissimam Metaphysices scientiam nihil esse, nisi umbram & pulverem. Tenebrarum Reginam pessimam appellavit CHRISTIANUS THOMASIUS Metaphysicam [NOT M-N02]. Atque id genus alii perplurimi Metaphysico Mastiges contra Metaphysicam quam argutissime declamarunt. Insignem laudem ingenii adquisivisse sibi persvasum habebant, qui in jocum ludibriumque vertere eandem, licet persæpe inepte satis poterant.
+
+[ORIGINALNOT M-N01 | tryckt (a)] In comment. super invenusto veneris Lipsiæ pullo. [OSÄKER M-N01-TITEL: återgivning av den förkortade titeln, ingen bibliografisk upplösning fastställd.]
+[ORIGINALNOT M-N02 | tryckt (b)] In Ausübung der Logic.
+
+[PAGE p006_pdf004_L | tryckt s. 2]
+[BLOCK M-I-B | § I fortsätter]
+[CITAT: Gottsched, inquit infogat i originalets citat]
+Quid quæso, Metaphysica nostra abjectius, vilius inanius visum est multis non infimi subsellii viris, inquit Cel. GOTTSCHEDIUS [NOT M-N03], adeo ut in proverbium abierit quisquilias Metaphysicas esse, quicquid ab usu vitæ remotum videretur, quicquid a sensibus quodam modo alienum, quicquid tandem abstractius paulo esset illo cognitionis genere quod vulgus eruditorum sequi svevit. Umbraticas vero nugas tota agitare credita est scientia nostra, eaque propter digna multis habita, quæ, ex eruditionis circulo proscriberetur penitus, nunquam in academias nostras reducenda.
+[CITAT SLUT]
+Sed notum est, quod judicium ex insufficiente caussæ cognitione profectum caussæ bonitatem atque justitiam non tollat: ergo nec modo allegata judicia Metaphysicæ obesse, vel infamiam conciliare possunt, utpote contra illam non satis auditam lata. Unde quando decreta illa ab adversariis nimis morose urgentur, potest Metaphysica pro tuenda innocentia sua a judicibus male informatis ad judices melius informandos provocare.
+
+[BLOCK M-II-A | § II börjar]
+§. II.
+Si placeret in caussas inquirere, propter quas, tam abjecte de Metaphysica judicant, tantoque in illam odio feruntur permulti, intelligeremus, plurimos imprimis ex hac caussa in hanc adduci senten-
+
+[ORIGINALNOT M-N03 | tryckt (c)] In Oratione pro utilitate & necessitate Metaphysicæ in contemtores ejus p. 7.
+
+[PAGE p007_pdf004_R | tryckt s. 3]
+[BLOCK M-II-B | § II fortsätter; senten- + tiam = sententiam]
+tiam & ad hoc inflammari odium, quia præcepta Metaphysicorum non satis sibi cognita atque perspecta habent. Hoc assertum exemplo suo satis superque comprobat Polyhistor REIMMANNUS [NOT M-N04]. Primum offendit Cel. Virum, quod Metaphysica docet, dari ens, quod sua latitudine ipsum Ens infinitum sub se comprehendit; item dari aliquid Deo prius & latius. Dari aliquid Deo latius sanæ rationi nec repugnat nec a veritate alienum est. Cur quæso intellectus noster conceptus Deo rebusque creatis communes fabricare nequit? universalia enim semper priora sunt potentiæ nostræ cognoscitivæ singularibus. Prius intelligimus, quid Sacramentum sit, ac Cœnam & Baptismum tale vocamus. Prius datur aliquod Deo non temporis sed rationis nostræ prioritate. Mirandum sane genuinum horum terminorum, harumque locutionum sensum ita Polyhistori REIMMANNO ignorari, ut in illis principia ad atheismum ducentia invenire sibi persvadeat. Deinde,
+[CITAT: Smeitzel, tyska; inquit infogat]
+was das leidige interesse thun könne, ist auch bekant, inquit Cel. SMEITZEL [NOT M-N05]. Mancher schilt und schändet auf diese und jene Wissenschaft, aus keiner anderen Ursache, als, daß diejenigen sehr nützlich und nöthig mögen gehalten werden, davon
+
+[ORIGINALNOT M-N04 | tryckt (d)] Vide ejusdem Hist. lit. antediluvianam p. 61.
+[ORIGINALNOT M-N05 | tryckt (e)] Vide ejusdem Versuch zu einer Historie der Gelarthet p. 490. [OSÄKER M-N05-TITEL: tryckets sista titelord, behåll hänvisningen utan konstruerad modern titel.]
+
+[PAGE p008_pdf005_L | tryckt s. 4]
+[BLOCK M-II-C | tyskt Smeitzel-citat fortsätter]
+er Profession machet. So lehret auch die Erfahrung, daß ihrer viele die existimation dieser und jener Wissenschaft nach dem Brodkorb abzumessen pflegen, was denselben fein geschwind zu füllen scheinet, muß nöthig und nützlich heissen. Was auch die præjudicia thun können, die uns von unsern Præceptoribus in Kopf gesetzet werden, ist auch bekant genug.
+[CITAT SLUT]
+
+[BLOCK M-III | § III]
+§. III.
+Scholasticos Metaphysicam in barbararum vocum, atque ineptissimarum, de Ente, Deo & spiritibus quæstiuncularum & opinationum lexicon aliquod convertisse ambabus largimur. Quo pertinent innumera eademque satis luculenta istiusmodi ineptiarum specimina ex. gr. passionabilitates, homoneitates [OSÄKER M-III-01: första bokstaven i homoneitates behöver andra kontroll], aptitudinabilitates, nucceitates, bacceitates, potentionabilitudinalitates, hujusque generis monstra plurima. Hanc tamen ob rationem non cum rerum imperitis putabimus Metaphysicam esse penitus repudiendam & eliminandam, ut potius in illa emendanda & a quisquiliis repurganda egregiam operam indefessoque labores præstare necesse habuerint eruditi incomparabiles Viri BACO DE VERULAMIO, LEIBNITIUS & WOLFFIUS, quorum placita, de Metaphysico argumento, hoc loco enarrare, temporis & paginæ angustia nobis non permittit.
+
+[PAGE p009_pdf005_R | tryckt s. 5]
+[BLOCK M-IV | § IV]
+§. IV.
+Metaphysica dum prima principia ubivis ferme obvia suppeditat, dum multas regulas explicat, ac debitis limitationibus circumscribit, ne nimia ipsarum universalitate fallamur, dum varios terminos exponit, quorum usus apud scriptores est frequentissimus, dum genera caussarum tradit, quarum notitia cuilibet erudito est maxime necessaria, facile patet, hujus disciplinæ usus per omnia scientiarum genera se longe lateque diffundere.
+[CITAT: Wallerius, inquit infogat i originalets citat]
+Usus Metaphysices, inquit Cel. WALLERIUS [NOT M-N06], per omnes disciplinas philosophicas exinde quoque elucescit, quod sine illa in reliquis disciplinis nulla obtineatur certa & solida cognitio. Certitudinem vero & soliditatem in disciplinis esse quærendam nemo facile negabit, largiendum ergo simul est, maximæ esse utilitatis, quæ Metaphysica tradit præcepta reliquis philosophiæ partibus. Intelligimus itaque Metaphysica esse tanquam præsidium, munimentum & fulcrum, cui cæteræ disciplinæ philosophicæ ruinam vitaturæ innitentur. Hinc etiam veteribus vocata est, Judex, Domina, caput, Princeps reliquarum disciplinarum, non quod de nobilissimo & principe objecto Deo agat, sed quod principis instar dirigat cæteras disciplinas omnes, notiones universalissimas & principia communissima evolvendo proponendo & stabiliendo.
+[CITAT SLUT]
+
+[ORIGINALNOT M-N06 | tryckt (f)] In Syst. Met. p. p. 25. & 26.
+
+[PAGE p010_pdf006_L | tryckt s. 6; ny avläsning eftersom PP-fil saknas]
+[BLOCK M-V | § V]
+§. V.
+Sed videor mihi audire vocem eorum, qui obvertunt ipsos Atheos non raro principia Metaphysica adhibere, & in hac potissimum scientia erroribus suis pestilentissimis præsidium quærere; quemadmodum HENRICUS CORNELIUS AGRIPPA disserte fatetur [NOT M-N07], multa Atheorum principia originem debere Metaphysicæ Scholasticæ. Ambabus concedimus, Atheos interdum abuti Metaphysica & tela, quæ in nos vibrent ex ejus pharetra petere, id quod Cel. FRANSCISCUS BUDDEUS ingenue fatetur [NOT M-N08]. [CITAT: Buddeus, inquit infogat]
+Ut legitimum inquit Metaphysicæ usum admittimus; ita abusum eo diligentius evitandum merito censemus, quo is est subinde gravior. Ipsos nempe Atheos non alibi magis, quam in Metaphysica, invenire, quibus impia sua dogmata involvant, vel BENEDICTI DE SPINOZA exemplo constat.
+[CITAT SLUT]
+Hocce vero testimonio suo Cel. BUDDEUS luce meridiana clarius ostendit, non genuinum Metaphysicæ usum sed perversum ejus abusum Atheis arma supeditare. Studium qui Metaphysicum ex hoc capite improbandum esse existiment, dici non potest, quantum eos fugit ratio.
+
+[ORIGINALNOT M-N07 | tryckt (g)] In libro de ventate scientiarum cap. VIII. [OSÄKER M-N07-TITEL: den tryckta läsningen förefaller ventate; skriv inte in en annan titel som om den stod i trycket. Möjlig avsedd bibliografisk titel kan diskuteras separat.]
+[ORIGINALNOT M-N08 | tryckt (h)] In Isagoge Historico Theol. p. 260.
+
+[PAGE p011_pdf006_R | tryckt s. 7; ny avläsning eftersom PP-fil saknas]
+[BLOCK M-VI-A | § VI]
+§. VI.
+Metaphysicam Theologiæ præstare utilitatem prorsus insignem, immo habitum Theologiæ pro hodierno ecclesiæ statu vix ac ne vix quidem sine Metaphysicæ adminiculo obtineri posse, magnus Theologus, Doctor FECHTIUS [NOT M-N09], confidenter adserit:
+[CITAT: Fechtius, inquit infogat]
+Implicat Theologum esse, inquit, & non esse Metaphysicum.
+[CITAT SLUT]
+Inprimis vero Metaphysica cultoribus Theologiæ suam commendat utilitatem, quando in scriptis aliorum explicandis versentur, cumque adversariis cœlestem veritatem impugnantibus, in arenam conscendant. Qua, quæso, ratione intelligent libros, usum axiomatum & terminorum Metaphysicorum frequentissime adhibentes, nisi notitia Metaphysicæ sint imbuti? Quo pacto adversariis obviam ibunt, ex Metaphysica tela petentibus, si rerum Metaphysicarum sint ignari? Metaphysicæ utilitatem ac necessitatem ostendit Ill. Cancellarius PFAFFIUS in oratione II. Hexadis orationum Academicarum, ubi disserte fatetur, se adversus Bœlium, ex pharetra Metaphysica contra religionem nostram tela depromtentem pugnare non potuisse, nisi præceptis Metaphysicorum fuisset imbutus. [CITAT: Pfaff, fortsätter över sidbytet]
+Certe nolim, inquit Ill. PFAFFIUS l. c. p. 34. Theologiæ studiosos Metaphysicam negligere. Opus est, opus est, hæc sacra,
+
+[ORIGINALNOT M-N09 | tryckt (g), återanvänd bokstav] In noctibus Christianis, p. 81.
+
+[PAGE p012_pdf007_S | tryckt s. 8; ny avläsning eftersom PP-fil saknas]
+[BLOCK M-VI-B | Pfaff-citat fortsätter]
+ut adjuverint, mysteria Metaphysica, ut degustaverint, linguam Theologorum, linguam adversariorum, cum quibus manus conferre debent, alias haud intellecturi.
+[CITAT SLUT]
+[OSÄKER M-VI-01: adjuverint förefaller vara den tryckta läsningen; möjlig läsning/adekvat emendation adiverint får endast diskuteras som förslag, inte införas tyst.]
+
+[BLOCK M-VII | § VII]
+§. VII.
+Supervacaneum videri posset, si pluribus ageremus de utilitate, quam Metaphysica cultoribus Theologiæ adfert, siquidem illa ipso facto, quotidiana experientia comprobato satis constat. Gratulamur nobis, si æquis rerum æstimatoribus dicta quomodo sufficiant. Iniquis vero censoribus nec plura sufficere auguraremur.
+
+[SLUT PÅ MEDFÖLJANDE HUVUDTEXT]
+[TRYCKSIGNAL: §. VIII. står nedtill på sista sidan efter slutvinjetten. Ingen text till § VIII medföljer; rubriken är en fortsättningssignal och får inte fyllas ut.]

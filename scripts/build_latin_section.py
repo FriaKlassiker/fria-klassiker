@@ -199,7 +199,7 @@ def site_footer(base: str) -> str:
  </div><div class="site-container footer-bottom">Fria klassiker · Öppet textarbete · Historiska källtexter &amp; AI-assisterade arbetsutgåvor (Q0) utan påstådd extern fackgranskning. Kontrollera viktiga citat mot originaltrycket.</div></footer>'''
 
 
-def make_cover_svg(vol: str, year: str, author: str, title_lines: list[str], latin_sub: str, status_tag: str, accent: str) -> str:
+def make_cover_svg(vol: str, year: str, author: str, title_lines: list[str], latin_sub: str, status_tag: str, accent: str, footer_inst: str = "ÅBO AKADEMI") -> str:
     t_y = 148
     t_svg = []
     for i, ln in enumerate(title_lines):
@@ -228,13 +228,19 @@ def make_cover_svg(vol: str, year: str, author: str, title_lines: list[str], lat
   <text x="160" y="382" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#f9f3e8">{q(year)}</text>
   <rect x="46" y="426" width="228" height="24" rx="4" fill="#f8f4eb" fill-opacity="0.12" stroke="#c8a46b" stroke-width="0.7"/>
   <text x="160" y="442" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" font-weight="700" fill="#f2dfc0" letter-spacing="1.2">{q(status_tag)}</text>
-  <text x="160" y="476" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" fill="#c7b6a2" letter-spacing="1.8">FRIA KLASSIKER · ÅBO AKADEMI</text>
+  <text x="160" y="476" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" fill="#c7b6a2" letter-spacing="1.8">FRIA KLASSIKER · {q(footer_inst)}</text>
 </svg>'''
 
 
 ALERT_REVISED = (
     "<strong>Arbetsutgåva v0.1 (Q0 · Svensk filosofi på latin).</strong> Utkast av Gemma 3 27B, "
     "reviderat i grunden mot latinet av Claude Opus 5.6. Den latinska texten är jämförd med faksimilen med AI-stöd. "
+    "Ingen extern fackgranskning har utförts."
+)
+
+ALERT_PAKET = (
+    "<strong>Arbetsutgåva v0.1 (Q0 · Svensk filosofi på latin).</strong> Översättningsutkast med Gemma 3 27B "
+    "utifrån dubbel OCR (PP-OCRv6 + CATMuS-Print) och bildkontrollerad latinsk arbetsbas. "
     "Ingen extern fackgranskning har utförts."
 )
 
@@ -519,6 +525,144 @@ VOLUMES = [
         ],
     },
     {
+        "slug": "mesterton-1751",
+        "dir": "mesterton_1751",
+        "kind": "paket",
+        "vol": "Volym VIII",
+        "year": "1751",
+        "author": "Karl Mesterton",
+        "respondent": "Petter Lindfors",
+        "title_sv": "Om kunskap",
+        "full_title_sv": "Filosofisk avhandling om kunskap",
+        "title_la": "De cognitione, dissertatio philosophica",
+        "institution": "Kungliga Akademien i Åbo",
+        "badge": "Volym VIII · Översättning + OCR (Q0)",
+        "cover_tag": "ÖVERSÄTTNING + OCR · Q0",
+        "accent": "#2d4c5a",
+        "cover_lines": ["Om kunskap"],
+        "cover_sub": "De cognitione, dissertatio philosophica",
+        "alert": ALERT_PAKET,
+        "summary": "Kunskapsteori och kognition vid Kungliga Akademien i Åbo: vad kunskap är, dess grader och grunder i själen. Arbetsutgåva (L0–L4) med originalskanning, dubbel OCR, svensk läsutgåva och kommenterad utgåva.",
+        "downloads": [
+            ("Svensk MD (L4)", "nedladdning/latin/mesterton_1751_svenska_lasutgava.md"),
+            ("Original PDF (L0)", "nedladdning/latin/mesterton_1751_original.pdf"),
+            ("Kommenterad MD", "nedladdning/latin/mesterton_1751_svenska_kommenterad.md"),
+            ("Latin TXT (L2)", "nedladdning/latin/mesterton_1751_latin_arbetsbas.txt"),
+        ],
+    },
+    {
+        "slug": "mesterton-1752",
+        "dir": "mesterton_1752",
+        "kind": "paket",
+        "vol": "Volym IX",
+        "year": "1752",
+        "author": "Karl Mesterton",
+        "respondent": "Sven Algeér",
+        "title_sv": "Om metafysikens nytta och nödvändighet I",
+        "full_title_sv": "Om metafysikens nytta och nödvändighet. Första delen",
+        "title_la": "Dissertatio philosophica de utilitate et necessitate metaphysicae, pars prior",
+        "institution": "Kungliga Akademien i Åbo",
+        "badge": "Volym IX · Översättning + begrepp (Q0)",
+        "cover_tag": "ÖVERSÄTTNING + BEGREPP · Q0",
+        "accent": "#344e5e",
+        "cover_lines": ["Om metafysikens", "nytta och", "nödvändighet I"],
+        "cover_sub": "De utilitate et necessitate metaphysicae I",
+        "alert": ALERT_PAKET,
+        "summary": "Försvar för metafysiken som den första filosofin och dess epistemiska och teologiska nödvändighet. Arbetsutgåva (L0–L4) med originalskanning, bildkontrollerad arbetsbas, 31 begrepp, läsutgåva, textnära översättning och kommentarer.",
+        "downloads": [
+            ("Svensk MD (L4)", "nedladdning/latin/mesterton_1752_svenska_lasutgava.md"),
+            ("Original PDF (L0)", "nedladdning/latin/mesterton_1752_original.pdf"),
+            ("Textnära MD (L3)", "nedladdning/latin/mesterton_1752_svenska_textnara.md"),
+            ("Kommenterad MD", "nedladdning/latin/mesterton_1752_svenska_kommenterad.md"),
+            ("Latin TXT (L2)", "nedladdning/latin/mesterton_1752_latin_arbetsbas.txt"),
+            ("Begrepp CSV", "nedladdning/latin/mesterton_1752_termer.csv"),
+        ],
+    },
+    {
+        "slug": "wallenius-1737",
+        "dir": "wallenius_1737",
+        "kind": "paket",
+        "vol": "Volym X",
+        "year": "1737",
+        "author": "Johan Wallenius",
+        "respondent": "Gustav Haartman",
+        "title_sv": "Om definitioner",
+        "full_title_sv": "Filosofisk avhandling om definitioner",
+        "title_la": "Commentatio philosophica de definitionibus",
+        "institution": "Kungliga Akademien i Åbo",
+        "badge": "Volym X · Översättning + begrepp (Q0)",
+        "cover_tag": "ÖVERSÄTTNING + BEGREPP · Q0",
+        "accent": "#4b3b52",
+        "cover_lines": ["Filosofisk", "avhandling om", "definitioner"],
+        "cover_sub": "Commentatio philosophica de definitionibus",
+        "alert": ALERT_PAKET,
+        "summary": "Systematisk begreppsanalys och logik kring nominal- och realdefinitioner, tydliga begrepp och vetenskaplig metod i 1730-talets Åbo. Arbetsutgåva (L0–L4) med originalskanning, arbetsbas, 30 begrepp och textnära översättning.",
+        "downloads": [
+            ("Svensk MD (L4)", "nedladdning/latin/wallenius_1737_svenska_lasutgava.md"),
+            ("Original PDF (L0)", "nedladdning/latin/wallenius_1737_original.pdf"),
+            ("Textnära MD (L3)", "nedladdning/latin/wallenius_1737_svenska_textnara.md"),
+            ("Kommenterad MD", "nedladdning/latin/wallenius_1737_svenska_kommenterad.md"),
+            ("Latin TXT (L2)", "nedladdning/latin/wallenius_1737_latin_arbetsbas.txt"),
+            ("Begrepp CSV", "nedladdning/latin/wallenius_1737_termer.csv"),
+        ],
+    },
+    {
+        "slug": "hassel-1736",
+        "dir": "hassel_1736",
+        "kind": "paket",
+        "vol": "Volym XI",
+        "year": "1736",
+        "author": "Henrik Hassel",
+        "respondent": "Johan Bergstedt",
+        "title_sv": "Om sanningskriteriet",
+        "full_title_sv": "Om sanningskriteriet",
+        "title_la": "De criterio veritatis",
+        "institution": "Kungliga Akademien i Åbo",
+        "badge": "Volym XI · Översättning + begrepp (Q0)",
+        "cover_tag": "ÖVERSÄTTNING + BEGREPP · Q0",
+        "accent": "#58422a",
+        "cover_lines": ["Om sannings-", "kriteriet"],
+        "cover_sub": "De criterio veritatis",
+        "alert": ALERT_PAKET,
+        "summary": "Hur avgör man om ett omdöme stämmer överens med den föreställda saken? En uppgörelse med sanningskriterier, skeptiska invändningar och kunskapssäkerhet. Arbetsutgåva (L0–L4) med originalskanning, 30 begrepp och 41 läsbeslut.",
+        "downloads": [
+            ("Svensk MD (L4)", "nedladdning/latin/hassel_1736_svenska_lasutgava.md"),
+            ("Original PDF (L0)", "nedladdning/latin/hassel_1736_original.pdf"),
+            ("Textnära MD (L3)", "nedladdning/latin/hassel_1736_svenska_textnara.md"),
+            ("Kommenterad MD", "nedladdning/latin/hassel_1736_svenska_kommenterad.md"),
+            ("Latin TXT (L2)", "nedladdning/latin/hassel_1736_latin_arbetsbas.txt"),
+            ("Begrepp CSV", "nedladdning/latin/hassel_1736_termer.csv"),
+        ],
+    },
+    {
+        "slug": "hassel-1744",
+        "dir": "hassel_1744",
+        "kind": "paket",
+        "vol": "Volym XII",
+        "year": "1744",
+        "author": "Henrik Hassel",
+        "respondent": "Jonas Dahlgren",
+        "title_sv": "Om friheten att filosofera I",
+        "full_title_sv": "Om friheten att filosofera, del I",
+        "title_la": "De libertate philosophandi I",
+        "institution": "Kungliga Akademien i Åbo",
+        "badge": "Volym XII · Översättning + begrepp (Q0)",
+        "cover_tag": "ÖVERSÄTTNING + BEGREPP · Q0",
+        "accent": "#664928",
+        "cover_lines": ["Om friheten", "att filosofera", "del I"],
+        "cover_sub": "De libertate philosophandi I",
+        "alert": ALERT_PAKET,
+        "summary": "Filosofins och tänkandets frihet i förhållande till auktoritet, fördomar och vetenskaplig prövning vid Kungliga Akademien i Åbo. Arbetsutgåva (L0–L4) med originalskanning, 31 begrepp och 50 dokumenterade läsbeslut.",
+        "downloads": [
+            ("Svensk MD (L4)", "nedladdning/latin/hassel_1744_svenska_lasutgava.md"),
+            ("Original PDF (L0)", "nedladdning/latin/hassel_1744_original.pdf"),
+            ("Textnära MD (L3)", "nedladdning/latin/hassel_1744_svenska_textnara.md"),
+            ("Kommenterad MD", "nedladdning/latin/hassel_1744_svenska_kommenterad.md"),
+            ("Latin TXT (L2)", "nedladdning/latin/hassel_1744_latin_arbetsbas.txt"),
+            ("Begrepp CSV", "nedladdning/latin/hassel_1744_termer.csv"),
+        ],
+    },
+    {
         "slug": "bilmark-1798",
         "dir": "bilmark_1798",
         "kind": "full",
@@ -547,34 +691,288 @@ VOLUMES = [
             ("Argument JSON", "nedladdning/latin/bilmark_1798_arguments.json"),
         ],
     },
+    {
+        "slug": "bilmark-1778",
+        "dir": "bilmark_1778",
+        "kind": "paket",
+        "vol": "Volym XIX",
+        "year": "1778",
+        "author": "Johan Bilmark",
+        "respondent": "Abraham Erik Arckenholtz",
+        "title_sv": "Om medborgerlig frihet",
+        "full_title_sv": "Om medborgerlig frihet",
+        "title_la": "De libertate civili",
+        "institution": "Kungliga Akademien i Åbo",
+        "badge": "Volym XIX · Översättning + begrepp (Q0)",
+        "cover_tag": "ÖVERSÄTTNING + BEGREPP · Q0",
+        "accent": "#5d2d3d",
+        "cover_lines": ["Om medborgerlig", "frihet"],
+        "cover_sub": "De libertate civili",
+        "alert": ALERT_PAKET,
+        "summary": "Politisk filosofi och naturrätt: vad som skiljer medborgerlig frihet under lag från godtycke, självsvåld och ofrihet. Arbetsutgåva (L0–L4) med originalskanning, arbetsbas, 30 begrepp och 26 läsbeslut.",
+        "downloads": [
+            ("Svensk MD (L4)", "nedladdning/latin/bilmark_1778_svenska_lasutgava.md"),
+            ("Original PDF (L0)", "nedladdning/latin/bilmark_1778_original.pdf"),
+            ("Textnära MD (L3)", "nedladdning/latin/bilmark_1778_svenska_textnara.md"),
+            ("Kommenterad MD", "nedladdning/latin/bilmark_1778_svenska_kommenterad.md"),
+            ("Latin TXT (L2)", "nedladdning/latin/bilmark_1778_latin_arbetsbas.txt"),
+            ("Begrepp CSV", "nedladdning/latin/bilmark_1778_termer.csv"),
+        ],
+    },
+    {
+        "slug": "franzen-1798",
+        "dir": "franzen_1798",
+        "kind": "paket",
+        "vol": "Volym XX",
+        "year": "1798",
+        "author": "Frans Mikael Franzén",
+        "respondent": "Karl Henrik Forssman",
+        "title_sv": "Människans plikter och moralens grund",
+        "full_title_sv": "Om den yttersta principen för människans plikter",
+        "title_la": "De principio ultimo officiorum hominis",
+        "institution": "Kungliga Akademien i Åbo",
+        "badge": "Volym XX · Översättning + begrepp (Q0)",
+        "cover_tag": "ÖVERSÄTTNING + BEGREPP · Q0",
+        "accent": "#384d3a",
+        "cover_lines": ["Om den yttersta", "principen för", "människans plikter"],
+        "cover_sub": "De principio ultimo officiorum hominis",
+        "alert": ALERT_PAKET,
+        "summary": "Moralfilosofisk undersökning i brytningstiden mellan 1700-talets naturrätt och Kants pliktetik: vilken yttersta princip bär upp människans moraliska förpliktelser? Arbetsutgåva (L0–L4) med originalskanning, 29 begrepp och 24 läsbeslut.",
+        "downloads": [
+            ("Svensk MD (L4)", "nedladdning/latin/franzen_1798_svenska_lasutgava.md"),
+            ("Original PDF (L0)", "nedladdning/latin/franzen_1798_original.pdf"),
+            ("Textnära MD (L3)", "nedladdning/latin/franzen_1798_svenska_textnara.md"),
+            ("Kommenterad MD", "nedladdning/latin/franzen_1798_svenska_kommenterad.md"),
+            ("Latin TXT (L2)", "nedladdning/latin/franzen_1798_latin_arbetsbas.txt"),
+            ("Begrepp CSV", "nedladdning/latin/franzen_1798_termer.csv"),
+        ],
+    },
+    {
+        "slug": "browallius-1745",
+        "dir": "browallius_1745",
+        "kind": "paket",
+        "vol": "Volym XXI",
+        "year": "1745",
+        "author": "Johan Browallius",
+        "respondent": "Gabriel Holmudd",
+        "title_sv": "Intellektuella och moraliska dygder",
+        "full_title_sv": "Om sambandet mellan intellektuella och moraliska dygder",
+        "title_la": "Dissertatio philosophica de nexu inter virtutes intellectuales & morales",
+        "institution": "Kungliga Akademien i Åbo",
+        "badge": "Volym XXI · Översättning + begrepp (Q0)",
+        "cover_tag": "ÖVERSÄTTNING + BEGREPP · Q0",
+        "accent": "#2d5244",
+        "cover_lines": ["Intellektuella", "och moraliska", "dygder"],
+        "cover_sub": "De nexu inter virtutes intellectuales & morales",
+        "alert": ALERT_PAKET,
+        "summary": "Hur hänger förståndets odling samman med viljans och karaktärens dygd? En avhandling om samspelet mellan kunskap och etik vid Åbo akademi. Arbetsutgåva (L0–L4) med originalskanning, 30 begrepp och 29 läsbeslut.",
+        "downloads": [
+            ("Svensk MD (L4)", "nedladdning/latin/browallius_1745_svenska_lasutgava.md"),
+            ("Original PDF (L0)", "nedladdning/latin/browallius_1745_original.pdf"),
+            ("Textnära MD (L3)", "nedladdning/latin/browallius_1745_svenska_textnara.md"),
+            ("Kommenterad MD", "nedladdning/latin/browallius_1745_svenska_kommenterad.md"),
+            ("Latin TXT (L2)", "nedladdning/latin/browallius_1745_latin_arbetsbas.txt"),
+            ("Begrepp CSV", "nedladdning/latin/browallius_1745_termer.csv"),
+        ],
+    },
+    {
+        "slug": "scarin-1744",
+        "dir": "scarin_1744",
+        "kind": "paket",
+        "vol": "Volym XXII",
+        "year": "1744",
+        "author": "Algot Scarin",
+        "respondent": "Johan Frosterus",
+        "title_sv": "Om filosofers klokhet",
+        "full_title_sv": "Filosofisk betraktelse över filosofers klokhet",
+        "title_la": "Meletema philosophicum de prudentia philosophantium",
+        "institution": "Kungliga Akademien i Åbo",
+        "badge": "Volym XXII · Översättning + begrepp (Q0)",
+        "cover_tag": "ÖVERSÄTTNING + BEGREPP · Q0",
+        "accent": "#4d4530",
+        "cover_lines": ["Om filosofers", "klokhet"],
+        "cover_sub": "Meletema philosophicum de prudentia philosophantium",
+        "alert": ALERT_PAKET,
+        "summary": "Om intellektuell klokhet, omdöme och måtta i filosofiskt arbete: hur filosofen undviker både övermodig sekterism och okritisk auktoritetstro. Arbetsutgåva (L0–L4) med originalskanning, 28 begrepp och 44 läsbeslut.",
+        "downloads": [
+            ("Svensk MD (L4)", "nedladdning/latin/scarin_1744_svenska_lasutgava.md"),
+            ("Original PDF (L0)", "nedladdning/latin/scarin_1744_original.pdf"),
+            ("Textnära MD (L3)", "nedladdning/latin/scarin_1744_svenska_textnara.md"),
+            ("Kommenterad MD", "nedladdning/latin/scarin_1744_svenska_kommenterad.md"),
+            ("Latin TXT (L2)", "nedladdning/latin/scarin_1744_latin_arbetsbas.txt"),
+            ("Begrepp CSV", "nedladdning/latin/scarin_1744_termer.csv"),
+        ],
+    },
+    {
+        "slug": "unonius-1666",
+        "dir": "unonius_1666",
+        "kind": "paket",
+        "vol": "Volym XXIII",
+        "year": "1666",
+        "author": "Olaus Unonius",
+        "respondent": "Henricus Stephani Sacklinius",
+        "title_sv": "Om den naturliga kunskapen om Gud",
+        "full_title_sv": "Filosofisk disputation om den naturliga kunskapen om Gud",
+        "title_la": "Disputatio philosophica de cognitione Dei naturali",
+        "institution": "Uppsala universitet",
+        "badge": "Volym XXIII · Uppsala · Q0",
+        "cover_tag": "UPPSALA · ÖVERSÄTTNING · Q0",
+        "accent": "#2d3b5c",
+        "cover_lines": ["Om den naturliga", "kunskapen", "om Gud"],
+        "cover_sub": "Disputatio philosophica de cognitione Dei naturali",
+        "alert": ALERT_PAKET,
+        "summary": "Tidig svensk kunskapsteori och naturlig teologi från Uppsala universitet (1666): hur långt når det naturliga förnuftet i kunskapen om Gud, och hur förhåller den sig till uppenbarelsen? Arbetsutgåva (L0–L4) med 30 begrepp och 104 läsbeslut.",
+        "downloads": [
+            ("Svensk MD (L4)", "nedladdning/latin/unonius_1666_svenska_lasutgava.md"),
+            ("Original PDF (L0)", "nedladdning/latin/unonius_1666_original.pdf"),
+            ("Textnära MD (L3)", "nedladdning/latin/unonius_1666_svenska_textnara.md"),
+            ("Kommenterad MD", "nedladdning/latin/unonius_1666_svenska_kommenterad.md"),
+            ("Latin TXT (L2)", "nedladdning/latin/unonius_1666_latin_arbetsbas.txt"),
+            ("Begrepp CSV", "nedladdning/latin/unonius_1666_termer.csv"),
+        ],
+    },
+    {
+        "slug": "steuchius-1714",
+        "dir": "steuchius_1714",
+        "kind": "paket",
+        "vol": "Volym XXIV",
+        "year": "1714",
+        "author": "Johannes Steuchius",
+        "respondent": "Abrahamus Fougt",
+        "title_sv": "Om skolastikernas filosofiska riktning",
+        "full_title_sv": "Filosofisk avhandling om skolastikernas filosofiska riktning",
+        "title_la": "Dissertatio philosophica de secta scholasticorum",
+        "institution": "Uppsala universitet",
+        "badge": "Volym XXIV · Uppsala · Q0",
+        "cover_tag": "UPPSALA · ÖVERSÄTTNING · Q0",
+        "accent": "#3b2f54",
+        "cover_lines": ["Om skolastikernas", "filosofiska", "riktning"],
+        "cover_sub": "Dissertatio philosophica de secta scholasticorum",
+        "alert": ALERT_PAKET,
+        "summary": "Filosofihistorisk uppgörelse från Uppsala (1714) med medeltidens skolastik: dess uppkomst, metod, begreppsapparat, förtjänster och brister. Arbetsutgåva (L0–L4) med originalskanning, 30 begrepp och 109 läsbeslut.",
+        "downloads": [
+            ("Svensk MD (L4)", "nedladdning/latin/steuchius_1714_svenska_lasutgava.md"),
+            ("Original PDF (L0)", "nedladdning/latin/steuchius_1714_original.pdf"),
+            ("Textnära MD (L3)", "nedladdning/latin/steuchius_1714_svenska_textnara.md"),
+            ("Kommenterad MD", "nedladdning/latin/steuchius_1714_svenska_kommenterad.md"),
+            ("Latin TXT (L2)", "nedladdning/latin/steuchius_1714_latin_arbetsbas.txt"),
+            ("Begrepp CSV", "nedladdning/latin/steuchius_1714_termer.csv"),
+        ],
+    },
+    {
+        "slug": "torner-1717",
+        "dir": "torner_1717",
+        "kind": "paket",
+        "vol": "Volym XXV",
+        "year": "1717",
+        "author": "Fabianus Törner",
+        "respondent": "Andreas Andreae Bergius",
+        "title_sv": "Om nödfallet",
+        "full_title_sv": "Filosofisk avhandling om nödfallet",
+        "title_la": "Dissertatio philosophica de casu necessitatis",
+        "institution": "Uppsala universitet",
+        "badge": "Volym XXV · Uppsala · Q0",
+        "cover_tag": "UPPSALA · ÖVERSÄTTNING · Q0",
+        "accent": "#5a322d",
+        "cover_lines": ["Om nödfallet"],
+        "cover_sub": "Dissertatio philosophica de casu necessitatis",
+        "alert": ALERT_PAKET,
+        "summary": "Moral- och rättsfilosofi i Uppsala (1717): när medför extrem nöd undantag från positiva lagar, och var går gränsen mot det som aldrig får göras? Arbetsutgåva (L0–L4) med originalskanning, 32 begrepp och 36 läsbeslut.",
+        "downloads": [
+            ("Svensk MD (L4)", "nedladdning/latin/torner_1717_svenska_lasutgava.md"),
+            ("Original PDF (L0)", "nedladdning/latin/torner_1717_original.pdf"),
+            ("Textnära MD (L3)", "nedladdning/latin/torner_1717_svenska_textnara.md"),
+            ("Kommenterad MD", "nedladdning/latin/torner_1717_svenska_kommenterad.md"),
+            ("Latin TXT (L2)", "nedladdning/latin/torner_1717_latin_arbetsbas.txt"),
+            ("Begrepp CSV", "nedladdning/latin/torner_1717_termer.csv"),
+        ],
+    },
+    {
+        "slug": "ullen-1739",
+        "dir": "ullen_1739",
+        "kind": "paket",
+        "vol": "Volym XXVI",
+        "year": "1739",
+        "author": "Petrus Ullén",
+        "respondent": "Daniel Georgii Helsingius",
+        "title_sv": "Om metafysikens natur och uppbyggnad",
+        "full_title_sv": "Filosofisk avhandling om metafysikens natur och uppbyggnad",
+        "title_la": "Dissertatio philosophica de natura et constitutione metaphysicae",
+        "institution": "Uppsala universitet",
+        "badge": "Volym XXVI · Uppsala · Q0",
+        "cover_tag": "UPPSALA · ÖVERSÄTTNING · Q0",
+        "accent": "#264653",
+        "cover_lines": ["Om metafysikens", "natur och", "uppbyggnad"],
+        "cover_sub": "De natura et constitutione metaphysicae",
+        "alert": ALERT_PAKET,
+        "summary": "Omfattande Uppsala-avhandling (1739, 52 sidor) av wolffianismens företrädare Petrus Ullén om metafysikens historia, ämnesområde, metod och nytta. Arbetsutgåva (L0–L4) med originalskanning, 28 begrepp och 41 läsbeslut.",
+        "downloads": [
+            ("Svensk MD (L4)", "nedladdning/latin/ullen_1739_svenska_lasutgava.md"),
+            ("Original PDF (L0)", "nedladdning/latin/ullen_1739_original.pdf"),
+            ("Textnära MD (L3)", "nedladdning/latin/ullen_1739_svenska_textnara.md"),
+            ("Kommenterad MD", "nedladdning/latin/ullen_1739_svenska_kommenterad.md"),
+            ("Latin TXT (L2)", "nedladdning/latin/ullen_1739_latin_arbetsbas.txt"),
+            ("Begrepp CSV", "nedladdning/latin/ullen_1739_termer.csv"),
+        ],
+    },
+    {
+        "slug": "sleincour-1771",
+        "dir": "sleincour_1771",
+        "kind": "paket",
+        "vol": "Volym XXVII",
+        "year": "1771",
+        "author": "Johannes Petrus Sleincour",
+        "respondent": "Fridericus Petri Stenhagen",
+        "title_sv": "Guds allestädesnärvaro som moralisk drivkraft",
+        "full_title_sv": "Att kunskapen om Guds allestädesnärvaro är den bästa drivkraften till att leva väl",
+        "title_la": "Dissertatio academica, ostendens, cognitionem omnipraesentiae divinae optimum esse ad bene vivendum incitamentum",
+        "institution": "Uppsala universitet",
+        "badge": "Volym XXVII · Uppsala · Q0",
+        "cover_tag": "UPPSALA · ÖVERSÄTTNING · Q0",
+        "accent": "#3d4c3b",
+        "cover_lines": ["Guds allestädes-", "närvaro som", "moralisk drivkraft"],
+        "cover_sub": "Cognitionem omnipraesentiae divinae",
+        "alert": ALERT_PAKET,
+        "summary": "Religions- och moralfilosofi vid Uppsala universitet (1771): hur medvetandet om Guds allestädesnärvaro verkar som inre drivkraft för dygd och rättrådighet. Arbetsutgåva (L0–L4) med originalskanning, 28 begrepp och 63 läsbeslut.",
+        "downloads": [
+            ("Svensk MD (L4)", "nedladdning/latin/sleincour_1771_svenska_lasutgava.md"),
+            ("Original PDF (L0)", "nedladdning/latin/sleincour_1771_original.pdf"),
+            ("Textnära MD (L3)", "nedladdning/latin/sleincour_1771_svenska_textnara.md"),
+            ("Kommenterad MD", "nedladdning/latin/sleincour_1771_svenska_kommenterad.md"),
+            ("Latin TXT (L2)", "nedladdning/latin/sleincour_1771_latin_arbetsbas.txt"),
+            ("Begrepp CSV", "nedladdning/latin/sleincour_1771_termer.csv"),
+        ],
+    },
 ]
+
+def _roman_to_int(vol_label: str) -> int:
+    m = re.search(r"\b([IVXLCDM]+)\b", vol_label)
+    if not m:
+        return 999
+    vals = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100, "D": 500, "M": 1000}
+    tot = prev = 0
+    for ch in reversed(m.group(1)):
+        v = vals[ch]
+        tot = tot - v if v < prev else tot + v
+        prev = v
+    return tot
+
+
+VOLUMES.sort(key=lambda v: _roman_to_int(v["vol"]))
 
 PLANNED_VOLUMES = [
     ("Volym VII", "1745", "Nils Hasselbom / Henrik Poppius", "Kritik av Leibniz monadlära", "Dissertatio philosophica examen monadum Leibnitianarum quoad elementa corporum exhibens", "Planerad · Svensk 1700-talsreception av Leibniz och rationalismen (Åbo)"),
-    ("Volym VIII", "1751", "Karl Mesterton / Petter Lindfors", "Om kunskap", "De cognitione, dissertatio philosophica", "Under arbete · Kunskapsteori och kognition vid Kungliga akademien i Åbo"),
-    ("Volym IX", "1752", "Karl Mesterton / Sven Algeér", "Om metafysikens nytta och nödvändighet. Första delen", "Dissertatio philosophica de utilitate et necessitate metaphysicae", "Under arbete · Metafysikens nytta, nödvändighet och akademiska försvar (Åbo)"),
-    ("Volym X", "1737", "Johan Wallenius / Gustav Haartman", "Filosofisk avhandling om definitioner", "Commentatio philosophica de definitionibus", "Under arbete · Definitioner, begreppsanalys och logik (Åbo)"),
-    ("Volym XI", "1736", "Henrik Hassel / Johan Bergstedt", "Om sanningskriteriet", "De criterio veritatis", "Planerad · Sanningskriterier och kunskapssäkerhet (Åbo)"),
-    ("Volym XII", "1744", "Henrik Hassel / Jonas Dahlgren", "Om friheten att filosofera, del I", "De libertate philosophandi I", "Planerad · Filosofins och tänkandets frihet (Åbo)"),
     ("Volym XVII", "1810", "Anders Johan Lagus / Fredrik Bergbom", "Representation som kunskapens yttersta princip", "Dissertatio metaphysica de repraesentatione originaria, principio cognoscendi ultimo", "Planerad · Jämförelseverk från den gemensamma akademiska traditionen i Åbo"),
-    ("Volym XIX", "1778", "Johan Bilmark / Abraham Erik Arckenholtz", "Om medborgerlig frihet", "De libertate civili", "Planerad · Politisk filosofi och medborgerlig frihet (Åbo)"),
-    ("Volym XX", "1798", "Frans Mikael Franzén / Karl Henrik Forssman", "Om den yttersta principen för människans plikter", "De principio ultimo officiorum hominis", "Planerad · Människans plikter och moralens grund (Åbo)"),
-    ("Volym XXI", "1745", "Johan Browallius / Gabriel Holmudd", "Om sambandet mellan intellektuella och moraliska dygder", "Dissertatio philosophica de nexu inter virtutes intellectuales & morales", "Planerad · Förhållandet mellan intellektuella och moraliska dygder (Åbo)"),
-    ("Volym XXII", "1744", "Algot Scarin / Johan Frosterus", "Filosofisk betraktelse över filosofers klokhet", "Meletema philosophicum de prudentia philosophantium", "Planerad · Filosofisk klokhet och omdöme (Åbo)"),
-    ("Volym XXIII", "1666", "Olaus Unonius / Henricus Stephani Sacklinius", "Om den naturliga kunskapen om Gud", "Disputatio philosophica de cognitione Dei naturali", "Planerad · Kunskapsteori och naturlig teologi (Uppsala universitet)"),
-    ("Volym XXIV", "1714", "Johannes Steuchius / Abrahamus Fougt", "Om skolastikernas filosofiska riktning", "Dissertatio philosophica de secta scholasticorum", "Planerad · Filosofihistoria och skolastik (Uppsala universitet)"),
-    ("Volym XXV", "1717", "Fabianus Törner / Andreas Andreae Bergius", "Om nödfallet", "Dissertatio philosophica de casu necessitatis", "Planerad · Moralfilosofi och rättsfilosofi: handlingar under nöd (Uppsala universitet)"),
-    ("Volym XXVI", "1739", "Petrus Ullén / Daniel Georgii Helsingius", "Om metafysikens natur och uppbyggnad", "Dissertatio philosophica de natura et constitutione metaphysicae", "Planerad · Metafysikens historia, läroinnehåll och användning (Uppsala universitet)"),
-    ("Volym XXVII", "1771", "Johannes Petrus Sleincour / Fridericus Petri Stenhagen", "Att kunskapen om Guds allestädesnärvaro är den bästa drivkraften till att leva väl", "Dissertatio academica, ostendens, cognitionem omnipraesentiae divinae optimum esse ad bene vivendum incitamentum", "Planerad · Religionsfilosofi och moralfilosofi: gudskunskap och moralisk motivation (Uppsala universitet)"),
 ]
 
 
 def generate_covers():
     DL_DIR.mkdir(parents=True, exist_ok=True)
     for v in VOLUMES:
+        inst = "UPPSALA UNIVERSITET" if "Uppsala" in v.get("institution", "") else "ÅBO AKADEMI"
         svg = make_cover_svg(
             v["vol"], v["year"], v["author"], v["cover_lines"],
-            v["cover_sub"], v["cover_tag"], v["accent"]
+            v["cover_sub"], v["cover_tag"], v["accent"], footer_inst=inst
         )
         (DL_DIR / f"{v['slug']}-omslag.svg").write_text(svg, encoding="utf-8")
 
@@ -604,7 +1002,7 @@ def latin_card_html(v: dict, base: str = "") -> str:
     first_dl_label, first_dl_path = v["downloads"][0]
     second_dl_label, second_dl_path = v["downloads"][1]
     author_line = f"{v['author']} / {v['respondent']} ({v['year']})"
-    read_cta = "Öppna utgåva ↗" if v["kind"] in ("full", "bilmark") else "Läs transkription ↗"
+    read_cta = "Öppna utgåva ↗" if v["kind"] in ("full", "bilmark", "paket") else "Läs transkription ↗"
     return f'''<article class="book-card latin-card" data-latin-status="{q(v['kind'])}">
  <a href="{q(href)}" class="book-visual latin-visual" aria-label="Öppna {q(v['title_sv'])}">
  <img loading="lazy" src="{q(cover)}" alt="Bokomslag: {q(v['title_sv'])}" width="160" height="256"><span class="book-badge">{q(v['badge'])}</span></a>
@@ -624,12 +1022,12 @@ def latin_homepage_section_html() -> str:
  <div class="section-heading"><div><div class="eyebrow">Ny avdelning · 1650–1850</div><h2>Svensk filosofi på latin</h2></div>
  <p>Akademiska dissertationer på nylatin från det svenska riket — med början i Kungliga Akademien i Åbo. Byggda som öppna femlagersutgåvor (L0–L4) med parallelltext, begreppsdatabas och argumentregister.</p></div>
  <div class="latin-intro-strip">
-  <div><strong>{len(VOLUMES)} kompletta arbetsutgåvor i v0.1</strong> · Miltopaeus (1665 &amp; 1668), Haartman (1730), Hasselbom (1732), Mesterton (1750), Bilmark (1792 &amp; 1798), Lagus (1804) samt Hartman (1801, 1804 &amp; 1808) — samtliga med latinsk originaltext, svensk översättning, parallellvisning, begreppsdatabas och argumentanalys.</div>
+  <div><strong>{len(VOLUMES)} kompletta arbetsutgåvor i v0.1 (1665–1808)</strong> · 20 avhandlingar från Kungliga Akademien i Åbo och 5 från Uppsala universitet — samtliga med latinsk källtext, svensk översättning, original-PDF och öppen filosofisk apparat.</div>
   <a class="btn btn-primary" href="latin.html">Utforska hela avdelningen &amp; begreppsdatabasen ↗</a>
  </div>
  <div class="book-grid latin-grid">{cards}</div>
- <div class="latin-upcoming"><h3>Kommande i utgivningsserien ({len(PLANNED_VOLUMES)} volymer inom Volym VII–XXVII)</h3>
-  <p style="margin:0 0 12px;color:#554b44">Åbo akademi och Uppsala universitet (1666–1810) — varav {sum('Under arbete' in p[5] for p in PLANNED_VOLUMES)} under arbete. <a href="latin.html#kommande">Se hela tabellen på samlingssidan ↗</a></p>
+ <div class="latin-upcoming"><h3>Kommande i utgivningsserien ({len(PLANNED_VOLUMES)} kvarvarande planerade volymer)</h3>
+  <p style="margin:0 0 12px;color:#554b44">Planerade jämförelseverk vid Kungliga Akademien i Åbo. <a href="latin.html#kommande">Se tabellen på samlingssidan ↗</a></p>
   <ul>{planned_items}</ul>
  </div>
 </div></section>'''
@@ -1089,6 +1487,190 @@ def build_bilmark_page(v: dict):
     (VERK_DIR / f"{v['slug']}.html").write_text(doc, encoding="utf-8")
 
 
+def load_paket_terms(wdir: Path) -> list[dict]:
+    qa_dir = wdir / "03_Kvalitetsgranskning_och_Underlag"
+    if not qa_dir.exists():
+        return []
+    csvs = sorted(qa_dir.glob("*termer*.csv"))
+    if not csvs:
+        return []
+    out = []
+    with open(csvs[0], encoding="utf-8-sig") as f:
+        for r in csv.DictReader(f):
+            latin = (r.get("latin") or r.get("Latin eller tyska") or r.get("Latinsk term") or "").strip()
+            sv = (r.get("rekommenderad_svenska") or r.get("Rekommenderad svenska") or r.get("Svenskt förstahandsval") or "").strip()
+            note = (r.get("avgransning_och_belagg") or r.get("Avgränsning och belägg") or r.get("Avgränsning och lokator") or "").strip()
+            if not latin and not sv:
+                continue
+            out.append({
+                "latin": latin,
+                "svenska": sv,
+                "alternatives": [],
+                "locations": "",
+                "comment": note,
+            })
+    return out
+
+
+def build_paket_page(v: dict):
+    wdir = LATIN_DIR / v["dir"]
+    tr_dir = wdir / "04_Oversattning"
+    ocr_dir = wdir / "02_Transkribering_OCR"
+    qa_dir = wdir / "03_Kvalitetsgranskning_och_Underlag"
+
+    las_md = (tr_dir / "svenska_lasutgava.md").read_text(encoding="utf-8")
+    komm_md = (tr_dir / "svenska_kommenterad.md").read_text(encoding="utf-8")
+    textnara_p = tr_dir / "svenska_textnara.md"
+    textnara_md = textnara_p.read_text(encoding="utf-8") if textnara_p.exists() else ""
+    gransk_p = tr_dir / "granskningslista.md"
+    gransk_md = gransk_p.read_text(encoding="utf-8") if gransk_p.exists() else ""
+
+    arb_files = sorted(qa_dir.glob("*arbetsbas*.txt")) if qa_dir.exists() else []
+    if arb_files:
+        l2_txt = arb_files[0].read_text(encoding="utf-8")
+        l2_label = "L2 · Bildkontrollerad latinsk arbetsbas"
+    elif (ocr_dir / "full_transcript_normalized.txt").exists():
+        l2_txt = (ocr_dir / "full_transcript_normalized.txt").read_text(encoding="utf-8")
+        l2_label = "L2 · Normaliserad latinsk OCR"
+    else:
+        l2_txt = (ocr_dir / "ppocrv6_normalized.txt").read_text(encoding="utf-8")
+        l2_label = "L2 · Normaliserad latinsk OCR"
+
+    dip_p = ocr_dir / "full_transcript_diplomatic.txt"
+    if not dip_p.exists():
+        dip_p = ocr_dir / "ppocrv6_diplomatic.txt"
+    l1_txt = dip_p.read_text(encoding="utf-8") if dip_p.exists() else ""
+
+    kval_files = sorted(qa_dir.glob("*Kvalitetsgranskning*.md")) if qa_dir.exists() else []
+    kval_md = kval_files[0].read_text(encoding="utf-8") if kval_files else ""
+    disagree_p = ocr_dir / "disagreement_report.md"
+    disagree_md = disagree_p.read_text(encoding="utf-8") if disagree_p.exists() else ""
+
+    terms = load_paket_terms(wdir)
+
+    meta_parts = [f"<strong>Institution:</strong> {q(v['institution'])} ({q(v['year'])})"]
+    rm_p = tr_dir / "run_metadata.json"
+    if rm_p.exists():
+        rm = json.loads(rm_p.read_text(encoding="utf-8"))
+        if rm.get("model"):
+            meta_parts.append(f"<strong>Modell:</strong> {q(rm['model'])}")
+        if rm.get("completed_at_utc"):
+            meta_parts.append(f"<strong>Skapad:</strong> {q(rm['completed_at_utc'][:10])}")
+    lb_files = sorted(qa_dir.glob("*lasbeslut*.json")) if qa_dir.exists() else []
+    if lb_files:
+        lb = json.loads(lb_files[0].read_text(encoding="utf-8"))
+        if isinstance(lb, dict):
+            pages = lb.get("pages_total") or lb.get("source_pages")
+            if pages:
+                meta_parts.append(f"<strong>Sidor:</strong> {q(pages)}")
+            n_res = len(lb.get("resolved_uncertainties") or lb.get("key_reading_decisions") or lb.get("page_level_revisions") or [])
+            if n_res:
+                meta_parts.append(f"<strong>Läsbeslut:</strong> {n_res}")
+
+    dl_links = "".join(
+        f'<a href="../{q(path)}" download>{q(lbl)} ↓</a>' for lbl, path in v["downloads"]
+    )
+
+    tabs = ['<button class="layer-tab" role="tab" aria-selected="true" data-tab="l4">L4 · Svensk läsutgåva</button>']
+    panels = [f'<section class="layer-panel" data-panel="l4">{md_to_html(las_md)}</section>']
+
+    if textnara_md:
+        tabs.append('<button class="layer-tab" role="tab" aria-selected="false" data-tab="l3">L3 · Textnära översättning</button>')
+        panels.append(f'<section class="layer-panel" data-panel="l3" hidden>{md_to_html(textnara_md)}</section>')
+
+    tabs.append('<button class="layer-tab" role="tab" aria-selected="false" data-tab="komm">Kommenterad utgåva</button>')
+    panels.append(f'<section class="layer-panel" data-panel="komm" hidden>{md_to_html(komm_md)}</section>')
+
+    tabs.append(f'<button class="layer-tab" role="tab" aria-selected="false" data-tab="l2">{q(l2_label)}</button>')
+    panels.append(
+        f'<section class="layer-panel" data-panel="l2" hidden>'
+        f'<p class="panel-lead">Normaliserad latinsk arbetsbas (L2) använd som underlag för den svenska översättningen.</p>'
+        f'<pre class="latin-pre">{q(l2_txt)}</pre></section>'
+    )
+
+    if l1_txt:
+        tabs.append('<button class="layer-tab" role="tab" aria-selected="false" data-tab="l1">L1 · Diplomatisk OCR</button>')
+        panels.append(
+            f'<section class="layer-panel" data-panel="l1" hidden>'
+            f'<p class="panel-lead">Radtrogen diplomatisk OCR-transkription (L1) bevarad för källkontroll mot original-PDF.</p>'
+            f'<pre class="latin-pre">{q(l1_txt)}</pre></section>'
+        )
+
+    if terms:
+        tid = f"terms-{v['slug']}"
+        tabs.append(f'<button class="layer-tab" role="tab" aria-selected="false" data-tab="terms">Begrepp ({len(terms)})</button>')
+        panels.append(
+            f'<section class="layer-panel" data-panel="terms" hidden>'
+            f'<div class="panel-search-row"><label class="search-box"><input type="search" class="table-filter" data-target="#{q(tid)}" placeholder="Filtrera latinska eller svenska begrepp…" aria-label="Filtrera begrepp"></label></div>'
+            f'<div id="{q(tid)}">{render_terminology_table(terms, show_work=False)}</div></section>'
+        )
+
+    qa_blocks = []
+    if kval_md:
+        qa_blocks.append(md_to_html(kval_md))
+    if gransk_md:
+        qa_blocks.append(md_to_html(gransk_md))
+    if disagree_md:
+        qa_blocks.append(md_to_html(disagree_md))
+    if qa_blocks:
+        tabs.append('<button class="layer-tab" role="tab" aria-selected="false" data-tab="qa">Kvalitetsgranskning &amp; OCR</button>')
+        panels.append(f'<section class="layer-panel" data-panel="qa" hidden>{"<hr>".join(qa_blocks)}</section>')
+
+    doc = f'''<!doctype html>
+<html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{q(v["title_sv"])} ({q(v["year"])}) – {q(v["author"])} | Fria klassiker</title>
+<meta name="description" content="{q(v['summary'])}">
+<link rel="icon" type="image/svg+xml" href="../assets/brand-mark.svg">
+<link rel="stylesheet" href="../stil.css"><link rel="stylesheet" href="../portal.css">
+<script defer src="../portal.js"></script></head>
+<body class="reader-page latin-reader-page">
+{site_alert(v.get("alert", ALERT_PAKET))}
+{site_header('../', active='latin')}
+<main class="reader-main latin-wide-main">
+ <a class="reader-crumb" href="../latin.html">← Till Svensk filosofi på latin (1650–1850)</a>
+ <h1>{q(v["full_title_sv"])}</h1>
+ <p class="noindent forf">{q(v["author"])} (preses) · Respondent: {q(v["respondent"])} · {q(v["institution"])}, {q(v["year"])}</p>
+ <p class="latin-subtitle"><em>{q(v["title_la"])}</em></p>
+
+ <div class="reader-toolbar" role="group" aria-label="Läsverktyg och nedladdningar">
+  <span>Läsläge &amp; öppna datafiler ({q(v["vol"])})</span>
+  <div class="reader-tools">
+   <button type="button" data-reader-action="smaller" aria-label="Minska textstorleken">A−</button>
+   <button type="button" data-reader-action="larger" aria-label="Öka textstorleken">A+</button>
+   <button type="button" data-reader-action="night" aria-pressed="false">Mörkt läsläge</button>
+   {dl_links}
+  </div>
+ </div>
+
+ <div class="ai latin-meta-box">
+  <p>{" · ".join(meta_parts)}</p>
+  <p style="margin-top:.55rem"><strong>Upphov &amp; källkontroll:</strong> Titelbladets roller (preses/respondent) avgör inte ensamma fördelningen av det intellektuella författarskapet. Kontrollera viktiga citat mot original-PDF (L0).</p>
+ </div>
+
+ <div class="layer-tabs" role="tablist" aria-label="Välj textlager eller apparat">
+  {"".join(tabs)}
+ </div>
+
+ {"".join(panels)}
+</main>
+{site_footer('../')}</body></html>'''
+    (VERK_DIR / f"{v['slug']}.html").write_text(doc, encoding="utf-8")
+
+
+def count_latin_stats() -> tuple[int, int]:
+    """Return (num_volumes, num_terms) for enhance_site.py."""
+    n_terms = 0
+    for v in VOLUMES:
+        wdir = LATIN_DIR / v["dir"]
+        if v["kind"] == "full":
+            n_terms += len(json.loads((wdir / "terminology.json").read_text(encoding="utf-8")))
+        elif v["kind"] == "bilmark":
+            n_terms += len(load_bilmark_terms(wdir))
+        elif v["kind"] == "paket":
+            n_terms += len(load_paket_terms(wdir))
+    return len(VOLUMES), n_terms
+
+
 def build_latin_hub():
     all_terms = []
     all_args = []
@@ -1102,6 +1684,9 @@ def build_latin_hub():
                 all_args.append(normalize_argument(a, lbl))
         elif v["kind"] == "bilmark":
             for t in load_bilmark_terms(wdir):
+                all_terms.append({**t, "work": lbl})
+        elif v["kind"] == "paket":
+            for t in load_paket_terms(wdir):
                 all_terms.append({**t, "work": lbl})
 
     cards = "\n".join(latin_card_html(v, base="") for v in VOLUMES)
@@ -1118,7 +1703,7 @@ def build_latin_hub():
 <link rel="stylesheet" href="stil.css"><link rel="stylesheet" href="portal.css">
 <script defer src="portal.js"></script></head>
 <body class="home-page latin-hub-page">
-{site_alert('<strong>Svensk filosofi på latin (1650–1850) · Pilotserie v0.1.</strong> Samtliga elva volymer publiceras som öppna arbetsutgåvor (Q0) med transparent redovisning av källor, parallella textlager (L0–L4) och öppna tolkningsfrågor.')}
+{site_alert(f'<strong>Svensk filosofi på latin (1650–1850) · Pilotserie v0.1.</strong> Samtliga {len(VOLUMES)} volymer publiceras som öppna arbetsutgåvor (Q0) med transparent redovisning av källor, parallella textlager (L0–L4) och öppna tolkningsfrågor.')}
 {site_header('', active='latin')}
 <main id="innehall">
  <section class="hero latin-hero"><div class="site-container" style="padding:72px 0 64px">
@@ -1142,8 +1727,8 @@ def build_latin_hub():
  </div></div>
 
  <section class="site-container section-pad" id="volymer">
-  <div class="section-heading"><div><div class="eyebrow">Utgivningsserien</div><h2>Volym I–VI, XIII–XVI och XVIII</h2></div>
-  <p>Samtliga elva volymer publiceras med komplett svensk översättning, parallellvisning, begreppsdatabas och argumentanalys. Volymnumren följer den tidigare publicerade planen, och därför finns luckor i serien.</p></div>
+  <div class="section-heading"><div><div class="eyebrow">Utgivningsserien</div><h2>Volym I–VI, VIII–XVI och XVIII–XXVII</h2></div>
+  <p>Samtliga {len(VOLUMES)} volymer (20 från Kungliga Akademien i Åbo och 5 från Uppsala universitet) publiceras med komplett svensk översättning, latinsk källtext, original-PDF och begreppsapparat. Volymnumren följer den tidigare publicerade serien (Volym VII och XVII kvarstår som planerade).</p></div>
   <div class="book-grid latin-grid">{cards}</div>
 
   <div class="latin-upcoming" id="kommande" style="margin-top:42px">
@@ -1242,8 +1827,9 @@ def build_filosofregister():
             "years": "1728–1801",
             "role": "Historiker och professor i historia och praktisk filosofi vid Kungliga Akademien i Åbo",
             "topics": "Praktisk filosofi, historia, estetik, översättning, naturrätt och pedagogik",
-            "count": 2,
+            "count": 3,
             "editions": [
+                ("1778 – Om medborgerlig frihet", "verk/bilmark-1778.html"),
                 ("1792 – Om den goda smaken, särskilt nödvändig vid översättning av böcker", "verk/bilmark-1792.html"),
                 ("1798 – Om konflikten mellan det moraliskt rätta och den allmänna nyttan", "verk/bilmark-1798.html"),
             ],
@@ -1309,8 +1895,12 @@ def build_filosofregister():
             "years": "1715–1773",
             "role": "Professor i logik och metafysik, senare i teologi, vid Kungliga Akademien i Åbo",
             "topics": "Metafysik, logik, filosofihistoria, kunskapsteori, wolffianism",
-            "count": 1,
-            "editions": [("1750 – Om filosofisk synkretism", "verk/mesterton-1750.html")],
+            "count": 3,
+            "editions": [
+                ("1750 – Om filosofisk synkretism", "verk/mesterton-1750.html"),
+                ("1751 – Om kunskap", "verk/mesterton-1751.html"),
+                ("1752 – Om metafysikens nytta och nödvändighet I", "verk/mesterton-1752.html"),
+            ],
             "replacements": [
                 ("[Läs den svenska arbetsutgåvan](https://friaklassiker.github.io/fria-klassiker/latin.html)", "[Läs den svenska arbetsutgåvan (Volym XV)](../verk/mesterton-1750.html)"),
             ],
@@ -1449,6 +2039,8 @@ def build_all():
             build_hartman_page(v)
         elif v["kind"] == "bilmark":
             build_bilmark_page(v)
+        elif v["kind"] == "paket":
+            build_paket_page(v)
         else:
             build_transcription_page(v)
     build_latin_hub()

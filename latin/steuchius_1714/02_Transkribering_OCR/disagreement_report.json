@@ -1,0 +1,536 @@
+{
+  "work_id": "17_Steuchius_Fougt_1714_De_secta_scholasticorum",
+  "split_pages": 32,
+  "runtime_ppocrv6_s": 113.2,
+  "runtime_catmus_s": 90.3,
+  "inter_model_char_diff_pct": 0.86,
+  "inter_model_word_diff_pct": 4.57,
+  "ppocrv6_long_s_count": 104,
+  "catmus_long_s_count": 0,
+  "top_disagreeing_pages": [
+    {
+      "page": "p003_pdf003_S",
+      "char_diff_pct": 4.44,
+      "word_diff_pct": 22.73,
+      "pp_words": 82,
+      "cat_words": 88
+    },
+    {
+      "page": "p004_pdf004_S",
+      "char_diff_pct": 3.36,
+      "word_diff_pct": 16.33,
+      "pp_words": 49,
+      "cat_words": 48
+    },
+    {
+      "page": "p006_pdf006_S",
+      "char_diff_pct": 2.61,
+      "word_diff_pct": 6.45,
+      "pp_words": 119,
+      "cat_words": 124
+    },
+    {
+      "page": "p001_pdf001_S",
+      "char_diff_pct": 2.33,
+      "word_diff_pct": 14.29,
+      "pp_words": 63,
+      "cat_words": 62
+    },
+    {
+      "page": "p002_pdf002_S",
+      "char_diff_pct": 2.33,
+      "word_diff_pct": 11.11,
+      "pp_words": 106,
+      "cat_words": 108
+    },
+    {
+      "page": "p005_pdf005_S",
+      "char_diff_pct": 2.2,
+      "word_diff_pct": 8.45,
+      "pp_words": 68,
+      "cat_words": 71
+    },
+    {
+      "page": "p032_pdf032_S",
+      "char_diff_pct": 1.73,
+      "word_diff_pct": 8.45,
+      "pp_words": 71,
+      "cat_words": 71
+    },
+    {
+      "page": "p019_pdf019_S",
+      "char_diff_pct": 1.01,
+      "word_diff_pct": 4.46,
+      "pp_words": 110,
+      "cat_words": 112
+    }
+  ],
+  "total_word_disagreements": 93,
+  "word_disagreements": [
+    {
+      "page": "p001_pdf001_S",
+      "ppocrv6": "f f",
+      "catmus": "ff"
+    },
+    {
+      "page": "p001_pdf001_S",
+      "ppocrv6": "clarissimoq",
+      "catmus": "clarissimo"
+    },
+    {
+      "page": "p001_pdf001_S",
+      "ppocrv6": "metaphys",
+      "catmus": "metaphyf"
+    },
+    {
+      "page": "p001_pdf001_S",
+      "ppocrv6": "iolitis",
+      "catmus": "solitis"
+    },
+    {
+      "page": "p001_pdf001_S",
+      "ppocrv6": "publico",
+      "catmus": "pablico"
+    },
+    {
+      "page": "p001_pdf001_S",
+      "ppocrv6": "fougt",
+      "catmus": "squg"
+    },
+    {
+      "page": "p002_pdf002_S",
+      "ppocrv6": "praeclarissimoq",
+      "catmus": "praeclarissimo"
+    },
+    {
+      "page": "p002_pdf002_S",
+      "ppocrv6": "nora biartra",
+      "catmus": "moras bidrtra"
+    },
+    {
+      "page": "p002_pdf002_S",
+      "ppocrv6": "skog",
+      "catmus": "gtog"
+    },
+    {
+      "page": "p002_pdf002_S",
+      "ppocrv6": "borgsio",
+      "catmus": "gorgsip"
+    },
+    {
+      "page": "p002_pdf002_S",
+      "ppocrv6": "huncinter",
+      "catmus": "hunc inter"
+    },
+    {
+      "page": "p002_pdf002_S",
+      "ppocrv6": "dicissituob",
+      "catmus": "uicissituob"
+    },
+    {
+      "page": "p002_pdf002_S",
+      "ppocrv6": "humillsme",
+      "catmus": "hamillimu"
+    },
+    {
+      "page": "p002_pdf002_S",
+      "ppocrv6": "obseruan",
+      "catmus": "obferuax"
+    },
+    {
+      "page": "p003_pdf003_S",
+      "ppocrv6": "spectatissimoq",
+      "catmus": "spectatissimoo"
+    },
+    {
+      "page": "p003_pdf003_S",
+      "ppocrv6": "praeclarissimoq",
+      "catmus": "praeclarissimo"
+    },
+    {
+      "page": "p003_pdf003_S",
+      "ppocrv6": "georgiowallin",
+      "catmus": "georgio wallin"
+    },
+    {
+      "page": "p003_pdf003_S",
+      "ppocrv6": "herno sandense",
+      "catmus": "hernosandense"
+    },
+    {
+      "page": "p003_pdf003_S",
+      "ppocrv6": "prudentissimoq",
+      "catmus": "prudentissimo"
+    },
+    {
+      "page": "p003_pdf003_S",
+      "ppocrv6": "galtstrom",
+      "catmus": "galte strom"
+    },
+    {
+      "page": "p003_pdf003_S",
+      "ppocrv6": "mea",
+      "catmus": "meae"
+    },
+    {
+      "page": "p003_pdf003_S",
+      "ppocrv6": "laborem",
+      "catmus": "laburem"
+    },
+    {
+      "page": "p003_pdf003_S",
+      "ppocrv6": "fougt",
+      "catmus": "sougt"
+    },
+    {
+      "page": "p004_pdf004_S",
+      "ppocrv6": "sioberg",
+      "catmus": "ciobergp"
+    },
+    {
+      "page": "p004_pdf004_S",
+      "ppocrv6": "arsilla",
+      "catmus": "mrsilsa"
+    },
+    {
+      "page": "p004_pdf004_S",
+      "ppocrv6": "dilectissimo",
+      "catmus": "dilectislimo"
+    },
+    {
+      "page": "p004_pdf004_S",
+      "ppocrv6": "hamberg",
+      "catmus": "samberge"
+    },
+    {
+      "page": "p004_pdf004_S",
+      "ppocrv6": "galtstrom",
+      "catmus": "galtstrem"
+    },
+    {
+      "page": "p004_pdf004_S",
+      "ppocrv6": "et officio",
+      "catmus": "gofficio"
+    },
+    {
+      "page": "p005_pdf005_S",
+      "ppocrv6": "delicatioribus",
+      "catmus": "delicatioribys"
+    },
+    {
+      "page": "p005_pdf005_S",
+      "ppocrv6": "eslet",
+      "catmus": "eftet"
+    },
+    {
+      "page": "p006_pdf006_S",
+      "ppocrv6": "calculum",
+      "catmus": "caleulum l c"
+    },
+    {
+      "page": "p007_pdf007_S",
+      "ppocrv6": "aduocato",
+      "catmus": "aduocate"
+    },
+    {
+      "page": "p007_pdf007_S",
+      "ppocrv6": "quam oportet",
+      "catmus": "quamoportet"
+    },
+    {
+      "page": "p007_pdf007_S",
+      "ppocrv6": "penunt",
+      "catmus": "peunt"
+    },
+    {
+      "page": "p007_pdf007_S",
+      "ppocrv6": "aliis",
+      "catmus": "auis"
+    },
+    {
+      "page": "p008_pdf008_S",
+      "ppocrv6": "tbes",
+      "catmus": "thes"
+    },
+    {
+      "page": "p009_pdf009_S",
+      "ppocrv6": "singularilatio",
+      "catmus": "singularisatio"
+    },
+    {
+      "page": "p009_pdf009_S",
+      "ppocrv6": "eiusmodi",
+      "catmus": "eius modi"
+    },
+    {
+      "page": "p009_pdf009_S",
+      "ppocrv6": "futura",
+      "catmus": "futurae"
+    },
+    {
+      "page": "p010_pdf010_S",
+      "ppocrv6": "quorum",
+      "catmus": "quornm"
+    },
+    {
+      "page": "p010_pdf010_S",
+      "ppocrv6": "hos",
+      "catmus": "bos"
+    },
+    {
+      "page": "p010_pdf010_S",
+      "ppocrv6": "iii",
+      "catmus": "iil"
+    },
+    {
+      "page": "p011_pdf011_S",
+      "ppocrv6": "solutiones q",
+      "catmus": "folutiones g"
+    },
+    {
+      "page": "p011_pdf011_S",
+      "ppocrv6": "tantumi",
+      "catmus": "tantumsis"
+    },
+    {
+      "page": "p011_pdf011_S",
+      "ppocrv6": "ineptissimae",
+      "catmus": "ineprissimae"
+    },
+    {
+      "page": "p012_pdf012_S",
+      "ppocrv6": "caliginis",
+      "catmus": "calizinis"
+    },
+    {
+      "page": "p012_pdf012_S",
+      "ppocrv6": "iquo",
+      "catmus": "eslliquo"
+    },
+    {
+      "page": "p012_pdf012_S",
+      "ppocrv6": "iolida",
+      "catmus": "solida"
+    },
+    {
+      "page": "p013_pdf013_S",
+      "ppocrv6": "praecipue",
+      "catmus": "pracipue"
+    },
+    {
+      "page": "p013_pdf013_S",
+      "ppocrv6": "radii",
+      "catmus": "radit"
+    },
+    {
+      "page": "p013_pdf013_S",
+      "ppocrv6": "eorum extant",
+      "catmus": "eorumextant"
+    },
+    {
+      "page": "p013_pdf013_S",
+      "ppocrv6": "boa5",
+      "catmus": "boa 5"
+    },
+    {
+      "page": "p014_pdf014_S",
+      "ppocrv6": "possit",
+      "catmus": "posfit"
+    },
+    {
+      "page": "p014_pdf014_S",
+      "ppocrv6": "responsione",
+      "catmus": "reiponsione"
+    },
+    {
+      "page": "p014_pdf014_S",
+      "ppocrv6": "tbes iu",
+      "catmus": "thes r"
+    },
+    {
+      "page": "p015_pdf015_S",
+      "ppocrv6": "mensura",
+      "catmus": "mensurd"
+    },
+    {
+      "page": "p015_pdf015_S",
+      "ppocrv6": "moriae",
+      "catmus": "morie"
+    },
+    {
+      "page": "p016_pdf016_S",
+      "ppocrv6": "castra sequi",
+      "catmus": "castrasequi"
+    },
+    {
+      "page": "p017_pdf017_S",
+      "ppocrv6": "in tres",
+      "catmus": "intres"
+    },
+    {
+      "page": "p018_pdf018_S",
+      "ppocrv6": "historicae",
+      "catmus": "historice"
+    },
+    {
+      "page": "p019_pdf019_S",
+      "ppocrv6": "peculiaris",
+      "catmus": "pe culiaris"
+    },
+    {
+      "page": "p019_pdf019_S",
+      "ppocrv6": "memoriae",
+      "catmus": "memorie"
+    },
+    {
+      "page": "p020_pdf020_S",
+      "ppocrv6": "isagoges",
+      "catmus": "i sagoges"
+    },
+    {
+      "page": "p020_pdf020_S",
+      "ppocrv6": "quam tribbechouius",
+      "catmus": "quamtribbechouius"
+    },
+    {
+      "page": "p021_pdf021_S",
+      "ppocrv6": "tbes",
+      "catmus": "thef"
+    },
+    {
+      "page": "p022_pdf022_S",
+      "ppocrv6": "auctoritatem georg",
+      "catmus": "auctoritatemgeorg"
+    },
+    {
+      "page": "p022_pdf022_S",
+      "ppocrv6": "mathematicis",
+      "catmus": "mathematieis"
+    },
+    {
+      "page": "p023_pdf023_S",
+      "ppocrv6": "ada",
+      "catmus": "ad a"
+    },
+    {
+      "page": "p023_pdf023_S",
+      "ppocrv6": "bumanam",
+      "catmus": "humanam"
+    },
+    {
+      "page": "p023_pdf023_S",
+      "ppocrv6": "sacras",
+      "catmus": "facras"
+    },
+    {
+      "page": "p023_pdf023_S",
+      "ppocrv6": "intricatis",
+      "catmus": "mtricatis"
+    },
+    {
+      "page": "p023_pdf023_S",
+      "ppocrv6": "iab2",
+      "catmus": "sab 2"
+    },
+    {
+      "page": "p026_pdf026_S",
+      "ppocrv6": "summatus",
+      "catmus": "fummatus"
+    },
+    {
+      "page": "p026_pdf026_S",
+      "ppocrv6": "illoru ioh",
+      "catmus": "illoruioh"
+    },
+    {
+      "page": "p026_pdf026_S",
+      "ppocrv6": "sibi",
+      "catmus": "fibi"
+    },
+    {
+      "page": "p027_pdf027_S",
+      "ppocrv6": "distrabit",
+      "catmus": "distrahit"
+    },
+    {
+      "page": "p027_pdf027_S",
+      "ppocrv6": "familia",
+      "catmus": "familiae"
+    },
+    {
+      "page": "p028_pdf028_S",
+      "ppocrv6": "gratianum",
+      "catmus": "gracianum"
+    },
+    {
+      "page": "p029_pdf029_S",
+      "ppocrv6": "ianctae",
+      "catmus": "lanctae"
+    },
+    {
+      "page": "p029_pdf029_S",
+      "ppocrv6": "quaesito",
+      "catmus": "quaefito"
+    },
+    {
+      "page": "p029_pdf029_S",
+      "ppocrv6": "conseruare",
+      "catmus": "conferuare"
+    },
+    {
+      "page": "p030_pdf030_S",
+      "ppocrv6": "uarii",
+      "catmus": "uarli"
+    },
+    {
+      "page": "p030_pdf030_S",
+      "ppocrv6": "362",
+      "catmus": "3 62"
+    },
+    {
+      "page": "p030_pdf030_S",
+      "ppocrv6": "mathenatica",
+      "catmus": "mathesnatica"
+    },
+    {
+      "page": "p031_pdf031_S",
+      "ppocrv6": "quam philosophiae",
+      "catmus": "quamphilosophiae"
+    },
+    {
+      "page": "p031_pdf031_S",
+      "ppocrv6": "satisfacturisint",
+      "catmus": "fatisfacturisint"
+    },
+    {
+      "page": "p032_pdf032_S",
+      "ppocrv6": "clariffimum",
+      "catmus": "clarissimum"
+    },
+    {
+      "page": "p032_pdf032_S",
+      "ppocrv6": "fougt",
+      "catmus": "ssug"
+    },
+    {
+      "page": "p032_pdf032_S",
+      "ppocrv6": "uid",
+      "catmus": "hid"
+    },
+    {
+      "page": "p032_pdf032_S",
+      "ppocrv6": "consumere",
+      "catmus": "consumtre"
+    },
+    {
+      "page": "p032_pdf032_S",
+      "ppocrv6": "extinguig",
+      "catmus": "extingui"
+    },
+    {
+      "page": "p032_pdf032_S",
+      "ppocrv6": "sophorum",
+      "catmus": "sopborum"
+    }
+  ]
+}

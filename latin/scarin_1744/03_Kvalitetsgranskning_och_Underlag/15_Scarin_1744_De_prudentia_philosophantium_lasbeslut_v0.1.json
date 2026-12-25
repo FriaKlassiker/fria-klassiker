@@ -1,0 +1,385 @@
+{
+  "work_id": "15_Scarin_1744_De_prudentia_philosophantium",
+  "pages_total": 17,
+  "pages_visually_checked": 17,
+  "resolved_uncertainties": [
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "RUDEN / PHILOSOPHA / JUM",
+      "catmus": "RUDEL / PHILOSOPHA / UN",
+      "resolved_reading": "PRUDENTIA PHILOSOPHANTIUM",
+      "basis": "Faksimilkontroll av p001_pdf001_S (stor titelstil över tre rader).",
+      "impact": "Återställer avhandlingens huvudtitel."
+    },
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "Amplisf. Fac. Philos. in Reg. acadens.",
+      "catmus": "ampliss fas pbilos in rag academ",
+      "resolved_reading": "Ampliss. Fac. Philos. in Reg. academ.",
+      "basis": "Faksimilkontroll av p001_pdf001_S.",
+      "impact": "Rättar fakultets- och akademibenämning."
+    },
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "D. ALGOTHI",
+      "catmus": "Dn. ALGOTHI",
+      "resolved_reading": "DN. ALGOTHI",
+      "basis": "Faksimilkontroll av p001_pdf001_S (tryckt DN, med litet N).",
+      "impact": "Återställer preses akademiska titel."
+    },
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "submittis",
+      "catmus": "subuittit",
+      "resolved_reading": "submittit",
+      "basis": "Faksimilkontroll av p001_pdf001_S.",
+      "impact": "Rättar verbperson från 2 pers. sg. till 3 pers. sg. (Frosterus framlägger)."
+    },
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "die Decembr.",
+      "catmus": "die9 Decembr.",
+      "resolved_reading": "die [handskrift: 19] Decembr.",
+      "basis": "Högupplöst delförstoring av p001_pdf001_S visar tryckt tomrum ifyllt för hand med '19'.",
+      "impact": "Undviker CATMuS-felet 'die9' och skiljer handskrivet datum från tryckt text."
+    },
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "ABOÆ",
+      "catmus": "abok",
+      "resolved_reading": "ABOÆ",
+      "basis": "Faksimilkontroll av p001_pdf001_S.",
+      "impact": "Bekräftar tryckort Åbo."
+    },
+    {
+      "page_id": "p002_pdf002_L",
+      "pp_ocr": "(tom)",
+      "catmus": "(tom)",
+      "resolved_reading": "[REDAKTION: Blank sida (titelbladets baksida med genomslag)]",
+      "basis": "Visuell kontroll av p002_pdf002_L.",
+      "impact": "Dokumenterar blank baksida så att sidserien blir komplett."
+    },
+    {
+      "page_id": "p003_pdf002_R",
+      "pp_ocr": "oooooooooooooooo 5 1.",
+      "catmus": "00000000000000 s i",
+      "resolved_reading": "§. I.",
+      "basis": "Faksimilkontroll av p003_pdf002_R (toppvinjett + paragrafnummer).",
+      "impact": "Tar bort ornamentbrus och återställer § I."
+    },
+    {
+      "page_id": "p003_pdf002_R",
+      "pp_ocr": "prudentia philo. sophantium",
+      "catmus": "prudentiae philosophantium",
+      "resolved_reading": "prudentiæ philosophantium",
+      "basis": "Faksimilkontroll av p003_pdf002_R (æ-ligatur tydlig).",
+      "impact": "Återställer genitiv ('necessitas prudentiæ')."
+    },
+    {
+      "page_id": "p003_pdf002_R",
+      "pp_ocr": "Vam",
+      "catmus": "Qvam",
+      "resolved_reading": "Qvam",
+      "basis": "Faksimilkontroll av p003_pdf002_R (anfang Q).",
+      "impact": "Återställer inledningsordet i § I."
+    },
+    {
+      "page_id": "p003_pdf002_R",
+      "pp_ocr": "ingenii fui vires",
+      "catmus": "ingenii sui vires",
+      "resolved_reading": "ingenii sui vires",
+      "basis": "Faksimilkontroll av p003_pdf002_R (långt s i ſui).",
+      "impact": "Rättar reflexivt pronomen ('sina snillegåvors krafter' i stället för 'fui')."
+    },
+    {
+      "page_id": "p004_pdf003_L",
+      "pp_ocr": "ingenii",
+      "catmus": "ingenti",
+      "resolved_reading": "ingenii",
+      "basis": "Faksimilkontroll av p004_pdf003_L.",
+      "impact": "Hindrar att 'ingenii exercendi causa' (för att öva förståndet) blir 'ingenti' (väldig)."
+    },
+    {
+      "page_id": "p004_pdf003_L",
+      "pp_ocr": "Vi ... in iplo limine ... tollicitus effe",
+      "catmus": "Qvi ... i ipso limine ... sollicitus esse",
+      "resolved_reading": "Qvi ... in ipso limine ... sollicitus esse",
+      "basis": "Faksimilkontroll av p004_pdf003_L (anfang Q och långt s).",
+      "impact": "Återställer inledningsmeningen i § II."
+    },
+    {
+      "page_id": "p004_pdf003_L",
+      "pp_ocr": "artinet ... foleat ... obieruationem",
+      "catmus": "attinet ... toleat ... obteruationem",
+      "resolved_reading": "attinet ... soleat ... observationem",
+      "basis": "Faksimilkontroll av p004_pdf003_L.",
+      "impact": "Rättar tre centrala verb/substantiv i § II."
+    },
+    {
+      "page_id": "p004_pdf003_L",
+      "pp_ocr": "derivatæ ... earum",
+      "catmus": "deriuata ... carum",
+      "resolved_reading": "derivatæ ... earum",
+      "basis": "Faksimilkontroll av p004_pdf003_L.",
+      "impact": "Bevarar plural kongruens med 'Regulæ' och pronomenet 'earum' (inte 'carum' = dyrbar)."
+    },
+    {
+      "page_id": "p005_pdf003_R",
+      "pp_ocr": "§. II.",
+      "catmus": "§. III.",
+      "resolved_reading": "§. III.",
+      "basis": "Faksimilkontroll av p005_pdf003_R.",
+      "impact": "Rättar dubbelnumreringen § II → § III."
+    },
+    {
+      "page_id": "p005_pdf003_R",
+      "pp_ocr": "qιλαυnα",
+      "catmus": "quavria",
+      "resolved_reading": "φιλαυτίᾳ",
+      "basis": "Högupplöst delförstoring av p005_pdf003_R (grekisk dativ med iota subscriptum).",
+      "impact": "Återställer nyckelbegreppet egenkärlek (φιλαυτίᾳ) bland affekterna i § III."
+    },
+    {
+      "page_id": "p005_pdf003_R",
+      "pp_ocr": "atheilmus",
+      "catmus": "atheismus",
+      "resolved_reading": "atheismus",
+      "basis": "Faksimilkontroll av p005_pdf003_R.",
+      "impact": "Rättar religionsfilosofisk fackterm."
+    },
+    {
+      "page_id": "p006_pdf004_L",
+      "pp_ocr": "luffocatis ... coniuetudine",
+      "catmus": "suffocatis ... consuetudine",
+      "resolved_reading": "suffocatis ... consvetudine",
+      "basis": "Faksimilkontroll av p006_pdf004_L.",
+      "impact": "Återställer metaforen 'in prima herba suffocatis' och 'consvetudine'."
+    },
+    {
+      "page_id": "p006_pdf004_L",
+      "pp_ocr": "ὲαι,εω ράνθσαν.",
+      "catmus": "οασκαντις ἐμαι πφεὶ, εμω-",
+      "resolved_reading": "Φάσκοντες εἶναι σοφοὶ, ἐμωράνθησαν.",
+      "basis": "Högupplöst delförstoring av p006_pdf004_L (Rom 1:22 i grekisk skrift).",
+      "impact": "Återställer ett helt förlorat Paulus-citat som bär ödmjukhetsargumentet i § III."
+    },
+    {
+      "page_id": "p006_pdf004_L",
+      "pp_ocr": "multi ... pervenissent",
+      "catmus": "mutti ... perpenissent",
+      "resolved_reading": "Multi ... pervenissent",
+      "basis": "Faksimilkontroll av p006_pdf004_L.",
+      "impact": "Bevarar korrekt latinsk form i Seneca-citatet."
+    },
+    {
+      "page_id": "p006_pdf004_L",
+      "pp_ocr": "tenuicatis ... adterat ... legnitiam",
+      "catmus": "tenuitatis ... adferat ... segnitiam",
+      "resolved_reading": "tenuitatis ... adferat ... segnitiam",
+      "basis": "Faksimilkontroll av p006_pdf004_L.",
+      "impact": "Rättar tre centrala ord om intellektuell begränsning och lättja."
+    },
+    {
+      "page_id": "p007_pdf004_R",
+      "pp_ocr": "ociales ... adicenderit",
+      "catmus": "sociales ... adscenderit",
+      "resolved_reading": "sociales ... adscenderit",
+      "basis": "Faksimilkontroll av p007_pdf004_R.",
+      "impact": "Återställer 'moratos sociales' och 'ad talem perfectionem non adscenderit'."
+    },
+    {
+      "page_id": "p008_pdf005_L",
+      "pp_ocr": "suas ... referantqve",
+      "catmus": "tuas ... reterantque",
+      "resolved_reading": "suas ... referantqve",
+      "basis": "Faksimilkontroll av p008_pdf005_L.",
+      "impact": "Hindrar pronomenförskjutning ('meditationes suas' i stället för 'tuas')."
+    },
+    {
+      "page_id": "p008_pdf005_L",
+      "pp_ocr": "exercirium ... uium",
+      "catmus": "exercitium ... usum",
+      "resolved_reading": "exercitium ... usum",
+      "basis": "Faksimilkontroll av p008_pdf005_L.",
+      "impact": "Återställer 'virtutis & pietatis exercitium' och nyttokriteriet 'si usum attenderimus'."
+    },
+    {
+      "page_id": "p008_pdf005_L",
+      "pp_ocr": "DOrro",
+      "catmus": "torro",
+      "resolved_reading": "Porro",
+      "basis": "Faksimilkontroll av p008_pdf005_L (anfang P).",
+      "impact": "Återställer inledningsordet i § V."
+    },
+    {
+      "page_id": "p009_pdf005_R",
+      "pp_ocr": "memo. ria tenemes",
+      "catmus": "meme ... tenemu",
+      "resolved_reading": "memoriâ tenemus",
+      "basis": "Faksimilkontroll av p009_pdf005_R.",
+      "impact": "Återställer sentensen 'tantum enim scimus quantum memoriâ tenemus'."
+    },
+    {
+      "page_id": "p009_pdf005_R",
+      "pp_ocr": "kommum (och omkastat porrigunt.)",
+      "catmus": "hominum",
+      "resolved_reading": "hominum (med porrigunt. före Neqve negligenda)",
+      "basis": "Faksimilkontroll av p009_pdf005_R.",
+      "impact": "Återställer meningsgräns och uttrycket 'colloqvia hominum cujuscumqve status'."
+    },
+    {
+      "page_id": "p010_pdf006_L",
+      "pp_ocr": "Nteqvam ... namq́",
+      "catmus": "Anteqvam ... nam",
+      "resolved_reading": "Anteqvam ... namqve",
+      "basis": "Faksimilkontroll av p010_pdf006_L (anfang A och q-förkortning).",
+      "impact": "Återställer inledningen till § VI."
+    },
+    {
+      "page_id": "p011_pdf006_R",
+      "pp_ocr": "deferuerint",
+      "catmus": "deseruerint",
+      "resolved_reading": "deseruerint",
+      "basis": "Faksimilkontroll av p011_pdf006_R (de-ſeruerint).",
+      "impact": "Filosofiskt avgörande: att 'överge' (deserere) erfarenheten som grundval, inte 'överlämna' (deferre)."
+    },
+    {
+      "page_id": "p011_pdf006_R",
+      "pp_ocr": "protruferint ... expleta fuerunt",
+      "catmus": "protruterint ... expletae tuerunt",
+      "resolved_reading": "protruserint ... expletæ fuerunt",
+      "basis": "Faksimilkontroll av p011_pdf006_R.",
+      "impact": "Återställer verbet protruserint (skjutit fram egna hypoteser) och kongruensen expletæ fuerunt."
+    },
+    {
+      "page_id": "p011_pdf006_R",
+      "pp_ocr": "sed cυπως Joh. 3: 33 7: 17.",
+      "catmus": "led έκ υπακοὶ πις πιστως loh. 3: 33t",
+      "resolved_reading": "sed ἐν ὑπακοῇ τῆς πίστεως Joh. 3: 33 7: 17.",
+      "basis": "Högupplöst delförstoring av p011_pdf006_R.",
+      "impact": "Återställer den centrala grekiska frasen 'i trons lydnad' om uppenbarelsens gräns mot förnuftsspekulation."
+    },
+    {
+      "page_id": "p012_pdf007_L",
+      "pp_ocr": "ers sis longa ... quarenda",
+      "catmus": "ars sit longa ... quaerenda",
+      "resolved_reading": "ars sit longa ... quærenda",
+      "basis": "Faksimilkontroll av p012_pdf007_L.",
+      "impact": "Återställer den hippokratiska sentensen om konstens längd och livets korthet."
+    },
+    {
+      "page_id": "p012_pdf007_L",
+      "pp_ocr": "coguitis ... affequimur ... sentuum",
+      "catmus": "sognitis ... aflequimer ... sensuum",
+      "resolved_reading": "cognitis ... asseqvimur ... sensuum",
+      "basis": "Faksimilkontroll av p012_pdf007_L.",
+      "impact": "Rättar kunskapsteoretiska kärnord i inledningen till § VII."
+    },
+    {
+      "page_id": "p013_pdf007_R",
+      "pp_ocr": "VIII. / N invenienda ... reipiciendum ... fubordinare",
+      "catmus": "s uiie / In invenienda ... retpiciendum ... subordinare",
+      "resolved_reading": "§. VIII. / In invenienda ... respiciendum ... subordinare",
+      "basis": "Faksimilkontroll av p013_pdf007_R (anfang I).",
+      "impact": "Återställer § VIII och nyckelverbet subordinare i a priori-metoden."
+    },
+    {
+      "page_id": "p014_pdf008_L",
+      "pp_ocr": "X / Ncumbit",
+      "catmus": "§. IX. / Incumbit",
+      "resolved_reading": "§. IX. / Incumbit",
+      "basis": "Faksimilkontroll av p014_pdf008_L (anfang I).",
+      "impact": "Rättar felaktigt paragrafnummer X → § IX."
+    },
+    {
+      "page_id": "p014_pdf008_L",
+      "pp_ocr": "lectarium",
+      "catmus": "lectarium",
+      "resolved_reading": "sectarium",
+      "basis": "Högupplöst delförstoring av p014_pdf008_L (ſectarium med ct-ligatur). Gemensamt fel i båda OCR-systemen!",
+      "impact": "Hög filosofisk betydelse: återställer anti-sekterismprincipen ('nisi sectarium agere velit'), dold av dual-OCR-enighet."
+    },
+    {
+      "page_id": "p014_pdf008_L",
+      "pp_ocr": "confundunt",
+      "catmus": "contundunt",
+      "resolved_reading": "confundunt",
+      "basis": "Faksimilkontroll av p014_pdf008_L.",
+      "impact": "Skiljer 'förvirrar/rör ihop saken' (confundunt) från 'krossar' (contundunt)."
+    },
+    {
+      "page_id": "p015_pdf008_R",
+      "pp_ocr": "de Nae. Deor.",
+      "catmus": "de Nat. Deor.",
+      "resolved_reading": "de Nat. Deor.",
+      "basis": "Faksimilkontroll av p015_pdf008_R.",
+      "impact": "Bekräftar källhänvisningen Cicero, De natura deorum, bok 2."
+    },
+    {
+      "page_id": "p015_pdf008_R",
+      "pp_ocr": "ferendum",
+      "catmus": "serendum",
+      "resolved_reading": "ferendum",
+      "basis": "Faksimilkontroll av p015_pdf008_R.",
+      "impact": "Skiljer 'fälla omdöme' (judicium ferendum) från 'så' (serendum)."
+    },
+    {
+      "page_id": "p015_pdf008_R",
+      "pp_ocr": "infervire ... sibi soli fapere",
+      "catmus": "inseruire ... fibi toli tepere",
+      "resolved_reading": "inservire ... sibi soli sapere",
+      "basis": "Faksimilkontroll av p015_pdf008_R.",
+      "impact": "Återställer 'communi utilitati inservire' och 'sibi soli sapere' (vara vis bara för sig själv)."
+    },
+    {
+      "page_id": "p015_pdf008_R",
+      "pp_ocr": "perionæ qui",
+      "catmus": "pertonæ cui",
+      "resolved_reading": "personæ, cui",
+      "basis": "Faksimilkontroll av p015_pdf008_R.",
+      "impact": "Grammatiskt och semantiskt avgörande: dativ 'cui' (den person till vilken sanningen förmedlas) i stället för nominativ 'qui'."
+    },
+    {
+      "page_id": "p016_pdf009_L",
+      "pp_ocr": "attemperabitqve le ... obrineri ... XI. / DEstat",
+      "catmus": "attemperabitqve se ... obtineri ... §. XI. / Restat",
+      "resolved_reading": "attemperabitqve se ... obtineri ... §. XI. / Restat",
+      "basis": "Faksimilkontroll och delförstoring av p016_pdf009_L (anfang R).",
+      "impact": "Återställer reflexivt 'se', 'evidentia rerum obtineri possit' och § XI:s inledning 'Restat'."
+    },
+    {
+      "page_id": "p017_pdf009_R",
+      "pp_ocr": "doctrinam tuam ... confervat",
+      "catmus": "doctrinam suam ... conservat",
+      "resolved_reading": "doctrinam suam ... conservat",
+      "basis": "Högupplöst delförstoring av p017_pdf009_R (långt s i ſuam och conſervat).",
+      "impact": "Avgörande pronomenrättelse i § XI: filosofer ska inte befläcka 'sin egen lära' (suam), inte 'din lära' (tuam), samt 'sanitatem conservat'."
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "S-P01-01",
+      "page_id": "p001_pdf001_S",
+      "issue": "Mellan tryckt 'die' och 'Decembr. Anno MDCCXLIV.' finns ett blankt utrymme ifyllt för hand med '19'.",
+      "recommendation": "Återge i översättningen som 'den [handskrivet: 19] december år 1744' och ange inte dagen som tryckt uppgift utan verifiering mot katalog/annat exemplar."
+    },
+    {
+      "id": "S-P06-01",
+      "page_id": "p006_pdf004_L",
+      "issue": "Originaltrycket har 'anxiæ' (med æ-ligatur) i uttrycket 'veritatum ab aliis anxiæ qvæsitarum', där adverbformen 'anxie' sannolikt åsyftas.",
+      "recommendation": "Behåll den tryckta formen i källtexten utan tyst emendation; översätt enligt sammanhanget ('omsorgsfullt/mödosamt eftersökta') med kort kommentar."
+    },
+    {
+      "id": "S-P16-01",
+      "page_id": "p016_pdf009_L",
+      "issue": "Rubriken till § XI är tryckt 'De prudentia phitosophantium, quodad mores.' (tryckfel t för l i philosophantium samt sammanskrivet quodad).",
+      "recommendation": "Behåll tryckformen i arbetsbasen med markering; översätt 'Om filosofernas klokhet i fråga om seder/livsföring' utan att korrigera originaltrycket i tysthet."
+    },
+    {
+      "id": "S-P17-01",
+      "page_id": "p017_pdf009_R",
+      "issue": "Sista uppslaget är paginerat '14' (p016_pdf009_L) respektive '17' (p017_pdf009_R). Kustoden 'do-' på s. 14 och inledningsordet 'doctrinam' på s. '17' binder dock ihop meningen direkt utan textlucka, vilket starkt tyder på ren felpaginering av s. 15.",
+      "recommendation": "Behandla texten som sammanhängande i arbetsöversättningen men bevara pagineringsnoten; jämförelse med ett annat bevarat exemplar krävs för definitiv bibliografisk bekräftelse."
+    }
+  ]
+}

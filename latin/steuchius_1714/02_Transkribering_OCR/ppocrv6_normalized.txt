@@ -1,0 +1,611 @@
+[p001_pdf001_S | PP-OCRv6 normalized]
+F. F. Q. S.
+DISSERTATIO PHILOSOPHICA
+D
+LASTICORUM,
+Quam
+Approbante Ampliss. Senatu Philosophico in Regia, quæ Upsaliæ floret, Academia,
+PRÆSIDE
+Adm. Reverendo Clarissimoq́; Viro,
+AG.
+OANNE
+STEUCHIO,
+Log. & Metaphys. Prof. Reg. & Ord.
+Pro Jolitis in Philosophia honoribus,
+Publico Eruditorum examini modestè
+submittit
+
+ABRAHAMUS FOUGT
+Angerm.
+In Audit. Gust. Majori die 18 Junii
+Anni MDCCXIV.
+horis ante meridiem consuetis
+UPSALIÆ, literis WERNERIANIS.
+
+[p002_pdf002_S | PP-OCRv6 normalized]
+Amplissimo & Consultissimo VIRO.
+A
+REFTELIO,
+1
+In Regia Academia Upsaliensi Juris
+Romani Professori celeberrimo, ut antea nutritio meo benignissimo, ita Patrono & Promotori certissimo, pia
+mente ad cineres colendo;
+Pl. Reverendo Præclarissimoq; Domino,
+Mag. ANDREÆ ASP,
+Pastori in Nora/ Biaͤrtrå & Skog
+meritissimo, vicinique districtus Præposito laudatissimo, ut olim Præceptori fidissimo, ita nullo non tempore Venerando;
+Pl. Reverendo & Clarissimo Domino,
+Mag. CLEMENTI THELAO,
+Pastori in Torp & Borgsioͤ / Optimè
+merito, Evergetæ & Fautori
+multum honorando;
+Huncinter varias variabilis fortunæ dicissituob ingentia in me collata beneficia, in gratisnec non spem ulterioris favoris obtinendi,
+stra perenni Numen fatigaturus, dedico
+Consultiss. Præclariss. Spe
+Humillsme & observan
+A
+
+[p003_pdf003_S | PP-OCRv6 normalized]
+Amplissimo Spectatissimoq́; VIRO,
+1
+DHAN
+AHMAN
+Per Provinciam Westmannicam
+Camerario adcuratissimo, nutritio liberalissimo, jugi honoris cultu
+prosequendo;
+Pl. Reverendo Præclarissimoq́; Domino,
+M. GEORGIOWALLIN,
+S.S. Theologiæ Lectori ad Gymnasium Herno sandense dignissimo, & Consistorii Adsessori dexterrimo, Promotori omni honore suspiciendo;
+Spectatissimo Prudentissimoq; Viro,
+D. LAURENTIO HAMMAR,
+Officinarum ferrearum ad Galtstrom Patrono & cultori sollertissimo,
+multis nominibus observando;
+dines, rudis mea Minervæ laborem prognatũ,
+simi animi & perpetuæ observantiæ τεκμήριον,
+summum pro incolumitate & felicitate ve& offero
+ctatiss. Nominum Vestrorum
+tissimus Cultor
+Fougt.
+
+[p004_pdf004_S | PP-OCRv6 normalized]
+Reverendo & Doctissimo Domino,
+Dn. ERICO Siöberg/
+Pastori in Arsilla vigilantissimo,
+affini dilectissimo;
+Reverendo & Doctissimo Domino,
+D. JOHANNI Hamberg/
+V.D. Præconi in Galtstroͤm perindustrio, affini carissimo;
+Ex sinceri amoris affectu, hanc qualemcunque dissertationem, cum omnis
+prosperitatis apprecatione, do dedico
+Vobis
+Omni fide & officio
+addictissimus
+A. F.
+
+[p005_pdf005_S | PP-OCRv6 normalized]
+Thes. I.
+Uamvis in vocabulorum, quæ dissertatiunculæ hujus
+frontispicium gerit,
+natalibus evolvendis
+nullas ducere lineas
+in animum primum induxerim,
+quum probè scirem laborem operosiorem circa vocum έτυμολογίαν,
+multis præcipuè delicatioribus,
+nauseam movere : mutato tamen
+consilio, juxta morem in scholis
+receptum, pauca duxi præmittenda circa originem & significationem vocum, ne varia earum acceptio, ut sæpe fieri solet, cuiquam
+fraudi eslet. Nominis namq́; cognitio
+plurimũ confert ad rerum intellectionem,
+ur
+A
+
+[p006_pdf006_S | PP-OCRv6 normalized]
+2
+ut testatur Jul. Cæs.Scalig.exerc.325
+sect. 9. Cui album Plato in Cratylo
+addit calculum πρώτως τὸ τῆς φωνῆς
+σημαινόμενον ἐξε]άζειν jubens. Ad
+vocabulum proinde sectæ quod attinet, illud origine latinum esse cuivis, qui primoribus tantum, ut loqui mos est, labris Latina gustavit,
+quin notum sit nulli dubitamus, &
+à Secando derivari. Græcis dicitur
+άιρεσις ἀπὸ τοῦ αιρεῖσθαι eligere, quia
+diversa eligit placita. Inter τὰ μéσα esse, quæ duplicem, tã bonum,
+quam malum admittunt sensum,
+tam certum est, ut id multis
+probare non sit necesse. Nomen
+autem Scholasticorum in agro Græcorum, compositarum & derivatarum vocum feracissimo, enatum
+esse, quod Latini in suam civitatem
+receperunt, & originem suam voci oχολὴ debere, æque cuivis est
+in conspectu. Cujus variis acceptionibus missis, illa quam maximè
+nobis arridet, quâ pro ludo literario
+
+[p007_pdf007_S | PP-OCRv6 normalized]
+3
+& ejusmodi docentium & discentium cœtu, quo artes omnes & literæ, tam divinæ quã humanæ, docentur & discuntur, sumitur. Qμωwμίαν seu variam nominis Scholasticorum acceptionem quod spectat,
+accipitur interdum pro eis, qui adhuc sub disciplina sunt magistri, ejusque informatione gaudent. Interdum pro advocato, ut Vossius in
+de historicis Græcis innuere videtur, cui Augustinus tract. 7. in Johannem assentitur : qui habent causam & volunt supplicare Imperatori,
+quærunt aliquem Scholasticum jurisperitum, à quo sibi preces componantur,
+ne forte si aliter petierint, quam oportet, non solum non impetrent, quod peNunt, sed & pœnam pro beneficio consequantur. Sic usurpat de viro acris
+ingenii & eloquentiæ laude præ aliis claro, Sulpitius Severus Dial.
+1. Cum sis Scholasticus, hoc ipsum quasi
+Scholasticus artificiosè facis, ut excuses
+imperitiam, qui exsuperas eloquentiâ.
+A 2
+Nos
+
+[p008_pdf008_S | PP-OCRv6 normalized]
+=
+Nos autem heic per Scholasticos
+cum Adamo Tribbechovio in tractatu de doctoribus Scholasticis &
+corrupta per eos divinarum humanarumque rerum scientia p.m. 10.
+illos intelligimus, qui ab eo tempore
+Theologiæ & Philosophiæ professionem in
+se derivari passi sunt, quo Patres vocari
+desierunt, qui Ecclesiam curis suis, seculum vero scriptis ac operibus ornare studuerunt. Sic namque vulgo aurei seculi
+lumina Patrum honore dignamur, qui
+autem ferrea secula magis exasperarunt,
+Scholasticorum nomine appellamus. Hi
+enim rerum divinarum ac humanarum scientiam, sacra cum profanis confundendo adulterarunt, &
+nimis curiosa subtilitate corruperunt.
+Tbes. II.
+Hisce pro instituti nostri ratione
+leviter præmissis, quum mentio
+corruptelarum facta sit, in quibus
+præcipuè constiterint, inquirere est
+animus. Et primo quidem Scholastici
+
+[p009_pdf009_S | PP-OCRv6 normalized]
+stici minus contenti terminis ab
+aliis Philosophis receptis, multos insuper invenerunt, nec non notiones, nomina & voces adeo cumularunt, ut non tantum illis nullam
+rebus ipsis fœnerarentur lucem, sed
+Cimmeriis tenebris involverent.
+Quid enim hæcceitas, nuncceitas,
+formalisatio, aptitudinabilitas, individuificatio, singularilatio, particularisatio, & sexcenta ejusmodi in
+scholasticorum cerebris efficta vocabula significent, & an usum aliquem præstent, jure merito potest
+dubitari. Tot invictas & Stoicas subtilitates invexerunt, ut Cleanthis Chrysippique argutiæ cum Daphidæ Euthydemi
+Dionysiodori circumventiunculis, penitus crassæ, rusticanæque futura sint, si
+cum iis novis sophistarum nostrorum inventis conferantur, in quibus nunc passim ferè omnis scholasticorum turba,
+cum misero labore & damnabili studio
+occupata, nihil magis agere videtur, nisi
+ut discat errare, ac perpetuis digladiaA
+
+tio-
+
+[p010_pdf010_S | PP-OCRv6 normalized]
+tionibus explicandam veritatẽ obscuriorem reddere vel amittere: quorum tota
+disciplina non aliud quicquam est, quam
+captio quædam ex depravatis verborum
+dictionibus, subdola quadã cavillatione,
+pervertens usum loquendi & vim inferens linguæ, quam ignorat. Transvertens veritatem secundum verisimilem expositionem, quorum gloria non
+nisi in convitiis & strepitu sita est, ut
+qui non tam victoriam appetant, quam
+certamen, nec veri inveniendi, sed
+altercandi propositum sit; adeo ut inter
+hos primas partes teneat, quicunque
+clamosissimus est & impudentissimus,
+& linguæ fremitu audacissimus. Ut
+Cornelius Agrippa in de vanitate
+scientiarum cap. 8. p. m. 29. scholasticorum ineptias sale perfricat satyrico.
+Thes. III.
+Inusitatis ejusmodi terminis, pruritu disputandi ducti, & ea, quæ ingenii humani captum excedunt,
+investigandi, frivolas & inutiles distin-
+
+[p011_pdf011_S | PP-OCRv6 normalized]
+stinctiones, divisiones, subdivisiones & quæstiones addiderunt, quæ
+altercandi & res controversas
+in infinitum producendi ansam
+præbere possent. Super una eademque re objectiones formabant &
+earum solutiones; q e tamen distinctiones tantumi escilicet &
+omni sensu cassæ, erant. De rebus
+omnibus anxii & dubitatione velut
+suspensi hærebant, in quas non nisi
+mente captus impingere posset ;
+adeo ut de illis scripturi non solum
+in res ipsas inquirerent, sed etiam
+an illæ existerent, ambigerent.
+Confusè pleraque & sine ulla methodo proponebant, nihilque prius
+probabant, quam contrariis rationibus instructi idem ire possent inficias. In scholasticorum methodo tot
+sunt ineptissimæ quæstiones, quæstionum
+declarationes, tum objectiones, objectionum confirmationes : hinc responsionum puncta prima, secunda, tertia,
+distinctiones punctorum, tum dictiones,
+A4
+dictie-
+
+[p012_pdf012_S | PP-OCRv6 normalized]
+8
+dictionum declarationes, declarationum
+probationes, probationum improbationes, improbationum rationes, rationum
+solutiones, & iterum declarationum,
+exceptionum, distinctionum infinita plaustra occurrunt, ut animus in iis velut
+in profunda caliginis abysso oberret, &
+quando exinde iquo voluptatis fructu
+satiari desiderat, nil nisi nebulas palpet
+& ludibria. Tribbech. in antea citato tract. p. 25. Proinde tantum
+abfuit, ut fictis suis distinctionibus,
+quamvis acutissimæ visæ sint, aliquid ad veritatem contulerint, ut
+potius eam multo magis detorserint, & sæpissime falsum pro vero
+apprehenderint, amiserintqve nimium altercando veritatem. In
+quam rem ita loquitur Verulamius
+de augmentis scientiarum I.1. p.m.
+16. & 17. Sana & Jolida rerũ cognitio sæpè
+numero putrescit, & solvitur in subtiles,
+vanas insalubres, & si (ita loqui licet)
+vermiculatas quæstiones; quæ motu
+quodam & vivacitate nonnulla præditæ
+viden-
+
+[p013_pdf013_S | PP-OCRv6 normalized]
+videntur, sed putidæ sunt & nullius usus.
+Hoc genus doctrinæ minus sanæ & seipsam corrumpentis invaluit apud multos præcipuè ex scholasticis, summo otio
+abundantes, atque ingenio acres, lectione autem impares (quippe quorum
+mentes conclusæ essent in paucornm authorum præcipuè Aristotelis dictatoris
+sui scriptis, non minus quam corpora
+ipsorum in cœnobiorum cellis) historiam
+verò e naturæ & temporis maxima
+ex parte ignorantes; ex non magno materiæ stamine, sed maxima spiritus, quasi radii agitatione, operosissimas telas,
+quæ in libris eorum extant, confecerunt.
+Ejusmodi otiosarum & insulsarum
+quæstionum exempla passim occurrunt, ut: an Deus possit separare definitionem à definito ? utrum dato
+maximo igne addi possit stuppa?
+utrum Deus sit summum bonum?
+utrum Deus possit aliquid creare?
+utrum Deus possit scire plura quam
+scit? utrum Deus possit semper omne, quod potuit? utrum esse boA5
+num
+
+[p014_pdf014_S | PP-OCRv6 normalized]
+10
+num competat Deo? utrum Deus
+possit facere ea, quæ non facit, & omittere ea, quæ facit? utrum mulier
+debuit fieri à viro ? utrum debuit
+fieri ex costa viri ? annon aliquis
+possit baptizari terra, aëre aut igne?
+num dispensari possit baptismus,
+(quod nõ sine horrore refero,) in cerevisia, lixivio, mulso, nive, grandine, pruina? An ratum sit sacramentum, si ex ignorantia lingvæ
+latinæ administraretur in nomine
+Patria, & Filia & Spiritua Sancta?
+si inversis syllabis in nomine Trispa, & Liifi & Ctisan Tuspiri? si à balbutiente in nomine Patlis & filii &
+sancti spilitus ? si in nomine Buff
+Baff? si cum aliqua conditione, ut:
+ego baptizo te, si sol sit in tauro, si
+pater tuus consentiat? Et id genus
+aliæ quæstiones, quæ prorsus responsione sunt indignæ: ita ut verum illud sit, vulgo quod dici solet: unus stultus potest plura proponere, quam decem sapientes possunt solvere.
+Tbes.IV.
+
+[p015_pdf015_S | PP-OCRv6 normalized]
+11
+Thes. IV.
+Huc accedit, quod disciplinas
+tantum non omnes obscurarent,
+Philosophiam cum Sacrosancta Scriptura, Ethnica cum Orthodoxis,
+humana cum divinis comiscerent;
+rati, nihil credi debere, nisi sensibus
+id percipere possent, nihilque comprehendi, nisi Aristoteles, etiamsi
+perperam sæpè intellectus, viam
+monstrasset, quem non minoris ac
+Scripturam divinitus inspiratam
+dignitatis esse existimabant. Mysteria suo explicabant arbitratu, quâ
+ratione conditus ac digestus sit mundus,
+per quos canales labes illa peccati in
+posteritatem derivata sit, quibus modis,
+quâ mensurâ, quantulo tempore in virginis utero sit absolutus Christus, quemadmodum in Synaxi accidentia subsistant sine domicilio. Erasm. Moriæ
+Encom. p.m. 110.
+Thes. V.
+Antequam ad tempus illud determinandum, quo hæc secta initium
+
+[p016_pdf016_S | PP-OCRv6 normalized]
+12
+um præcisè sumserit florueritque
+nos accingamus, in antecessum
+notari meretur non semel & simul
+id factum esse. Seculo enim statim
+post Christum natum quinto haut
+exiguas in Italia, Gallia & Hispania
+mutationes & seditiones ex Gothis,
+Vandalis aliisqve populis accidisse
+historiæ passim memorant. Horum crudelitate ut variæ gentes,
+apud quas antea artes liberales, linguæ & religio Christiana floruerunt, graviter fuere pressi & vexati;
+ita humaniorum literarum studia,
+quæ à victoribus contemnebantur,
+deliquium patiebantur & succumbebant, donec tandem barbaries
+in literis & religione esset insecuta.
+Bellicis namqve temporibus neq;
+doctoribusinformationi aliorũ commodum erat vacare, neqve juventuti, quæ maxima ex parte castra
+sequi coacta est, literis operam navare. Te. VI.
+Initium hujus sectæ fere omnes,
+men-
+
+[p017_pdf017_S | PP-OCRv6 normalized]
+13
+mentionem ejus injicientes, ad seculum duodecimum referri debere,
+contendunt, eamque in tres classes
+seu periodos dividunt. Quarum primam, quæ vetus dicitur & est protasis Theologiæ Scholasticæ, ex b.
+m. Archiepis. Er. Benzelii in historia Ecclesiastica & Georgii Hornii
+in de historia Philosophica lib. 6.
+cap. 6. p. m. 297. auctoritatibus, à
+Lombardo, qui circa annum millesimum centesimum quadragesimum vixisse creditur juxta Morhofii Polyhist. in de scholasticis realibus p. m. 85. vel ut Georg. Hornio
+p. 297. placet, millesimum centesimum quadragesimum quintum, auspicamur, ad Albertum Magnum &
+annum millesimum ducentesimum
+quinquagesimum; non diffitentes
+de auctore hujus periodi inter se
+dissentire historiæ lite rariæ scriptores. Jacobus Thomasius in Schediasmate suo historico p. m. 62. in
+Petro Abelardo Lombardi præceptore
+
+[p018_pdf018_S | PP-OCRv6 normalized]
+14
+ptore orditur, qui tamen, ut mihi
+videtur, haut difficulter, cum reliquis Lombardum pro auctore habentibus, conciliari potest. Alstedius in sua Encyclopædia historica p.
+m.1994. lib. 32. c.7. ut & didactica
+lib.4.c.8.p.112. & Danæus cap. 1.
+prolegomen. aliiqve vestigiis ejus
+insistentes, in Lanfranco circa annum, post natum Christum, millesimum quinquagesimum constituunt
+initium. Verum, quo minus eorum opinioni favere queamus, obstat Thomasius loco citato Danæum his verbis refutans: ut ita de Lanfranco pronunciaret, hoc dedisse potius
+videtur suæ religioni, quam historicæ
+veritati. Et paucis interjectis : nec
+caussam reperio, cur ipsum Lanfrancum inter Scholasticos Theologos nominem primum, nam illa corruptio cœlestis doctrinæ, quæ tamen ante Lanfrancum cœperat, occasionem tantum dedit
+Theologiæ Scholasticæ, non dum est ipsam
+enixa: quod tum demum factum dicemus,
+
+[p019_pdf019_S | PP-OCRv6 normalized]
+15
+mus, ubi labes illa formulam artis accepit. Qualis formula in sententiis Lombardi satis est luculenta.
+Thes. VII.
+Fuit is Lombardus Episcopus
+Parisiensis, qui deditus Philosophiæ
+Arabico-Aristotelicæ (quam Arabes in Europam intulerunt, atqve
+hoc ipso originem dedere Philosophiæ Scholasticæ) monumentis inclarescere cupiens, quatuor libros
+in lucem edidit, quos libros sententiarum appellavit, quod maximam
+partem ex sententiis Patrum essent
+consarcinati. Quam ob rem, ut peculiaris tunc temporis tantum non
+omnibus character imprimebatur,
+sic magister sententiarum hic dictus
+est; quemadmodum Comestor, qui
+ei oυyχρο Ø erat, ideo hoc nomine
+est insignitus, quod Scripturam diligenter versando, ejusqve auctoritatem allegando, quasi in ventrem memoriæ manducarit. Trith. p. 275.
+Non quidem desunt, qui Lombardum
+
+[p020_pdf020_S | PP-OCRv6 normalized]
+16
+dum harum
+sententiarum auctorem non esse genuinum existiment; sed eas ex Abelardi præceptoris sui scriptis desumsisse, cui
+opinioni Erasmus l.28. Ep. 8.p 1634
+& Filesacus etiam adstipulantur:
+Spanheimius autem in Epitome Isagoges ad historiam N. Test. p. m.
+685. eum mutuatum esse censet à
+Damasceno, qui anno septingentesimo tricesimo scripsit. Methodum
+Lombardi nemo melius quam
+Tribbechovius in sæpius citato
+libro de doctoribus scholasticis expressit, qn. p.m. 143. sic loquitur:
+quippe quæ discipulos parum exerceret,
+quæstionum & distinctionum Philosophicarũ ambagibus simplicitatẽ fidei supersus (Lombardus) difficilem reddidit
+Theologiam. Nam hujus periodi scriptores Sacram Scripturam parum
+curantes, Patrum sententias ad suam
+opinionem stabiliendam sinistrè explicatas proferebant. Interim tamen
+non negandum nobis est, duabus
+reliquis
+
+[p021_pdf021_S | PP-OCRv6 normalized]
+reliquis hanc ætatem multo fuisse
+meliorem, eo quod Philosophia purior, quam in sequenti ætate maneret, & non tam impudenter, ac
+posterioribus temporibus, cum
+Theologia commisceretur. Successores Lombardi recenset Johannes Alstedius in Encyclop. hist p.
+1994. Petrum Comestorem, Petrum Clericum, Rupertum, Leonem Tuscum, Guilielmum Antisiodorensem, Cyrillum Carmelitam,
+Petrum Cluniacensem, Bernhardũ
+Compostellanum, Hugonem Barsinonensen, Vincentium Gallum,
+Alexandrum ab Ales omnium
+celeberrimum, qui primus in Lombardi sententiarum libros quatuor
+commentatus, & doctor irrefragabilis vocatus est.
+
+Tbes. VIII.
+Scholasticorum doctorum secunda ætas, media & Epitasis dicta, est
+ab Alberto magno, qui, ut thesi
+sexta ostendimus, año 1250 secundum
+
+[p022_pdf022_S | PP-OCRv6 normalized]
+18
+dum Alsted. Encyclop. p. 112. vixit. Si vero quis auctoritatem
+Georg. Hornii in Hist. Philos. p.
+297. A:o 1200 eum floruisse putantis, præferre maluerit, non magnopere refragabimur. Extendit autem se ad Durandum de sancto Portiano & annum 1330, vel, ut Morhof. in Polyhist. vult in de Scholast.
+real. p. 88. 1320. Albertus, illustri
+genere natus in Suevia, Episcopus
+Ratisbonensis erat, acutissimi ingenii profundæque eruditionis vir,
+ut meritò cognomine Magni fuerit
+decoratus. Tantam operam rebus
+naturalibus & mathematicis dedit,
+ut magiæ subiret suspicionem, à qua
+tamen Naudæus, in apologia virorum doctorum magiæ insimulatorum, eum liberat. Hac ætate
+tantum decrevit verbi divini auctoritas apud Pontificios, ut Philosophia Aristotelis doctrinæ Christi &
+Apostolorum si non præposita, saltem æquiparata fuerit. Illam enim
+A
+
+[p023_pdf023_S | PP-OCRv6 normalized]
+19
+Albertus Magnus ejusdem esse cum
+Scriptura Sacra auctoritatis venditare haut veritus est, docente nos
+Paulo Langio monacho Chron. Citiz. ada 1258.p.m. 807 fuit in omni
+Philosophia peripatetica peritissimus.
+Hinc & à plerisque simia Aristotelis
+appellatus est. Qui & nimium vino secularis scientiæ inebriatus sapientiam
+bumanam, ne dicam Philosophiam prophanam, divinis literis copulare ausus
+est: quique dialecticam contentiosam,
+spinosam, & garrulam sacratissimæ &
+purissimæ nõ pertimuit commiscere theologiæ; novum & Philosophicum modum
+sacras docendi & explanandi literas
+suis tradens sequacibus. A quo non
+multum discedit Adam. Tribbech.
+p. 151: media hæc scholasticorum ætas
+in tribunali Aristotelem collocavit, &
+intricatis terminis ut & terque quaterque inutilissimis quæstionibus fidei simplicitatem tantum non evertit. Unde
+& hic etiam invenias superstitionum
+& corruptelarum, quantum quidem jaB2
+tis
+
+[p024_pdf024_S | PP-OCRv6 normalized]
+20
+tis erat ad summum antiChristianismi
+spendorem. Quapropter, qui tunc
+temporis nomen mereri vellet
+Theologi, diurna nocturnaq; Philosophiam Aristotelis manu versare
+necessum haberet, ut ejus scita &
+terminos intelligeret, si modo cum
+Scholastico disserere auderet. Alberti discipulus fuit Thomas Aquinas,
+qui ad mentem Joh. Alsted. Encyclop. p. 1995. Anno 1255 vixit &
+à Pontifice Angelicus doctor, interpres divinæ voluntatis & matutinus
+Lucifer cognominatus est. Hunc
+excepit Bonaventura, quem insecuti sunt Petrus Hispanus, Jacobus
+de Voragine, Johannes Duns Scotus & Guilielmus Occam, quorum
+tempore tres sectæ ortæ sunt: Albertistarum, Schotistarum & Thomistarum, ab Alberto Magno, Johane Duns Scoto & Thoma de Aquino ita nominatæ.
+Thes. IX.
+Ad ultimam Scholasticorum ætatem
+
+[p025_pdf025_S | PP-OCRv6 normalized]
+21
+tem promovemus pedem, novam
+Scholasticam nuncupatam, eamque
+ad Durandum à sancto Portiano,
+cujus ejusmodi circumfertur Epitaphium :
+Durus Durandus jacet hic sub marmore duro,
+An sit Salvandus, ego nescio, nec
+quoque curo,
+Ortum referre asserimus. Erant
+vero præter ceteros hac periodo
+incliti: Johannes de Regno, Henricus de Urimaria, Johannes Capreolus, Gabriel Biel, Holcot, Bicot Tricot. Sub hisce profani errores &
+corruptelæ de vita monastica, de
+indulgentiis, ad summum sunt evectæ, donec adgubernante Deo b.
+m. Doctor Martinus Lutherus necessariam Ecelesiæ reformationem
+auspicaretur & Pontificiorũ superstionibus sese opponeret. De quo
+Lang. Chron. Citiz. p. 805 à Tribbech. p. 154 citatus, hæc verba facit: Martinus Lutherus Theologus consumB 2
+
+[p026_pdf026_S | PP-OCRv6 normalized]
+22
+summatus, profundus & incomparabilis sacram Theologiam ad fontanam
+dignitatem, primævam puritatem, nec
+non Evangelicam sinceram simplamque
+suam illam innocentiam & integritatem (omni prorsus Philosophia seculari
+explosa) reducere conatur. Heic etjam sciendũ est, quod scholastici in
+Nominales & Reales sint distincti,
+illorũ Joh. Rucelinus, vel Occamus;
+horumvero Thomas Aquinas perhibetur fuisse auctor. Inter se perpetuò hi contenderunt, ut sæpissimè
+à verbis ad verbera eaque cruenta fuerit deventum. In quam rem
+ita loquentem Aventinũ Añ. Boj.l.6.
+p. 496. Binderus in de Theologia
+Scholastica p. 18. & Tribbechovius
+in de doct. Scholast. p.103. inferunt:
+Hisce quoque temporibus fuisse comperio Rucelinũ, quo authore duo Aristotelicorum, Peripateticorum genera esse cœperunt, unum illud vetus, locuples in
+rebus procreandis, quod scientiam rerum sibi vendicat, quamobrem Reales
+0-
+
+[p027_pdf027_S | PP-OCRv6 normalized]
+23
+vocantur: alterum novum, quod eam
+distrabit, Nominales ideo nuncupati,
+quod avari rerum, prodigi nominum,
+atque notionum verborum videntur esse
+assertores. In hisce duobus generibus
+dissidium & bellum civile semper fuit.
+Illius Thomas Aquinas Italus & Joannes Duns Scotus: hujus, Nominalium
+scilicet, Vilhelmus Occamensis Anglus,
+Marsilius Heidelbergensis, Johannes
+Buridanus, Gregorius Ariminensis antesignani sunt. Alios & tot munitos peripateticæ familia Philosophos & proximos quosque à prioribus dissentientes
+reperio. Aliis subinde aliæ opiniones,
+alia placita sunt, ita fit, ut nulli duo
+coucinant. Acutissimus censetur, qui
+maximè ab aliis discreparit. Eruditionem discordia metiuntur, se invicem
+jugulant, seipsos invicem conficiunt atque consumunt, nunquam concordes nisi
+cum conspirant. Materia litis erat
+Dialectica & Metaphysica, & quidem existentia universalium, ut Generis, entis; aliis ea nuda nomina
+esse,
+
+[p028_pdf028_S | PP-OCRv6 normalized]
+24
+esse, quæ omnibus individuis imponi possent, aliis illa in re ipsa habere fundamentum contendentibus. Hæcce de ætatibus scholasticorum nobis dixisse sufficiat, contentis indicasse hanc sectam à Luthero esse labefactatam; quamvis
+nec postea defuerint, qui eadem
+cum scholasticis ratione Philosophandi delectati fuerint.
+Thes. X.
+Superest, ut unde hæ Scholasticorum corruptelæ provenerint, paucis dispiciamus: quas nulli alii quã
+Pontifici Romano ortum debere,
+facile existimaverimus. Postquam
+enim is primatum Ecclesiæ vi &
+fraude obtinuerat, variæ superstitiones invectæ sunt, quibus Scholastici tanto minus ausi sunt resistere, quanto certius constabat eos
+illo pacto non tantum Pontificis
+odium incursuros, sed etiam diris
+gravibus iri devotum. Cujus devotionis formula apud Gratianum
+dist.
+
+[p029_pdf029_S | PP-OCRv6 normalized]
+25
+dist. 23. videri potest: si quis nostræ
+janctæ decretalis sententtiæ temerator
+extiterit, & Romanam Eccleham sua
+præsumtione confundere & perturbare
+tentaverit, perpetuo anathemate &
+excommunicatione damnetur. Quid?
+quod jure jurando Pontificis decreta se fore exosculaturos confirmabant, & quidem in hunc modum:
+Non ero in consilio, consensu aut facto,
+ut injuriæ aliquæ successoribus Petri inferantur, quovis quæsito colore: Papatum Romanum & regalia S. Petri, adjutor eis ero ad retinendum & defendendum contra omnem hominem. Jura, honores, privilegia & auctoritatem Romanæ Ecclesiæ, domini nostri
+Papæ, & successorum prædictorum conservare, defendere, augere & promovere curabo.
+Thes. XI.
+Se ne quis nos nimis rigidos
+Scholasticorum censores esse autumet, quosdam eorum suis minimè
+defraudandos esse laudibus libenter
+con-
+
+[p030_pdf030_S | PP-OCRv6 normalized]
+26
+concedimus. Postquam enim, ut
+§. 5. monstravimus, hostes varii in
+Italiam usque victricia sua promoverant arma, ut cum literis ipsa
+Philosophia traderetur oblivioni,
+Arabes studia literarum excolebant
+& proinde Aristotelis aliorum clarissimorum virorum scriptis transferendis insignem impendebant laborem. Horum sectatores & discipuli fuerunt Scholastici vid. Jos.
+Scalig. Ep.362 p.m.640 profecto quicquid latini scripserunt, postquam illos
+inscitiæ suæ monuit Arabum industria,
+id totum Arabibus acceptum debent,
+Philosophiam & medicinam & mathenatica. Nam nullum Græcum scriptorem habuerunt, quem non in Arabicam linguam prius, deinde ex Arabica in latinam translatum legerint.
+Quam ob caussam, quo minus Scholasticos, magnos illos & ingeniosos
+homines, incomparabili illo, quo
+plurimi illorum in veritatem inquirendam ferebantur amore, in usum
+
+[p031_pdf031_S | PP-OCRv6 normalized]
+27
+humani generis multa contulisse, &
+studium tam Theologiæ quam
+Philosophiæ pro virili excoluisse, statuamus, non impediunt nævi passim apud eos exstantes. Erant
+namque acutissimi Doctores, qui
+res omnes subtilissime pertractabãt,
+difficiles quæstiones enodabant, nec
+non in hæreticis & gentibus refutandis utilem collocabant operam.
+Rectè itaque de Scholasticis judicat
+H. Grotius in prolegom. ad jus
+Belli & pacis: Scholastici, inquit,
+quantum ingenio valeant, sæpè ostendunt: sed in infelicia & artium bonarum ignara secula inciderunt, quo minus mirum, si, inter multa laudanda,
+aliqua & condonanda sunt. Essent
+quidem plura circa hoc argumentum adferenda; verum, quum Tribechovius, Binderus, Hornius &
+Morhofius, quos in multis nobis
+præivisse viam non negamus, tibi
+B. L. satisfacturisint, manum
+de tabula retrahimus.
+S. D. G.
+
+[p032_pdf032_S | PP-OCRv6 normalized]
+Ad
+Clariffimum Philosophiæ
+CANDIDATUM
+ABRAHAMUM FOUGT/
+Amicum Integerrimum,
+de
+SCHOLASTICORUM SECTA
+Disputaturum.
+Uid juvat austeris consumere tempora
+rixis,
+Et tempus tricis perdere dulce malis?
+Pluribus ut pridem Lombardus litibus aptus,
+Cum sociis tetricis, dira venena tulit;
+Extingvig fidem const antem fraude cupivit;
+Lernæis apinis obstrepit omne forum.
+Tu melius, Mi Fougt, divorum: namqve
+sophorum
+Dogmata pertractas. Gratulor illa Tibi.
+Optatam pergas Heliconis tangere metam,
+Tempora circumdet laurus amœna! Vale.
+C. EDENIUS.

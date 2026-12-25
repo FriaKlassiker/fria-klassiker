@@ -1,0 +1,301 @@
+{
+  "work_id": "20_Sleincour_Stenhagen_1771_Cognitio_omnipraesentiae_divinae",
+  "split_pages": 18,
+  "runtime_ppocrv6_s": 104.7,
+  "runtime_catmus_s": 74.7,
+  "inter_model_char_diff_pct": 1.86,
+  "inter_model_word_diff_pct": 5.63,
+  "ppocrv6_long_s_count": 47,
+  "catmus_long_s_count": 0,
+  "top_disagreeing_pages": [
+    {
+      "page": "p003_pdf003_S",
+      "char_diff_pct": 66.09,
+      "word_diff_pct": 85.07,
+      "pp_words": 12,
+      "cat_words": 67
+    },
+    {
+      "page": "p002_pdf002_S",
+      "char_diff_pct": 28.0,
+      "word_diff_pct": 50.0,
+      "pp_words": 49,
+      "cat_words": 78
+    },
+    {
+      "page": "p001_pdf001_S",
+      "char_diff_pct": 1.88,
+      "word_diff_pct": 9.43,
+      "pp_words": 53,
+      "cat_words": 53
+    },
+    {
+      "page": "p014_pdf014_S",
+      "char_diff_pct": 0.9,
+      "word_diff_pct": 4.76,
+      "pp_words": 186,
+      "cat_words": 189
+    },
+    {
+      "page": "p012_pdf012_S",
+      "char_diff_pct": 0.81,
+      "word_diff_pct": 4.08,
+      "pp_words": 193,
+      "cat_words": 196
+    },
+    {
+      "page": "p004_pdf004_S",
+      "char_diff_pct": 0.72,
+      "word_diff_pct": 2.3,
+      "pp_words": 216,
+      "cat_words": 217
+    },
+    {
+      "page": "p009_pdf009_S",
+      "char_diff_pct": 0.71,
+      "word_diff_pct": 2.49,
+      "pp_words": 197,
+      "cat_words": 201
+    },
+    {
+      "page": "p018_pdf018_S",
+      "char_diff_pct": 0.59,
+      "word_diff_pct": 3.36,
+      "pp_words": 236,
+      "cat_words": 238
+    }
+  ],
+  "total_word_disagreements": 46,
+  "word_disagreements": [
+    {
+      "page": "p001_pdf001_S",
+      "ppocrv6": "mag",
+      "catmus": "mg"
+    },
+    {
+      "page": "p001_pdf001_S",
+      "ppocrv6": "ioh",
+      "catmus": "iom"
+    },
+    {
+      "page": "p001_pdf001_S",
+      "ppocrv6": "typoge 120 265",
+      "catmus": "typogr 1110 l05"
+    },
+    {
+      "page": "p002_pdf002_S",
+      "ppocrv6": "praeposito",
+      "catmus": "praepofito"
+    },
+    {
+      "page": "p002_pdf002_S",
+      "ppocrv6": "dno",
+      "catmus": "d no"
+    },
+    {
+      "page": "p002_pdf002_S",
+      "ppocrv6": "maphesto",
+      "catmus": "mafhesi et"
+    },
+    {
+      "page": "p003_pdf003_S",
+      "ppocrv6": "uestrorum",
+      "catmus": "uestroruu"
+    },
+    {
+      "page": "p004_pdf004_S",
+      "ppocrv6": "tar",
+      "catmus": "iar"
+    },
+    {
+      "page": "p004_pdf004_S",
+      "ppocrv6": "lifuet",
+      "catmus": "lituet"
+    },
+    {
+      "page": "p004_pdf004_S",
+      "ppocrv6": "sag",
+      "catmus": "ag"
+    },
+    {
+      "page": "p004_pdf004_S",
+      "ppocrv6": "skal",
+      "catmus": "slcal"
+    },
+    {
+      "page": "p005_pdf005_S",
+      "ppocrv6": "delectatioa nis",
+      "catmus": "delectatioanis"
+    },
+    {
+      "page": "p006_pdf006_S",
+      "ppocrv6": "oprimi",
+      "catmus": "optimi"
+    },
+    {
+      "page": "p006_pdf006_S",
+      "ppocrv6": "nunc",
+      "catmus": "nune"
+    },
+    {
+      "page": "p007_pdf007_S",
+      "ppocrv6": "feiungi",
+      "catmus": "seiungi"
+    },
+    {
+      "page": "p007_pdf007_S",
+      "ppocrv6": "nltra",
+      "catmus": "nitra"
+    },
+    {
+      "page": "p008_pdf008_S",
+      "ppocrv6": "prasentia",
+      "catmus": "praesentia"
+    },
+    {
+      "page": "p008_pdf008_S",
+      "ppocrv6": "cessatio",
+      "catmus": "cesfatic"
+    },
+    {
+      "page": "p009_pdf009_S",
+      "ppocrv6": "difficulter",
+      "catmus": "diffieulter"
+    },
+    {
+      "page": "p011_pdf011_S",
+      "ppocrv6": "laeto",
+      "catmus": "laeeto"
+    },
+    {
+      "page": "p011_pdf011_S",
+      "ppocrv6": "poten",
+      "catmus": "pob ten"
+    },
+    {
+      "page": "p012_pdf012_S",
+      "ppocrv6": "sunt",
+      "catmus": "sont"
+    },
+    {
+      "page": "p012_pdf012_S",
+      "ppocrv6": "earum",
+      "catmus": "carum"
+    },
+    {
+      "page": "p012_pdf012_S",
+      "ppocrv6": "usuram",
+      "catmus": "ufuram"
+    },
+    {
+      "page": "p012_pdf012_S",
+      "ppocrv6": "sunc",
+      "catmus": "sunt"
+    },
+    {
+      "page": "p013_pdf013_S",
+      "ppocrv6": "reddit",
+      "catmus": "red dit"
+    },
+    {
+      "page": "p013_pdf013_S",
+      "ppocrv6": "gratia",
+      "catmus": "gratie"
+    },
+    {
+      "page": "p014_pdf014_S",
+      "ppocrv6": "ipirantes",
+      "catmus": "lpirantes"
+    },
+    {
+      "page": "p014_pdf014_S",
+      "ppocrv6": "aduersus",
+      "catmus": "aduersos"
+    },
+    {
+      "page": "p014_pdf014_S",
+      "ppocrv6": "uindictae",
+      "catmus": "uindittae"
+    },
+    {
+      "page": "p014_pdf014_S",
+      "ppocrv6": "pensare",
+      "catmus": "penfare"
+    },
+    {
+      "page": "p014_pdf014_S",
+      "ppocrv6": "suscipiendis",
+      "catmus": "fus cipiendis"
+    },
+    {
+      "page": "p014_pdf014_S",
+      "ppocrv6": "simul",
+      "catmus": "fimul"
+    },
+    {
+      "page": "p015_pdf015_S",
+      "ppocrv6": "poeenae",
+      "catmus": "poenae"
+    },
+    {
+      "page": "p015_pdf015_S",
+      "ppocrv6": "periculis",
+      "catmus": "perieulis"
+    },
+    {
+      "page": "p015_pdf015_S",
+      "ppocrv6": "impensius",
+      "catmus": "impenfius"
+    },
+    {
+      "page": "p016_pdf016_S",
+      "ppocrv6": "conferuari",
+      "catmus": "conseruari"
+    },
+    {
+      "page": "p016_pdf016_S",
+      "ppocrv6": "cum",
+      "catmus": "eum"
+    },
+    {
+      "page": "p016_pdf016_S",
+      "ppocrv6": "lacrimae",
+      "catmus": "la crimae"
+    },
+    {
+      "page": "p016_pdf016_S",
+      "ppocrv6": "ob11",
+      "catmus": "obli"
+    },
+    {
+      "page": "p018_pdf018_S",
+      "ppocrv6": "palaestris",
+      "catmus": "paa laestris"
+    },
+    {
+      "page": "p018_pdf018_S",
+      "ppocrv6": "pulcbrum",
+      "catmus": "pulchrum"
+    },
+    {
+      "page": "p018_pdf018_S",
+      "ppocrv6": "desiderium",
+      "catmus": "defiderium"
+    },
+    {
+      "page": "p018_pdf018_S",
+      "ppocrv6": "praemia",
+      "catmus": "praemias"
+    },
+    {
+      "page": "p018_pdf018_S",
+      "ppocrv6": "tuae",
+      "catmus": "tux"
+    },
+    {
+      "page": "p018_pdf018_S",
+      "ppocrv6": "seruauerit",
+      "catmus": "feruauerit"
+    }
+  ]
+}

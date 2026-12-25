@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" width="320" height="512" role="img" aria-label="Petrus Ullén – Om metafysikens natur och uppbyggnad">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#264653"/>
+      <stop offset="100%" stop-color="#1d181a"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="512" fill="url(#bg)"/>
+  <rect x="16" y="16" width="288" height="480" fill="none" stroke="#c8a46b" stroke-width="1.2" opacity="0.78"/>
+  <rect x="23" y="23" width="274" height="466" fill="none" stroke="#c8a46b" stroke-width="0.6" opacity="0.45"/>
+  <text x="160" y="58" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#dfc18f" letter-spacing="2.4">SVENSK FILOSOFI PÅ LATIN</text>
+  <line x1="88" y1="74" x2="232" y2="74" stroke="#c8a46b" stroke-width="0.8" opacity="0.6"/>
+  <text x="160" y="102" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" fill="#e8d6b8">Petrus Ullén</text>
+  <text x="160" y="148" text-anchor="middle" font-family="Georgia, serif" font-size="25" fill="#f9f3e8" letter-spacing="-0.3">Om metafysikens</text><text x="160" y="182" text-anchor="middle" font-family="Georgia, serif" font-size="25" fill="#f9f3e8" letter-spacing="-0.3">natur och</text><text x="160" y="216" text-anchor="middle" font-family="Georgia, serif" font-size="25" fill="#f9f3e8" letter-spacing="-0.3">uppbyggnad</text>
+  <text x="160" y="295" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="12" fill="#d9c6a9">De natura et constitutione metaphysicae</text>
+  <text x="160" y="313" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="12" fill="#d9c6a9"></text>
+  <circle cx="160" cy="368" r="30" fill="none" stroke="#c8a46b" stroke-width="1" opacity="0.7"/>
+  <text x="160" y="365" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#dfc18f">Volym XXVI</text>
+  <text x="160" y="382" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#f9f3e8">1739</text>
+  <rect x="46" y="426" width="228" height="24" rx="4" fill="#f8f4eb" fill-opacity="0.12" stroke="#c8a46b" stroke-width="0.7"/>
+  <text x="160" y="442" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" font-weight="700" fill="#f2dfc0" letter-spacing="1.2">UPPSALA · ÖVERSÄTTNING · Q0</text>
+  <text x="160" y="476" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" fill="#c7b6a2" letter-spacing="1.8">FRIA KLASSIKER · UPPSALA UNIVERSITET</text>
+</svg>

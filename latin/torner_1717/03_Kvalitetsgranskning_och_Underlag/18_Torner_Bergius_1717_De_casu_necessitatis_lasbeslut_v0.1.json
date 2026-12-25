@@ -1,0 +1,333 @@
+{
+  "work_id": "18_Torner_Bergius_1717_De_casu_necessitatis",
+  "pages_total": 36,
+  "pages_visually_checked": 36,
+  "resolved_uncertainties": [
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "E. F. Q S. / De [utlämnad titel] / ABIAN RNER / S:ÆR:ÆM;Tig",
+      "catmus": "qs / praside / etq / 9 sg s / mdccxuii 9860498 / siaer ... tie",
+      "resolved_reading": "Q. E. F. Q. S. / De CASU NECESSITATIS, / MAG. FABIANO TÖRNER, / ANNI MDCCXVII. / S:Æ R:Æ M:TIS",
+      "basis": "Full faksimilkontroll av p001_pdf001_S.jpg",
+      "impact": "Återställer hela huvudtiteln, preses namn (fraktur TÖRNER), invokationen Q.E.F.Q.S., årtalet 1717 och tryckarens titel (Sacræ Regiæ Majestatis)."
+    },
+    {
+      "page_id": "p002_pdf002_S",
+      "pp_ocr": "ARCHIPRÆEposiTo / Orebroensis / RABERG/",
+      "catmus": "archipraeposiro / drebroensis / 9isc26",
+      "resolved_reading": "ARCHIPRÆPOSITO / Örebroensis / RÅBERG,",
+      "basis": "Full faksimilkontroll av p002_pdf002_S.jpg samt beskärning av frakturnamnen",
+      "impact": "Säkerställer korrekta svenska egennamn (Örebro, Bartholdus Råberg) och domprosttiteln (archipræpositus)."
+    },
+    {
+      "page_id": "p003_pdf003_S",
+      "pp_ocr": "LECToRIBus / Promotorlbus",
+      "catmus": "lecrorinus / spestatae / uire",
+      "resolved_reading": "LECTORIBUS / Promotoribus / Spectatæ / Viro",
+      "basis": "Full faksimilkontroll av p003_pdf003_S.jpg",
+      "impact": "Korrekt titel för lektorerna vid Strängnäs gymnasium och korrekt latinsk böjning."
+    },
+    {
+      "page_id": "p004_pdf004_S",
+      "pp_ocr": "On magno ... adrationes / Culter humillimus",
+      "catmus": "a et rationes / cxistimauit / cultor humillimuand",
+      "resolved_reading": "Non magno ... ad rationes / existimavit / Cultor humillimus",
+      "basis": "Full faksimilkontroll av p004_pdf004_S.jpg",
+      "impact": "Återställer anfangen N i negationen 'Non magno' (avgörande för satsens innebörd), delar 'ad rationes' och rättar 'Culter' (kniv!) till 'Cultor' (vördnadsfull tjänare)."
+    },
+    {
+      "page_id": "p005_pdf005_S",
+      "pp_ocr": "[saknar I. N. J.] / N actionibus / no A",
+      "catmus": "[saknar I. N. J.] / noa",
+      "resolved_reading": "I. N. J. / Thesis I. / IN actionibus humanis (kustod 'no-' och arksignatur 'A' borttagna)",
+      "basis": "Full faksimilkontroll av p005_pdf005_S.jpg",
+      "impact": "Återställer inledningsformeln I. N. J. (In Nomine Jesu) och träsnittsanfangen I i avhandlingens första ord."
+    },
+    {
+      "page_id": "p006_pdf006_S",
+      "pp_ocr": "quodminime / uiresisti / ob aliquia / acca) Adelph. Act. 1v. sc. 7.",
+      "catmus": "quod minime / ui resisti / uosfius / necesfitate / acce2",
+      "resolved_reading": "quod minime / vi resisti / Vossius / ob aliquid / [ORIGINALNOT T-N01 | a)] Adelph. Act. IV. sc. 7.",
+      "basis": "Full faksimilkontroll av p006_pdf006_S.jpg samt beskärning av 'ob aliquid'",
+      "impact": "Rättar Chauvinus definition av casus ('ob aliquid' i stället för icke-ordet 'aliquia') och skiljer kustoden 'acce-' från fotnot a)."
+    },
+    {
+      "page_id": "p007_pdf007_S",
+      "pp_ocr": "aliorsum torquentur / Physicam / Div.",
+      "catmus": "aliorsumtorquentur / phyhcam / dip",
+      "resolved_reading": "aliorsum torquentur / Physicam / [ORIGINALNOT T-N02 | b)] Metaph. Div. c. 10.",
+      "basis": "Full faksimilkontroll av p007_pdf007_S.jpg",
+      "impact": "Bevarar distinktionen mellan metafysisk och fysisk nödvändighet samt Calovius nothänvisning."
+    },
+    {
+      "page_id": "p008_pdf008_S",
+      "pp_ocr": "adea / Tb. II. / commu) 5 789.",
+      "catmus": "folem / uoiuntatis / ad ea / commu2 8 7t9",
+      "resolved_reading": "solem / voluntatis / ad ea / Th. II. / [ORIGINALNOT T-N03 | c)] § 789.",
+      "basis": "Full faksimilkontroll av p008_pdf008_S.jpg",
+      "impact": "Skiljer kustoden 'commu-' från Rotenbergs not c) § 789 och rättar avsnittsrubriken Th. II."
+    },
+    {
+      "page_id": "p009_pdf009_S",
+      "pp_ocr": "hominis / nisi",
+      "catmus": "bominis / nifi",
+      "resolved_reading": "hominis / nisi",
+      "basis": "Full faksimilkontroll av p009_pdf009_S.jpg",
+      "impact": "Säkerställer konditionalnegationen 'nisi' i Hochstetters centrala definition av nödfall."
+    },
+    {
+      "page_id": "p010_pdf010_S",
+      "pp_ocr": "absolutam / honestatem / V..l. 2.c.6.§1.",
+      "catmus": "ceffitate / absolutum / honcstatem / le uissima",
+      "resolved_reading": "cessitate / absolutam / honestatem / levissima / [ORIGINALNOT T-N04 | d)] J. N. g. l. 2. c. 6. § 1.",
+      "basis": "Full faksimilkontroll av p010_pdf010_S.jpg",
+      "impact": "Bevarar femininum kongruens ('absolutam' till necessitudinem) och identifierar Pufendorfs verk (J. N. g.) i not d)."
+    },
+    {
+      "page_id": "p011_pdf011_S",
+      "pp_ocr": "veniæ / libera ri / diffe",
+      "catmus": "uentae / liberari / neceslitatis / diffea",
+      "resolved_reading": "veniæ / liberari / necessitatis (kustod 'diffe-' borttagen)",
+      "basis": "Full faksimilkontroll av p011_pdf011_S.jpg",
+      "impact": "Säkerställer rättsbegreppet 'veniæ' (förlåtelse/nåd) i Pufendorf-citatet och ren sidövergång."
+    },
+    {
+      "page_id": "p012_pdf012_S",
+      "pp_ocr": ". [saknar Th. IV] / caium / falutis / PraL. 2. c.61. § 1.",
+      "catmus": "fiue / praesumt / salutis conser uandae / prael / al s1",
+      "resolved_reading": "Th. IV / sive / casum / præsumi / salutis conservandæ / [ORIGINALNOT T-N05 | e)] L. 2. c. 61. § 1.",
+      "basis": "Full faksimilkontroll av p012_pdf012_S.jpg",
+      "impact": "Återställer den helt bortfallna avsnittsrubriken Th. IV, rättar 'caium' till 'casum' och 'falutis' till 'salutis', samt skiljer kustoden 'Præ-' från fotnot e)."
+    },
+    {
+      "page_id": "p013_pdf013_S",
+      "pp_ocr": "fere / Qυæ / suam",
+      "catmus": "tere / quae / fuam",
+      "resolved_reading": "fere / Qvæ / suam",
+      "basis": "Full faksimilkontroll av p013_pdf013_S.jpg",
+      "impact": "Eliminerar grekiskt ypsilon i 'Qvæ' och bevarar modifikationen 'omnium fere legum' ('nästan alla lagar')."
+    },
+    {
+      "page_id": "p014_pdf014_S",
+      "pp_ocr": "mor tem / Hochstett: b) / 8) Lib: 2 cap 6.§2. b) C. .p. 381.",
+      "catmus": "perieulum / mortem / lp 301",
+      "resolved_reading": "periculum / mortem / Hochstett: h) / [ORIGINALNOT T-N07 | g)] Lib: 2 cap 6. § 2. / [ORIGINALNOT T-N08 | h)] C. l. p. 381.",
+      "basis": "Full faksimilkontroll av p014_pdf014_S.jpg",
+      "impact": "Korrigerar fotnotsbokstäverna g) och h) samt sidhänvisningen p. 381 (inte CATMuS 301)."
+    },
+    {
+      "page_id": "p015_pdf015_S",
+      "pp_ocr": "supplicüs / repeli) 2 Maccab 2. v. 36. k) ... Math 12. va.",
+      "catmus": "fui / nonuero / maccab2 / tue6 / i2 p a",
+      "resolved_reading": "sui / suppliciis / non vero / [ORIGINALNOT T-N09 | i)] 2 Maccab 2. v. 36. / [ORIGINALNOT T-N10 | k)] Marc. 2: v. 27: Luc 6. v. 9. Math 12. v 2.",
+      "basis": "Full faksimilkontroll av p015_pdf015_S.jpg",
+      "impact": "Skiljer kustoden 'pel-' från not i), rättar versnumret 'Math 12. v 2.' och bevarar Kristus-citatets 'non vero'."
+    },
+    {
+      "page_id": "p016_pdf016_S",
+      "pp_ocr": "112 / habentiumi / quorũ / elegernnt / sollicitationibuseirca / obedirẽt",
+      "catmus": "12 / fui / habentiumt / miferabilem / sollicitationibuscirca",
+      "resolved_reading": "[Tryckt s. 12] / sui / habentium, / quorum / miserabilem / elegerunt / sollicitationibus circa / obedirent",
+      "basis": "Full faksimilkontroll av p016_pdf016_S.jpg",
+      "impact": "Rättar sidnummer, normaliserar nasalförkortningar och rättar sättfel/ihopskrivningar i Mackabéer-exemplet."
+    },
+    {
+      "page_id": "p017_pdf017_S",
+      "pp_ocr": "12 / Tb. V. / præcepta juris",
+      "catmus": "praeceptaiuris",
+      "resolved_reading": "[Tryckt s. 13] / Th. V. / præcepta juris",
+      "basis": "Full faksimilkontroll av p017_pdf017_S.jpg",
+      "impact": "Korrigerar sidnummer 13 och avsnittsrubriken Th. V."
+    },
+    {
+      "page_id": "p018_pdf018_S",
+      "pp_ocr": "cum / sincera / nulla",
+      "catmus": "eum / fincera / uulla",
+      "resolved_reading": "cum / sincera / nulla",
+      "basis": "Full faksimilkontroll av p018_pdf018_S.jpg",
+      "impact": "Bevarar konjunktionen 'cum' och negationen 'nulla' (i trycket upp-och-nedvänt n i 'cui ratio nulla subest')."
+    },
+    {
+      "page_id": "p019_pdf019_S",
+      "pp_ocr": "finienda actuum / eiciendus / Tb. VI. / femm) ... 6 48 57",
+      "catmus": "fmnienda aquum / eticiendus / extendifle / c 41 s7",
+      "resolved_reading": "finienda actuum / eiiciendus / Th. VI. / extendisse / [ORIGINALNOT T-N11 | m)] Elemen. J. N. & G. c. 10. / [ORIGINALNOT T-N12 | n)] Grot. J. B. & P. l. 1. c. 48. § 7",
+      "basis": "Full faksimilkontroll av p019_pdf019_S.jpg samt beskärning av fotnoterna",
+      "impact": "Avgörande filosofisk läsning: 'actuum moralitate' ('handlingars moralitet'), inte CATMuS 'aquum' (liknande æquum); skiljer kustoden 'sem-' från not m)."
+    },
+    {
+      "page_id": "p020_pdf020_S",
+      "pp_ocr": "uandoquidem / censervatione / inciuitate / sæ0) Juris div. l. 2.c.15",
+      "catmus": "tandoquidem / singulornm / in ciuitate / sae2 / dip / 1 pe",
+      "resolved_reading": "Quandoquidem / conservatione / singulorum / in civitate / [ORIGINALNOT T-N13 | o)] Juris div. l. 2. c. 1;",
+      "basis": "Full faksimilkontroll av p020_pdf020_S.jpg samt beskärning av fotnot o)",
+      "impact": "Återställer kausalkonjunktionen 'Quandoquidem' i Thomasius-citatet och rättar kapitelhänvisningen från 'c. 15' till 'c. 1;' (semikolon feltolkat som 5)."
+    },
+    {
+      "page_id": "p021_pdf021_S",
+      "pp_ocr": "αυτοχειρlας / adgo / sinquæritur / instinctunaturæ / diserimen / persoco",
+      "catmus": "accufari [saknar grekiskan] / ado / upa / finquaeritur / indulferit cam / limili / persoluto",
+      "resolved_reading": "αὐτοχειρίας accusari / adeo / una / si quæritur / indulserit, eam / instinctu naturæ / discrimen / simili / perso- (kustod 'luto' och signatur 'B' borttagna)",
+      "basis": "Full faksimilkontroll av p021_pdf021_S.jpg",
+      "impact": "Avgörande för innebörden: återställer den grekiska facktermen αὐτοχειρίας (självmord) och rättar båda OCR-modellernas 'sinquæritur' till 'si quæritur' (inte motsatskonjunktionen 'sin')."
+    },
+    {
+      "page_id": "p022_pdf022_S",
+      "pp_ocr": "Thejis VII. / nibil / (9) Horn. Etb. 1.3. c.4. §.11,",
+      "catmus": "iuto / thefis / fingula / uoiuntatis",
+      "resolved_reading": "luto / Thesis VII. / singula / voluntatis / nihil / [ORIGINALNOT T-N14 | (p)] Horn. Eth. l. 3. c. 4. §. 3. / [ORIGINALNOT T-N15 | (q)] Horn. Eth. l. 3. c. 4. §. 11.",
+      "basis": "Full faksimilkontroll av p022_pdf022_S.jpg",
+      "impact": "Rättar negationen 'nihil' i definitionen av ofrivilliga handlingar genom våld samt noterna (p) och (q)."
+    },
+    {
+      "page_id": "p023_pdf023_S",
+      "pp_ocr": "Theps VIII. / arbitramur |vel dari / diviB2",
+      "catmus": "thesis / circumstantiarum / diuib 2",
+      "resolved_reading": "Thesis VIII. / circumstantiarum / arbitramur vel dari / divi- (signatur 'B 2' och kustod 'ni.' borttagna)",
+      "basis": "Full faksimilkontroll av p023_pdf023_S.jpg",
+      "impact": "Rättar rubriken Thesis VIII. och tar bort falskt skiljetecken '|' samt arksignatur B 2."
+    },
+    {
+      "page_id": "p024_pdf024_S",
+      "pp_ocr": "respiciat / suillam ederes / divinum cultum / prævaleat",
+      "catmus": "refpiciat / fuillamederes / di uinum eultum / proeualeat",
+      "resolved_reading": "respiciat / suillam ederes / divinum cultum / prævaleat",
+      "basis": "Full faksimilkontroll av p024_pdf024_S.jpg",
+      "impact": "Bevarar exemplet om svinkött i hungersnöd vs avgudadyrkan och regeln om det mindre onda."
+    },
+    {
+      "page_id": "p025_pdf025_S",
+      "pp_ocr": "aterna / Thess IX.",
+      "catmus": "duq / pr aestat / honestumn / thelis / defmnit",
+      "resolved_reading": "duo / præstat / æterna / honestum / Thesis IX. / definit",
+      "basis": "Full faksimilkontroll av p025_pdf025_S.jpg",
+      "impact": "Rättar 'lege Dei æterna' och avsnittsrubriken Thesis IX."
+    },
+    {
+      "page_id": "p026_pdf026_S",
+      "pp_ocr": "I.2. c.6. §.2. (t) Off. 6.1. d. 10.",
+      "catmus": "exipirare / cuiptam",
+      "resolved_reading": "exspirare / cuipiam / [ORIGINALNOT T-N17 | (s)] Puf. J. N. & g. l. 2. c. 6. §. 2. / [ORIGINALNOT T-N18 | (t)] Off. l. 1. c. 10.",
+      "basis": "Full faksimilkontroll av p026_pdf026_S.jpg",
+      "impact": "Korrigerar Cicero-hänvisningen (De officiis l. 1. c. 10.) och Pufendorf-hänvisningen."
+    },
+    {
+      "page_id": "p027_pdf027_S",
+      "pp_ocr": "se qui / quæstioneproposita / negativũ",
+      "catmus": "posfumus / quaestione sproposita",
+      "resolved_reading": "possumus / sequi / quæstione proposita / negativum",
+      "basis": "Full faksimilkontroll av p027_pdf027_S.jpg",
+      "impact": "Rättar 'sequi' och rensar falskt 's' i 'proposita'."
+    },
+    {
+      "page_id": "p028_pdf028_S",
+      "pp_ocr": "ianonestum / preceptum / donnum alteri / a jiris / crimitie / perielitanti / anguitiis / &) / çommeatu / Lib. 2.6.1.",
+      "catmus": "4 2 honestum / apsum / peceptum / manifelte / datanumalteri / acpiris / naufrogium perie litanti / angultiis clandum / alrum / thefis a / fine",
+      "resolved_reading": "inhonestum / ipsum / præceptum / manifeste / damnum alteri / a juris / crimine / naufragium periclitanti / angustiis claudum / alium / x) / consilio / Thesis X. / sine / commeatu / [ORIGINALNOT T-N19 | (x)] Lib. 2. c. 1. §. 161, 162.",
+      "basis": "Full faksimilkontroll av p028_pdf028_S.jpg",
+      "impact": "Kritiska filosofiska och juridiska räddningar: 'inhonestum non faciendum' (CATMuS vände det till 'honestum'!), 'damnum' = skada (PP 'donnum' liknade gåva), 'a juris naturalis scriptoribus', 'crimine', Karneades planka (periclitanti) och 'angustiis claudum' (en halt i trängsel)."
+    },
+    {
+      "page_id": "p029_pdf029_S",
+      "pp_ocr": "licitũ / diversorũ / V) J.B. & P.l.z. c. 2.S 6.",
+      "catmus": "fine / aceuratius consider / mantissent / benib 5 7 / c gna",
+      "resolved_reading": "sine / accuratius considerata / licitum / diversorum / mansissent / [ORIGINALNOT T-N20 | y)] J. B. & P. l. 2. c. 2. § 6.",
+      "basis": "Full faksimilkontroll av p029_pdf029_S.jpg",
+      "impact": "Återställer Grotius not y) korrekt och bevarar negationen 'sine culpa & crimine'."
+    },
+    {
+      "page_id": "p030_pdf030_S",
+      "pp_ocr": "ne cessitate / T’andem / (s) L.C.S.9. (1) I.o.S.6.",
+      "catmus": "necesfitatis / discrimentacere",
+      "resolved_reading": "necessitatis / necessitate / Tandem / discrimen facere / [ORIGINALNOT T-N21 | (s)] L. c. §. 9. / [ORIGINALNOT T-N22 | (t)] l. c. §. 6.",
+      "basis": "Full faksimilkontroll av p030_pdf030_S.jpg",
+      "impact": "Korrigerar båda nothänvisningarna (återanvända bokstäver (s) och (t) i trycket) till Grotius och Pufendorf."
+    },
+    {
+      "page_id": "p031_pdf031_S",
+      "pp_ocr": "W'ernherus / conatus [delat cona-]",
+      "catmus": "pensatiene / wernherus",
+      "resolved_reading": "pensatione / Wernherus / cona- (kustod 'tus' borttagen)",
+      "basis": "Full faksimilkontroll av p031_pdf031_S.jpg",
+      "impact": "Bevarar 'pensatione' (ersättning/vederlag) och författarnamnet Wernherus."
+    },
+    {
+      "page_id": "p032_pdf032_S",
+      "pp_ocr": "— / natus / fovere",
+      "catmus": "foyere",
+      "resolved_reading": "natus [dittografi i trycket med p031 'cona-' för 'conatus'] / fovere / S. D. G.",
+      "basis": "Full faksimilkontroll av p032_pdf032_S.jpg",
+      "impact": "Identifierar tryckets sidövergångsdittografi ('cona-' / 'natus') och bevarar slutformeln S. D. G. (Soli Deo Gloria)."
+    },
+    {
+      "page_id": "p033_pdf033_S",
+      "pp_ocr": "Peverendo / Inven / dispuranti / Obis / uam / controversis / BERGe",
+      "catmus": "at / iuueni / necessitaiis disputanti / noestram / raplentia occurrint / considendtio / controuerfis qoum / bergt / applaufum / emm / tis que / humauis",
+      "resolved_reading": "Reverendo atq; / Juveni / necessitatis disputanti / Nobis / nostram / admirationem / rapientia occurrunt / consideratio / Quam / controversiis, qvum / BERGI / applausum / enim / iis, quæ / huma-",
+      "basis": "Full faksimilkontroll av p033_pdf033_S.jpg",
+      "impact": "Återställer bortfallna anfanger ('Nobis', 'Quam'), vokativformen 'BERGI' och rättar 14 ord-oenigheter i Andreas Ståhles gratulationsprosa."
+    },
+    {
+      "page_id": "p034_pdf034_S",
+      "pp_ocr": "vare / uthabeant / ANDREAS Ståhle",
+      "catmus": "equs / eruduione / gtable",
+      "resolved_reading": "Quare / ejus / eruditione / ut habeant / ANDREAS Ståhle",
+      "basis": "Full faksimilkontroll av p034_pdf034_S.jpg",
+      "impact": "Återställer 'Quare' och bekräftar frakturnamnet Andreas Ståhle (O-Goth.)."
+    },
+    {
+      "page_id": "p035_pdf035_S",
+      "pp_ocr": "AC / Rdua / Jοη. Kioͤnsberg",
+      "catmus": "monumentauenusta / praemiapallas / ioh rioneberg",
+      "resolved_reading": "Ad / Ardua / monumenta venusta / præmia Pallas / JOH. Kiönsberg",
+      "basis": "Full faksimilkontroll av p035_pdf035_S.jpg",
+      "impact": "Återställer prepositionen 'Ad', anfangen 'Ardua' och författarnamnet Joh. Kiönsberg (O-Goth.) i den latinska hexameterdikten."
+    },
+    {
+      "page_id": "p036_pdf036_S",
+      "pp_ocr": "αψ ὑγιεῖς βουλὰς ... ποικλόμητιν / πέπεωιτόκε, φῖλτάιε / καλῶ / adfect / BORÆNIU",
+      "catmus": "at pareximio / difsertationem / o goth [gravt förvanskad grekiska]",
+      "resolved_reading": "atq; Pereximio / Dissertationem / Μαψ’ ὑγιεῖς βουλὰς μεθέπεσθαι καρτέρ’ ἀνάγκη / Ἤνωξ’, ὡς κραδίην καταμάρψῃ ποικιλόμητιν· / Κἂν δε βροτοῖς μηδὲν πέπ[OSÄKER: T-P36-01]ωτό κε, φίλτατε Βέργε / Σοίγε πόρεν θεὸς ἐλπίδα πάντα καλῶ[OSÄKER: T-P36-02] τελέσαθαι. / adfect[u] / MAG: BORÆNIU[S] / O Goth.",
+      "basis": "Full faksimilkontroll av p036_pdf036_S.jpg samt fullupplöst beskärning av den grekiska epigramtexten",
+      "impact": "Återställer hela den grekiska 4-radiga gratulationsdikten inklusive anfangen Μ i Μαψ’, ligaturen ȣ (ου) i βουλὰς och φίλτατε, med öppen markering för nött bokstav och ryggbeskurna slutbokstäver."
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "T-P36-01",
+      "page_id": "p036_pdf036_S",
+      "issue": "Nött/otydlig bokstav mellan πέπ och ωτό κε i rad 3 av Magnus Borænius grekiska gratulationsvers (sannolikt ρ i πέπρωτό κε). Även tryckformen τελέσαθαι (rad 4) saknar ett förväntat andra σ (τελέσασθαι).",
+      "recommendation": "Behåll som markerad osäkerhet och kontrollera mot annat exemplar av trycket vid slutgranskning."
+    },
+    {
+      "id": "T-P36-02",
+      "page_id": "p036_pdf036_S",
+      "issue": "Högermarginalen mot bokryggen beskär slutbokstäverna i καλῶ[ς], adfect[u] och BORÆNIU[S].",
+      "recommendation": "Återge försiktigt med klamrade/markerade kompletteringar och ange i kommentar att ryggmarginalen är beskuren i faksimilet."
+    },
+    {
+      "id": "T-N05-KAP",
+      "page_id": "p012_pdf012_S",
+      "issue": "Fotnot e) är tryckt 'L. 2. c. 61. § 1.' som hänvisning till Pufendorf, sannolikt ett tryckfel i 1717 års utgåva för 'c. 6. § 1.' (jfr not d på s. 6).",
+      "recommendation": "Behåll den tryckta formen i arbetsbasen och lägg eventuell sakkommentar separat."
+    },
+    {
+      "id": "T-N08-REF",
+      "page_id": "p014_pdf014_S",
+      "issue": "Fotnot h) har förkortningen 'C. l. p. 381.' eller 'C. 1. p. 381.' för Hochstetters Collegium Pufendorfianum.",
+      "recommendation": "Behåll förkortningen oexpanderad i källtexten; verifiera exakt utgåva av Hochstetter vid slutredigering."
+    },
+    {
+      "id": "T-N09-BIB",
+      "page_id": "p015_pdf015_S",
+      "issue": "Fotnot i) är tryckt '2 Maccab 2. v. 36.' för händelsen under Antiochus Epiphanes, medan den historiska bibelplatsen är 1 Mack 2:36.",
+      "recommendation": "Ingen tyst emendation i källtexten; påpeka avvikelsen i redaktionell kommentar."
+    },
+    {
+      "id": "T-N12-KAP",
+      "page_id": "p019_pdf019_S",
+      "issue": "Fotnot n) är tryckt 'Grot. J. B. & P. l. 1. c. 48. § 7', sannolikt ett tryckfel i originalet för 'l. 1. c. 4. § 7'.",
+      "recommendation": "Behåll den tryckta formen i arbetsbasen och kommentera separat."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "work_id": "13_Franzen_1798_De_principio_officiorum",
+  "underlag_version": "v0.1",
+  "gemma_md_sha256": "6a11f58f260807b32574c5e5acbff5f9a9842b09076b414ac40e8e89938fdb6b",
+  "arbetsbas_sha256": "3105f9855be0b7c00c69384aa524f67956271159374b8cfea23b2dd789db1967",
+  "model": "gemma3:27b",
+  "ollama_digest": "6be2e2ba6843",
+  "temperature": 0.1,
+  "num_ctx": 32768,
+  "num_predict": 8192,
+  "chunks_total": 8,
+  "source_words_chunked": 4467,
+  "elapsed_sec": 2485.93,
+  "completed_at_utc": "2026-12-24T22:18:50.882680+00:00"
+}

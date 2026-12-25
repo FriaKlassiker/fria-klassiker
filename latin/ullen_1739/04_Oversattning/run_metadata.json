@@ -1,0 +1,15 @@
+{
+  "work_id": "19_Ullen_Helsingius_1739_De_natura_constitutione_metaphysicae",
+  "underlag_version": "v0.1",
+  "gemma_md_sha256": "09b6adaa06831e941f4f78cfe28bc1c7819c3212cf75e58630bbd56170a4c527",
+  "arbetsbas_sha256": "40d96b9d5ec24bdf720fb744a488340e8f565a5cddd8d3c0081119e3ad0e64e9",
+  "model": "gemma3:27b",
+  "ollama_digest": "6be2e2ba6843",
+  "temperature": 0.1,
+  "num_ctx": 32768,
+  "num_predict": 8192,
+  "chunks_total": 17,
+  "source_words_chunked": 10094,
+  "elapsed_sec": 5668.6,
+  "completed_at_utc": "2026-12-25T03:04:43.692117+00:00"
+}

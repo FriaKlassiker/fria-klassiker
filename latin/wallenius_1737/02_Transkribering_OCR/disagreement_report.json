@@ -1,0 +1,1071 @@
+{
+  "work_id": "03_Wallenius_1737_De_definitionibus",
+  "split_pages": 28,
+  "runtime_ppocrv6_s": 0.0,
+  "runtime_catmus_s": 0.0,
+  "inter_model_char_diff_pct": 2.39,
+  "inter_model_word_diff_pct": 12.51,
+  "ppocrv6_long_s_count": 384,
+  "catmus_long_s_count": 0,
+  "top_disagreeing_pages": [
+    {
+      "page": "p005_pdf003_R",
+      "char_diff_pct": 5.15,
+      "word_diff_pct": 21.33,
+      "pp_words": 206,
+      "cat_words": 225
+    },
+    {
+      "page": "p010_pdf006_L",
+      "char_diff_pct": 4.56,
+      "word_diff_pct": 19.59,
+      "pp_words": 188,
+      "cat_words": 194
+    },
+    {
+      "page": "p024_pdf013_L",
+      "char_diff_pct": 4.06,
+      "word_diff_pct": 23.38,
+      "pp_words": 193,
+      "cat_words": 201
+    },
+    {
+      "page": "p001_pdf001_S",
+      "char_diff_pct": 3.77,
+      "word_diff_pct": 17.54,
+      "pp_words": 57,
+      "cat_words": 54
+    },
+    {
+      "page": "p008_pdf005_L",
+      "char_diff_pct": 3.53,
+      "word_diff_pct": 14.07,
+      "pp_words": 189,
+      "cat_words": 199
+    },
+    {
+      "page": "p009_pdf005_R",
+      "char_diff_pct": 3.1,
+      "word_diff_pct": 16.02,
+      "pp_words": 201,
+      "cat_words": 206
+    },
+    {
+      "page": "p004_pdf003_L",
+      "char_diff_pct": 2.93,
+      "word_diff_pct": 17.16,
+      "pp_words": 204,
+      "cat_words": 203
+    },
+    {
+      "page": "p028_pdf015_S",
+      "char_diff_pct": 2.86,
+      "word_diff_pct": 16.28,
+      "pp_words": 42,
+      "cat_words": 43
+    }
+  ],
+  "total_word_disagreements": 297,
+  "word_disagreements": [
+    {
+      "page": "p001_pdf001_S",
+      "ppocrv6": "quam",
+      "catmus": "od5 qyam"
+    },
+    {
+      "page": "p001_pdf001_S",
+      "ppocrv6": "philosopbica",
+      "catmus": "pbilsopbica"
+    },
+    {
+      "page": "p001_pdf001_S",
+      "ppocrv6": "austro",
+      "catmus": "austre"
+    },
+    {
+      "page": "p001_pdf001_S",
+      "ppocrv6": "a o",
+      "catmus": "ato"
+    },
+    {
+      "page": "p003_pdf002_R",
+      "ppocrv6": "eorum",
+      "catmus": "corum"
+    },
+    {
+      "page": "p003_pdf002_R",
+      "ppocrv6": "iua propoluerunt",
+      "catmus": "lua proposuerunt"
+    },
+    {
+      "page": "p003_pdf002_R",
+      "ppocrv6": "principiis",
+      "catmus": "principits"
+    },
+    {
+      "page": "p003_pdf002_R",
+      "ppocrv6": "prober",
+      "catmus": "probet"
+    },
+    {
+      "page": "p004_pdf003_L",
+      "ppocrv6": "duxerim",
+      "catmus": "duxerin"
+    },
+    {
+      "page": "p004_pdf003_L",
+      "ppocrv6": "natura",
+      "catmus": "nasura"
+    },
+    {
+      "page": "p004_pdf003_L",
+      "ppocrv6": "inicriptiones",
+      "catmus": "inscriptiones"
+    },
+    {
+      "page": "p004_pdf003_L",
+      "ppocrv6": "campo",
+      "catmus": "campe"
+    },
+    {
+      "page": "p004_pdf003_L",
+      "ppocrv6": "circumscription",
+      "catmus": "circumscriptior"
+    },
+    {
+      "page": "p004_pdf003_L",
+      "ppocrv6": "definitioni",
+      "catmus": "d finitiont"
+    },
+    {
+      "page": "p004_pdf003_L",
+      "ppocrv6": "orationem",
+      "catmus": "orstionem"
+    },
+    {
+      "page": "p004_pdf003_L",
+      "ppocrv6": "ide",
+      "catmus": "ida"
+    },
+    {
+      "page": "p004_pdf003_L",
+      "ppocrv6": "rei in",
+      "catmus": "reiin"
+    },
+    {
+      "page": "p004_pdf003_L",
+      "ppocrv6": "obiecta",
+      "catmus": "obiect"
+    },
+    {
+      "page": "p004_pdf003_L",
+      "ppocrv6": "norio",
+      "catmus": "notio"
+    },
+    {
+      "page": "p004_pdf003_L",
+      "ppocrv6": "a siue symbolis",
+      "catmus": "4 fiue fymbolis"
+    },
+    {
+      "page": "p004_pdf003_L",
+      "ppocrv6": "a sic",
+      "catmus": "ca sie"
+    },
+    {
+      "page": "p004_pdf003_L",
+      "ppocrv6": "presento",
+      "catmus": "praesento"
+    },
+    {
+      "page": "p004_pdf003_L",
+      "ppocrv6": "memoria",
+      "catmus": "memorie"
+    },
+    {
+      "page": "p004_pdf003_L",
+      "ppocrv6": "symbolis",
+      "catmus": "simbolis"
+    },
+    {
+      "page": "p004_pdf003_L",
+      "ppocrv6": "tale",
+      "catmus": "tole"
+    },
+    {
+      "page": "p004_pdf003_L",
+      "ppocrv6": "repre sento",
+      "catmus": "represento"
+    },
+    {
+      "page": "p004_pdf003_L",
+      "ppocrv6": "signis",
+      "catmus": "et nis"
+    },
+    {
+      "page": "p005_pdf003_R",
+      "ppocrv6": "utautem",
+      "catmus": "ut autem"
+    },
+    {
+      "page": "p005_pdf003_R",
+      "ppocrv6": "notionis sine idea",
+      "catmus": "notionit sire idee"
+    },
+    {
+      "page": "p005_pdf003_R",
+      "ppocrv6": "apperceptione distinetae",
+      "catmus": "apperceptioue distinctae"
+    },
+    {
+      "page": "p005_pdf003_R",
+      "ppocrv6": "psychol",
+      "catmus": "p ycbol"
+    },
+    {
+      "page": "p005_pdf003_R",
+      "ppocrv6": "claritatis",
+      "catmus": "claritai tis"
+    },
+    {
+      "page": "p005_pdf003_R",
+      "ppocrv6": "i o",
+      "catmus": "lo"
+    },
+    {
+      "page": "p005_pdf003_R",
+      "ppocrv6": "confuias",
+      "catmus": "confusar"
+    },
+    {
+      "page": "p005_pdf003_R",
+      "ppocrv6": "adaquatas",
+      "catmus": "adequatas"
+    },
+    {
+      "page": "p005_pdf003_R",
+      "ppocrv6": "in dam",
+      "catmus": "indam"
+    },
+    {
+      "page": "p005_pdf003_R",
+      "ppocrv6": "modo",
+      "catmus": "m do"
+    },
+    {
+      "page": "p005_pdf003_R",
+      "ppocrv6": "mensa",
+      "catmus": "meusae"
+    },
+    {
+      "page": "p005_pdf003_R",
+      "ppocrv6": "illucne",
+      "catmus": "illucre"
+    },
+    {
+      "page": "p005_pdf003_R",
+      "ppocrv6": "coloris",
+      "catmus": "coleris"
+    },
+    {
+      "page": "p005_pdf003_R",
+      "ppocrv6": "ita ut",
+      "catmus": "itut"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "ppocrv6": "inadequatar",
+      "catmus": "inadequatac"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "ppocrv6": "aliis",
+      "catmus": "alus"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "ppocrv6": "obseura",
+      "catmus": "obscura"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "ppocrv6": "aliis",
+      "catmus": "aluis"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "ppocrv6": "possumus",
+      "catmus": "poflumus"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "ppocrv6": "calu",
+      "catmus": "casu"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "ppocrv6": "adaquata",
+      "catmus": "adequata"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "ppocrv6": "confulae",
+      "catmus": "confula"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "ppocrv6": "inadequata",
+      "catmus": "inadiquata s"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "ppocrv6": "pauciores",
+      "catmus": "paucion res"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "ppocrv6": "reipondet",
+      "catmus": "respondet a s"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "ppocrv6": "appellatur",
+      "catmus": "appellai tur"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "ppocrv6": "definitiua",
+      "catmus": "desmitiua"
+    },
+    {
+      "page": "p007_pdf004_R",
+      "ppocrv6": "dicitur",
+      "catmus": "decitur"
+    },
+    {
+      "page": "p007_pdf004_R",
+      "ppocrv6": "stellas",
+      "catmus": "slellas"
+    },
+    {
+      "page": "p007_pdf004_R",
+      "ppocrv6": "extrinsecae",
+      "catmus": "extrintecae"
+    },
+    {
+      "page": "p007_pdf004_R",
+      "ppocrv6": "set",
+      "catmus": "sit"
+    },
+    {
+      "page": "p007_pdf004_R",
+      "ppocrv6": "cum",
+      "catmus": "opacum"
+    },
+    {
+      "page": "p007_pdf004_R",
+      "ppocrv6": "consequenter",
+      "catmus": "confequenter"
+    },
+    {
+      "page": "p007_pdf004_R",
+      "ppocrv6": "specierum",
+      "catmus": "specterum"
+    },
+    {
+      "page": "p008_pdf005_L",
+      "ppocrv6": "inferiora",
+      "catmus": "interiora"
+    },
+    {
+      "page": "p008_pdf005_L",
+      "ppocrv6": "suum",
+      "catmus": "fuum"
+    },
+    {
+      "page": "p008_pdf005_L",
+      "ppocrv6": "alsce",
+      "catmus": "iisce"
+    },
+    {
+      "page": "p008_pdf005_L",
+      "ppocrv6": "a 6",
+      "catmus": "4 5"
+    },
+    {
+      "page": "p008_pdf005_L",
+      "ppocrv6": "ndiuidua",
+      "catmus": "tndiuidua"
+    },
+    {
+      "page": "p008_pdf005_L",
+      "ppocrv6": "indiuiduum",
+      "catmus": "indiuiduun"
+    },
+    {
+      "page": "p008_pdf005_L",
+      "ppocrv6": "relatione",
+      "catmus": "relationc"
+    },
+    {
+      "page": "p008_pdf005_L",
+      "ppocrv6": "aliis",
+      "catmus": "alin"
+    },
+    {
+      "page": "p008_pdf005_L",
+      "ppocrv6": "celeberrimi",
+      "catmus": "cele berrimi"
+    },
+    {
+      "page": "p008_pdf005_L",
+      "ppocrv6": "quider en",
+      "catmus": "quiden e"
+    },
+    {
+      "page": "p008_pdf005_L",
+      "ppocrv6": "definitum",
+      "catmus": "desinitum"
+    },
+    {
+      "page": "p008_pdf005_L",
+      "ppocrv6": "definiendum est",
+      "catmus": "desmiendam et"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "ppocrv6": "spen",
+      "catmus": "spe2 no"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "ppocrv6": "i i ubisic",
+      "catmus": "ei ubil sie"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "ppocrv6": "al terum",
+      "catmus": "alterum"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "ppocrv6": "eitrium",
+      "catmus": "itrium"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "ppocrv6": "musao",
+      "catmus": "musaes"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "ppocrv6": "oblonga",
+      "catmus": "oblonge"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "ppocrv6": "constitutus",
+      "catmus": "constitutur"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "ppocrv6": "notio",
+      "catmus": "netio"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "ppocrv6": "quadam",
+      "catmus": "quaedau"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "ppocrv6": "possit",
+      "catmus": "posfit"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "ppocrv6": "num",
+      "catmus": "um"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "ppocrv6": "definitionem",
+      "catmus": "defin tionem"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "ppocrv6": "semper",
+      "catmus": "femper"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "ppocrv6": "conueniat",
+      "catmus": "conpeniat"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "ppocrv6": "sit",
+      "catmus": "fit"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "ppocrv6": "a gnoscantur",
+      "catmus": "agnoscantur"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "ppocrv6": "definitum",
+      "catmus": "definituiu"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "ppocrv6": "sensu",
+      "catmus": "senfu"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "ppocrv6": "aliquam caidam",
+      "catmus": "aliquar calidam"
+    },
+    {
+      "page": "p010_pdf006_L",
+      "ppocrv6": "definitione",
+      "catmus": "definitianc"
+    },
+    {
+      "page": "p010_pdf006_L",
+      "ppocrv6": "illas",
+      "catmus": "illa"
+    },
+    {
+      "page": "p010_pdf006_L",
+      "ppocrv6": "semper sice",
+      "catmus": "temper fits"
+    },
+    {
+      "page": "p010_pdf006_L",
+      "ppocrv6": "expo",
+      "catmus": "expa"
+    },
+    {
+      "page": "p010_pdf006_L",
+      "ppocrv6": "n mirum definitionem",
+      "catmus": "niblmirom d finitionem"
+    },
+    {
+      "page": "p010_pdf006_L",
+      "ppocrv6": "uii ota",
+      "catmus": "5uii ote"
+    },
+    {
+      "page": "p010_pdf006_L",
+      "ppocrv6": "cartesius",
+      "catmus": "cartesiur"
+    },
+    {
+      "page": "p010_pdf006_L",
+      "ppocrv6": "princi",
+      "catmus": "prinor"
+    },
+    {
+      "page": "p010_pdf006_L",
+      "ppocrv6": "2 a",
+      "catmus": "2a s"
+    },
+    {
+      "page": "p010_pdf006_L",
+      "ppocrv6": "sub",
+      "catmus": "fut"
+    },
+    {
+      "page": "p010_pdf006_L",
+      "ppocrv6": "extensa",
+      "catmus": "extenta"
+    },
+    {
+      "page": "p010_pdf006_L",
+      "ppocrv6": "profundum a",
+      "catmus": "protundum"
+    },
+    {
+      "page": "p010_pdf006_L",
+      "ppocrv6": "quur",
+      "catmus": "quui"
+    },
+    {
+      "page": "p010_pdf006_L",
+      "ppocrv6": "coexistend",
+      "catmus": "coexistent"
+    },
+    {
+      "page": "p010_pdf006_L",
+      "ppocrv6": "refultans",
+      "catmus": "resultans"
+    },
+    {
+      "page": "p010_pdf006_L",
+      "ppocrv6": "con",
+      "catmus": "col"
+    },
+    {
+      "page": "p010_pdf006_L",
+      "ppocrv6": "allis",
+      "catmus": "abis"
+    },
+    {
+      "page": "p010_pdf006_L",
+      "ppocrv6": "yoces",
+      "catmus": "toces"
+    },
+    {
+      "page": "p010_pdf006_L",
+      "ppocrv6": "sun",
+      "catmus": "sut"
+    },
+    {
+      "page": "p010_pdf006_L",
+      "ppocrv6": "sono",
+      "catmus": "fono"
+    },
+    {
+      "page": "p010_pdf006_L",
+      "ppocrv6": "pbilosoph",
+      "catmus": "ehilesaph"
+    },
+    {
+      "page": "p010_pdf006_L",
+      "ppocrv6": "455",
+      "catmus": "4tr"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "ppocrv6": "tecbnici",
+      "catmus": "technici"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "ppocrv6": "erudito num",
+      "catmus": "eruditonum"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "ppocrv6": "definitionem",
+      "catmus": "defiuitionem"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "ppocrv6": "nisi",
+      "catmus": "n si"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "ppocrv6": "obicura",
+      "catmus": "obscura"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "ppocrv6": "ex emplo aslertum",
+      "catmus": "exemplo aflertum"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "ppocrv6": "eiusmodi linca",
+      "catmus": "eius modi linea"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "ppocrv6": "ductas",
+      "catmus": "ductus"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "ppocrv6": "perpendicularis",
+      "catmus": "perpendicularir"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "ppocrv6": "quaelo",
+      "catmus": "quaeso"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "ppocrv6": "fit",
+      "catmus": "sit"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "ppocrv6": "eius odi",
+      "catmus": "eiusmodi"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "ppocrv6": "9 x",
+      "catmus": "b 5"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "ppocrv6": "ulto",
+      "catmus": "iuito"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "ppocrv6": "lii",
+      "catmus": "h iui"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "ppocrv6": "demonitramus",
+      "catmus": "demonstramus"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "ppocrv6": "notio",
+      "catmus": "not o"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "ppocrv6": "zero conuenit",
+      "catmus": "uero contenit"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "ppocrv6": "etiam",
+      "catmus": "etium"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "ppocrv6": "cefinitum",
+      "catmus": "cesinitum"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "ppocrv6": "mo do",
+      "catmus": "modo"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "ppocrv6": "qua",
+      "catmus": "que"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "ppocrv6": "iranibus",
+      "catmus": "ir anibus"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "ppocrv6": "defirinitio",
+      "catmus": "defininitio"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "ppocrv6": "hisce",
+      "catmus": "hilce"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "ppocrv6": "met aphorici",
+      "catmus": "metapborici"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "ppocrv6": "definitionem ingredi",
+      "catmus": "defmnitionem ingrei di"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "ppocrv6": "explicati",
+      "catmus": "explieati"
+    },
+    {
+      "page": "p013_pdf007_R",
+      "ppocrv6": "eandem",
+      "catmus": "candem"
+    },
+    {
+      "page": "p013_pdf007_R",
+      "ppocrv6": "poslumus",
+      "catmus": "possumus"
+    },
+    {
+      "page": "p014_pdf008_L",
+      "ppocrv6": "efinitum",
+      "catmus": "efimitum"
+    },
+    {
+      "page": "p014_pdf008_L",
+      "ppocrv6": "sumendae",
+      "catmus": "fumendae"
+    },
+    {
+      "page": "p014_pdf008_L",
+      "ppocrv6": "intra",
+      "catmus": "infra"
+    },
+    {
+      "page": "p014_pdf008_L",
+      "ppocrv6": "synonimis",
+      "catmus": "gnonimis"
+    },
+    {
+      "page": "p014_pdf008_L",
+      "ppocrv6": "euidencius a conf",
+      "catmus": "euidentius 2 oonf"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "ppocrv6": "esse",
+      "catmus": "essc"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "ppocrv6": "endo",
+      "catmus": "ende"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "ppocrv6": "ipsius",
+      "catmus": "ipfius"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "ppocrv6": "efinitio",
+      "catmus": "efnitio"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "ppocrv6": "nec",
+      "catmus": "nes"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "ppocrv6": "esse",
+      "catmus": "ese"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "ppocrv6": "definito",
+      "catmus": "definix y to"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "ppocrv6": "suo",
+      "catmus": "fuo"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "ppocrv6": "wolfius in log",
+      "catmus": "woffius in leg"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "ppocrv6": "58 uoces",
+      "catmus": "s s8 boces"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "ppocrv6": "sint",
+      "catmus": "fint"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "ppocrv6": "in wolf",
+      "catmus": "m wokr"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "ppocrv6": "ita",
+      "catmus": "113"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "ppocrv6": "suo",
+      "catmus": "tuo"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "ppocrv6": "calu",
+      "catmus": "casu"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "ppocrv6": "lineis",
+      "catmus": "lneis"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "ppocrv6": "definitum",
+      "catmus": "detinitum"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "ppocrv6": "generis",
+      "catmus": "gene ris"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "ppocrv6": "definitio",
+      "catmus": "detinitio"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "ppocrv6": "definitio",
+      "catmus": "desinitio"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "ppocrv6": "esse",
+      "catmus": "isse"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "ppocrv6": "definico",
+      "catmus": "definito 1 s"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "ppocrv6": "sit breuis",
+      "catmus": "si breris"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "ppocrv6": "definitiones",
+      "catmus": "defia nitiones"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "ppocrv6": "subiectum ipsam",
+      "catmus": "sabiectam ipiam"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "ppocrv6": "baumeisteri philos definitiua",
+      "catmus": "baumeisueri philoss defmitiua"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "ppocrv6": "12 pradio",
+      "catmus": "1e predie"
+    },
+    {
+      "page": "p017_pdf009_R",
+      "ppocrv6": "pradicatum",
+      "catmus": "predicatum"
+    },
+    {
+      "page": "p017_pdf009_R",
+      "ppocrv6": "iplo",
+      "catmus": "ipso"
+    },
+    {
+      "page": "p017_pdf009_R",
+      "ppocrv6": "potest",
+      "catmus": "porest"
+    },
+    {
+      "page": "p017_pdf009_R",
+      "ppocrv6": "quadratum",
+      "catmus": "qradratum"
+    },
+    {
+      "page": "p017_pdf009_R",
+      "ppocrv6": "nota",
+      "catmus": "nora"
+    },
+    {
+      "page": "p017_pdf009_R",
+      "ppocrv6": "esle",
+      "catmus": "esse"
+    },
+    {
+      "page": "p017_pdf009_R",
+      "ppocrv6": "intrinfeca",
+      "catmus": "intrinseca"
+    },
+    {
+      "page": "p017_pdf009_R",
+      "ppocrv6": "itaq",
+      "catmus": "ita"
+    },
+    {
+      "page": "p017_pdf009_R",
+      "ppocrv6": "e gr",
+      "catmus": "egr"
+    },
+    {
+      "page": "p017_pdf009_R",
+      "ppocrv6": "fecius",
+      "catmus": "secius"
+    },
+    {
+      "page": "p017_pdf009_R",
+      "ppocrv6": "contradictio",
+      "catmus": "cntradictio"
+    },
+    {
+      "page": "p017_pdf009_R",
+      "ppocrv6": "quibus haec",
+      "catmus": "q uibus hac"
+    },
+    {
+      "page": "p017_pdf009_R",
+      "ppocrv6": "ano",
+      "catmus": "uno"
+    },
+    {
+      "page": "p018_pdf010_L",
+      "ppocrv6": "contradistoriorum sem per",
+      "catmus": "contradi toriorum semper"
+    },
+    {
+      "page": "p018_pdf010_L",
+      "ppocrv6": "falsum",
+      "catmus": "talsum"
+    },
+    {
+      "page": "p018_pdf010_L",
+      "ppocrv6": "sed",
+      "catmus": "ed"
+    },
+    {
+      "page": "p018_pdf010_L",
+      "ppocrv6": "wolfium a",
+      "catmus": "woffium 4"
+    },
+    {
+      "page": "p018_pdf010_L",
+      "ppocrv6": "principii",
+      "catmus": "principit"
+    },
+    {
+      "page": "p018_pdf010_L",
+      "ppocrv6": "detiniueris",
+      "catmus": "definiueris"
+    },
+    {
+      "page": "p018_pdf010_L",
+      "ppocrv6": "remnouendo",
+      "catmus": "remouendo"
+    },
+    {
+      "page": "p018_pdf010_L",
+      "ppocrv6": "suasque",
+      "catmus": "fuasque"
+    },
+    {
+      "page": "p018_pdf010_L",
+      "ppocrv6": "et iam",
+      "catmus": "etiam"
+    },
+    {
+      "page": "p018_pdf010_L",
+      "ppocrv6": "pertinentibus",
+      "catmus": "per inentibus"
+    },
+    {
+      "page": "p019_pdf010_R",
+      "ppocrv6": "praed",
+      "catmus": "pred"
+    }
+  ]
+}

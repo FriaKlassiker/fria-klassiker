@@ -1,0 +1,15 @@
+{
+  "work_id": "05_Hassel_1744_De_libertate_philosophandi_I",
+  "underlag_version": "v0.1",
+  "gemma_md_sha256": "7d7e141f6ba8c646ebb9d869bfd66d6fc5aa38a95b1112ad07acf54eb434511b",
+  "arbetsbas_sha256": "5eebee1aad49f59dbb27629252a756cff8242ce6d53fe4cf18fa34b3b85a4bfb",
+  "model": "gemma3:27b",
+  "ollama_digest": "6be2e2ba6843",
+  "temperature": 0.1,
+  "num_ctx": 32768,
+  "num_predict": 8192,
+  "chunks_total": 9,
+  "source_words_chunked": 5261,
+  "elapsed_sec": 0.01,
+  "completed_at_utc": "2026-12-24T21:12:51.049404+00:00"
+}

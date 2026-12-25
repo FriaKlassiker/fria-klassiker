@@ -1,0 +1,17 @@
+{
+  "work_id": "03_Wallenius_1737_De_definitionibus",
+  "short_name": "Wallenius 1737",
+  "swedish_title": "Filosofisk avhandling om definitioner",
+  "underlag_version": "Fria_Klassiker_Fyra_Oversattningsunderlag_v0.1",
+  "gemma_md_sha256": "2e0a89f5ed37bb0014879453e942d70581c469566385358ab89b2f658b42a057",
+  "arbetsbas_sha256": "49d28b1234ccac692a9fe690c299a8e077656ecda9a408a1e6489d279ca26748",
+  "model": "gemma3:27b",
+  "ollama_digest": "6be2e2ba6843",
+  "temperature": 0.1,
+  "num_ctx": 32768,
+  "num_predict": 8192,
+  "chunks_total": 10,
+  "source_words_chunked": 5010,
+  "elapsed_sec": 1878.47,
+  "completed_at_utc": "2026-12-21T11:40:12.411920+00:00"
+}

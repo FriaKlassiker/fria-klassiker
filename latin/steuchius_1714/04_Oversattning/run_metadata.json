@@ -1,0 +1,15 @@
+{
+  "work_id": "17_Steuchius_Fougt_1714_De_secta_scholasticorum",
+  "underlag_version": "v0.1",
+  "gemma_md_sha256": "db72e218ede43e0a58c97deda0c7c4ca5e9ace7c91d0d8146dcee81ba8ee3c86",
+  "arbetsbas_sha256": "65966b5f7c76c24bdbb67d5ea91c02d56dcb52ee3855c25d9a13d8b5e7a87a19",
+  "model": "gemma3:27b",
+  "ollama_digest": "6be2e2ba6843",
+  "temperature": 0.1,
+  "num_ctx": 32768,
+  "num_predict": 8192,
+  "chunks_total": 7,
+  "source_words_chunked": 3894,
+  "elapsed_sec": 2041.92,
+  "completed_at_utc": "2026-12-25T00:38:26.799969+00:00"
+}

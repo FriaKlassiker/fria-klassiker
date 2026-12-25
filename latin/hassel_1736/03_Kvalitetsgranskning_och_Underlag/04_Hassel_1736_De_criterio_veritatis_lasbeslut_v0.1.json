@@ -1,0 +1,361 @@
+{
+  "work_id": "04_Hassel_1736_De_criterio_veritatis",
+  "pages_total": 34,
+  "pages_visually_checked": 34,
+  "resolved_uncertainties": [
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "9. B. V. D.",
+      "catmus": "Q. B. E. D.",
+      "resolved_reading": "Q. B. V. D.",
+      "basis": "Faksimilkontroll av p001_pdf001_S.jpg, översta raden",
+      "impact": "Återställer den akademiska inledningsformeln Quod Bene Vertat Deus."
+    },
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "N / PID,",
+      "catmus": "a2 f / 1d5",
+      "resolved_reading": "CRITERIO VERITATIS,",
+      "basis": "Faksimilkontroll av p001_pdf001_S.jpg, huvudtitelns två stora versalrader",
+      "impact": "Återställer avhandlingens helt bortfallna huvudtitel i båda OCR-körningarna."
+    },
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "sistet. JOHANNES",
+      "catmus": "sisiet. JORANNES",
+      "resolved_reading": "sistet. JOHANNES",
+      "basis": "Faksimilkontroll av p001_pdf001_S.jpg",
+      "impact": "Fastställer verbformen sistet och respondentens förnamn Johannes."
+    },
+    {
+      "page_id": "p002_pdf002_L",
+      "pp_ocr": "Stæ Rix Mitis",
+      "catmus": "S:æ R:ae M:tis",
+      "resolved_reading": "S:æ R:æ M:tis",
+      "basis": "Faksimilkontroll av p002_pdf002_L.jpg, rad 1",
+      "impact": "Återställer den kungliga titulaturen Sacræ Regiæ Majestatis."
+    },
+    {
+      "page_id": "p002_pdf002_L",
+      "pp_ocr": "Onge",
+      "catmus": "Onge",
+      "resolved_reading": "Longe",
+      "basis": "Faksimilkontroll av p002_pdf002_L.jpg (stor anfang L)",
+      "impact": "Återställer inledningsordet Longe i den latinska dedikationen."
+    },
+    {
+      "page_id": "p002_pdf002_L",
+      "pp_ocr": "repuljam",
+      "catmus": "repullam",
+      "resolved_reading": "repulsam",
+      "basis": "Faksimilkontroll av p002_pdf002_L.jpg, sista brödtextraden (långt ſ)",
+      "impact": "Återställer det latinska substantivet repulsam ('avslag')."
+    },
+    {
+      "page_id": "p003_pdf002_R",
+      "pp_ocr": "brodit",
+      "catmus": "modit",
+      "resolved_reading": "Prodit",
+      "basis": "Faksimilkontroll av p003_pdf002_R.jpg, rad 1 (och kustod Pro- på p002)",
+      "impact": "Återställer predikatsverbet Prodit ('träder fram i ljuset')."
+    },
+    {
+      "page_id": "p003_pdf002_R",
+      "pp_ocr": "præsens differtatiuncula omni / nitore",
+      "catmus": "presens dissertatiuntula omui / xitore",
+      "resolved_reading": "præsens dissertatiuncula omni / nitore",
+      "basis": "Faksimilkontroll av p003_pdf002_R.jpg, rad 1–2",
+      "impact": "Korrigerar f/ſ- och m/u-förväxlingar i dedikationens beskrivning av skriften."
+    },
+    {
+      "page_id": "p003_pdf002_R",
+      "pp_ocr": "hoc submissa",
+      "catmus": "hot submiss",
+      "resolved_reading": "hoc submissæ",
+      "basis": "Faksimilkontroll av p003_pdf002_R.jpg, rad 8",
+      "impact": "Återställer genitivformen submissæ venerationis ('av underdånig vördnad')."
+    },
+    {
+      "page_id": "p003_pdf002_R",
+      "pp_ocr": "Ere / Hum llimus",
+      "catmus": "Ero / Humillimus",
+      "resolved_reading": "Ero / Humillimus",
+      "basis": "Faksimilkontroll av p003_pdf002_R.jpg, avslutningsformeln",
+      "impact": "Återställer futurumformen Ero och superlativen Humillimus."
+    },
+    {
+      "page_id": "p004_pdf003_L",
+      "pp_ocr": "Är Martis bußar ... kandets ... eit ... wala",
+      "catmus": "kraftig frakturförvrängning (72,5 % ordoenighet)",
+      "resolved_reading": "När Martis bussar ... landets ... eij ... wäl?",
+      "basis": "Faksimilkontroll och beskärning av p004_pdf003_L.jpg",
+      "impact": "Återställer anfang N, negation (eij) och korrekt svensk frakturtext i versdedikationen till Fock och Carplan."
+    },
+    {
+      "page_id": "p005_pdf003_R",
+      "pp_ocr": "häv / Odmiukaste",
+      "catmus": "ban / somiufaste",
+      "resolved_reading": "här / Ödmiukaste",
+      "basis": "Faksimilkontroll av p005_pdf003_R.jpg",
+      "impact": "Återställer korrekt adverb och underskrift i versdedikationen."
+    },
+    {
+      "page_id": "p006_pdf004_L",
+      "pp_ocr": "eit / aͤhr / [saknat I] waͤrket",
+      "catmus": "kraftig frakturförvrängning (68,5 % ordoenighet)",
+      "resolved_reading": "eij / åhr / I wärket",
+      "basis": "Faksimilkontroll av p006_pdf004_L.jpg",
+      "impact": "Återställer bortfallet versinledande I, negation eij och korrekt stavning i dedikationen till C. M. Siercken."
+    },
+    {
+      "page_id": "p007_pdf004_R",
+      "pp_ocr": "5. 1. / E criterio / adhibeA",
+      "catmus": "s i / E criterio / ad-",
+      "resolved_reading": "§. I. / DE criterio / ad-",
+      "basis": "Faksimilkontroll av p007_pdf004_R.jpg (stor anfang D, arksignatur A, kustod hibe-)",
+      "impact": "Återställer paragrafnummer §. I., inledningsprepositionen DE och skiljer arksignatur/kustod från brödtext."
+    },
+    {
+      "page_id": "p008_pdf005_L",
+      "pp_ocr": "judicis",
+      "catmus": "judicu",
+      "resolved_reading": "judicii",
+      "basis": "Faksimilkontroll av p008_pdf005_L.jpg, rad 2 (kursiv definition)",
+      "impact": "KRITISK: Återställer avhandlingens grunddefinition av logisk sanning som överensstämmelse hos vårt omdöme (judicii), inte vår domare (judicis)."
+    },
+    {
+      "page_id": "p008_pdf005_L",
+      "pp_ocr": "asserv mus",
+      "catmus": "asserimus",
+      "resolved_reading": "asserimus",
+      "basis": "Faksimilkontroll av p008_pdf005_L.jpg, rad 7–8",
+      "impact": "Återställer predikatsverbet asserimus ('påstår/hävdar')."
+    },
+    {
+      "page_id": "p009_pdf005_R",
+      "pp_ocr": "On audiendi",
+      "catmus": "Non audiendi",
+      "resolved_reading": "NOn audiendi",
+      "basis": "Faksimilkontroll av p009_pdf005_R.jpg (stor anfang N i § II)",
+      "impact": "KRITISK NEGATION: Återställer negationen Non i § II ('De som pratar om att ingen sanning finns ska inte åhöras')."
+    },
+    {
+      "page_id": "p009_pdf005_R",
+      "pp_ocr": "ingenui",
+      "catmus": "ingenii",
+      "resolved_reading": "ingenii",
+      "basis": "Faksimilkontroll av p009_pdf005_R.jpg, rad 15–16 (inge- / nii)",
+      "impact": "KRITISK: Återställer ingenii ostentandi caussa ('för att visa skarpsinne/begåvning'), inte ingenui ('frisinnad')."
+    },
+    {
+      "page_id": "p009_pdf005_R",
+      "pp_ocr": "xtate / exliterunt",
+      "catmus": "aetate / exlliterunt",
+      "resolved_reading": "ætate / exstiterunt",
+      "basis": "Faksimilkontroll av p009_pdf005_R.jpg, rad 13–14",
+      "impact": "Korrigerar ligatur- och långt-s-fel i tidsangivelsen om skeptiker i forntid och nutid."
+    },
+    {
+      "page_id": "p010_pdf006_L",
+      "pp_ocr": "le / fi / ue",
+      "catmus": "se / si / ut",
+      "resolved_reading": "se / si / ut",
+      "basis": "Faksimilkontroll av p010_pdf006_L.jpg",
+      "impact": "Återställer reflexivt pronomen (se) och konjunktioner (si, ut) i § II."
+    },
+    {
+      "page_id": "p011_pdf006_R",
+      "pp_ocr": "Ræsupposito / Philolophorum",
+      "catmus": "Ræsupposito / philosophorum",
+      "resolved_reading": "PRæsupposito / Philosophorum",
+      "basis": "Faksimilkontroll av p011_pdf006_R.jpg (stor anfang P i § III)",
+      "impact": "Återställer inledande ablativus absolutus Præsupposito i § III."
+    },
+    {
+      "page_id": "p012_pdf007_L",
+      "pp_ocr": "ientem / fine periculo / provocaverinr",
+      "catmus": "lentem / sine periculo / provocaverint",
+      "resolved_reading": "sentem / sine periculo / provocaverint",
+      "basis": "Faksimilkontroll av p012_pdf007_L.jpg",
+      "impact": "Återställer sidskarven præ- + sentem = præsentem samt prepositionen sine ('utan fara') i stället för fine."
+    },
+    {
+      "page_id": "p013_pdf007_R",
+      "pp_ocr": "lensu / corum / ipla",
+      "catmus": "senlus / eorum / ipia",
+      "resolved_reading": "sensu / eorum / ipsa",
+      "basis": "Faksimilkontroll av p013_pdf007_R.jpg",
+      "impact": "Återställer centrala ord i återgivningen av epikuréernas sinneskriterium."
+    },
+    {
+      "page_id": "p015_pdf008_R",
+      "pp_ocr": "inevidens esser / etnam / I his",
+      "catmus": "mevidens esset / etum / T his",
+      "resolved_reading": "inevidens esset / etiam / AT his",
+      "basis": "Faksimilkontroll av p015_pdf008_R.jpg (stor anfang A i § IV)",
+      "impact": "Återställer både inevidens esset och den adversativa öppningen AT his i § IV om kartesianerna."
+    },
+    {
+      "page_id": "p016_pdf009_L",
+      "pp_ocr": "deber / pruders / tuit / relatior",
+      "catmus": "debe / pruden / fuit / relatio",
+      "resolved_reading": "debet / prudens / fuit / relatione",
+      "basis": "Faksimilkontroll av p016_pdf009_L.jpg",
+      "impact": "Återställer ordsluten i högerkanten i kartesianernas argument om en säker och generell regel."
+    },
+    {
+      "page_id": "p017_pdf009_R",
+      "pp_ocr": "senius / esle / fallitas",
+      "catmus": "sensus / esse / fali las",
+      "resolved_reading": "sensus / esse / falsitas",
+      "basis": "Faksimilkontroll av p017_pdf009_R.jpg",
+      "impact": "Återställer facktermerna sensus och falsitas i kartesianernas bevis för klar och distinkt perception."
+    },
+    {
+      "page_id": "p018_pdf010_L",
+      "pp_ocr": "sir / Constar / 5.. / D sententiam",
+      "catmus": "sit / constat / j v / D sententiam",
+      "resolved_reading": "sit / Constat / §. V. / AD sententiam",
+      "basis": "Faksimilkontroll av p018_pdf010_L.jpg (stor anfang A i § V)",
+      "impact": "Återställer paragrafmarkeringen §. V. och inledningen AD sententiam om Tschirnhausen."
+    },
+    {
+      "page_id": "p018_pdf010_L",
+      "pp_ocr": "von Tschirnhausen",
+      "catmus": "ven Tchirnbausen",
+      "resolved_reading": "von Tschirnhausen",
+      "basis": "Faksimilkontroll av p018_pdf010_L.jpg",
+      "impact": "Säkerställer exakt namnform för Ehrenfried Walther von Tschirnhausen."
+    },
+    {
+      "page_id": "p019_pdf010_R",
+      "pp_ocr": "part. H.",
+      "catmus": "part. II.",
+      "resolved_reading": "part. II.",
+      "basis": "Faksimilkontroll av p019_pdf010_R.jpg, rad 1",
+      "impact": "Korrigerar verkhänvisningen till Medicina mentis, del II, avsnitt I."
+    },
+    {
+      "page_id": "p020_pdf011_L",
+      "pp_ocr": "difterentiam",
+      "catmus": "differentiam",
+      "resolved_reading": "differentiam",
+      "basis": "Faksimilkontroll av p020_pdf011_L.jpg",
+      "impact": "Korrigerar f/t-fel i Tschirnhausens likställande av ens/non ens med possibile/impossibile."
+    },
+    {
+      "page_id": "p022_pdf012_L",
+      "pp_ocr": "fint / Avque / porest / pluras / 6. VI. / Xpensis",
+      "catmus": "sint / Atque / potest / plura / s VI / Xpensis",
+      "resolved_reading": "sint / Atque / potest / plura / §. VI. / EXpensis",
+      "basis": "Faksimilkontroll av p022_pdf012_L.jpg (stor anfang E i § VI)",
+      "impact": "Återställer paragrafnummer §. VI. och inledningsordet EXpensis i den kritiska prövningen."
+    },
+    {
+      "page_id": "p023_pdf012_R",
+      "pp_ocr": "tallere / lgitur / notita / contusa",
+      "catmus": "lallere / lgtur / notiua / conmla",
+      "resolved_reading": "fallere / Igitur / notitia / confusa",
+      "basis": "Faksimilkontroll av p023_pdf012_R.jpg",
+      "impact": "KRITISK FACKTERM: Återställer notitia confusa ('oklar/grumlig kunskap'), inte contusa ('sönderstött'), samt fallere ('bedra')."
+    },
+    {
+      "page_id": "p025_pdf013_R",
+      "pp_ocr": "Qpod / que",
+      "catmus": "Qvod / quæ",
+      "resolved_reading": "Qvod / quæ",
+      "basis": "Faksimilkontroll av p025_pdf013_R.jpg",
+      "impact": "Säkerställer exakt återgivning av Christian Wolff-citatet (Log. part. II, Cap. II, § 688)."
+    },
+    {
+      "page_id": "p026_pdf014_L",
+      "pp_ocr": "fensibus / certitudini / fio dem / noו",
+      "catmus": "fenfibus / certitudins / h dem / yimus",
+      "resolved_reading": "sensibus / certitudinis / fidem / no-",
+      "basis": "Faksimilkontroll av p026_pdf014_L.jpg",
+      "impact": "Återställer genitiven certitudinis, fidem och sidskarven no- + vimus = novimus."
+    },
+    {
+      "page_id": "p027_pdf014_R",
+      "pp_ocr": "pareat",
+      "catmus": "pareat",
+      "resolved_reading": "pateat",
+      "basis": "Faksimilkontroll och högupplöst beskärning av p027_pdf014_R.jpg, rad 6",
+      "impact": "KRITISK GEMENSAM OCR-FELSÄGNING: Båda OCR-motorerna läste pareat ('lyder'), men trycket har tydligt pateat ('står öppen för / är tillgänglig för sinnena')."
+    },
+    {
+      "page_id": "p028_pdf015_L",
+      "pp_ocr": "Estat / casdem",
+      "catmus": "Estat / easdem",
+      "resolved_reading": "REstat / easdem",
+      "basis": "Faksimilkontroll av p028_pdf015_L.jpg (stor anfang R i § VII)",
+      "impact": "Återställer öppningen REstat jam i § VII, där avhandlingens egen ståndpunkt presenteras."
+    },
+    {
+      "page_id": "p029_pdf015_R",
+      "pp_ocr": "peripicere / impolsibile / fingulis / cadem / exitentium / luam",
+      "catmus": "perspicere / impossibile / hngulis / eadem / exinnuum / uam",
+      "resolved_reading": "perspicere / impossibile / singulis / eadem / existentium / suam",
+      "basis": "Faksimilkontroll av p029_pdf015_R.jpg",
+      "impact": "Återställer nyckelbegreppet cognitionem existentium ('kunskapen om det existerande') och perspicere i § VII."
+    },
+    {
+      "page_id": "p030_pdf016_L",
+      "pp_ocr": "varionem / Seientiam",
+      "catmus": "vationem / Scientiam",
+      "resolved_reading": "vationem / Scientiam",
+      "basis": "Faksimilkontroll av p030_pdf016_L.jpg",
+      "impact": "Återställer sidskarven obser- + vationem = observationem samt Scientiam Politicam."
+    },
+    {
+      "page_id": "p032_pdf017_L",
+      "pp_ocr": "iraque / jusmodi",
+      "catmus": "itaque / E jusmodi",
+      "resolved_reading": "itaque / Ejusmodi",
+      "basis": "Faksimilkontroll av p032_pdf017_L.jpg",
+      "impact": "Återställer slutsatsmarkören itaque och det bortfallna E i invändningens Ejusmodi criterium qværo."
+    },
+    {
+      "page_id": "p033_pdf017_R",
+      "pp_ocr": "codem",
+      "catmus": "eodem",
+      "resolved_reading": "eodem",
+      "basis": "Faksimilkontroll av p033_pdf017_R.jpg",
+      "impact": "Återställer slutargumentet res eodem recideret ('saken skulle falla tillbaka på detsamma')."
+    },
+    {
+      "page_id": "p034_pdf018_S",
+      "pp_ocr": "flift / nist / ber⸗sielf / Onstas / Wexionenfi.",
+      "catmus": "kraftig frakturförvrängning (69,3 % ordoenighet)",
+      "resolved_reading": "flijt / nijt / ber: sielf / Önskas / Wexionensi.",
+      "basis": "Faksimilkontroll och beskärning av p034_pdf018_S.jpg",
+      "impact": "Återställer flijt ('flit'), nijt ('nit'), interpunktion och avslutning i Pet. Ringhs gratulationsdikt."
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "H-DED-01",
+      "page_id": "p002_pdf002_L",
+      "printed_form": "HUMBRE,",
+      "note": "Trycket stavar Växjöbiskopen Gustaf Adolf Humbles (1674–1741) efternamn 'HUMBRE'. Formen bevaras i arbetsbasen och kommenteras redaktionellt utan tyst normalisering."
+    },
+    {
+      "id": "H-III-01",
+      "page_id": "p014_pdf008_L–p015_pdf008_R",
+      "printed_form": "extenu- [kustod: ave-] / verit",
+      "note": "S. 8 slutar 'extenu-' med kustoden 'ave-', men s. 9 inleds med 'verit' (sättaren tappade 'a' i avsett 'extenuaverit'). Markerad i arbetsbasen."
+    },
+    {
+      "id": "H-III-02",
+      "page_id": "p015_pdf008_R",
+      "printed_form": "ut hominis & bovis, adeoque inde fit Centaurus",
+      "note": "Trycket kombinerar människa och oxe (bovis) till en kentaur (Centaurus), där man normalt väntar equi (häst) eller Minotaurus. Originalets ordalydelse bevaras utan tyst sakrättelse."
+    },
+    {
+      "id": "H-VII-01",
+      "page_id": "p031_pdf016_R",
+      "printed_form": "Hæ enim observata examinare & experientiam regere debet.",
+      "note": "Trycket saknar slut-c i 'Hæ' (avser grammatiskt 'Hæc', fem. sg. syftande på 'ratio', med singularverbet 'debet'). Markerad som tryckfel i originalet."
+    }
+  ]
+}

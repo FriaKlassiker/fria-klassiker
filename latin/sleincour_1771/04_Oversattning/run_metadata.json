@@ -1,0 +1,15 @@
+{
+  "work_id": "20_Sleincour_Stenhagen_1771_Cognitio_omnipraesentiae_divinae",
+  "underlag_version": "v0.1",
+  "gemma_md_sha256": "9bfd51e58745cf1f9df0f91c0a0a24e36d969b75cbc5a39ddb9fb9b5309bce60",
+  "arbetsbas_sha256": "6f337a9338a12ba3a58f3e06355df25abfe73670621d2f7979e98aca21427d83",
+  "model": "gemma3:27b",
+  "ollama_digest": "6be2e2ba6843",
+  "temperature": 0.1,
+  "num_ctx": 32768,
+  "num_predict": 8192,
+  "chunks_total": 6,
+  "source_words_chunked": 3536,
+  "elapsed_sec": 1677.09,
+  "completed_at_utc": "2026-12-25T03:32:40.785150+00:00"
+}

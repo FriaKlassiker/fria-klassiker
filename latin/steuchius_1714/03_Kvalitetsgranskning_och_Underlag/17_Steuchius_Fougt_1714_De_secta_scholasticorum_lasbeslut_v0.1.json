@@ -1,0 +1,921 @@
+{
+  "work_id": "17_Steuchius_Fougt_1714_De_secta_scholasticorum",
+  "pages_total": 32,
+  "pages_visually_checked": 32,
+  "resolved_uncertainties": [
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "f f",
+      "catmus": "ff",
+      "resolved_reading": "Q. F. F. Q. S.",
+      "basis": "faksimil p001_pdf001_S",
+      "impact": "Initialt Q. saknades i båda OCR-körningarna; formeln är Quod Felix Faustumque Sit."
+    },
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "clarissimoq",
+      "catmus": "clarissimo",
+      "resolved_reading": "Clarissimoque (tryckt: Clarissimoq́;)",
+      "basis": "faksimil p001_pdf001_S",
+      "impact": "CATMuS tappade -que-förkortningen; PP-OCRv6 bevarade q́;."
+    },
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "metaphys",
+      "catmus": "metaphyf",
+      "resolved_reading": "Metaphys.",
+      "basis": "faksimil p001_pdf001_S",
+      "impact": "CATMuS läste långt ſ som f (metaphyf); avser Metaphysices."
+    },
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "iolitis",
+      "catmus": "solitis",
+      "resolved_reading": "solitis",
+      "basis": "faksimil p001_pdf001_S",
+      "impact": "PP-OCRv6 felläste långt ſ som J (Jolitis); CATMuS rättade till solitis ('sedvanliga')."
+    },
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "publico",
+      "catmus": "pablico",
+      "resolved_reading": "Publico",
+      "basis": "faksimil p001_pdf001_S",
+      "impact": "CATMuS felläste u som a (pablico); PP-OCRv6 har rätt form."
+    },
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "fougt",
+      "catmus": "squg",
+      "resolved_reading": "FOUGT",
+      "basis": "faksimil p001_pdf001_S",
+      "impact": "Frakturstil på respondentens efternamn; CATMuS förvanskade till squg."
+    },
+    {
+      "page_id": "p002_pdf002_S",
+      "pp_ocr": "praeclarissimoq",
+      "catmus": "praeclarissimo",
+      "resolved_reading": "Præclarissimoque (tryckt: Præclarissimoq;)",
+      "basis": "faksimil p002_pdf002_S",
+      "impact": "CATMuS tappade -que-förkortningen."
+    },
+    {
+      "page_id": "p002_pdf002_S",
+      "pp_ocr": "nora biartra",
+      "catmus": "moras bidrtra",
+      "resolved_reading": "Nora/ Biärtrå",
+      "basis": "faksimil p002_pdf002_S",
+      "impact": "Svenska ortnamn i fraktur (Nora och Bjärtrå i Ångermanland); CATMuS förvanskade till moras bidrtra."
+    },
+    {
+      "page_id": "p002_pdf002_S",
+      "pp_ocr": "skog",
+      "catmus": "gtog",
+      "resolved_reading": "Skog",
+      "basis": "faksimil p002_pdf002_S",
+      "impact": "Svenskt sockennamn i fraktur; CATMuS felläste som gtog."
+    },
+    {
+      "page_id": "p002_pdf002_S",
+      "pp_ocr": "borgsio",
+      "catmus": "gorgsip",
+      "resolved_reading": "Borgsiö/",
+      "basis": "faksimil p002_pdf002_S",
+      "impact": "Svenskt ortnamn (Borgsjö) i fraktur; CATMuS felläste som gorgsip."
+    },
+    {
+      "page_id": "p002_pdf002_S",
+      "pp_ocr": "huncinter",
+      "catmus": "hunc inter",
+      "resolved_reading": "Hunc, inter",
+      "basis": "faksimil p002_pdf002_S",
+      "impact": "PP-OCRv6 slog ihop orden (Huncinter); tydligt kommatecken och mellanrum i trycket."
+    },
+    {
+      "page_id": "p002_pdf002_S",
+      "pp_ocr": "dicissituob",
+      "catmus": "uicissituob",
+      "resolved_reading": "vicissitudines (p002: vicissitu- + p003: dines)",
+      "basis": "faksimil p002–p003",
+      "impact": "Radavstavning över uppslaget; PP-OCRv6 slog ihop med nästa rads 'ob' och felläste v som d."
+    },
+    {
+      "page_id": "p002_pdf002_S",
+      "pp_ocr": "humillsme",
+      "catmus": "hamillimu",
+      "resolved_reading": "Humillimus",
+      "basis": "faksimil p002_pdf002_S",
+      "impact": "PP-OCRv6 läste humillsme, CATMuS hamillimu; grammatiskt och visuellt superlativ Humillimus."
+    },
+    {
+      "page_id": "p002_pdf002_S",
+      "pp_ocr": "obseruan",
+      "catmus": "obferuax",
+      "resolved_reading": "observantissimus (p002: observan + p003: tissimus)",
+      "basis": "faksimil p002–p003",
+      "impact": "Fortsätter över uppslaget; CATMuS felläste långt ſ som f och slutbokstav som x."
+    },
+    {
+      "page_id": "p003_pdf003_S",
+      "pp_ocr": "spectatissimoq",
+      "catmus": "spectatissimoo",
+      "resolved_reading": "Spectatissimoque (tryckt: Spectatissimoq́;)",
+      "basis": "faksimil p003_pdf003_S",
+      "impact": "CATMuS läste q́; som o."
+    },
+    {
+      "page_id": "p003_pdf003_S",
+      "pp_ocr": "praeclarissimoq",
+      "catmus": "praeclarissimo",
+      "resolved_reading": "Præclarissimoque (tryckt: Præclarissimoq́;)",
+      "basis": "faksimil p003_pdf003_S",
+      "impact": "CATMuS tappade -que-förkortningen."
+    },
+    {
+      "page_id": "p003_pdf003_S",
+      "pp_ocr": "georgiowallin",
+      "catmus": "georgio wallin",
+      "resolved_reading": "GEORGIO WALLIN",
+      "basis": "faksimil p003_pdf003_S",
+      "impact": "PP-OCRv6 saknade mellanslag mellan för- och efternamn."
+    },
+    {
+      "page_id": "p003_pdf003_S",
+      "pp_ocr": "herno sandense",
+      "catmus": "hernosandense",
+      "resolved_reading": "Hernosandense",
+      "basis": "faksimil p003_pdf003_S",
+      "impact": "Tryckt utan inre radbrytning/mellanrum (Härnösands gymnasium); PP-OCRv6 delade ordet."
+    },
+    {
+      "page_id": "p003_pdf003_S",
+      "pp_ocr": "prudentissimoq",
+      "catmus": "prudentissimo",
+      "resolved_reading": "Prudentissimoque (tryckt: Prudentissimoq́;)",
+      "basis": "faksimil p003_pdf003_S",
+      "impact": "CATMuS tappade -que-förkortningen."
+    },
+    {
+      "page_id": "p003_pdf003_S",
+      "pp_ocr": "galtstrom",
+      "catmus": "galte strom",
+      "resolved_reading": "Galtström",
+      "basis": "faksimil p003_pdf003_S",
+      "impact": "Frakturstil avstavad Galt- / ström (Galtströms bruk); CATMuS införde extra e."
+    },
+    {
+      "page_id": "p003_pdf003_S",
+      "pp_ocr": "mea",
+      "catmus": "meae",
+      "resolved_reading": "meæ",
+      "basis": "faksimil p003_pdf003_S",
+      "impact": "Genitiv meæ ('rudis meæ Minervæ'); PP-OCRv6 tappade ligaturen æ -> a."
+    },
+    {
+      "page_id": "p003_pdf003_S",
+      "pp_ocr": "laborem",
+      "catmus": "laburem",
+      "resolved_reading": "laborem",
+      "basis": "faksimil p003_pdf003_S",
+      "impact": "CATMuS felläste o som u (laburem)."
+    },
+    {
+      "page_id": "p003_pdf003_S",
+      "pp_ocr": "fougt",
+      "catmus": "sougt",
+      "resolved_reading": "Fougt.",
+      "basis": "faksimil p003_pdf003_S",
+      "impact": "Frakturstil på respondentens namn; CATMuS läste F som s (sougt)."
+    },
+    {
+      "page_id": "p004_pdf004_S",
+      "pp_ocr": "sioberg",
+      "catmus": "ciobergp",
+      "resolved_reading": "Siöberg/",
+      "basis": "faksimil p004_pdf004_S",
+      "impact": "Efternamn i fraktur; CATMuS felläste som ciobergp."
+    },
+    {
+      "page_id": "p004_pdf004_S",
+      "pp_ocr": "arsilla",
+      "catmus": "mrsilsa",
+      "resolved_reading": "Årsilla",
+      "basis": "faksimil p004_pdf004_S",
+      "impact": "Ortnamn i fraktur med tydligt Å (Åsele); PP-OCRv6 tappade ringen (Arsilla), CATMuS läste mrsilsa."
+    },
+    {
+      "page_id": "p004_pdf004_S",
+      "pp_ocr": "dilectissimo",
+      "catmus": "dilectislimo",
+      "resolved_reading": "dilectissimo",
+      "basis": "faksimil p004_pdf004_S",
+      "impact": "CATMuS felläste långt ſ som l (dilectislimo)."
+    },
+    {
+      "page_id": "p004_pdf004_S",
+      "pp_ocr": "hamberg",
+      "catmus": "samberge",
+      "resolved_reading": "Hamberg/",
+      "basis": "faksimil p004_pdf004_S",
+      "impact": "Efternamn i fraktur; CATMuS felläste som samberge."
+    },
+    {
+      "page_id": "p004_pdf004_S",
+      "pp_ocr": "galtstrom",
+      "catmus": "galtstrem",
+      "resolved_reading": "Galtström",
+      "basis": "faksimil p004_pdf004_S",
+      "impact": "Ortnamn i fraktur med ö; CATMuS felläste som galtstrem."
+    },
+    {
+      "page_id": "p004_pdf004_S",
+      "pp_ocr": "et officio",
+      "catmus": "gofficio",
+      "resolved_reading": "& officio",
+      "basis": "faksimil p004_pdf004_S",
+      "impact": "CATMuS slog ihop &-ligaturen med officio (gofficio)."
+    },
+    {
+      "page_id": "p005_pdf005_S",
+      "pp_ocr": "delicatioribus",
+      "catmus": "delicatioribys",
+      "resolved_reading": "delicatioribus",
+      "basis": "faksimil p005_pdf005_S",
+      "impact": "Bläckfläck på u fick CATMuS att läsa y (delicatioribys)."
+    },
+    {
+      "page_id": "p005_pdf005_S",
+      "pp_ocr": "eslet",
+      "catmus": "eftet",
+      "resolved_reading": "esset",
+      "basis": "faksimil p005_pdf005_S",
+      "impact": "Sliten typ i långt ſſ fick PP-OCRv6 att läsa eslet och CATMuS eftet; meningen kräver konjunktiv esset."
+    },
+    {
+      "page_id": "p006_pdf006_S",
+      "pp_ocr": "calculum",
+      "catmus": "caleulum l c",
+      "resolved_reading": "calculum",
+      "basis": "faksimil p006_pdf006_S",
+      "impact": "Uttrycket 'album calculum addere' (instämma); CATMuS felläste som caleulum l c."
+    },
+    {
+      "page_id": "p007_pdf007_S",
+      "pp_ocr": "aduocato",
+      "catmus": "aduocate",
+      "resolved_reading": "advocato",
+      "basis": "faksimil p007_pdf007_S",
+      "impact": "Ablativ efter 'pro'; CATMuS läste slut-o som e (aduocate)."
+    },
+    {
+      "page_id": "p007_pdf007_S",
+      "pp_ocr": "quam oportet",
+      "catmus": "quamoportet",
+      "resolved_reading": "quam oportet",
+      "basis": "faksimil p007_pdf007_S",
+      "impact": "Två skilda ord; CATMuS slog ihop dem."
+    },
+    {
+      "page_id": "p007_pdf007_S",
+      "pp_ocr": "penunt",
+      "catmus": "peunt",
+      "resolved_reading": "petunt",
+      "basis": "faksimil p007_pdf007_S",
+      "impact": "Avstavat pe- / tunt i Augustinus-citatet; PP-OCRv6 läste peNunt, CATMuS peunt."
+    },
+    {
+      "page_id": "p007_pdf007_S",
+      "pp_ocr": "aliis",
+      "catmus": "auis",
+      "resolved_reading": "aliis",
+      "basis": "faksimil p007_pdf007_S",
+      "impact": "Avstavat a- / liis; CATMuS felläste li som u (auis)."
+    },
+    {
+      "page_id": "p008_pdf008_S",
+      "pp_ocr": "tbes",
+      "catmus": "thes",
+      "resolved_reading": "Thes.",
+      "basis": "faksimil p008_pdf008_S",
+      "impact": "Rubrik 'Thes. II.'; PP-OCRv6 läste kursivt h som b (Tbes)."
+    },
+    {
+      "page_id": "p009_pdf009_S",
+      "pp_ocr": "singularilatio",
+      "catmus": "singularisatio",
+      "resolved_reading": "singularisatio",
+      "basis": "faksimil p009_pdf009_S",
+      "impact": "PP-OCRv6 läste långt ſ som l (singularilatio); CATMuS har rätt skolastisk term."
+    },
+    {
+      "page_id": "p009_pdf009_S",
+      "pp_ocr": "eiusmodi",
+      "catmus": "eius modi",
+      "resolved_reading": "ejusmodi",
+      "basis": "faksimil p009_pdf009_S",
+      "impact": "Sammanskrivet i trycket; CATMuS delade i två ord."
+    },
+    {
+      "page_id": "p009_pdf009_S",
+      "pp_ocr": "futura",
+      "catmus": "futurae",
+      "resolved_reading": "futuræ",
+      "basis": "faksimil p009_pdf009_S",
+      "impact": "Nominativ plural femininum kongruent med 'argutiæ'; PP-OCRv6 tappade æ -> a (futura)."
+    },
+    {
+      "page_id": "p010_pdf010_S",
+      "pp_ocr": "quorum",
+      "catmus": "quornm",
+      "resolved_reading": "quorum (tryckt: quornm)",
+      "basis": "faksimil p010_pdf010_S",
+      "impact": "Trycket har upp-och-nedvänt u (quornm), återgivet bokstavligt av CATMuS och normaliserat av PP-OCRv6."
+    },
+    {
+      "page_id": "p010_pdf010_S",
+      "pp_ocr": "hos",
+      "catmus": "bos",
+      "resolved_reading": "hos",
+      "basis": "faksimil p010_pdf010_S",
+      "impact": "CATMuS läste kursivt h som b (bos)."
+    },
+    {
+      "page_id": "p010_pdf010_S",
+      "pp_ocr": "iii",
+      "catmus": "iil",
+      "resolved_reading": "III.",
+      "basis": "faksimil p010_pdf010_S",
+      "impact": "Rubrik 'Thes. III.'; CATMuS läste sista I som l (iil)."
+    },
+    {
+      "page_id": "p011_pdf011_S",
+      "pp_ocr": "solutiones q",
+      "catmus": "folutiones g",
+      "resolved_reading": "solutiones; quæ",
+      "basis": "faksimil p011_pdf011_S (beskärning)",
+      "impact": "Fysisk papperslappning täcker 'u' i 'quæ'; CATMuS läste långt ſ som f och q som g."
+    },
+    {
+      "page_id": "p011_pdf011_S",
+      "pp_ocr": "tantumi",
+      "catmus": "tantumsis",
+      "resolved_reading": "tantum [OLÄST: SF-P11-01]",
+      "basis": "faksimil p011_pdf011_S (beskärning)",
+      "impact": "Fysisk pappersskada/lappning täcker ~4–6 bokstäver mellan 'tantum' och 'scilicet'; båda OCR-modellerna gissade skräptecken (tantumi / tantumsis)."
+    },
+    {
+      "page_id": "p011_pdf011_S",
+      "pp_ocr": "ineptissimae",
+      "catmus": "ineprissimae",
+      "resolved_reading": "ineptissimæ",
+      "basis": "faksimil p011_pdf011_S",
+      "impact": "CATMuS felläste t som r (ineprissimae)."
+    },
+    {
+      "page_id": "p012_pdf012_S",
+      "pp_ocr": "caliginis",
+      "catmus": "calizinis",
+      "resolved_reading": "caliginis",
+      "basis": "faksimil p012_pdf012_S (beskärning)",
+      "impact": "Baksidan av papperslagningen berör g i caliginis; CATMuS läste z (calizinis)."
+    },
+    {
+      "page_id": "p012_pdf012_S",
+      "pp_ocr": "iquo",
+      "catmus": "eslliquo",
+      "resolved_reading": "aliquo",
+      "basis": "faksimil p012_pdf012_S (beskärning)",
+      "impact": "Baksidan av lagningen berör 'a' men 'aliquo' är visuellt belagt i förstoring; PP-OCRv6 tappade 'al' (iquo), CATMuS läste eslliquo."
+    },
+    {
+      "page_id": "p012_pdf012_S",
+      "pp_ocr": "iolida",
+      "catmus": "solida",
+      "resolved_reading": "solida",
+      "basis": "faksimil p012_pdf012_S",
+      "impact": "Bacon-citatet 'Sana & solida rerum cognitio'; PP-OCRv6 läste långt ſ som J (Jolida)."
+    },
+    {
+      "page_id": "p013_pdf013_S",
+      "pp_ocr": "praecipue",
+      "catmus": "pracipue",
+      "resolved_reading": "præcipuè",
+      "basis": "faksimil p013_pdf013_S",
+      "impact": "CATMuS tappade ligaturen æ (pracipue)."
+    },
+    {
+      "page_id": "p013_pdf013_S",
+      "pp_ocr": "radii",
+      "catmus": "radit",
+      "resolved_reading": "radii",
+      "basis": "faksimil p013_pdf013_S",
+      "impact": "Bacons vävskyttelmetafor 'quasi radii agitatione'; CATMuS läste slut-i som t (radit)."
+    },
+    {
+      "page_id": "p013_pdf013_S",
+      "pp_ocr": "eorum extant",
+      "catmus": "eorumextant",
+      "resolved_reading": "eorum extant",
+      "basis": "faksimil p013_pdf013_S",
+      "impact": "Två ord (tätt satta i kursiv); CATMuS slog ihop dem."
+    },
+    {
+      "page_id": "p013_pdf013_S",
+      "pp_ocr": "boa5",
+      "catmus": "boa 5",
+      "resolved_reading": "bo- [arksig. A 5]",
+      "basis": "faksimil p013_pdf013_S",
+      "impact": "PP-OCRv6 och CATMuS blandade ihop radslutet 'bo-' (av bonum) med arksignaturen 'A 5'."
+    },
+    {
+      "page_id": "p014_pdf014_S",
+      "pp_ocr": "possit",
+      "catmus": "posfit",
+      "resolved_reading": "possit",
+      "basis": "faksimil p014_pdf014_S",
+      "impact": "CATMuS läste långt ſ som f (posfit)."
+    },
+    {
+      "page_id": "p014_pdf014_S",
+      "pp_ocr": "responsione",
+      "catmus": "reiponsione",
+      "resolved_reading": "responsione",
+      "basis": "faksimil p014_pdf014_S",
+      "impact": "Avstavat re- / sponsione; CATMuS läste långt ſ som i (reiponsione)."
+    },
+    {
+      "page_id": "p014_pdf014_S",
+      "pp_ocr": "tbes iu",
+      "catmus": "thes r",
+      "resolved_reading": "Thes. IV. [kustod]",
+      "basis": "faksimil p014_pdf014_S",
+      "impact": "Kustod nedtill för nästa sidas rubrik; avlägsnas som löptext."
+    },
+    {
+      "page_id": "p015_pdf015_S",
+      "pp_ocr": "mensura",
+      "catmus": "mensurd",
+      "resolved_reading": "mensurâ",
+      "basis": "faksimil p015_pdf015_S",
+      "impact": "Ablativ i Erasmus-citatet; CATMuS läste â som d (mensurd)."
+    },
+    {
+      "page_id": "p015_pdf015_S",
+      "pp_ocr": "moriae",
+      "catmus": "morie",
+      "resolved_reading": "Moriæ",
+      "basis": "faksimil p015_pdf015_S",
+      "impact": "Erasmus 'Moriæ Encom.'; CATMuS tappade æ-ligaturen."
+    },
+    {
+      "page_id": "p016_pdf016_S",
+      "pp_ocr": "castra sequi",
+      "catmus": "castrasequi",
+      "resolved_reading": "castra sequi",
+      "basis": "faksimil p016_pdf016_S",
+      "impact": "Två ord över radgräns; CATMuS slog ihop dem."
+    },
+    {
+      "page_id": "p017_pdf017_S",
+      "pp_ocr": "in tres",
+      "catmus": "intres",
+      "resolved_reading": "in tres",
+      "basis": "faksimil p017_pdf017_S",
+      "impact": "Två ord ('in tres classes'); CATMuS slog ihop dem."
+    },
+    {
+      "page_id": "p018_pdf018_S",
+      "pp_ocr": "historicae",
+      "catmus": "historice",
+      "resolved_reading": "historicæ",
+      "basis": "faksimil p018_pdf018_S",
+      "impact": "Dativ femininum 'historicæ veritati'; CATMuS tappade æ."
+    },
+    {
+      "page_id": "p019_pdf019_S",
+      "pp_ocr": "peculiaris",
+      "catmus": "pe culiaris",
+      "resolved_reading": "peculiaris",
+      "basis": "faksimil p019_pdf019_S",
+      "impact": "Avstavat pe- / culiaris; CATMuS behöll mellanslag."
+    },
+    {
+      "page_id": "p019_pdf019_S",
+      "pp_ocr": "memoriae",
+      "catmus": "memorie",
+      "resolved_reading": "memoriæ",
+      "basis": "faksimil p019_pdf019_S",
+      "impact": "Genitiv 'in ventrem memoriæ'; CATMuS tappade æ."
+    },
+    {
+      "page_id": "p020_pdf020_S",
+      "pp_ocr": "isagoges",
+      "catmus": "i sagoges",
+      "resolved_reading": "Isagoges",
+      "basis": "faksimil p020_pdf020_S",
+      "impact": "Avstavat I- / sagoges; CATMuS behöll mellanslag."
+    },
+    {
+      "page_id": "p020_pdf020_S",
+      "pp_ocr": "quam tribbechouius",
+      "catmus": "quamtribbechouius",
+      "resolved_reading": "quam Tribbechovius",
+      "basis": "faksimil p020_pdf020_S",
+      "impact": "Två ord över radgräns; CATMuS slog ihop dem."
+    },
+    {
+      "page_id": "p021_pdf021_S",
+      "pp_ocr": "tbes",
+      "catmus": "thef",
+      "resolved_reading": "Thes.",
+      "basis": "faksimil p021_pdf021_S",
+      "impact": "Rubrik 'Thes. VIII.'; PP-OCRv6 läste Tbes, CATMuS thef."
+    },
+    {
+      "page_id": "p022_pdf022_S",
+      "pp_ocr": "auctoritatem georg",
+      "catmus": "auctoritatemgeorg",
+      "resolved_reading": "auctoritatem Georg.",
+      "basis": "faksimil p022_pdf022_S",
+      "impact": "Två ord över radgräns; CATMuS slog ihop dem."
+    },
+    {
+      "page_id": "p022_pdf022_S",
+      "pp_ocr": "mathematicis",
+      "catmus": "mathematieis",
+      "resolved_reading": "mathematicis",
+      "basis": "faksimil p022_pdf022_S",
+      "impact": "CATMuS läste c som e (mathematieis)."
+    },
+    {
+      "page_id": "p023_pdf023_S",
+      "pp_ocr": "ada",
+      "catmus": "ad a",
+      "resolved_reading": "ad a.",
+      "basis": "faksimil p023_pdf023_S",
+      "impact": "Förkortning 'ad a. 1258' (till år 1258); PP-OCRv6 slog ihop till ada."
+    },
+    {
+      "page_id": "p023_pdf023_S",
+      "pp_ocr": "bumanam",
+      "catmus": "humanam",
+      "resolved_reading": "humanam",
+      "basis": "faksimil p023_pdf023_S",
+      "impact": "PP-OCRv6 läste kursivt h som b (bumanam); CATMuS korrekt."
+    },
+    {
+      "page_id": "p023_pdf023_S",
+      "pp_ocr": "sacras",
+      "catmus": "facras",
+      "resolved_reading": "sacras",
+      "basis": "faksimil p023_pdf023_S",
+      "impact": "CATMuS läste långt ſ som f (facras)."
+    },
+    {
+      "page_id": "p023_pdf023_S",
+      "pp_ocr": "intricatis",
+      "catmus": "mtricatis",
+      "resolved_reading": "intricatis",
+      "basis": "faksimil p023_pdf023_S",
+      "impact": "CATMuS läste in som m (mtricatis)."
+    },
+    {
+      "page_id": "p023_pdf023_S",
+      "pp_ocr": "iab2",
+      "catmus": "sab 2",
+      "resolved_reading": "sa- [arksig. B 2]",
+      "basis": "faksimil p023_pdf023_S",
+      "impact": "Radslutet 'sa-' (av satis) sammanblandat med arksignaturen 'B 2' i båda OCR-filerna."
+    },
+    {
+      "page_id": "p026_pdf026_S",
+      "pp_ocr": "summatus",
+      "catmus": "fummatus",
+      "resolved_reading": "summatus (p025: con- + p026: summatus)",
+      "basis": "faksimil p025–p026",
+      "impact": "Fortsättning av 'consummatus'; CATMuS läste långt ſ som f."
+    },
+    {
+      "page_id": "p026_pdf026_S",
+      "pp_ocr": "illoru ioh",
+      "catmus": "illoruioh",
+      "resolved_reading": "illorum Joh.",
+      "basis": "faksimil p026_pdf026_S",
+      "impact": "Tryckt 'illorũ Joh.'; CATMuS slog ihop orden."
+    },
+    {
+      "page_id": "p026_pdf026_S",
+      "pp_ocr": "sibi",
+      "catmus": "fibi",
+      "resolved_reading": "sibi",
+      "basis": "faksimil p026_pdf026_S",
+      "impact": "CATMuS läste långt ſ som f (fibi)."
+    },
+    {
+      "page_id": "p027_pdf027_S",
+      "pp_ocr": "distrabit",
+      "catmus": "distrahit",
+      "resolved_reading": "distrahit",
+      "basis": "faksimil p027_pdf027_S",
+      "impact": "PP-OCRv6 läste kursivt h som b (distrabit); CATMuS korrekt ('splittrar/drar isär' vetenskapen om tingen)."
+    },
+    {
+      "page_id": "p027_pdf027_S",
+      "pp_ocr": "familia",
+      "catmus": "familiae",
+      "resolved_reading": "familiæ",
+      "basis": "faksimil p027_pdf027_S",
+      "impact": "Genitiv 'peripateticæ familiæ'; PP-OCRv6 tappade æ (familia)."
+    },
+    {
+      "page_id": "p028_pdf028_S",
+      "pp_ocr": "gratianum",
+      "catmus": "gracianum",
+      "resolved_reading": "Gratianum",
+      "basis": "faksimil p028_pdf028_S",
+      "impact": "CATMuS läste t som c (gracianum)."
+    },
+    {
+      "page_id": "p029_pdf029_S",
+      "pp_ocr": "ianctae",
+      "catmus": "lanctae",
+      "resolved_reading": "sanctæ",
+      "basis": "faksimil p029_pdf029_S (beskärning)",
+      "impact": "Båda OCR-modellerna felläste kursivt långt ſ (PP: janctæ, CATMuS: lanctae); tydligt 'ſanctæ' i förstoring."
+    },
+    {
+      "page_id": "p029_pdf029_S",
+      "pp_ocr": "quaesito",
+      "catmus": "quaefito",
+      "resolved_reading": "quæsito",
+      "basis": "faksimil p029_pdf029_S",
+      "impact": "CATMuS läste långt ſ som f (quaefito)."
+    },
+    {
+      "page_id": "p029_pdf029_S",
+      "pp_ocr": "conseruare",
+      "catmus": "conferuare",
+      "resolved_reading": "conservare",
+      "basis": "faksimil p029_pdf029_S",
+      "impact": "CATMuS läste långt ſ som f (conferuare)."
+    },
+    {
+      "page_id": "p030_pdf030_S",
+      "pp_ocr": "uarii",
+      "catmus": "uarli",
+      "resolved_reading": "varii",
+      "basis": "faksimil p030_pdf030_S",
+      "impact": "CATMuS läste i som l (uarli)."
+    },
+    {
+      "page_id": "p030_pdf030_S",
+      "pp_ocr": "362",
+      "catmus": "3 62",
+      "resolved_reading": "362",
+      "basis": "faksimil p030_pdf030_S",
+      "impact": "Scaliger Ep. 362; CATMuS införde mellanslag (3 62)."
+    },
+    {
+      "page_id": "p030_pdf030_S",
+      "pp_ocr": "mathenatica",
+      "catmus": "mathesnatica",
+      "resolved_reading": "mathematica",
+      "basis": "faksimil p030_pdf030_S",
+      "impact": "Avstavat mathe- / matica; PP-OCRv6 läste mathenatica, CATMuS mathesnatica."
+    },
+    {
+      "page_id": "p031_pdf031_S",
+      "pp_ocr": "quam philosophiae",
+      "catmus": "quamphilosophiae",
+      "resolved_reading": "quam Philosophiæ",
+      "basis": "faksimil p031_pdf031_S",
+      "impact": "Två ord över radgräns; CATMuS slog ihop dem."
+    },
+    {
+      "page_id": "p031_pdf031_S",
+      "pp_ocr": "satisfacturisint",
+      "catmus": "fatisfacturisint",
+      "resolved_reading": "satisfacturi sint",
+      "basis": "faksimil p031_pdf031_S",
+      "impact": "Tätt satt i trycket ('ſatisfacturiſint'); CATMuS läste inledande långt ſ som f."
+    },
+    {
+      "page_id": "p032_pdf032_S",
+      "pp_ocr": "clariffimum",
+      "catmus": "clarissimum",
+      "resolved_reading": "Clarissimum",
+      "basis": "faksimil p032_pdf032_S",
+      "impact": "PP-OCRv6 läste kursivt ſſ som ff (Clariffimum); CATMuS korrekt."
+    },
+    {
+      "page_id": "p032_pdf032_S",
+      "pp_ocr": "fougt",
+      "catmus": "ssug",
+      "resolved_reading": "FOUGT/",
+      "basis": "faksimil p032_pdf032_S",
+      "impact": "Frakturstil på efternamnet; CATMuS förvanskade till ssug."
+    },
+    {
+      "page_id": "p032_pdf032_S",
+      "pp_ocr": "uid",
+      "catmus": "hid",
+      "resolved_reading": "Quid",
+      "basis": "faksimil p032_pdf032_S",
+      "impact": "Anfang-Q utelämnat i båda OCR-körningarna (PP: uid, CATMuS: hid); inleder diktens 'Quid juvat'."
+    },
+    {
+      "page_id": "p032_pdf032_S",
+      "pp_ocr": "consumere",
+      "catmus": "consumtre",
+      "resolved_reading": "consumere",
+      "basis": "faksimil p032_pdf032_S",
+      "impact": "CATMuS läste e som t (consumtre)."
+    },
+    {
+      "page_id": "p032_pdf032_S",
+      "pp_ocr": "extinguig",
+      "catmus": "extingui",
+      "resolved_reading": "Extingvique (tryckt: Extingviq́;)",
+      "basis": "faksimil p032_pdf032_S",
+      "impact": "PP-OCRv6 läste q́; som g (extinguig), CATMuS tappade -que helt."
+    },
+    {
+      "page_id": "p032_pdf032_S",
+      "pp_ocr": "sophorum",
+      "catmus": "sopborum",
+      "resolved_reading": "sophorum",
+      "basis": "faksimil p032_pdf032_S",
+      "impact": "CATMuS läste kursivt h som b (sopborum)."
+    },
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "D / LASTICORUM,",
+      "catmus": "D / LASTICORUM,",
+      "resolved_reading": "de / SECTA SCHOLASTICORUM,",
+      "basis": "faksimil p001_pdf001_S",
+      "impact": "Hela huvudtitelns rad 'SECTA SCHO-' saknades i båda OCR-körningarna."
+    },
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "AG. / OANNE",
+      "catmus": "AG. / OANNE",
+      "resolved_reading": "MAG. JOANNE",
+      "basis": "faksimil p001_pdf001_S",
+      "impact": "Initialerna M och J i preses namn (Mag. Joanne Steuchio) saknades i OCR."
+    },
+    {
+      "page_id": "p002_pdf002_S",
+      "pp_ocr": "A / REFTELIO / 1",
+      "catmus": "A / REFTELIO / 1",
+      "resolved_reading": "DN. JOANNI REFTELIO,",
+      "basis": "faksimil p002_pdf002_S",
+      "impact": "Förnamn och titel på förste adressaten (Johannes Reftelius) saknades i OCR."
+    },
+    {
+      "page_id": "p003_pdf003_S",
+      "pp_ocr": "1 / DHAN / AHMAN",
+      "catmus": "1 / DHAN / AHMAN",
+      "resolved_reading": "DN. JOHANNI ÅHMAN/",
+      "basis": "faksimil p003_pdf003_S",
+      "impact": "Förnamn och fraktur-efternamn (Johannes Åhman) kraftigt förvanskade i OCR."
+    },
+    {
+      "page_id": "p005_pdf005_S",
+      "pp_ocr": "(saknas) / Uamvis",
+      "catmus": "(saknas) / Uamvis",
+      "resolved_reading": "D. D. / Quamvis",
+      "basis": "faksimil p005_pdf005_S",
+      "impact": "Inledningsformeln 'D. D.' och anfang-Q i 'Quamvis' saknades i OCR."
+    },
+    {
+      "page_id": "p006_pdf006_S",
+      "pp_ocr": "ἐξε]άζειν",
+      "catmus": "ἐξε]άζειν",
+      "resolved_reading": "ἐξετάζειν [OSÄKER: SF-P06-01]",
+      "basis": "faksimil p006_pdf006_S (beskärning)",
+      "impact": "Grekiskt verb i Platon/Scaliger-citatet trasigt i OCR; trycket har en typ som liknar ἐξελάζειν men avser ἐξετάζειν."
+    },
+    {
+      "page_id": "p006_pdf006_S",
+      "pp_ocr": "άιρεσις ἀπὸ τοῦ αιρεῖσθαι",
+      "catmus": "άιρεσις ἀπὸ τοῦ αιρεῖσθαι",
+      "resolved_reading": "αἵρεσις ἀπὸ τοῦ αἱρεῖσθαι",
+      "basis": "faksimil p006_pdf006_S",
+      "impact": "Grekiska andningstecken och accenter återställda från faksimil."
+    },
+    {
+      "page_id": "p006_pdf006_S",
+      "pp_ocr": "oχολὴ",
+      "catmus": "oχολὴ",
+      "resolved_reading": "σχολὴ",
+      "basis": "faksimil p006_pdf006_S",
+      "impact": "Grekiskt sigma (σ) felläst som latinskt o i OCR."
+    },
+    {
+      "page_id": "p007_pdf007_S",
+      "pp_ocr": "Qμωwμίαν",
+      "catmus": "Qμωwμίαν",
+      "resolved_reading": "Ὁμωνυμίαν",
+      "basis": "faksimil p007_pdf007_S",
+      "impact": "Grekisk fackterm ('homonymi') förvanskad i båda OCR-körningarna."
+    },
+    {
+      "page_id": "p013_pdf013_S",
+      "pp_ocr": "historiam verò e naturæ & temporis",
+      "catmus": "historiam verò e naturæ & temporis",
+      "resolved_reading": "historiam verò & naturæ & temporis",
+      "basis": "faksimil p013_pdf013_S",
+      "impact": "Kursivt &-tecken felläst som 'e'; Bacons paruttryck 'både naturens och tidens historia' återställt."
+    },
+    {
+      "page_id": "p016_pdf016_S",
+      "pp_ocr": "Te. VI.",
+      "catmus": "Te. VI.",
+      "resolved_reading": "Thes. VI.",
+      "basis": "faksimil p016_pdf016_S",
+      "impact": "Sektionsrubrik förkortad till 'Te. VI.' i OCR; tydligt 'Thes. VI.' i trycket."
+    },
+    {
+      "page_id": "p019_pdf019_S",
+      "pp_ocr": "oυyχρο Ø",
+      "catmus": "oυyχρο Ø",
+      "resolved_reading": "σύγχρονος",
+      "basis": "faksimil p019_pdf019_S (beskärning)",
+      "impact": "Grekiskt ord med tidigmodern -ος-ligatur helt oläsligt i OCR; betyder 'samtida'."
+    },
+    {
+      "page_id": "p020_pdf020_S",
+      "pp_ocr": "ſuper- / sus",
+      "catmus": "super¬ / sus",
+      "resolved_reading": "supergressus",
+      "basis": "faksimil p020_pdf020_S",
+      "impact": "Kritiskt delat OCR-fel: båda modellerna tappade stavelsen 'gres' i 'supergressus' ('gick utöver trons enkelhet')."
+    },
+    {
+      "page_id": "p029_pdf029_S",
+      "pp_ocr": "Romanam Eccleham",
+      "catmus": "Romanam Eccleham",
+      "resolved_reading": "Romanam Eccleham [OSÄKER: SF-P29-01]",
+      "basis": "faksimil p029_pdf029_S (beskärning)",
+      "impact": "Trycket har bokstavligen kursivt 'h' (sättningsfel för 'Ecclesiam'); bevarat med öppen osäkerhetsnot."
+    },
+    {
+      "page_id": "p029_pdf029_S",
+      "pp_ocr": "Se ne quis",
+      "catmus": "Se ne quis",
+      "resolved_reading": "Se [OSÄKER: SF-P29-02] ne quis",
+      "basis": "faksimil p029_pdf029_S",
+      "impact": "Trycket har bokstavligen 'Se' (uppenbart tryckfel för 'Sed'); bevarat med öppen osäkerhetsnot."
+    },
+    {
+      "page_id": "p030_pdf030_S",
+      "pp_ocr": "aliorum",
+      "catmus": "aliorum",
+      "resolved_reading": "aliorumque",
+      "basis": "faksimil p030_pdf030_S",
+      "impact": "PUA-tecken för -que-ligatur normaliserat till aliorumque."
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "SF-P11-01",
+      "type": "OLÄST",
+      "page_id": "p011_pdf011_S",
+      "printed_page": "7",
+      "context": "quæ tamen distinctiones tantum [OLÄST: SF-P11-01] scilicet & omni sensu cassæ, erant.",
+      "note": "Fysisk pappersskada/lappning på blad A4 recto (s. 7) täcker ca 4–6 bokstäver mellan 'tantum' och 'scilicet' (synligt sluttecken liknar 'e' eller 'æ'). Bör kontrolleras mot annat bevarat exemplar; får ej gissas."
+    },
+    {
+      "id": "SF-P06-01",
+      "type": "OSÄKER",
+      "page_id": "p006_pdf006_S",
+      "printed_page": "2",
+      "context": "πρώτως τὸ τῆς φωνῆς σημαινόμενον ἐξετάζειν [OSÄKER: SF-P06-01] jubens.",
+      "note": "Den tryckta grekiska typen liknar λ (ἐξελάζειν), men citatet från Platon/Scaliger avser uppenbart ἐξετάζειν ('undersöka')."
+    },
+    {
+      "id": "SF-P20-01",
+      "type": "OSÄKER",
+      "page_id": "p020_pdf020_S",
+      "printed_page": "16",
+      "context": "Tribbechovius in sæpius citato libro de doctoribus scholasticis expressit, qn. [OSÄKER: SF-P20-01] p. m. 143. sic loquitur:",
+      "note": "Trycket har bokstavligen 'qn.', troligen förkortning för 'quando' ('när han på s. 143 säger så') eller tryckfel för 'qui' ('som på s. 143 säger så')."
+    },
+    {
+      "id": "SF-P29-01",
+      "type": "OSÄKER",
+      "page_id": "p029_pdf029_S",
+      "printed_page": "25",
+      "context": "& Romanam Eccleham [OSÄKER: SF-P29-01] sua præsumtione confundere & perturbare tentaverit",
+      "note": "Trycket har bokstavligen kursivt 'Eccleham' (sättningsfel för 'Ecclesiam', i samma mening som 'sententtiæ'); översätts som 'den romerska kyrkan' men tryckformen redovisas öppet."
+    },
+    {
+      "id": "SF-P29-02",
+      "type": "OSÄKER",
+      "page_id": "p029_pdf029_S",
+      "printed_page": "25",
+      "context": "Thes. XI. Se [OSÄKER: SF-P29-02] ne quis nos nimis rigidos Scholasticorum censores esse autumet,",
+      "note": "Trycket har bokstavligen 'Se' i början av Thes. XI; uppenbart tryckfel för 'Sed' ('Men för att ingen ska tro...')."
+    }
+  ]
+}

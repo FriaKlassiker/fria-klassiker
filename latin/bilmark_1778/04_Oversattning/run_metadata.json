@@ -1,0 +1,15 @@
+{
+  "work_id": "12_Bilmark_1778_De_libertate_civili",
+  "underlag_version": "v0.1",
+  "gemma_md_sha256": "5dc49f186dce344351018cac23717f105a9ac1ba9ab6e6955d3333fd3ed65e95",
+  "arbetsbas_sha256": "5f95013184f993d03c34fc6e308389010aebeafe706d6e844b7720bc743cc07b",
+  "model": "gemma3:27b",
+  "ollama_digest": "6be2e2ba6843",
+  "temperature": 0.1,
+  "num_ctx": 32768,
+  "num_predict": 8192,
+  "chunks_total": 7,
+  "source_words_chunked": 3605,
+  "elapsed_sec": 1473.86,
+  "completed_at_utc": "2026-12-24T21:37:24.948636+00:00"
+}

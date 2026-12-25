@@ -1,0 +1,15 @@
+{
+  "work_id": "15_Scarin_1744_De_prudentia_philosophantium",
+  "underlag_version": "v0.1",
+  "gemma_md_sha256": "3f0b1b71425a40635a630ca9ac0cbbe350f548205a6d4ccd2c4225cf5e2ed3ab",
+  "arbetsbas_sha256": "21e6bf0aefc2ca8084102d62ded683a967cf823f39f8f78af6929f332eb2ca57",
+  "model": "gemma3:27b",
+  "ollama_digest": "6be2e2ba6843",
+  "temperature": 0.1,
+  "num_ctx": 32768,
+  "num_predict": 8192,
+  "chunks_total": 5,
+  "source_words_chunked": 2738,
+  "elapsed_sec": 1667.55,
+  "completed_at_utc": "2026-12-24T23:35:21.411137+00:00"
+}

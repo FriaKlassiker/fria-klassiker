@@ -1,0 +1,429 @@
+{
+  "work_id": "05_Hassel_1744_De_libertate_philosophandi_I",
+  "pages_total": 36,
+  "pages_visually_checked": 36,
+  "resolved_uncertainties": [
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "[utelämnat]",
+      "catmus": "[utelämnat]",
+      "resolved_reading": "LIBERTATE PHILOSOPHANDI,",
+      "basis": "Faksimilkontroll av p001_pdf001_S",
+      "impact": "Hela huvudtiteln i stora versaler föll bort i PP-OCRv6; återställd från titelbladet."
+    },
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "PRÆESIDIO A NRICT HAS",
+      "catmus": "PRÆSIDIO IA Q NRICI FITAS JEC,",
+      "resolved_reading": "PRÆSIDIO HENRICI HASSEL,",
+      "basis": "Faksimilkontroll av p001_pdf001_S",
+      "impact": "Preses namn var kraftigt förvanskat i båda OCR-systemen."
+    },
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "Abocnſ.",
+      "catmus": "Abocul.",
+      "resolved_reading": "Aboëns.",
+      "basis": "Faksimilkontroll av p001_pdf001_S",
+      "impact": "Identifierar Kungliga akademien i Åbo på titelbladet."
+    },
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "Pbiloſaphantium",
+      "catmus": "Pbilesapbantium",
+      "resolved_reading": "Philosophantium",
+      "basis": "Faksimilkontroll av p001_pdf001_S",
+      "impact": "Återställer titelbladets formulering 'Libere Philosophantium examini'."
+    },
+    {
+      "page_id": "p002_pdf002_L",
+      "pp_ocr": "AE",
+      "catmus": "TE2 E 21 14—",
+      "resolved_reading": "Dn. ERICO ALSTRIN,",
+      "basis": "Faksimilkontroll av p002_pdf002_L",
+      "impact": "Hela namnet på dedikationens huvudmottagare (biskop Ericus Alstrin i Växjö) tappades av båda OCR-systemen."
+    },
+    {
+      "page_id": "p002_pdf002_L",
+      "pp_ocr": "Ubius omnino haesi, au",
+      "catmus": "Abius omnino haesi, an",
+      "resolved_reading": "Dubius omnino haesi, an",
+      "basis": "Faksimilkontroll av p002_pdf002_L",
+      "impact": "Anfangsbokstaven D tappades av båda systemen; återställer dedikationens inledningsord."
+    },
+    {
+      "page_id": "p003_pdf002_R",
+      "pp_ocr": "Te, Reverendistia Tua, si ne Pater",
+      "catmus": "tia Tua ... Reverendistie Tuz",
+      "resolved_reading": "tiæ Tuæ, qua Musarum alumnos excipere soles, spem mihi attulit certissimam, Te, Reverendissime Pater,",
+      "basis": "Faksimilkontroll av p003_pdf002_R",
+      "impact": "PP-OCRv6 kastade om radordningen mellan rad 1 och rad 2; återställd läsordning."
+    },
+    {
+      "page_id": "p003_pdf002_R",
+      "pp_ocr": "obseravntia / fiduscia / favori",
+      "catmus": "abseravntiæ / fiducia / saport",
+      "resolved_reading": "obseravntiæ [sic för observantiæ] / fiducia / favori",
+      "basis": "Faksimilkontroll av p003_pdf002_R",
+      "impact": "Skiljer verkligt originaltryckfel (obseravntiæ, extitatus) från OCR-fel (saport)."
+    },
+    {
+      "page_id": "p004_pdf003_L",
+      "pp_ocr": "Maxime Reberendo an / D. OLAVO / Wen / MÆCENAT",
+      "catmus": "Mtaximè Reherende n / D. OLANO / Vu / MECENAL",
+      "resolved_reading": "Maxime Reverendo atque Amplissimo Domino, D. OLAVO OSANDRO, S.S. Theologiæ DOCTORI Celeberrimo, Wexionensis Diœceseos Archi-PRÆPOSITO dignissimo, & ven. Consistorii Ecclesiastici Pro-PRÆSIDI æqvissimo, MÆCENATI MAGNO.",
+      "basis": "Faksimilkontroll av uppslaget p004_pdf003_L + p005_pdf003_R",
+      "impact": "Uppslagsövergripande dedikation till domprosten Olavus Osander hade delats vertikalt av båda OCR-systemen."
+    },
+    {
+      "page_id": "p004_pdf003_L",
+      "pp_ocr": "Hitis/ Dragsfàrd Wäſtanftärd",
+      "catmus": "Ditis! Orugenit, Mastanfidrb",
+      "resolved_reading": "Hitis, Dragsfiärd & Wästanfiärd",
+      "basis": "Faksimilkontroll och detaljbeskärning av p004_pdf003_L",
+      "impact": "Frakturstilens sockennamn på Kimitoön (Ericus Fleeges pastorat) lösta mot bilden."
+    },
+    {
+      "page_id": "p004_pdf003_L",
+      "pp_ocr": "LECTORIBUIS / MDSESSORIBUS",
+      "catmus": "LECTORIATIS / ADSESSORIEUS",
+      "resolved_reading": "LECTORIBUS / ADSESSORIBUS",
+      "basis": "Faksimilkontroll av p004_pdf003_L",
+      "impact": "Korrekta ämbetstitlar vid Växjö gymnasium och domkapitel."
+    },
+    {
+      "page_id": "p005_pdf003_R",
+      "pp_ocr": "Eighult Helleberga / εRÆΡOSΙο",
+      "catmus": "Elghust Delleberga / PRÆPOSIIO",
+      "resolved_reading": "Elghult & Helleberga / PRÆPOSITO",
+      "basis": "Faksimilkontroll av p005_pdf003_R",
+      "impact": "Fraktur-ortnamnen Älghult och Hälleberga samt prosttiteln för Nicolaus Colljander återställda."
+    },
+    {
+      "page_id": "p005_pdf003_R",
+      "pp_ocr": "Näshult Stenberga P4SτORI",
+      "catmus": "Naebult Otenberga PASIORI",
+      "resolved_reading": "Näshult & Stenberga PASTORI [slitet T]",
+      "basis": "Faksimilkontroll av p005_pdf003_R",
+      "impact": "Fraktur-ortnamnen Näshult och Stenberga samt pastorstiteln för Jacobus Stocke återställda."
+    },
+    {
+      "page_id": "p006_pdf004_L",
+      "pp_ocr": "Lenhofda Ekeberga / Macenes / Entamen",
+      "catmus": "Benbosoa Gteberga / Mactnes / Entamen",
+      "resolved_reading": "Lenhofda & Ekeberga / Mæcenas / Tentamen",
+      "basis": "Faksimilkontroll av p006_pdf004_L",
+      "impact": "Ortnamnen Lenhovda och Ekeberga (Nicolaus Grönqvist) samt anfangsbokstaven T i Tentamen återställda."
+    },
+    {
+      "page_id": "p007_pdf004_R",
+      "pp_ocr": "Er Libertatem",
+      "catmus": "Er Libertatem",
+      "resolved_reading": "Per Libertatem",
+      "basis": "Faksimilkontroll av p007_pdf004_R",
+      "impact": "Anfangsbokstaven P i § I återställd."
+    },
+    {
+      "page_id": "p007_pdf004_R",
+      "pp_ocr": "facultatis πλ́ est",
+      "catmus": "facultatis est",
+      "resolved_reading": "facultatis πολύσημος est",
+      "basis": "Faksimilkontroll och detaljbeskärning av p007_pdf004_R",
+      "impact": "Kritisk filosofisk term i definitionen av libertas philosophandi: 'facultas' är mångtydigt (πολύσημος) och definieras här normativt, inte fysiskt."
+    },
+    {
+      "page_id": "p007_pdf004_R",
+      "pp_ocr": "feniu / porestate",
+      "catmus": "sensu / potestate",
+      "resolved_reading": "sensu / potestate",
+      "basis": "Faksimilkontroll av p007_pdf004_R",
+      "impact": "Centrala begrepp i § I:s distinktion mellan juridisk-moralisk befogenhet och själslig förmåga."
+    },
+    {
+      "page_id": "p008_pdf005_L",
+      "pp_ocr": "[placerad efter p007]",
+      "catmus": "[placerad efter p007]",
+      "resolved_reading": "Tryckt s. 4 (följer efter p011_pdf006_R, s. 3); kustod Hæc",
+      "basis": "Faksimilkontroll av sidtal och kustoder på p007–p012",
+      "impact": "Blad A2 (s. 2–3 = p010–p011) och A3 (s. 4–5 = p008–p009) är felbundna i skanningen; ommöblering till rätt läsordning förhindrar att §§ I–IV bryts mitt i ord och satser."
+    },
+    {
+      "page_id": "p008_pdf005_L",
+      "pp_ocr": "societaris humanx ulus / pro terre / Uæ / Crientales",
+      "catmus": "focietaris humanz u / pre¬ Prre / Læ / Orientales",
+      "resolved_reading": "societatis humanæ usus / proferre / Quæ / Orientales",
+      "basis": "Faksimilkontroll av p008_pdf005_L",
+      "impact": "Återställer anfang Q i § IV samt centrala formuleringar om kunskapens samhällsnytta och orientalisk filosofi."
+    },
+    {
+      "page_id": "p009_pdf005_R",
+      "pp_ocr": "rioestare / ipía extorſtt. Multi / indem / lymbola",
+      "catmus": "5 mosstare / ipsa extorsir. Mahi / ildem / fymbola",
+      "resolved_reading": "[spa-]tio stare / ipsa extorsit. Multi / iidem / symbola",
+      "basis": "Faksimilkontroll av p009_pdf005_R",
+      "impact": "Kopplar ihop spa-tio över sidgränsen och återställer 'iidem' (samma personer var både filosofer och präster) samt 'symbola'."
+    },
+    {
+      "page_id": "p010_pdf006_L",
+      "pp_ocr": "verias / 0 II. ppositum / defendero",
+      "catmus": "ver̃uat e / C S. Il. ppositum / defendere",
+      "resolved_reading": "veritas / §. II. Oppositum / defendere",
+      "basis": "Faksimilkontroll av p010_pdf006_L",
+      "impact": "Återställer sanningens oberoende av viljan i § I och anfang O i § II:s definition av servitus."
+    },
+    {
+      "page_id": "p011_pdf006_R",
+      "pp_ocr": "aquipollet / Ibertatem / crit xtas",
+      "catmus": "æquipollet / Ibertatem / erit ætas",
+      "resolved_reading": "æquipollet / Libertatem / erit ætas",
+      "basis": "Faksimilkontroll av p011_pdf006_R",
+      "impact": "Återställer anfang L i § III och formuleringen att ingen tidsålder ska uttömma all sanning."
+    },
+    {
+      "page_id": "p012_pdf007_L",
+      "pp_ocr": "rraditionis ππdοs",
+      "catmus": "traditionis παιεςπαενdοrς",
+      "resolved_reading": "traditionis πατροπαραδότου",
+      "basis": "Faksimilkontroll och detaljbeskärning av p012_pdf007_L",
+      "impact": "Återställer Stanleys grekiska fackterm för kaldéernas fäderneärvda kunskapsöverföring."
+    },
+    {
+      "page_id": "p012_pdf007_L",
+      "pp_ocr": "che vacteribus / pauo nora / Chal dxis / uiu",
+      "catmus": "d racteribus / prue nota / Chi dais / ufu",
+      "resolved_reading": "characteribus / paucis nota / Chaldæis / usu",
+      "basis": "Faksimilkontroll av p012_pdf007_L",
+      "impact": "Återställer egyptiska hieroglyfer och kaldéerna samt 'usu & convictu'."
+    },
+    {
+      "page_id": "p013_pdf007_R",
+      "pp_ocr": "u. V. Ulemadmodum",
+      "catmus": "S. V. Uemadmodum",
+      "resolved_reading": "§. V. Quemadmodum",
+      "basis": "Faksimilkontroll av p013_pdf007_R",
+      "impact": "Återställer paragrafnumret § V och anfang Q."
+    },
+    {
+      "page_id": "p014_pdf008_L",
+      "pp_ocr": "fuo ingenio / verture / Partre",
+      "catmus": "tuo ingenio / vcrurs / Parcre",
+      "resolved_reading": "suo ingenio / vertutis [sic för virtutis] / Parens",
+      "basis": "Faksimilkontroll av p014_pdf008_L",
+      "impact": "CATMuS 'tuo' skulle ha ändrat 'av eget geni' (om Platon) till 'av ditt geni'; 'Parens' återställer Sokrates som den grekiska filosofins fader."
+    },
+    {
+      "page_id": "p015_pdf008_R",
+      "pp_ocr": "defl xerint / lubriliori / fallo",
+      "catmus": "defi xerint / subtiliori / falso",
+      "resolved_reading": "deflexerint / subtiliori / falso",
+      "basis": "Faksimilkontroll av p015_pdf008_R",
+      "impact": "PP:s 'fallo' (jag bedrar) i stället för 'falso' (falskeligen anklagad) hade förvrängt meningen om Sokrates rättegång."
+    },
+    {
+      "page_id": "p016_pdf009_L",
+      "pp_ocr": "Rogredimur / minue / metom",
+      "catmus": "Rogredimur / mnus / metum",
+      "resolved_reading": "Progredimur / minus / metum",
+      "basis": "Faksimilkontroll av p016_pdf009_L",
+      "impact": "Återställer anfang P i § VI och romarnas fruktan att bli mindre laglydiga."
+    },
+    {
+      "page_id": "p017_pdf009_R",
+      "pp_ocr": "matatam / lalaria / subrilitatibus",
+      "catmus": "mutatam / salaria / subtihtatibus",
+      "resolved_reading": "mutatam / salaria / subtilitatibus",
+      "basis": "Faksimilkontroll av p017_pdf009_R",
+      "impact": "Korrekta ordformer om statsskickets förändring i Rom, Vespasianus professorslöner och Senecas stoiska spetsfundigheter."
+    },
+    {
+      "page_id": "p018_pdf010_L",
+      "pp_ocr": "curius / Xponendum / hibertas",
+      "catmus": "cursus / Xponendum / libertas",
+      "resolved_reading": "cursus / Exponendum / libertas",
+      "basis": "Faksimilkontroll av p018_pdf010_L",
+      "impact": "Återställer anfang E i § VII (filosofins öde under papismen)."
+    },
+    {
+      "page_id": "p019_pdf010_R",
+      "pp_ocr": "addicti / Pontificis",
+      "catmus": "addidi / Portificis",
+      "resolved_reading": "addicti / Pontificis",
+      "basis": "Faksimilkontroll av p019_pdf010_R",
+      "impact": "CATMuS 'addidi' (jag lade till) hade förstört satsen 'ut Papa, & qui ipsi addicti erant' (påven och hans anhängare)."
+    },
+    {
+      "page_id": "p020_pdf011_L",
+      "pp_ocr": "cer fura / Zacham / riculi Vexpers / atnn gere",
+      "catmus": "tes sura / Zachata / rieuli expers / atna¬gere",
+      "resolved_reading": "censura / Zacharia / periculi expers / attingere",
+      "basis": "Faksimilkontroll av p020_pdf011_L",
+      "impact": "Korrekta historiska uppgifter om biskop Virgilius av Salzburg, påve Zacharias och förbudet mot naturvetenskap och politik."
+    },
+    {
+      "page_id": "p021_pdf011_R",
+      "pp_ocr": "ratio stamunus, / unpote / senium",
+      "catmus": "ratio stæ¬ ... munus / upote / sentum",
+      "resolved_reading": "palmarium est munus ... ratio status / utpote / sensum",
+      "basis": "Faksimilkontroll av p021_pdf011_R",
+      "impact": "Kritisk rättelse: PP blandade ihop raderna (ratio stamunus) och läste 'senium' (ålderdom!) i stället för 'sensum' (innebörd) i satsen om de latinska översättarna av den arabiske Aristoteles."
+    },
+    {
+      "page_id": "p022_pdf012_L",
+      "pp_ocr": "litis man ria / resideres / agno scerent",
+      "catmus": "lius tit ria / refiders / apa scerent",
+      "resolved_reading": "litis materia / residerent / agnoscerent",
+      "basis": "Faksimilkontroll av p022_pdf012_L",
+      "impact": "Återställer formuleringen av universaliestriden mellan nominalister och realister."
+    },
+    {
+      "page_id": "p023_pdf012_R",
+      "pp_ocr": "(cientiarum ... selutabant / in-utilium / Pneumatologia",
+      "catmus": "ciensiarum ... falutabant / in-unlium / Pucumatologia",
+      "resolved_reading": "scientiarum ... salutabant / inutilium / Pneumatologia",
+      "basis": "Faksimilkontroll av p023_pdf012_R",
+      "impact": "Korrekta termer i kritiken av skolastikens metafysik, naturliga teologi och pneumatologi."
+    },
+    {
+      "page_id": "p024_pdf013_L",
+      "pp_ocr": "qurbatur / lcepu cismo / sterqvilinio / Educit",
+      "catmus": "qucbatur / lecpe citmo / sterqulrts / D Educit",
+      "resolved_reading": "seqvebatur / scepticismo / sterqvilinio / Deducit",
+      "basis": "Faksimilkontroll av p024_pdf013_L",
+      "impact": "Återställer punkt IV–V i kritiken av skolastisk moralfilosofi, Grotii guldfynd i skolastikens dynghög samt anfang D i § VIII."
+    },
+    {
+      "page_id": "p025_pdf013_R",
+      "pp_ocr": "thelauri / Colmorumque / ferus / teribarum",
+      "catmus": "thesauri / Cosmorumque / fetus / feribarum",
+      "resolved_reading": "thesauri / Cosmorumque / fetus / scribarum",
+      "basis": "Faksimilkontroll av p025_pdf013_R",
+      "impact": "PP:s 'ferus' (vilddjur) i stället för 'fetus' (snillets alster) hade förvrängt passagen om boktryckarkonsten."
+    },
+    {
+      "page_id": "p026_pdf014_L",
+      "pp_ocr": "intensissimus ... osor / nom esset addictus",
+      "catmus": "infensissimus ... olor / nous esset addictus",
+      "resolved_reading": "infensissimus ... osor / non esset addictus",
+      "basis": "Faksimilkontroll av p026_pdf014_L",
+      "impact": "Kritisk negation ('non esset addictus' om Erasmus yttre konfessionstillhörighet) var förvanskad i båda OCR-systemen; CATMuS 'olor' (svan) i stället för 'osor' (hatare) om Luther rättad."
+    },
+    {
+      "page_id": "p026_pdf014_L",
+      "pp_ocr": "quid chon in orbe lucis",
+      "catmus": "quid ola im orbe lucis",
+      "resolved_reading": "quid olim [OSÄKER H-VIII-01] in orbe lucis",
+      "basis": "Faksimilkontroll och detaljbeskärning av p026_pdf014_L",
+      "impact": "Bläckfläck täcker 'im' i olim; synliga staplar och kontext stödjer olim, men kvarstår som markerad osäkerhet."
+    },
+    {
+      "page_id": "p027_pdf014_R",
+      "pp_ocr": "fuccederet / reclula / Car-tesii / fatis",
+      "catmus": "mccederet / reclala / Car-tesu / tatis",
+      "resolved_reading": "succederet / reclusa / Cartesii / satis",
+      "basis": "Faksimilkontroll av p027_pdf014_R",
+      "impact": "PP:s 'fatis' (öden) i stället för 'satis' (nog) hade ändrat meningen om hur man gick vidare bortom de gamles filosofi."
+    },
+    {
+      "page_id": "p028_pdf015_L",
+      "pp_ocr": "venca / non folum / quia",
+      "catmus": "Veis / pe, tolum / qva",
+      "resolved_reading": "veritates / non solum / quin",
+      "basis": "Faksimilkontroll av p028_pdf015_L",
+      "impact": "Återställer kritisk negation ('non solum' om Bacons snille) samt 'Nec dubitamus, quin'."
+    },
+    {
+      "page_id": "p029_pdf015_R",
+      "pp_ocr": "vix ab co monstratx",
+      "catmus": "viæ ab eo monstratæ",
+      "resolved_reading": "viæ ab eo monstratæ",
+      "basis": "Faksimilkontroll av p029_pdf015_R",
+      "impact": "PP:s 'vix' (knappast) i stället för 'viæ' (den väg Bacon anvisat) hade förvrängt innebörden."
+    },
+    {
+      "page_id": "p029_pdf015_R",
+      "pp_ocr": "κοονια ea jus",
+      "catmus": "[utelämnat] c¬ tus",
+      "resolved_reading": "κοσμογονία ejus",
+      "basis": "Faksimilkontroll och detaljbeskärning av p029_pdf015_R",
+      "impact": "Återställer nyckeltermen om Descartes kosmogoni som exempel på en erkänd fiktion/hypotes."
+    },
+    {
+      "page_id": "p030_pdf016_L",
+      "pp_ocr": "phocns mena / libertue te / suspende, ret",
+      "catmus": "phore mena / libertis te / suspender ret",
+      "resolved_reading": "phœnomena / libertate / suspenderet",
+      "basis": "Faksimilkontroll av p030_pdf016_L",
+      "impact": "CATMuS 'libertis' (frigivna) i stället för 'libertate' (frihet) om Hobbes rättad."
+    },
+    {
+      "page_id": "p031_pdf016_R",
+      "pp_ocr": "perierutatus / reperiſſent / ashi¬ buit",
+      "catmus": "perserutatus / perissent / achi¬ Luit",
+      "resolved_reading": "perscrutatus / reperissent / adhibuit",
+      "basis": "Faksimilkontroll av p031_pdf016_R",
+      "impact": "CATMuS 'perissent' (skulle ha gått under!) i stället för 'reperissent' (skulle ha funnit) hade helt vänt på Pufendorfs erkännande av Hobbes."
+    },
+    {
+      "page_id": "p032_pdf017_L",
+      "pp_ocr": "hanc formam / pneumatreis / lubſtituens",
+      "catmus": "hane e 8 tormam / pneumaneis / Iubstiruens",
+      "resolved_reading": "hanc in formam / pneumaticis / substituens",
+      "basis": "Faksimilkontroll av p032_pdf017_L",
+      "impact": "PP tappade prepositionen 'in' ('in formam justi systematis'); korrekt term 'pneumaticis' om Thomasius."
+    },
+    {
+      "page_id": "p033_pdf017_R",
+      "pp_ocr": "perfeeu¬ tiones / deregendis / exercint / diffterentialis",
+      "catmus": "perseeu¬ noncs / detegendis / exereuit / differentialis",
+      "resolved_reading": "persecutiones / detegendis / exercuit / differentialis",
+      "basis": "Faksimilkontroll av p033_pdf017_R",
+      "impact": "Korrekta ordformer i avsnitten om Thomasius (religionsförföljelser) och Leibniz (differentialkalkylen)."
+    },
+    {
+      "page_id": "p034_pdf018_L",
+      "pp_ocr": "lein tias / non desinunt",
+      "catmus": "leis¬ nas / nout desinunt",
+      "resolved_reading": "scientias / non desinunt",
+      "basis": "Faksimilkontroll av p034_pdf018_L",
+      "impact": "Bekräftar kritisk negation i kritiken av Christian Wolff: hypoteser upphör inte ('non desinunt') att vara hypoteser bara för att de kläs i matematisk metod."
+    },
+    {
+      "page_id": "p035_pdf018_R",
+      "pp_ocr": "didici / bepoterit. / premoveres",
+      "catmus": "didicit / bene ... poterit. / premoreres",
+      "resolved_reading": "didicit / poterit. Ex multis illis, qui de scientia naturali bene meruerunt / promoveret",
+      "basis": "Faksimilkontroll och detaljbeskärning av p035_pdf018_R",
+      "impact": "PP:s 'didici' (1:a pers.) ändrade subjektet från allmänt 'den som lärt sig'; radomkastningen 'bepoterit.' och 'promoveret' (om Boyles stiftelse) rättade."
+    },
+    {
+      "page_id": "p036_pdf019_S",
+      "pp_ocr": "codem / illustrares / CLORIA.",
+      "catmus": "coder / illustrars / GLORIA.",
+      "resolved_reading": "eodem / illustraret / GLORIA.",
+      "basis": "Faksimilkontroll av p036_pdf019_S",
+      "impact": "Återställer Newtons fluxionsmetod ('quæ eodem recidit'), Boyles föreläsningar och slutformeln SOLI DEO GLORIA."
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "H-VIII-01",
+      "page_id": "p026_pdf014_L",
+      "issue": "Bläckfläck täcker bokstäverna 'im' i 'olim' ('quid olim in orbe lucis fuerit'). Synliga staplar och kontext stödjer 'olim', men mänsklig kollation mot annat exemplar rekommenderas."
+    },
+    {
+      "id": "H-N05-TITEL",
+      "page_id": "p021_pdf011_R",
+      "issue": "Originalnot H-N05 ger den förkortade hänvisningen 'Confr. Salmasius in Præfat: ad tabul Cebet;' (troligen Cebetis Tabula); återges oförkortad i källtexten utan tyst upplösning."
+    },
+    {
+      "id": "H-KUSTOD-23",
+      "page_id": "p029_pdf015_R",
+      "issue": "Kustoden nedtill på s. 23 lyder 'mi-' medan s. 24 börjar 'itaque' ('Quum itaque eandem adhibeat...'). Texten löper grammatiskt obruten, men avvikelsen bör bekräftas som sättarfel mot annat exemplar."
+    },
+    {
+      "id": "H-ORIG-TYPOS",
+      "page_id": "flera (p003, p014, p016, p022, p024, p029, p030, p033)",
+      "issue": "Originaltryckets egna sättarfel (obseravntiæ, extitatus, vertutis, trediderunt, trasmigrarent, Plutrach., Methaphysicam/methaphysicis med handskrivet streck, probalismo, principum, origene) har bevarats med redaktionella noter i stället för tyst emendation; slutredigeringen avgör hur de ska noteras i läsutgåvan."
+    }
+  ]
+}

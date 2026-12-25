@@ -1,0 +1,275 @@
+ARBETSBAS FÖR ÖVERSÄTTNING, v0.1, 2026-12-21
+Verk: Henrik Hassel (preses) / Johan Bergstedt (respondent), De criterio veritatis, Kungliga akademien i Åbo, 18 juni 1736 (tryckt av Johan Kiämpe).
+Work-ID: 04_Hassel_1736_De_criterio_veritatis
+Status: preliminär AI-granskad lästext kontrollerad mot samtliga 34 delade faksimilsidor (p001_pdf001_S–p034_pdf018_S). Inte en slutgranskad kritisk eller diplomatisk utgåva.
+Källor: pages_split/p001_pdf001_S.jpg–p034_pdf018_S.jpg, jämförda med dual_ocr/ppocrv6 och dual_ocr/catmus.
+Normalisering: långt ſ återges s; vanliga radslutsavstavningar inom sida sammanförs; radbrytningar inom prosastycken avlägsnas (versrader i de svenska dedikationerna och gratulationsdikten behålls); Æ/æ, Œ/œ, & och 1700-talsstavningar (t.ex. caussa, qvotidiana, persvaderent, quatvor, eundemq;) behålls. Sidövergång i ett avstavat ord visas med bindestreck och ska sammanfogas vid översättning. Kustoder och arksignaturer (A, A2, B, C) återges inte som löptext. Originalet saknar tryckta fotnoter; litteraturhänvisningar (Tschirnhausen, Christian Wolff) står i löptexten. Markörer inom hakparentes [OSÄKER: ...] och [REDAKTION: ...] är redaktionella och ska inte översättas som originaltext.
+
+=== p001_pdf001_S ===
+[REDAKTION: Titelblad; handskrivna arkivpåskrifter överst ("No 26", "26", "N:o 11.") ingår inte i trycktexten.]
+Q. B. V. D.
+DISSERTATIONEM
+De
+CRITERIO VERITATIS,
+Ex indultu Ampl. Collegii Philosoph. Aboensis
+PRÆSIDE
+HENRICO HASSEL
+Eloquentiæ profess. Reg. & Ord.
+Ventilandam sistet.
+JOHANNES BERGSTEDT
+Vex. Smolandus.
+In Aud. Majori ad d. XVIII. Junii Anno MDCCXXXVI.
+ABOÆ, Exc. Joh. Kiämpe, R. Ac. Typ.
+
+=== p002_pdf002_L ===
+[REDAKTION: Onumrerad latinsk dedikation, början.]
+S:æ R:æ M:tis
+Magnæ Fidei VIRO
+Reverendissimo in Christo Patri
+ac DOMINO
+GUSTAVO ADOLPH.
+HUMBRE, [OSÄKER: H-DED-01; trycket har "HUMBRE", avser historiskt Växjöbiskopen Gustaf Adolf Humble (1674–1741)]
+S. Theologiæ DOCTORI consummatissimo, inclitæ Dioeceseos Vexionensis EPISCOPO Eminentissimo, Synedrii Ecclesiastici PRÆSIDI Gravissimo, Gymnasiorum & Scholarum per Diœcesin EPHORO adcuratissimo.
+MÆCENATI MAXIMO,
+
+Longe lateque per universum orbem litteratum decantatus favor Tuus in singulos Musarum alumnos id effecit, ut etiam ego, quem fata eorum numero adscriptum voluere, eundem venerabundus ambire hac occasione sustinuerim, illa mactatus spe, me repulsam non esse laturum.
+
+=== p003_pdf002_R ===
+[REDAKTION: Onumrerad latinsk dedikation, fortsättning.]
+Prodit jam in lucem præsens dissertatiuncula omni suo ipsius nitore destituta; quare splendorem ex celebratissimo Tuo Nomine fœnerari desiderat. Ignosce Reverendissime Præsul, quod eo audaciæ processerit tenuitas mea, ut eam Reverendissimo Nomini Tuo inscribere non dubitaverit: adspice serena fronte hoc submissæ venerationis signum, & patere Auctorem clientum Tuorum in numero aliquem obtinere locum. Cujus voti si compos fuero, Deum T. O. M. calidis fatigare precibus nunquam desistam, velit Reverendissimam Tuam dignitatem omni benedictionis genere beare, atque in Nestoream usque senectam, salvam, sospitem ac incolumem præstare.
+
+Ero quoad vixero
+Reverendissimi Nominis Tui.
+Humillimus cultor
+Joh. Bergstedt.
+
+=== p004_pdf003_L ===
+[REDAKTION: Onumrerad svensk versdedikation på fraktur, början.]
+Til Capitainen af Åbo Lähns
+Infanterie Regemente
+Den Ädle och Wälborne Herren
+Herr CARL EDVARD FOCK,
+Samt
+Cornetten af Adelsfanan
+Den Ädle och Wälborne Herren
+Herr MAXIMILIAN CARPLAN,
+Mina Höggunstige Gynnare.
+
+När Martis bussar, som sin tappra händer röra
+Til hela landets hägn, naturen lämnat har
+I Hieltekroppen wig en siäl som dygd mond föra,
+Wist älska alla dem, wist wördar dem en hwar.
+
+Hwi skulle då eij jag, som under all den lefnad
+I Finland jag tilbracht, städs märckt en ädel siäl
+Med dygdens alster skiön förknippad äga trefnad
+I wiga kroppar Ehr, min wördnad minnas wäl?
+
+=== p005_pdf003_R ===
+[REDAKTION: Onumrerad svensk versdedikation på fraktur, fortsättning.]
+Jo, har jag ymnog frucht af Eder, HErrar, funnit,
+Som wisat sig mot mig i godhet margefalt;
+Så lär hwar wälbetänckt med rätta gie mig wunnit
+Min wördnad kryddas får med tacksamhetens salt.
+
+Til prof hwar af jag nu här skyldigt lägger neder
+Mitt lilla pappers wärck: derjämte lofwar ut,
+At städse wörda all Ehr gunst. Men sidst jag beder
+Ehr mina Gynnare Gud signe til Ehrt slut!
+
+Mina Höggunstige Gynnares
+Ödmiukaste Tienare
+JOHAN M. BERGSTEDT.
+
+=== p006_pdf004_L ===
+[REDAKTION: Onumrerad svensk versdedikation på fraktur.]
+Handelsmannen uti Åbo,
+Ähreborne och Högwälachtad
+Herr CARL. MAG. SIERCKEN,
+Min Högtärade Wälgynnare.
+
+SOm jorden aldrig månde bära
+Nån tyngre börda på sin kropp,
+Än en, som tacksamt eij wil lära
+Wälgierningar at taga opp.
+Och jag den godhet nogsamt minnes
+Herr Handels mannen mig betedt,
+Try hela åhr som jämt skall finnas
+Af mig beprisad widt ock bredt;
+Så lär han illa eij upptaga,
+Om, enligit min skyldighet,
+Hörsammast jag nu giet å daga
+Min inre plicht til tacksamhet.
+Ty när förmågan min eij hinner,
+I wärket wisa plichten sin,
+Så är ju rätt, at siälen brinner,
+Af tacksamhet i kroppen min.
+Haf tusend tack för godhet Eder,
+Som mig är wisad margelund;
+Lef säll ock nögder uti heder,
+Tils döden hyddan slår till grund.
+
+Ähreborne och Högwälachtade Herr
+Handelsmannens.
+Hörsamste Tienare
+IOHAN: M: BERGSTEDT.
+
+=== p007_pdf004_R ===
+[REDAKTION: Onumrerad första brödtextsida, tryckt s. [1]; arksignatur A och kustod "hibe-" borttagna.]
+§. I.
+DE criterio veritatis nonnulla speciminis loco in medium prolaturi, primum aperiemus, quid per veritatem, quid per ejus criterium designatum velimus. Ut de veritate Metaphysica & Morali nobis jam agere propositum non est; ita nec illas definire necessarium videtur. Logica veritas ad nostrum institutum spectat; ergo hanc ejus definitionem ad-
+
+=== p008_pdf005_L ===
+[REDAKTION: Tryckt s. 2; "ad-" + "hibemus" = "adhibemus".]
+hibemus: Veritas est consensus judicii nostri cum re repræsentata. sic vere cognoscimus, bis duo esse quatvor, quia revera sic est, & contrarium ejus implicat contradictionem. Sic vere asserimus, triangulum habere tria latera & tres angulos, siquidem hoc ad essentiam ejus pertinet. Sic vere affirmamus dari solem, stellas, planetas, terram & alia corpora, quandoquidem ista non finguntur, sed omnino existunt.
+
+Criterium veritatis nobis est illud ipsum, unde dijudicari potest, an judicium nostrum sit verum vel falsum. Alii in sensu metaphorico id regulam
+
+=== p009_pdf005_R ===
+[REDAKTION: Tryckt s. 3; arksignatur A2 och kustod "aliis" borttagna.]
+& amussim dixerunt, quia ut quantitates ad regulas ac amusses exiguntur; ita judicia nostra ad ejuscemodi criteria examinari debent. Horum vero exempla proferre non licet, antequam exploratum fuerit, quænam sint criteria veritatis.
+
+§. II.
+NOn audiendi sunt, qui veritatem nullam dari, & per consequens nec ullum ejus criterium inveniri, garriunt, quales & olim & nostra quoque ætate non pauci exstiterunt. Horum enim plures serio non egerunt; sed ingenii solum ostentandi caussa talia protulerunt paradoxa, ut
+
+=== p010_pdf006_L ===
+[REDAKTION: Tryckt s. 4; kustod "§. III." borttagen.]
+aliis persvaderent, se tantis viribus instructos esse, quantæ ad fortissima rationis & experientiæ munimenta expugnandum sufficerent. Quod si quis vere ita senserit, hunc adeo manifeste stultum fuisse in aprico est positum, ut commiseratione potius, quam refutatione sit dignus. Quid enim statuendum est de illo, qui omnem veritatem Ontologicam & Mathematicam in dubium vocaverit, & ipsam damnaverit experientiam? atque cum pertinaces ejuscemodi homunculi prima principia rideant; omnis contra illos frustranea est disputatio.
+
+=== p011_pdf006_R ===
+[REDAKTION: Tryckt s. 5; kustod "sen-" borttagen.]
+§. III.
+PRæsupposito igitur veritatem dari, ut propius ad institutum veniamus, nonnullas de criterio ejusdem Philosophorum sententias producemus. Epicurei docebant veritatis criteria primum ex sensu esse accipienda; quia omnes res naturales illo percipiuntur. Quod ad ipsum attinet sensum, aliud veritatis criterium inde sumi non posse dicebant, quam ipsam ejus functionem seu sensationem, quippe qvum ex opinione illorum nullum veritatis criterium sensibus desit. Mens autem, cum præter functionem, quam habet, dum rem quasi præ-
+
+=== p012_pdf007_L ===
+[REDAKTION: Tryckt s. 6; "præ-" + "sentem" = "præsentem"; kustod "rium" borttagen.]
+sentem & adparentem contuetur, exerceat etiam aliam, nimirum quod ratiocinetur; igitur ipsi fuit necessum, ut haberet prænotionem quandam, seu notionem anticipatam, ad quam respiciendo, quidpiam inferret. Hinc duo ipsis fuerunt veritatis criteria, sensus nimirum & prænotio sive anticipatio. Primo horum criteriorum nimirum sensui tantam habebant fidem, ut ad certitudinem illius sine periculo semper & ubique provocaverint. Nefas enim prorsus erat de veritate inde sumta dubitare. Nam si omnem sensum falli quis adserere vellet, omne ipsi deesset crite-
+
+=== p013_pdf007_R ===
+[REDAKTION: Tryckt s. 7; "crite-" + "rium" = "criterium"; kustod "psa" borttagen.]
+rium, cujus ope veritatem dijudicare posset. Sin vero hoc de aliquo tantummodo sensu negaret, perplexa se mox intricaret disputatione; cum ipsi incumberet probandum, quis, quomodo aut quando fallatur, aut non fallatur sensus; adeo ut, cum controversia ejusmodi dirimi non possit, necesse foret, omne criterium sensibus excidisse. Asserebant etiam quod sublata sensuum certitudine, omnis cognitio & scientia tolleretur, imo etiam omnis vitæ agendæ & rerum gerendarum ratio. Denique existimabant veritatem sensuum vel inde patere, quod eorum functiones re i-
+
+=== p014_pdf008_L ===
+[REDAKTION: Tryckt s. 8; "i-" + "psa" = "ipsa"; kustod "ave-" borttagen.]
+psa existerent, utpote videre, audire &c. atque nullum esse discrimen inter verum esse & existere; cum illud ipsum quod existeret necessario etiam esset verum. Unde illam opinionem verissimam esse ajebant Epicurei, cui sensuum evidentia suffragaretur; contra, falsam, cui eadem refragaretur. Secundum veritatis criterium sive anticipationem omnem, quantacunque in mente esset, a sensibus pendere, idque vel per incursionem seu incidentiam, ut homo coram spectatus; vel per proportionem, dum eundem sibi quis amplificaverit in modum gigantis, vel extenu-
+
+=== p015_pdf008_R ===
+[REDAKTION: Tryckt s. 9; "extenu-" + "[a]verit" = "extenuaverit"; kustod "tiam" borttagen.]
+verit [OSÄKER: H-III-01; trycket har "extenu-" (s. 8) med kustod "ave-" följt av "verit" (s. 9), bortfallet "a" för "extenuaverit"] in modum pygmæi; vel per similitudinem, ut, dum civitatem non visam, instar visæ, quis sibi imaginatur; vel denique per compositionem, dum plures distinctas notiones quis conjungit, ut hominis & bovis, adeoque inde fit Centaurus [OSÄKER: H-III-02; trycket har "bovis" (oxe) i stället för väntat "equi" (häst) för kentaur; bevaras som tryckt]. Hæc prænotio seu præcognitio ab illis omnis ratiocinationis principium & fundamentum statuebatur. Nam quod inevidens esset ex rei evidentis prænotione deberet demonstrari. Quibus album etiam sine hæsitatione Peripatetici addebant calculum.
+
+§. IV.
+AT his prorsus contrariam Cartesiani fovent senten-
+
+=== p016_pdf009_L ===
+[REDAKTION: Tryckt s. 10; "senten-" + "tiam" = "sententiam"; kustod "ralis;" borttagen.]
+tiam, omnem omnino sensibus derogantes fidem, adeo ut sensum veritatis regulam esse penitus negaverint. Omnis enim inquiunt regula debet esse certa & generalis. Certa, certum quippe ex incerto haud nascitur. Sic nemo prudens fidem ei in posterum habebit regulæ, ex qua semel fuit deceptus. Generalis, in relatione ad ea, quæ secundum hanc regulam metiri decrevimus. Quod vero sensus talis regula esse non possit, probatum eunt: quia sæpissime fallit, nimirum dum solem duntaxat bipedalem, stellas immotas & alia id genus plura nobis exhibet. Neque gene-
+
+=== p017_pdf009_R ===
+[REDAKTION: Tryckt s. 11; "gene-" + "ralis;" = "generalis;"; kustod "si" borttagen.]
+ralis; quia multa sunt sensibus vix pervia, quemadmodum spiritus omnes & modi, quibus mentes adficiuntur, quæ in sensus externos non incurrunt, sed intellectu duntaxat percipiuntur. Ex quibus concludunt certitudinem ac evidentiam sensus non esse criterium veritatis. Igitur aliud exhibent nimirum perceptionem mentis claram atque distinctam, quam ita probant: Potest quidem esse vera, ajunt, cum nulla sit falsitas cognitionis, ubi non datur obscuritas, nec obscuritas, ubi non ignorantia. Certa, nam alia de caussa certus non sum, me existere, etiam-
+
+=== p018_pdf010_L ===
+[REDAKTION: Tryckt s. 12; "etiam-" + "si" = "etiamsi"; kustod "men-" borttagen.]
+si dubitem vel fallar, quam quia certum est, nunquam fieri posse, ut cognitio clara & distincta sit falsa. Constat enim quod clare & distincte percipitur, eum, qui dubitat aut fallitur, adeoque cogitat, existere. Denique est etiam certitudinis, veritatisque & quarundam aliarum cognitionum argumentum clara & distincta perceptio, quia adhibetur etiam ad probanda ipsa axiomata generalia.
+
+§. V.
+AD sententiam Cartesianorum de criterio veritatis constituendo proxime accedit Nob. D. Ehrenfried Valter von Tschirnhausen in Medicina
+
+=== p019_pdf010_R ===
+[REDAKTION: Tryckt s. 13; kustod "inve-" borttagen.]
+mentis part. II. Sect. I. statuens, distinctum alicujus rei conceptum illud omnino esse. Atque ut tota res eo evaderet illustrior, exemplis eandem probare satagit; quæ a baculo petit, cujus pars avulsa minor certo certius concipitur, quam integer; & a circulo in quo omnes radios certissime concipimus esse æquales. Quidquid enim quis ita concipit, ut veram non tantum ipsemet habeat ejus rei ideam, sed etiam solis verbis alii ejus rei antea prorsus ignaro eam excitare valeat, is tuto confidere potest, se rem illam vere concepisse, atque genuinum veritatis criterium
+
+=== p020_pdf011_L ===
+[REDAKTION: Tryckt s. 14; kustod "cipi" borttagen.]
+invenisse, eundemq; conceptum satis idoneum esse ad alias veritates inde eliciendum. Nam si primum posset concipi, posset etiam secundum & tertium & deinceps; e contrario si primum non concipiatur, nec secundum, nec tertium. Atque hic processus in concipiendo sine ullo periculo tuto peragi contendit. Proinde affirmare & negare nihil aliud esse, quam voces externas, indicantes nos in mente quidquam posse vel non posse concipere. Atque nullam aliam differentiam dari inter ens & non ens, quam inter possibile & impossibile, seu inter id quod concipi, vel non con-
+
+=== p021_pdf011_R ===
+[REDAKTION: Tryckt s. 15; "con-" + "cipi" = "concipi"; kustod "sen-" borttagen.]
+cipi potest. Eandem quoque rationem esse axiomatum vulgarium: Ex nihilo nihil fit. Non entis nullæ sunt proprietates. Perindeque esse ac si dicerem, ex eo, quod non concipitur, nequit aliud, quod concipitur, deduci. Hinc omne veritatis criterium in conceptu rerum claro atque distincto consistere concludit. Igitur multus est in eo, ut ostendat genuinum discrimen inter facultatem concipientem & percipientem, seu intellectum, & imaginationem. Prioris ope concipimus ideas objectorum, aliis nudis tantum verbis perfecte communicabiles; per posteriorem autem ope
+
+=== p022_pdf012_L ===
+[REDAKTION: Tryckt s. 16; kustod "mi-" borttagen.]
+sensuum percipimus externa, sive, grata sint, sive ingrata. Atque sic Regulam Sect. Ult. p. 46. proponit, ad quam quis examinare potest, num rem revera concipiat, an eandem sibi tantum imaginetur. Vide hac de re plura in medicina mentis part. II. Sect. I. pag. 34. & seq. Plures opiniones recensere non videtur necessarium. Nam, qui in extrema abierunt, omnes aut sensui aut rationi nimium tribuerunt.
+
+§. VI.
+EXpensis itaque hisce de criterio hoc constituendo variorum sententiis, ad easdem pro modulo ingenii exa-
+
+=== p023_pdf012_R ===
+[REDAKTION: Tryckt s. 17; "exa-" + "minandas" = "examinandas"; arksignatur B och kustod "quis" borttagna.]
+minandas porro properamus. Quod ad primam attinet, ea tanto minus nobis arridere potest, quanto majorem Epicurei & Peripatetici sensibus nudis addunt fidem; quippe quos, licet in omnibus non decipiant, in multis tamen fallere experientia doceat qvotidiana, quod etiam multis comprobari potest exemplis. Igitur si remota ratione notitia nudis sensibus adquisita adquiescere velimus, admodum certe vacillans esset in multis cognitio humana. Notitia enim, quæ solo sensu duce adquiritur, tantummodo est confusa, & judicium intuitivum in multis errat. Nam licet
+
+=== p024_pdf013_L ===
+[REDAKTION: Tryckt s. 18; kustod "ræque," borttagen.]
+quis omne adhiberet studium, circumstantiis circa quædam objecta expendendis; oleum tamen & operam perderet, quia vix ac ne vix quidem soli sensui sunt pervestigabiles. Exemplo nobis sint colores, quos clare satis a nobis percipi constat; notionem tamen eorum in physicis multa involvere, quæ nunquam attingit sensus, extra dubium est; licet eos accurate distinguere nobis non sit impossibile. Dantur etenim quædam in illis, adeo minuta, ut exquisitissimo microscopio observari atque detegi non possint. Quem in censum veniunt etiam ceteræ qualitates sensibiles saltem ple-
+
+=== p025_pdf013_R ===
+[REDAKTION: Tryckt s. 19; "ple-" + "ræque," = "pleræque,"; kustod "quan-" borttagen.]
+ræque, si non omnes. Proinde celeberr. Volf. in Log. part. II. Cap. II. §. 688. Qvod si, inquit, in re clare percepta non nisi talia contineantur, quæ solo sensu distinguere in potestate hominis minime positum; notionem sensu duce non licet consequi nisi confusam. Hisce accedit quoque quod plurima objecta sensui humano aliter objiciantur, quam re ipsa sunt. Sic sol supra horizontem adparet instar disci plani. Qui vero eum hac gaudere figura judicat valde errat. Nam vel ex maculis in sole dudum est observatum, quod sphæricam habeat figuram. Unde constat
+
+=== p026_pdf014_L ===
+[REDAKTION: Tryckt s. 20; kustod "vimus" borttagen.]
+quanta & qualis fides sensibus solis sit habenda. Quod autem Epicureorum concernit prænotionem, seu notionem anticipatam, cujus ope mens nostra, aliis intenta functionibus, veritatem investigat, & ad quam ceu criterium eandem examinat; cum etiam ea originem debeat sensibus, hinc ejusdem fere certitudinis eandem cum priori esse jure existimamus. Nec Cartesiani nobis placent, qui omnem omnino sensibus derogant fidem. Si enim sensibus omnem detrahamus fidem, certe omnis notitia objectorum, quæ per sensus est haurienda, fallit, quod quidem absurdum. Nam no-
+
+=== p027_pdf014_R ===
+[REDAKTION: Tryckt s. 21; "no-" + "vimus" = "novimus"; kustod "ubi" borttagen.]
+vimus experientiam sensualem tantæ esse interdum necessitatis, ut sine hac in multis veritas investigari non possit. Licet cognitio quorundam objectorum ita se habeat, ut omnino sensibus non pateat, quemadmodum ex antecedentibus constat; non tamen inde sequitur, quod circa verum inquirendum illorum nullus prorsus sit usus. Tschirnhausii doctrina imperfectionis merito arguitur, quia nullam conceptibilitatis & inconceptibilitatis definitionem dedit, sed in exemplis duntaxat adquievit. Et, quod veritatem tum nobis optime perspectam ex mente Tschirnhausii habeamus,
+
+=== p028_pdf015_L ===
+[REDAKTION: Tryckt s. 22; kustod "per-" borttagen.]
+ubi cogitationes nostras cum aliis ita communicare possumus, gratis asseritur: quia dantur ideæ deceptrices cum aliis juxta communicabiles, ut alter perinde ac nos sibi videatur veram rei ideam habere, cum tamen falsissima sit. Et docet experientia omnium temporum tantum non infinitos errores cum aliis communicatos fuisse.
+
+§. VII.
+REstat jam, ut nostram de criterio veritatis sententiam dicamus. Quod attinet veritates abstractas e. g. Ontologicas & Mathematicas ideo illas admittimus, quia ratio non potest non easdem
+
+=== p029_pdf015_R ===
+[REDAKTION: Tryckt s. 23; kustod "vatio-" borttagen.]
+perspicere. Unde novimus, quod impossibile sit idem esse & non esse, nisi quia hoc clare atque distincte percipimus, ejusque contrarium imperceptibile est? Unde constat bis duo esse quatvor, & triangulum habere tres angulos, nisi quia sic & non aliter concipimus? Idem de conclusionibus ex primis veritatibus per longam ratiociniorum seriem deductis valet; siquidem a veritate principiorum suam certitudinem mutuantur, & in singulis conclusionibus eadem evidentia animadvertitur. Quod vero spectat cognitionem existentium, illa certitudinem suam confirmatura ad obser-
+
+=== p030_pdf016_L ===
+[REDAKTION: Tryckt s. 24; "obser-" + "vationem" = "observationem"; kustod "va-" borttagen.]
+vationem & experientiam provocat. Immo impossibile est, quæ re vera existunt, sine fundamento experientiæ cognoscere. Patet hoc ex inductione; neque pro parte contraria ullum exemplum monstrabitur. Quod Astronomi observationibus, & Physici experimentis sua stabiliant, norunt omnes. De scientia medica idem constat. Neque negotia humana aliter quam per experientiam explorantur. Scientiam Politicam ab experientia natam esse, ejusque praxin experientiam præsupponere, adeo etiam est perspectum, ut probatione non egeat. Plura congerere super-
+
+=== p031_pdf016_R ===
+[REDAKTION: Tryckt s. 25; "super-" + "vacaneum" = "supervacaneum"; arksignatur C och kustod "in-" borttagna.]
+vacaneum ducimus. Ubi autem observationum & experientiæ mentionem facimus, non excludimus rationem. Hæ [OSÄKER: H-VII-01; trycket har "Hæ", avser grammatiskt "Hæc" syftande på ratio] enim observata examinare & experientiam regere debet. Sic Astronomi & Physici suas partes explere nequeunt, nisi Mathesios puræ scientia sint instructi. Neque ex historiæ lectione & variorum in vita humana casuum observatione ad prudentiam proficit, nisi qui judicio practico gaudet, rerumque caussas rimari valet. Addimus experientiam haud raro confirmare, quod ratio a priori invenit. Sic calculum astronomicum phænomena confirmant. Sic veritatem
+
+=== p032_pdf017_L ===
+[REDAKTION: Tryckt s. 26; kustod "ra-" borttagen.]
+inventi mechanici opus ipsum confectum probat. Ex hisce itaque sequitur, rationem & experientiam esse fontes omnis veritatis. Unde autem veritas ac certitudo primum enascitur, hinc etiam omnis quæstio de vero & falso, certo & incerto, dijudicanda venit. Ergo etiam ratio & experientia sunt criteria veritatis. Sed dicat aliquis: unde mihi constabit de certitudine rationis & experientiæ? Ejusmodi criterium qværo, unde convincar firma esse rationis & experientiæ dictata. Diximus jam modo experientiam subjectam esse debere rationi; & sensuum errores a
+
+=== p033_pdf017_R ===
+[REDAKTION: Tryckt s. 27; slutsida för latinsk brödtext.]
+ratione corrigendos esse, omnes largiuntur, quod & fieri posse ipsa experientia docet. Verum si statuimus in nobis aliud principium ratione superius, a quo ipsa ratio examinabitur, quale hoc erit? Rationale ne an irrationale? Utique rationale, adeoque res eodem recideret, & ratio nihilominus supremus veritatis judex maneret. Atque omnes regulæ, ad quas in ratiocinando respicimus, nullius forent pretii, nisi ratio earum veritatem primum adgnosceret. Fatemur argumentum hoc præstantissimum copiosius pertractari potuisse, imo forte debuisse; sed temporis & facultatum rationem habentes imponimus finem.
+
+=== p034_pdf018_S ===
+[REDAKTION: Onumrerad s. [28], svensk gratulationsdikt på fraktur.]
+Til Herr Respondenten.
+
+I sanning, som wårt inre lius
+Otwungit älskar i sitt huus,
+Ha’n I min Bror hälst welat söka,
+At wisa Edert mogna wett,
+När wittra ämnet medel sedt
+Naturligen dess grund föröka.
+En ogemener konst wist är,
+Se sant och osant, at man lär
+Med wett dem bägge så uhrskilja,
+At sanning uti gyldne pracht
+Går fram och dödar lögnens macht,
+När andra oss bedraga wilja
+I ha’n min Bror med digert wett
+Behiertat, at förfarenhet
+Ett sundt förnuft anledning gifwer,
+Rätt sluta om alt hwad som rörs,
+Gie redigt swar på det som hörs,
+Så sanning i sin prydnat blifwer.
+Ty hoppas jag Ehr flijt blir lönt,
+Ehr nijt med ächta Lager krönt
+Af allom, som dess pracht wärdera.
+Dernäst jag ber: sielf hennes Far
+Tildele Eder åhr och dar,
+Och hwad Ehr wälgång kan förmera.
+
+Önskas af
+PET. RINGH.
+Wexionensi.

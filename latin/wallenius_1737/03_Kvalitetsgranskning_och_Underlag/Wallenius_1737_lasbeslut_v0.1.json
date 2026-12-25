@@ -1,0 +1,2561 @@
+{
+  "work_id": "03_Wallenius_1737_De_definitionibus",
+  "version": "0.1",
+  "date": "2026-12-21",
+  "title_latin": "Commentatio philosophica de definitionibus",
+  "title_swedish_proposed": "Filosofisk avhandling om definitioner",
+  "praeses": "Johannes Wallenius",
+  "respondent": "Gustavus Haartman, Gabr. Filius",
+  "place": "Åbo",
+  "printer": "Joh. Kiämpe",
+  "disputation_date": "1737-10-08",
+  "authorship_note": "Titelbladet identifierar preses och respondent; författarinsatsens fördelning är inte fastställd.",
+  "source_pages": 28,
+  "printed_text_pages": "1–26",
+  "blank_page_id": "p002_pdf002_L",
+  "sections": 24,
+  "review_scope": {
+    "ocr_pages_read_each_model": 28,
+    "image_pages_inspected": 28,
+    "independent_second_full_collation": false,
+    "publication_ready": false,
+    "status": "preliminär arbetsbas med riktade bildkontrollerade rättelser och fyra markerade osäkerheter"
+  },
+  "reported_inter_model_disagreement": {
+    "char_percent": 2.39,
+    "word_percent": 12.51,
+    "source": "dual_ocr_disagreement_3_works.json",
+    "is_accuracy_against_ground_truth": false
+  },
+  "layout_issue": "Fast mittdelning skär genom vänstersidans brödtext; högerkanten finns som vänsterremsa i nästa fil. Rättelser på p004/p008/p010 använder båda bilderna. Samma skada kan ge gemensamma fel i båda OCR.",
+  "outline": [
+    {
+      "Del och lokator": "Förord, p003–p004, s. 1–2",
+      "Vad texten gör": "Jämför framställningar genom symboler, fabler, dialoger, systematik och bevisföring. Föredrar systematisk och demonstrativ filosofi.",
+      "Vad översättningen måste bevara": "Bevisföringens beroende av definitioner leder till avhandlingens ämne. Modernisera inte dogmata till dogmatism."
+    },
+    {
+      "Del och lokator": "§ I, p004–p005, s. 2–3",
+      "Vad texten gör": "Definitionens gränsmetafor; begrepp som representation i förståndet. Skiljer föreställningsakten, föreställningsinnehållet och medvetenheten om det.",
+      "Vad översättningen måste bevara": "De tre leden perceptio / idea sive notio / apperceptio måste ha skilda svenska uttryck."
+    },
+    {
+      "Del och lokator": "§§ II–IV, p005–p008, s. 3–6",
+      "Vad texten gör": "Begreppens grader; bestämdhet; individ, art och släkte. Saturnus används som exempel på abstraktion.",
+      "Vad översättningen måste bevara": "Klarhet är inte samma sak som distinkthet. Återge den historiska astronomin som den står."
+    },
+    {
+      "Del och lokator": "§§ V–VI, p008–p009, s. 6–7",
+      "Vad texten gör": "Definition som fullständigt och bestämt begrepp om släkte och art. Enskilda ting kan enligt argumentet beskrivas men inte definieras.",
+      "Vad översättningen måste bevara": "Beskrivning av en viss citrusfrukt gäller bara under givna omständigheter. Presentera detta som textens tes."
+    },
+    {
+      "Del och lokator": "§§ VII–VIII, p009–p010, s. 7–8",
+      "Vad texten gör": "Endast ständigt tillkommande kännetecken ska ingå; de ska tillsammans skilja det definierade från allt annat. Descartes kroppsbegrepp kritiseras.",
+      "Vad översättningen måste bevara": "Den återställda negationen nihil ... quod non är avgörande. Kritiken förs vidare från vissa senare filosofer, inte som en neutral modern sanning."
+    },
+    {
+      "Del och lokator": "§§ IX–XI, p010–p014, s. 8–12",
+      "Vad texten gör": "Ord som tecken, facktermer, tomma uttryck och metaforer.",
+      "Vad översättningen måste bevara": "Facktermer och metaforer kan användas om de först förklaras. Förbuden är inte reservationslösa. Minnet som förråd av idéer och dåligt samvete som gnagande orm är kritiserade exempel."
+    },
+    {
+      "Del och lokator": "§§ XII–XIV, p014–p016, s. 12–14",
+      "Vad texten gör": "Ingen cirkeldefinition eller synonym för det definierade; varken för vid eller för snäv definition; överflödiga kännetecken ska bort.",
+      "Vad översättningen måste bevara": "Skilj den term som definieras från själva definitionen. Korthet betyder att bara tillräckliga kännetecken ska tas med."
+    },
+    {
+      "Del och lokator": "§ XV, p016–p020, s. 14–18",
+      "Vad texten gör": "Huvudregel mot negativa definitioner och ett långt undantag för kontradiktoriska motsatser.",
+      "Vad översättningen måste bevara": "Återge undantaget och dess villkor: ena ledet ska redan vara positivt definierat. Bevara A/B-resonemanget och följden av slutsatser om ett enkelt väsen."
+    },
+    {
+      "Del och lokator": "§§ XVI–XVII, p020–p022, s. 18–20",
+      "Vad texten gör": "Väsensbestämningar, attribut, modi och möjligheter; principen om tillräcklig grund.",
+      "Vad översättningen måste bevara": "Möjligheten till ett tillstånd är inte samma sak som det tillfälligt förverkligade tillståndet. Essentiella och accidentella definitioner skiljs åt."
+    },
+    {
+      "Del och lokator": "§§ XVIII–XX, p022–p025, s. 20–23",
+      "Vad texten gör": "Nominal- och realdefinitioner; hur definitioner bildas när väsensbestämningar eller attribut är kända; släkte och artskillnad.",
+      "Vad översättningen måste bevara": "En essentiell definition kan enligt textens egen terminologi vara nominal. Detta ska inte korrigeras till senare vardagsbruk."
+    },
+    {
+      "Del och lokator": "§§ XXI–XXIII, p025–p027, s. 23–25",
+      "Vad texten gör": "Realdefinition som genetisk definition; möjlighet, motsägelsefrihet och fyra vägar att nå en realdefinition.",
+      "Vad översättningen måste bevara": "Genetisk betyder att visa tillkomst eller konstruktion, inte biologisk ärftlighet. Bevara alla fyra vägarna."
+    },
+    {
+      "Del och lokator": "§ XXIV och avslutning, p027–p028, s. 25–26",
+      "Vad texten gör": "Definitioner fixerar termers betydelse och gör fortsatt bevisföring möjlig. Citat ur Baumeister och avslutande läshänvisningar.",
+      "Vad översättningen måste bevara": "Skilj citatet från berättarrösten och behåll hänvisningarna. Soli Deo gloria hör till avslutningsformeln."
+    }
+  ],
+  "terms": [
+    {
+      "Latinsk term": "idea sive notio",
+      "Svenskt förstahandsval": "idé eller begrepp; därefter oftast begrepp",
+      "Avgränsning och lokator": "I § I betecknas föreställningens innehåll. Undvik att översätta alla tre mentala leden med tanke. p004–p005."
+    },
+    {
+      "Latinsk term": "repræsentatio",
+      "Svenskt förstahandsval": "föreställning",
+      "Avgränsning och lokator": "Representation kan anges i not. Verb: föreställa sig / framställa för förståndet. § I."
+    },
+    {
+      "Latinsk term": "perceptio",
+      "Svenskt förstahandsval": "perception, föreställningsakt",
+      "Avgränsning och lokator": "Akten genom vilken representationen uppkommer, inte enbart sinnesförnimmelse. p005, § I."
+    },
+    {
+      "Latinsk term": "apperceptio",
+      "Svenskt förstahandsval": "apperception, medvetenhet om föreställningen",
+      "Avgränsning och lokator": "Det att medvetandet är medvetet om representationen. Ingen automatisk kantisk tolkning. p005."
+    },
+    {
+      "Latinsk term": "clara / obscura",
+      "Svenskt förstahandsval": "klar / dunkel",
+      "Avgränsning och lokator": "Klarhet innebär att saken kan skiljas från andra; en uppräkning av kännetecknen krävs inte alltid. § II, p006."
+    },
+    {
+      "Latinsk term": "distincta / confusa",
+      "Svenskt förstahandsval": "distinkt / konfust",
+      "Avgränsning och lokator": "Distinkt: kännetecknen kan anges var för sig. Konfust är inte nödvändigtvis falskt eller osammanhängande. § II."
+    },
+    {
+      "Latinsk term": "completa / incompleta",
+      "Svenskt förstahandsval": "fullständig / ofullständig",
+      "Avgränsning och lokator": "Fullständigt begrepp skiljer föremålet från andra under alla omständigheter. § II."
+    },
+    {
+      "Latinsk term": "adæquata / inadæquata",
+      "Svenskt förstahandsval": "adekvat / inadekvat",
+      "Avgränsning och lokator": "Kännetecknens egna begrepp är klara och distinkta. Undvik att låta adekvat betyda bara lämpligt. § II."
+    },
+    {
+      "Latinsk term": "notio determinata",
+      "Svenskt förstahandsval": "bestämt begrepp",
+      "Avgränsning och lokator": "Varken fler eller färre kännetecken än vad som räcker för föremålet. § III, p006."
+    },
+    {
+      "Latinsk term": "nota / notæ",
+      "Svenskt förstahandsval": "kännetecken",
+      "Avgränsning och lokator": "Inte anteckning eller fotnot när termen ingår i definitionsläran. §§ II–XVII."
+    },
+    {
+      "Latinsk term": "individuum / res singularis",
+      "Svenskt förstahandsval": "individ / enskilt ting",
+      "Avgränsning och lokator": "Ett i alla avseenden bestämt ting; ingen avgränsning till människor. §§ IV, VI."
+    },
+    {
+      "Latinsk term": "species",
+      "Svenskt förstahandsval": "art",
+      "Avgränsning och lokator": "Logisk art, även när exemplet gäller planeter eller kroppar. §§ IV, V, XX."
+    },
+    {
+      "Latinsk term": "genus / genus proximum",
+      "Svenskt förstahandsval": "släkte / närmaste släkte",
+      "Avgränsning och lokator": "Logisk överordning. Ett lägre släkte fungerar som art i förhållande till ett högre. §§ IV, XX."
+    },
+    {
+      "Latinsk term": "differentia specifica",
+      "Svenskt förstahandsval": "artskillnad",
+      "Avgränsning och lokator": "Alternativt särskiljande artkännetecken i förklaring. § XX, p025."
+    },
+    {
+      "Latinsk term": "definitum / definitio",
+      "Svenskt förstahandsval": "det definierade / definition",
+      "Avgränsning och lokator": "Definitum är enligt noten till § V allt som ska definieras. Skilj alltid leden. p008."
+    },
+    {
+      "Latinsk term": "descriptio",
+      "Svenskt förstahandsval": "beskrivning",
+      "Avgränsning och lokator": "Kontrasteras mot definition av skäl som rör beständighet och individuella omständigheter. § VI."
+    },
+    {
+      "Latinsk term": "termini technici",
+      "Svenskt förstahandsval": "facktermer",
+      "Avgränsning och lokator": "Innebörden beror på de lärdas bruk och fastställande, inte på allmänt språkbruk. § IX."
+    },
+    {
+      "Latinsk term": "termini inanes / notio deceptrix",
+      "Svenskt förstahandsval": "tomma termer / skenbegrepp",
+      "Avgränsning och lokator": "Termer utan motsvarande begrepp; inte nödvändigtvis avsiktligt bedrägeri. § X."
+    },
+    {
+      "Latinsk term": "termini metaphorici sive improprii",
+      "Svenskt förstahandsval": "metaforiska eller oegentliga uttryck",
+      "Avgränsning och lokator": "Oegentlig betecknar överförd betydelse. Undantaget för redan definierade uttryck ska stå kvar. § XI."
+    },
+    {
+      "Latinsk term": "essentialia / essentia",
+      "Svenskt förstahandsval": "väsensbestämningar / väsen",
+      "Avgränsning och lokator": "Pluralen essentialia är bestämningar som inte bestäms av varandra; essentia i § XXI är en annan grammatisk och begreppslig nivå. §§ XVI, XXI."
+    },
+    {
+      "Latinsk term": "attributa propria / communia",
+      "Svenskt förstahandsval": "egna / gemensamma attribut",
+      "Avgränsning och lokator": "Egna attribut bestäms av alla väsensbestämningar tillsammans; gemensamma av endast någon eller några. § XVI."
+    },
+    {
+      "Latinsk term": "modus / modi",
+      "Svenskt förstahandsval": "modus, föränderligt tillstånd",
+      "Avgränsning och lokator": "Använd tillstånd i förklaringen. Gör det inte till ett epistemiskt modus eller ett modus i modern modallogik. §§ XVI–XVII."
+    },
+    {
+      "Latinsk term": "possibilitates modorum ac relationum",
+      "Svenskt förstahandsval": "möjligheter till tillstånd och relationer",
+      "Avgränsning och lokator": "Håll isär möjligheten, dess grund och dess faktiska förverkligande. §§ XVI–XIX."
+    },
+    {
+      "Latinsk term": "definitio nominalis",
+      "Svenskt förstahandsval": "nominaldefinition",
+      "Avgränsning och lokator": "Visar här inte i sig föremålets möjlighet. Texten avviker uttryckligen från den äldre betydelsen namnförklaring. § XVIII."
+    },
+    {
+      "Latinsk term": "definitio realis sive genetica",
+      "Svenskt förstahandsval": "realdefinition eller genetisk definition",
+      "Avgränsning och lokator": "Visar hur saken kan uppkomma eller konstrueras och därmed dess möjlighet. §§ XVIII, XXI–XXIII."
+    },
+    {
+      "Latinsk term": "genesis",
+      "Svenskt förstahandsval": "tillkomst",
+      "Avgränsning och lokator": "Ursprung eller konstruktion när sammanhanget kräver det; aldrig genetik i biologisk mening. §§ XVIII, XXI–XXIII."
+    },
+    {
+      "Latinsk term": "ratio / principium rationis sufficientis",
+      "Svenskt förstahandsval": "grund / principen om tillräcklig grund",
+      "Avgränsning och lokator": "Ratio kan annars betyda sätt, skäl eller förhållande. Översätt inte mekaniskt med förnuft. § XVI, p020."
+    },
+    {
+      "Latinsk term": "contradictoria / principium exclusi medii",
+      "Svenskt förstahandsval": "kontradiktoriska motsatser / principen om det uteslutna tredje",
+      "Avgränsning och lokator": "Två motsägande alternativ; skilj från bara olika eller konträra egenskaper. § XV."
+    },
+    {
+      "Latinsk term": "subjectum / prædicatum",
+      "Svenskt förstahandsval": "subjekt / predikat",
+      "Avgränsning och lokator": "Logiska satsled i § XV. Subjectum betyder här inte ett medvetet jag. p016–p017."
+    },
+    {
+      "Latinsk term": "demonstratio / dogmata",
+      "Svenskt förstahandsval": "bevisföring / lärosatser",
+      "Avgränsning och lokator": "Behåll den demonstrativa ambitionen. Dogmata är här inte ett omdöme att filosofin är dogmatisk. Förord, p003."
+    }
+  ],
+  "key_reading_decisions": [
+    {
+      "ID och lokator": "W-C01, p001",
+      "Levererat OCR-underlag": "Båda saknar huvudtiteln efter De.",
+      "Läsbeslut och betydelse": "**DEFINITIONIBUS** återställs ur bilden. Gemma ska inte försöka översätta brus som 3 eller hebreiska tecken till titel."
+    },
+    {
+      "ID och lokator": "W-C02, p001",
+      "Levererat OCR-underlag": "PP Philoſopbica; CAT Pbilsopbica.",
+      "Läsbeslut och betydelse": "**Philosophica**. Johannes Wallenius och Gustavus Haartman, Gabr. Filius, läses från titelbilden."
+    },
+    {
+      "ID och lokator": "W-C03, p003",
+      "Levererat OCR-underlag": "PP iua propoluerunt; CAT lua proposuerunt.",
+      "Läsbeslut och betydelse": "**sua proposuerunt**; dekorativ initial ger **Philosophi**, inte Hilosophi."
+    },
+    {
+      "ID och lokator": "W-C04, p004 + p005",
+      "Levererat OCR-underlag": "Båda tappar flera radslut i vänstersidans högermarginal.",
+      "Läsbeslut och betydelse": "Hela stycken återställs ur bildparet: bland annat materiam, primitias, consulere, circumscriptione, definitionis. Förlusten orsakas delvis av sidans beskärning."
+    },
+    {
+      "ID och lokator": "W-C05, p004",
+      "Levererat OCR-underlag": "PP eρ seu aρoν; CAT έρν seu εεπκν.",
+      "Läsbeslut och betydelse": "Två grekiska ord lämnas som **W-U01/U02**. Sannolika läsningar ὅρον / ὁρισμόν redovisas som förslag, inte etablerad transkription."
+    },
+    {
+      "ID och lokator": "W-C06, p005",
+      "Levererat OCR-underlag": "PP notionis sine idea; CAT notionit sire idee.",
+      "Läsbeslut och betydelse": "**notionis sive ideæ**. Sive betyder här eller, inte utan. Den följande tredelningen är bildkontrollerad."
+    },
+    {
+      "ID och lokator": "W-C07, p005",
+      "Levererat OCR-underlag": "PP sect. II; CAT sect. I.",
+      "Läsbeslut och betydelse": "**sect. II**, hänvisningen till Wolffs Psychologia empirica § 48. Läsningen kontrollerad i bilden; bibliografiskt originalverk inte separat kollationerat."
+    },
+    {
+      "ID och lokator": "W-C08, p006",
+      "Levererat OCR-underlag": "PP Jotio / DEs; CAT JO­tio / DES.",
+      "Läsbeslut och betydelse": "Dekorativa initialer återställs: **Notio determinata**, **Res omnimode determinata**."
+    },
+    {
+      "ID och lokator": "W-C09, p007",
+      "Levererat OCR-underlag": "PP corpus ορκcum; CAT corpus opacum.",
+      "Läsbeslut och betydelse": "**corpus opacum**. Kropp utan eget ljus i Saturnusexemplet. Båda OCR har tatellites; bilden visar **satellites**."
+    },
+    {
+      "ID och lokator": "W-C10, p008",
+      "Levererat OCR-underlag": "PP generis 8 speciei; CAT generis ô speciei.",
+      "Läsbeslut och betydelse": "**generis & speciei**. Definitionen gäller släkte och art. **Hisce** och **Individua** återställs."
+    },
+    {
+      "ID och lokator": "W-C11, p008/p012/p018",
+      "Levererat OCR-underlag": "PP l8, 8, la eller π; CAT liknande brus.",
+      "Läsbeslut och betydelse": "Grekiska artikelligaturer framför A/B och nihili återges som **τοῦ**, respektive **τῷ** framför nihilo. De är inte siffror eller nya logiska variabler."
+    },
+    {
+      "ID och lokator": "W-C12, p009",
+      "Levererat OCR-underlag": "PP § 36; CAT § 16.",
+      "Läsbeslut och betydelse": "**§ 36 Cap. I:i** läses i bilden. Citatet gäller den individuella citrusfrukten."
+    },
+    {
+      "ID och lokator": "W-C13, p010 + p011",
+      "Levererat OCR-underlag": "PP saknar nihil; CAT har skadad text omkring nihil; båda har skadade radslut.",
+      "Läsbeslut och betydelse": "**nihil nimirum definitionem ingredi debere, quod non constanter rei conveniat**. Innebörd: inget som inte ständigt tillkommer saken får ingå. Återställningen är avgörande för argumentet."
+    },
+    {
+      "ID och lokator": "W-C14, p010",
+      "Levererat OCR-underlag": "Båda anger § VII efter föregående § VII.",
+      "Läsbeslut och betydelse": "Även bilden har **VII**. Bevara tryckets form och ange redaktionellt att avsnittet är VIII enligt ordningsföljden."
+    },
+    {
+      "ID och lokator": "W-C15, p011",
+      "Levererat OCR-underlag": "PP tecbnici / ductas; CAT technici / ductus.",
+      "Läsbeslut och betydelse": "**technici**, **ductus**. Ingen automatisk prioritet för PP."
+    },
+    {
+      "ID och lokator": "W-C16, p012",
+      "Levererat OCR-underlag": "PP nibil ... nella notio / iranibus; CAT samma slags skador.",
+      "Läsbeslut och betydelse": "**nihil ... nulla notio**, **inanibus**. Tomma termer och skenbegrepp; bilden ger den avsedda meningen."
+    },
+    {
+      "ID och lokator": "W-C17, p015",
+      "Levererat OCR-underlag": "Båda har bland annat norio och hon reducuntur.",
+      "Läsbeslut och betydelse": "**notio** och **non reducuntur**. Gemensamt fel kan vara begrepps- eller negationsbärande."
+    },
+    {
+      "ID och lokator": "W-C18, p017–p019",
+      "Levererat OCR-underlag": "Båda bevarar undantaget men med flera teckenfel.",
+      "Läsbeslut och betydelse": "**Nihilo tamen secius ... tolerari possunt ... si ...** är verifierat. Översätt inte § XV som ett absolut förbud mot negativa definitioner."
+    },
+    {
+      "ID och lokator": "W-C19, p020",
+      "Levererat OCR-underlag": "PP Ontol. § 53; CAT § 33.",
+      "Läsbeslut och betydelse": "**§ 53** enligt bilden. Noten hör till Wolffhänvisningen tidigare i § XV, trots placeringen på sidan där § XVI börjar."
+    },
+    {
+      "ID och lokator": "W-C20, p022",
+      "Levererat OCR-underlag": "PP realis / Nominalis; CAT realis / Neminalis.",
+      "Läsbeslut och betydelse": "**realis** och **nominalis**. Hela distinktionen kontrollerad mot bilden. Varken nominalis eller realis ska få en förvald modern definition."
+    },
+    {
+      "ID och lokator": "W-C21, p024",
+      "Levererat OCR-underlag": "PP qvatyor, trinangula aqua ia dizidi; CAT qvatvor, trinangula equa ia d’v idi.",
+      "Läsbeslut och betydelse": "**qvatvor**, **triangula æqualia dividi**. Bevara skillnaden mellan æquilaterum (liksidig) och æqvicrura (likbent) i exemplen p023–p024."
+    },
+    {
+      "ID och lokator": "W-C22, p025",
+      "Levererat OCR-underlag": "Båda: non repugnare sive contradictionem involuere.",
+      "Läsbeslut och betydelse": "Trycket har samma formulering. Negationen förstås i sammanhanget över de samordnade leden; översätt som motsägelsefrihet och kommentera räckvidden. Lägg inte till ett nytt non i latinbasen."
+    },
+    {
+      "ID och lokator": "W-C23, p026",
+      "Levererat OCR-underlag": "PP hänvisar till §§ 18, 41; CAT till §§ 18, 21.",
+      "Läsbeslut och betydelse": "**18, 21** enligt bilden. Verket slutar vid XXIV."
+    },
+    {
+      "ID och lokator": "W-C24, p027",
+      "Levererat OCR-underlag": "Båda har pesse i Baumeistercitatet.",
+      "Läsbeslut och betydelse": "Svagt tryck: basen anger **[OSÄKER: W-U04; sannolikt posse]**. Återge en fungerande svensk tolkning med tydlig not, inte en tyst säker latinrättelse."
+    },
+    {
+      "ID och lokator": "W-C25, p028",
+      "Levererat OCR-underlag": "PP Christianum Wolfium; CAT Ctristianum Noffium.",
+      "Läsbeslut och betydelse": "**Christianum Wolfium** stöds av bilden. Författarnamn i läshänvisningar ska inte normaliseras till ett nytt namn av modellen."
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "W-U01",
+      "page": "p004_pdf003_L",
+      "location": "§ I, första grekiska ordet",
+      "proposed": "ὅρον",
+      "status": "osäker exakt grekisk läsning/diakritik"
+    },
+    {
+      "id": "W-U02",
+      "page": "p004_pdf003_L",
+      "location": "§ I, andra grekiska ordet",
+      "proposed": "ὁρισμόν",
+      "status": "osäker exakt grekisk läsning/diakritik"
+    },
+    {
+      "id": "W-U03",
+      "page": "p004_pdf003_L",
+      "location": "not a: illud ... intellectus",
+      "proposed": "ope",
+      "status": "skadat tryck, markerat som sannolik läsning"
+    },
+    {
+      "id": "W-U04",
+      "page": "p027_pdf014_R",
+      "location": "Baumeistercitat: severa ... lege proficere",
+      "proposed": "posse",
+      "status": "svagt tryck, båda OCR har pesse; normal latinsk läsning föreslagen men markerad"
+    }
+  ],
+  "section_numbering_note": {
+    "page": "p010_pdf006_L",
+    "printed": "VII",
+    "sequential": "VIII",
+    "policy": "bevara originalnumreringen med redaktionell förklaring"
+  },
+  "normalizations": [
+    "Unicode NFC",
+    "ſ → s",
+    "Avstavning med -/¬ inom sida sammanfogas när följande rad börjar med liten bokstav; sidöverskridande fragment bevaras."
+  ],
+  "change_operations": [
+    {
+      "page": "p001_pdf001_S",
+      "before": "2. R. R.S\nCOMMENTATIO PHILOSOPHICA\nDe\n3\nי\nQvam,\nConsentiente amplissima ad Auram Facultate Philosopbicà,\nSub PRÆSIDIO\nMag. JOHANNIS WALLENII,\nPhilosoph. Theor. Prof. Ordin.\nPublico examini modeste subjicit\nAlumnus Regius\nGUSTAVUs HAARTMAN Gabr, Filius?\nAustro Fennus.\nDie 8:vo D.V. Octobris A:o restauratæ salutis\nMDCCXXXVII.\nLoco horisqve solitis.\nABOÆ; Excud. Joh. Kiämpe, Reg. Acad. Typogr.\n",
+      "after": "Q. F. F. S.\nCOMMENTATIO PHILOSOPHICA\nDe\nDEFINITIONIBUS,\nQvam,\nConsentiente amplissima ad Auram Facultate Philosophica,\nSub PRÆSIDIO\nMag. JOHANNIS WALLENII,\nPhilosoph. Theor. Prof. Ordin.\nPublico examini modeste subjicit\nALUMNUS REGIUS\nGUSTAVUS HAARTMAN Gabr. Filius;\nAustro Fennus.\nDie 8:vo D.V. Octobris A:o restauratæ salutis\nMDCCXXXVII.\nLoco horisqve solitis.\nABOÆ; Excud. Joh. Kiämpe, Reg. Acad. Typogr.",
+      "reason": "Titeln återställd ur faksimil; båda OCR saknar DEFINITIONIBUS. Förkortningar lämnas utan spekulativ expansion.",
+      "status": "bildkontrollerad med redovisade osäkerheter"
+    },
+    {
+      "page": "p002_pdf002_L",
+      "before": "\n",
+      "after": "[REDAKTION: Blank titelverso; genomslag från titelbladet är inte egen text.]",
+      "reason": "Tom sida verifierad mot bild.",
+      "status": "bildkontrollerad med redovisade osäkerheter"
+    },
+    {
+      "page": "p003_pdf002_R",
+      "before": "Hilosophi",
+      "after": "Philosophi",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p003_pdf002_R",
+      "before": "iua propoluerunt",
+      "after": "sua proposuerunt",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p003_pdf002_R",
+      "before": "certis prober",
+      "after": "certis probet",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p003_pdf002_R",
+      "before": "\n\nde\n",
+      "after": "\n",
+      "count": 1,
+      "reason": "Kustod de- tas bort; definitionibus inleder nästa sida.",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p004_pdf003_L",
+      "before": "ב\ndefinitionibus; non inutile prorsus fore duxerim\nhanc de definitionibus, earum natura, indole & usu m\nteriam rudi licet minerva explicare. Te itaque\nB. etiam atque etiam rogatum volo, digneris pr\nmitias hasce juventutis meæ æqui bonique consuler\n6. I.\nIN iis quæ circa inicriptiones dissertationum obfe\nvari solent, non multum desudabo; quum ve\nbo solum monuisse sufficiat, ab agrorum campo\nrumque suis finibus limitibusque circumscription\nac distinctione, translatum esse terminum definitioni\na philosopho eρ seu aρoν dictum, in aream ph\nlosophicam, ad designandam orationem, quæ na\nturam rei explicat eamque ab aliis distingvit. Pro\ninde statim ad idearum sive notionum, definitione\nconstituentium, considerationem me accingo. Ide\nseu notio, est repræsentatio rei in intellectu; notiones enin\nrerum dicimur habere, quando res qualescunque in\nintellectu nobis repræsentamus. sic dum fit repra\nsentatio lucis, utpote illius quod efficit, ut objecta\ncircumstantia videri possint, norio lucis habetur, sive\nhoc fiat sub imagine (a), sive symbolis externis (b)\nabs\n(a) Sic sub imagine, adificium qaoddam amplum mibi re\npresento, quando illud pe intellectus, memoria & ima\nginationis quasi coram intueor.\n(b) Sub symbolis autem externis edificium tale mibi repre\nsento, si vel picturis, vel verbis, vel al is quibusdam\nsignis indigito illud nibil aliud esse, quam domum quan-\n",
+      "after": "definitionibus; non inutile prorsus fore duxerim,\nhanc de definitionibus, earum natura, indole & usu materiam rudi licet minerva explicare. Te itaque L.\nB. etiam atque etiam rogatum volo, digneris primitias hasce juventutis meæ æqui bonique consulere.\n\n§. I.\nIN iis quæ circa inscriptiones dissertationum observari solent, non multum desudabo; quum verbo solum monuisse sufficiat, ab agrorum camporumque suis finibus limitibusque circumscriptione ac distinctione, translatum esse terminum definitionis,\na philosopho [OLÄST: W-U01; grekiskt ord, sannolikt ὅρον] seu [OLÄST: W-U02; grekiskt ord, sannolikt ὁρισμόν] dictum, in aream philosophicam, ad designandam orationem, quæ naturam rei explicat eamque ab aliis distingvit. Proinde statim ad idearum sive notionum, definitiones constituentium, considerationem me accingo. Idea seu notio, est repræsentatio rei in intellectu; notiones enim rerum dicimur habere, quando res qualescunque in intellectu nobis repræsentamus. sic dum fit repræsentatio lucis, utpote illius quod efficit, ut objecta circumstantia videri possint, notio lucis habetur, sive hoc fiat sub imagine (a), sive symbolis externis (b)\n\n[ORIGINALNOT a, s. 2]\nSic sub imagine, ædificium quoddam amplum mihi repræsento, quando illud [OSÄKER: W-U03; sannolikt ope] intellectus, memoriæ & imaginationis quasi coram intueor.\n\n[ORIGINALNOT b, början s. 2; fortsätter s. 3]\nSub symbolis autem externis ædificium tale mihi repræsento, si vel picturis, vel verbis, vel aliis quibusdam signis indigito illud nihil aliud esse, quam domum quan-",
+      "reason": "Återläst från bildparet p004/p005. Högermarginalens radslut återställda. Grekiska accent-/bokstavsformer och ett skadat notord är explicit osäkra; kustod abs- borttagen.",
+      "status": "bildkontrollerad med redovisade osäkerheter"
+    },
+    {
+      "page": "p005_pdf003_R",
+      "before": "\n\n\n\n\n\n\npri\n\n\n\n\n\n\n\n\n\nner-\n-\n0\n\nabsque habito respectu ad gradus claritatis (c). Utau¬\ntem clarior notionis sine idea, a perceptione & apperceptio¬\nne distinetæ, idea formetur, distingvi debet actus\nmentis, quo fit repræsentatio, ab ipsa repræsenta-\ntione materialiter, aut in relatione ad objectum quod\nrepræsentatur considerata, & denique actu, quo\nmens repræsentationis illius, consequenter rei qua-\nlis repræsentatur, sibi est conscia. Ille perceptio, ista\nidea sive notio, hic apperceptio vocatur, prout egregie\nobservavit Christ. Wolf. in sua Psychol. Empir, p. I. sect.\nII. c. 1. §. 48.\n§.II.\nOtiones rerum, cum æqualem gradum clarita-\ntis non habeant (§. 1.), ab eruditis ratione\nclaritatis, vartas, in classes distingui solent: ut I:o in\nclaras atque obscuras: 2:do in distinctas atque confujas:\n3:o in completas atque incompletas: 4:o in adaquatas &\nA2\nin\ndam magnam ex materia rara atque pretiosa, secundum\nregulas architectonicas, extructam\n(c) Experientia quotidiana notum est, si modo accurate ad\nnotiones nostras attendimus, quod omnes aque clare non\nsint. E. gr. si quis noti nem mensa baberet, quod sit tabu-\nla sustentaculo ita super imposita, ut buc illucne dimove¬\nri non possit: baberet etiam notionem coloris rubri, ita\nut eum distinguere posset ab omnibus aliis rebus: pa-\ntet tamen priorem notionem clariorem esse po-\nsteriori ; in illa enim notas quasdam recensere\nvalet, in hac non item.\n",
+      "after": "absque habito respectu ad gradus claritatis (c). Ut autem clarior notionis sive ideæ, a perceptione & apperceptione distinctæ, idea formetur, distingvi debet actus mentis, quo fit repræsentatio, ab ipsa repræsentatione materialiter, aut in relatione ad objectum quod repræsentatur considerata, & denique actu, quo mens repræsentationis illius, consequenter rei qualis repræsentatur, sibi est conscia. Ille perceptio, ista idea sive notio, hic apperceptio vocatur, prout egregie observavit Christ. Wolf. in sua Psychol. Empir. p. I. sect. II. c. 1. §. 48.\n\n§. II.\nNotiones rerum, cum æqualem gradum claritatis non habeant (§. 1.), ab eruditis ratione claritatis, varias, in classes distingui solent: ut 1:o in claras atque obscuras: 2:do in distinctas atque confusas: 3:o in completas atque incompletas: 4:o in adæquatas &\n\n[ORIGINALNOT b, fortsättning från s. 2]\ndam magnam ex materia rara atque pretiosa, secundum regulas architectonicas, extructam.\n\n[ORIGINALNOT c, s. 3]\nExperientia quotidiana notum est, si modo accurate ad notiones nostras attendimus, quod omnes æque claræ non sint. E. gr. si quis notionem mensæ haberet, quod sit tabula sustentaculo ita super imposita, ut huc illucve dimoveri non possit: haberet etiam notionem coloris rubri, ita ut eum distinguere posset ab omnibus aliis rebus: patet tamen priorem notionem clariorem esse posteriori; in illa enim notas quasdam recensere valet, in hac non item.",
+      "reason": "Bildkontrollerad text; spill från s. 2 före absque och signatur A2/kustod in- borttagna; noterna skiljs från huvudtexten.",
+      "status": "bildkontrollerad med redovisade osäkerheter"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "before": "4\ninadequatar.",
+      "after": "inadequatas.",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "before": "obseura",
+      "after": "obscura",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "before": "calu",
+      "after": "casu",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "before": "confusa talutatur",
+      "after": "confusa salutatur",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "before": "confulæ",
+      "after": "confusæ",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "before": "Jotio determinata",
+      "after": "Notio determinata",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "before": "reipondet",
+      "after": "respondet",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "before": "DEs omnimode",
+      "after": "Res omnimode",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "before": "\nmili-\n",
+      "after": "\n",
+      "count": 1,
+      "reason": "Kustod borttagen; si- avslutar huvudtexten och militudo fortsätter nästa sida.",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p007_pdf004_R",
+      "before": "tatellites",
+      "after": "satellites",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p007_pdf004_R",
+      "before": "turnus set",
+      "after": "turnus sit",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p007_pdf004_R",
+      "before": "ορκcum",
+      "after": "opacum",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p007_pdf004_R",
+      "before": "a je ipso",
+      "after": "a se ipso",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p007_pdf004_R",
+      "before": "conterre",
+      "after": "conferre",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p007_pdf004_R",
+      "before": "subitantiæ",
+      "after": "substantiæ",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p007_pdf004_R",
+      "before": "\nra\n",
+      "after": "\n",
+      "count": 1,
+      "reason": "Kustod ra borttagen; gene- är kvar som verklig ordfortsättning.",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p008_pdf005_L",
+      "before": "\nra inferiora habeant se ad genera superiora, ut spe\ncies ad suum genus.\n§.V.\nAlsce ita præmissis, appellamus definitionem, no\ntionem completam & determinatam generis 8\nspeciei; sive orationem, qua significatur notio com\npleta atque determinata termino seu definito respon\ndens (a).\n6, VI.\nNdiuidua itaque (eu res singulares definiri non possunt\nsed tantummodo describi. Sit enim A individuum\nquoddam, ex natura ipsius fluit, quod omne quic\nquid in A sit, omnimode determinatum sit (§. 4.)\nAd notionem vero completam requiritur, ut obje\nctum aliquod constanter ab aliis objectis atque re\nbus distinguatur (§. 2.). Cum autem determina\ntiones individuorum, seu quod idem est, relatione\nad alia simul existentia, continuo fere mutentur, u\ntestatur experientia, sequitur, quod per notas indi\nviduorum, licet vel centum enumerentur, res ali\nqua constanter tamen ab aliis distingui non possit\nconsequenter nec A. Quod si A constanter ab aliis\nobjectis distingui non possit, nec notio completa \nA datur (§. 2.); ideoque nec definitio l8 A possibi\nlis est, ad definitionem enim requiritur notio com¬\npleta (§. 5.). Q. E. D. Addam exemplum ex Cele-\nberrimi Wolfii Log. minori desumtum, & quider\nen\n(a) Definitum vocatur omne id quod definiendum est.\n",
+      "after": "ra inferiora habeant se ad genera superiora, ut species ad suum genus.\n\n§. V.\nHisce ita præmissis, appellamus definitionem, notionem completam & determinatam generis & speciei; sive orationem, qua significatur notio completa atque determinata termino seu definito respondens (a).\n\n§. VI.\nIndividua itaque seu res singulares definiri non possunt, sed tantummodo describi. Sit enim A individuum quoddam, ex natura ipsius fluit, quod omne quicquid in A sit, omnimode determinatum sit (§. 4.). Ad notionem vero completam requiritur, ut objectum aliquod constanter ab aliis objectis atque rebus distinguatur (§. 2.). Cum autem determinationes individuorum, seu quod idem est, relationes ad alia simul existentia, continuo fere mutentur, ut testatur experientia, sequitur, quod per notas individuorum, licet vel centum enumerentur, res aliqua constanter tamen ab aliis distingui non possit: consequenter nec A. Quod si A constanter ab aliis objectis distingui non possit, nec notio completa τοῦ A datur (§. 2.); ideoque nec definitio τοῦ A possibilis est, ad definitionem enim requiritur notio completa (§. 5.). Q. E. D. Addam exemplum ex Celeberrimi Wolfii Log. minori desumtum, & quidem\n\n[ORIGINALNOT a, s. 6]\nDefinitum vocatur omne id quod definiendum est.",
+      "reason": "Bildparet p008/p009 används för att återställa radslut. Grekisk artikelligatur upplöst som τοῦ. Kustod ex borttagen.",
+      "status": "bildkontrollerad med redovisade osäkerheter"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "before": "ut spe-\n\nn\n\n",
+      "after": "",
+      "count": 1,
+      "reason": "Spill från s. 6 avlägsnat.",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "before": "ubisic",
+      "after": "ubi sic",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "before": "malum eitrium",
+      "after": "malum citrium",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "before": "ex musao",
+      "after": "ex musæo",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "before": "conclare",
+      "after": "conclave",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "before": "descriptio quadam",
+      "after": "descriptio quædam",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "before": "obicura",
+      "after": "obscura",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "before": "Num definitio",
+      "after": "Cum definitio",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "before": "a.\ngnoscantur",
+      "after": "a-\ngnoscantur",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "before": "ca-\nidam\n",
+      "after": "ca-\n",
+      "count": 1,
+      "reason": "Kustod lidam tas bort; lidam står i nästa sidas brödtext.",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p010_pdf006_L",
+      "before": "\nlidam esse, perciperet, & hanc notam, definitione\nejus ingredi pateretur: impossibile certe foret, illas\nconstanter agnoscere; quum aqua non semper sice\nlida, sed vel igni, vel solis atque aëris calori expo\nsira, calefiat. Patet itaque veritas asserti, n»\nmirum definitionem ingredi debere, quod nin constaenter\nconveniat.\n§ VII.\nOta definitionem ingredientes simul sumtæ, definitum\nomnibus aliis rebus distin uere debent, alioquin de\nnitio imperfecta est. Proinde Cartesius dum in Princi\nPhilosoph. part. 2 a §. 4. corpus definit, quod sit sub\nstantia extensa in longum, latum & profundum (a\nimperfectæ definitionis a recentioribꝰ arguitur; quur\nex mente quorundam spatium in abstracto conc\npi debeat tanquam extensum ex plurium coëxistend\npossibilitate refultans : quippe quod multorum ex\ntra se invicem existentium unio extenfionem con\nstituat. Definitio autem est notio completa atqu\ndeterminata (§. 5) cuius, notionis puta completa\nnatura atque indoles requirit, ut res constanter a\nomnibus allis distinguatur objectis (§. 2.).\n§. IX.\nYOces, ut quotidie experimur, nihil aliud sun\nquam signa notionum, sono articulato vel et\niam litteris expressa. Adeoque is qui andit vel le\ngit voces alterius, eandem ac alter omnibus voci\n(a) vid. Walcbii Lex. Pbilosoph. p. 455. &c.\nbu\n",
+      "after": "lidam esse, perciperet, & hanc notam, definitionem ejus ingredi pateretur: impossibile certe foret, illam constanter agnoscere; quum aqua non semper sit calida, sed vel igni, vel solis atque aëris calori exposita, calefiat. Patet itaque veritas asserti, nihil nimirum definitionem ingredi debere, quod non constanter rei conveniat.\n\n§. VII. [REDAKTION: Andra rubriken VII i trycket; avsnitt VIII enligt ordningsföljden.]\nNotæ definitionem ingredientes simul sumtæ, definitum ab omnibus aliis rebus distinguere debent, alioquin definitio imperfecta est. Proinde Cartesius dum in Princip. Philosoph. part. 2:a §. 4. corpus definit, quod sit substantia extensa in longum, latum & profundum (a), imperfectæ definitionis a recentioribus arguitur; quum ex mente quorundam spatium in abstracto concipi debeat tanquam extensum ex plurium coëxistentium possibilitate resultans: quippe quod multorum extra se invicem existentium unio extensionem constituat. Definitio autem est notio completa atque determinata (§. 5) cuius, notionis puta completæ, natura atque indoles requirit, ut res constanter ab omnibus aliis distinguatur objectis (§. 2.).\n\n§. IX.\nVoces, ut quotidie experimur, nihil aliud sunt quam signa notionum, sono articulato vel etiam litteris expressa. Adeoque is qui audit vel legit voces alterius, eandem ac alter omnibus voci-\n\n[ORIGINALNOT a, s. 8]\nvid. Walchii Lex. Philosoph. p. 455. &c.",
+      "reason": "Återläst ur hela bildparet p010/p011. Bortfallet nihil samt non/rei återställs. Felnumrerad rubrik bevaras med redaktionell förklaring. Kustod bus borttagen.",
+      "status": "bildkontrollerad med redovisade osäkerheter"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "before": "termini tecbnici",
+      "after": "termini technici",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "before": "erudito\nnum",
+      "after": "erudito-\nrum",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "before": "obícura",
+      "after": "obscura",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "before": "aslertum",
+      "after": "assertum",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "before": "borizontalis",
+      "after": "horizontalis",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "before": "linca",
+      "after": "linea",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "before": "ductas",
+      "after": "ductus",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "before": "quælo",
+      "after": "quæso",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "before": "perpendicularis fit",
+      "after": "perpendicularis sit",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "before": "ejus odi",
+      "after": "ejusmodi",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "before": "\n9. X.\n",
+      "after": "\n",
+      "count": 1,
+      "reason": "Upprepad § X längst ned är kustod; huvudsaklig rubrik finns nästa sida.",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "before": "10\n",
+      "after": "",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "before": "ulto minus",
+      "after": "Multo minus",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "before": "\nI cet",
+      "after": "\ncet",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "before": "demonitramus",
+      "after": "demonstramus",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "before": "nibil",
+      "after": "nihil",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "before": "nella",
+      "after": "nulla",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "before": "definitio la nihili",
+      "after": "definitio τοῦ nihili",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "before": "que zero",
+      "after": "que vero",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "before": "cefinitum",
+      "after": "definitum",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "before": "notio π nihilo",
+      "after": "notio τῷ nihilo",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "before": "iranibus",
+      "after": "inanibus",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "before": "nuila",
+      "after": "nulla",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "before": "defiri",
+      "after": "defini",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "before": "Ec termini met aphorici",
+      "after": "Nec termini metaphorici",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "before": "senla animi",
+      "after": "sensa animi",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "before": "in\ndica\n",
+      "after": "in-\n",
+      "count": 1,
+      "reason": "in-dicamus fortsätter nästa sida; kustod dica tas bort.",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p013_pdf007_R",
+      "before": "11\n",
+      "after": "",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p013_pdf007_R",
+      "before": "fensu",
+      "after": "sensu",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p013_pdf007_R",
+      "before": "in le excitare",
+      "after": "in se excitare",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p013_pdf007_R",
+      "before": "poslu",
+      "after": "possu",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p013_pdf007_R",
+      "before": "fignificatio",
+      "after": "significatio",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p013_pdf007_R",
+      "before": "consc entiam",
+      "after": "conscientiam",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p013_pdf007_R",
+      "before": "\nB1\n",
+      "after": "\n",
+      "count": 1,
+      "reason": "Signatur B2 feltolkad som B1; ingen löptext.",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p014_pdf008_L",
+      "before": "2\nEt",
+      "after": "Et",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p014_pdf008_L",
+      "before": "Efinitum",
+      "after": "Definitum",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p014_pdf008_L",
+      "before": "intra ex",
+      "after": "infra ex",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p014_pdf008_L",
+      "before": "nee attributum",
+      "after": "nec attributum",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p014_pdf008_L",
+      "before": "definitiorem",
+      "after": "definitionem",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p014_pdf008_L",
+      "before": "Eadeni",
+      "after": "Eadem",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p014_pdf008_L",
+      "before": "fynonymum",
+      "after": "synonymum",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p014_pdf008_L",
+      "before": "\ncius\n",
+      "after": "\n",
+      "count": 1,
+      "reason": "Kustod tius (OCR cius) tas bort; eviden- fortsätter som tius på nästa sida.",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "before": "defin endo",
+      "after": "definendo",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "before": "namq́ definitũ",
+      "after": "namque definitum",
+      "count": 1,
+      "reason": "Förkortningar upplösta i arbetsbasen; diplomatiskt original kvar i OCR.",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "before": "Efinitio",
+      "after": "Definitio",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "before": "norio",
+      "after": "notio",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "before": "hon reducuntur",
+      "after": "non reducuntur",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "before": "es¬\nle",
+      "after": "es-\nse",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "before": "sgna netionum",
+      "after": "signa notionum",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "before": "luam certam",
+      "after": "suam certam",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p015_pdf008_R",
+      "before": "\nita-\n",
+      "after": "\n",
+      "count": 1,
+      "reason": "Kustod itaqve tas bort.",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "before": "14\n",
+      "after": "",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "before": "calu",
+      "after": "casu",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "before": "fuum",
+      "after": "suum",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "before": "ang stior",
+      "after": "angustior",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "before": "definico",
+      "after": "definito",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "before": "Efinitio",
+      "after": "Definitio",
+      "count": 2,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "before": "negatire",
+      "after": "negative",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "before": "\npradio\n",
+      "after": "\n",
+      "count": 1,
+      "reason": "Kustod prædicatum tas bort; ordet finns i nästa sidas brödtext.",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p017_pdf009_R",
+      "before": "d\n15\n",
+      "after": "",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p017_pdf009_R",
+      "before": "pradicatum",
+      "after": "prædicatum",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p017_pdf009_R",
+      "before": "iplo",
+      "after": "ipso",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p017_pdf009_R",
+      "before": "lubjecto",
+      "after": "subjecto",
+      "count": 2,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p017_pdf009_R",
+      "before": "esle",
+      "after": "esse",
+      "count": 2,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p017_pdf009_R",
+      "before": "intrinfeca",
+      "after": "intrinseca",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p017_pdf009_R",
+      "before": "ejurdem",
+      "after": "ejusdem",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p017_pdf009_R",
+      "before": "intra audiemus",
+      "after": "infra audiemus",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p017_pdf009_R",
+      "before": "fecius",
+      "after": "secius",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p017_pdf009_R",
+      "before": "itaq definitiones",
+      "after": "itaque definitiones",
+      "count": 1,
+      "reason": "Upplöst tryckförkortning.",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p017_pdf009_R",
+      "before": "\nano\n",
+      "after": "\n",
+      "count": 1,
+      "reason": "Kustod uno tas bort.",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p018_pdf010_L",
+      "before": "16\n",
+      "after": "",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p018_pdf010_L",
+      "before": "contradistoriorum",
+      "after": "contradictoriorum",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p018_pdf010_L",
+      "before": "detiniveris",
+      "after": "definiveris",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p018_pdf010_L",
+      "before": "remnovendo",
+      "after": "removendo",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p018_pdf010_L",
+      "before": "finitionem l8 A",
+      "after": "finitionem τοῦ A",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p018_pdf010_L",
+      "before": "definitio 8 B",
+      "after": "definitio τοῦ B",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p018_pdf010_L",
+      "before": "definitionis 8 B",
+      "after": "definitionis τοῦ B",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p018_pdf010_L",
+      "before": "\nלא\n",
+      "after": "\n",
+      "count": 1,
+      "reason": "Hebreiska OCR-tecken är feltolkad kustod ali-, inte hebreisk löptext.",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p019_pdf010_R",
+      "before": "data 8 B",
+      "after": "data τοῦ B",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p019_pdf010_R",
+      "before": "præd cata",
+      "after": "prædicata",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p019_pdf010_R",
+      "before": "pradicata",
+      "after": "prædicata",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p019_pdf010_R",
+      "before": "Oositive",
+      "after": "positive",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p019_pdf010_R",
+      "before": "syllogiimo",
+      "after": "syllogismo",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p019_pdf010_R",
+      "before": "prastare",
+      "after": "præstare",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p019_pdf010_R",
+      "before": "\n\ntio\n",
+      "after": "\n",
+      "count": 1,
+      "reason": "Kustod tio tas bort; no- fortsätter på nästa sida.",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p020_pdf011_L",
+      "before": "18\n",
+      "after": "",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p020_pdf011_L",
+      "before": "(s.5).",
+      "after": "(§. 5.).",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p020_pdf011_L",
+      "before": "(\") in Ontol. §. 53.",
+      "after": "[ORIGINALNOT a till hänvisningen på s. 16: in Ontol. §. 53.]",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p020_pdf011_L",
+      "before": "§. XvI.",
+      "after": "§. XVI.",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p020_pdf011_L",
+      "before": "attribura",
+      "after": "attributa",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p020_pdf011_L",
+      "before": "omne qued",
+      "after": "omne quod",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p020_pdf011_L",
+      "before": "fi¬\net",
+      "after": "fi-\nat",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p020_pdf011_L",
+      "before": "trinieco",
+      "after": "trinseco",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p020_pdf011_L",
+      "before": "esle",
+      "after": "esse",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p020_pdf011_L",
+      "before": "\ncaussa\n",
+      "after": "\n",
+      "count": 1,
+      "reason": "Kustod caussa borttagen.",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p021_pdf011_R",
+      "before": "speciei\n19\n",
+      "after": "",
+      "count": 1,
+      "reason": "Spill från vänstersidan och sidnummer borttagna.",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p021_pdf011_R",
+      "before": "prælupposito",
+      "after": "præsupposito",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p021_pdf011_R",
+      "before": "fuerie",
+      "after": "fuerit",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p021_pdf011_R",
+      "before": "præiupposito",
+      "after": "præsupposito",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p021_pdf011_R",
+      "before": "f. XVII.",
+      "after": "§. XVII.",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p021_pdf011_R",
+      "before": "Vonjam",
+      "after": "Quoniam",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p021_pdf011_R",
+      "before": "inelt",
+      "after": "inest",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p021_pdf011_R",
+      "before": "eslen",
+      "after": "essen",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p021_pdf011_R",
+      "before": "\nC\nти-\n",
+      "after": "\n",
+      "count": 1,
+      "reason": "Signatur C2 och feltolkad kustod muta- borttagna.",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p022_pdf012_L",
+      "before": "ב0\n",
+      "after": "",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p022_pdf012_L",
+      "before": "es.\nsentiales",
+      "after": "es-\nsentiales",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p022_pdf012_L",
+      "before": "Efinitio",
+      "after": "Definitio",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p022_pdf012_L",
+      "before": "6 XIX.",
+      "after": "§. XIX.",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p022_pdf012_L",
+      "before": "Voniam",
+      "after": "Quoniam",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p022_pdf012_L",
+      "before": "a le invicem",
+      "after": "a se invicem",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p022_pdf012_L",
+      "before": "insunr",
+      "after": "insunt",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p022_pdf012_L",
+      "before": "\nfia\n",
+      "after": "\n",
+      "count": 1,
+      "reason": "Kustod finitio- borttagen; de- fortsätter på nästa sida.",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p023_pdf012_R",
+      "before": "finicionem",
+      "after": "finitionem",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p023_pdf012_R",
+      "before": "Eslentialia",
+      "after": "Essentialia",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p023_pdf012_R",
+      "before": "¡ca",
+      "after": "sca",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p023_pdf012_R",
+      "before": "tot lunt",
+      "after": "tot sunt",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p023_pdf012_R",
+      "before": "\nmo\n",
+      "after": "\n",
+      "count": 1,
+      "reason": "Kustod mo- tas bort; modum inleder nästa sida.",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p024_pdf013_L",
+      "before": "11\n",
+      "after": "",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p024_pdf013_L",
+      "before": "intunt",
+      "after": "insunt",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p024_pdf013_L",
+      "before": "not onem",
+      "after": "notionem",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p024_pdf013_L",
+      "before": "determi¬\nnetam",
+      "after": "determi-\nnatam",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p024_pdf013_L",
+      "before": "ipsiur",
+      "after": "ipsius",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p024_pdf013_L",
+      "before": "(§. s.)",
+      "after": "(§. 5.)",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p024_pdf013_L",
+      "before": "tri ngula",
+      "after": "triangula",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p024_pdf013_L",
+      "before": "qvatyor",
+      "after": "qvatvor",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p024_pdf013_L",
+      "before": "Paralle logrammum",
+      "after": "Parallelogrammum",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p024_pdf013_L",
+      "before": "p'ana",
+      "after": "plana",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p024_pdf013_L",
+      "before": "trinangula aqua ia dizidi",
+      "after": "triangula æqualia dividi",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p024_pdf013_L",
+      "before": "hypotenula",
+      "after": "hypotenusa",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p024_pdf013_L",
+      "before": "eslentialibus",
+      "after": "essentialibus",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p024_pdf013_L",
+      "before": "paralle ogrammum",
+      "after": "parallelogrammum",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p024_pdf013_L",
+      "before": "diagona em",
+      "after": "diagonalem",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p024_pdf013_L",
+      "before": "aquierura equalia",
+      "after": "æqvicrura æqualia",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p024_pdf013_L",
+      "before": "pocest",
+      "after": "potest",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p024_pdf013_L",
+      "before": "bypo",
+      "after": "hypo",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p024_pdf013_L",
+      "before": ". XX.",
+      "after": "§. XX.",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p024_pdf013_L",
+      "before": "Voniam",
+      "after": "Quoniam",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p024_pdf013_L",
+      "before": "una⸗\nquב\n",
+      "after": "una-\n",
+      "count": 1,
+      "reason": "Kustod qva- tas bort; una-qvaqve fortsätter över sidgränsen.",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p025_pdf013_R",
+      "before": "\n23\n",
+      "after": "\n",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p025_pdf013_R",
+      "before": "ipeciem",
+      "after": "speciem",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p025_pdf013_R",
+      "before": "steci",
+      "after": "speci",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p025_pdf013_R",
+      "before": "§. xxi.",
+      "after": "§. XXI.",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p025_pdf013_R",
+      "before": "QEd",
+      "after": "Sed",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p025_pdf013_R",
+      "before": "eslentialia",
+      "after": "essentialia",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p025_pdf013_R",
+      "before": "fibi",
+      "after": "sibi",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p025_pdf013_R",
+      "before": "nesis 8 impossibilis",
+      "after": "nesis τοῦ impossibilis",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p025_pdf013_R",
+      "before": "emnium",
+      "after": "omnium",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p025_pdf013_R",
+      "before": "leu qvod",
+      "after": "seu qvod",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p025_pdf013_R",
+      "before": "\n§. XXII.\n",
+      "after": "\n",
+      "count": 1,
+      "reason": "Kustod § XXII tas bort, rubriken återkommer nästa sida.",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p026_pdf014_L",
+      "before": "24\n",
+      "after": "",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p026_pdf014_L",
+      "before": "Voniam",
+      "after": "Quoniam",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p026_pdf014_L",
+      "before": "18. 41.",
+      "after": "18. 21.",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p026_pdf014_L",
+      "before": "iplam",
+      "after": "ipsam",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p026_pdf014_L",
+      "before": "eslentialia",
+      "after": "essentialia",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p026_pdf014_L",
+      "before": "poslumus",
+      "after": "possumus",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p026_pdf014_L",
+      "before": "\nB præstantiam",
+      "after": "\nOb præstantiam",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p026_pdf014_L",
+      "before": "\nputa,\n",
+      "after": "\n",
+      "count": 1,
+      "reason": "Kustod puta tas bort.",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p027_pdf014_R",
+      "before": "prælentes",
+      "after": "præsentes",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p027_pdf014_R",
+      "before": "§. XXIv.",
+      "after": "§. XXIV.",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p027_pdf014_R",
+      "before": "Sum definitionum",
+      "after": "Usum definitionum",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p027_pdf014_R",
+      "before": "pbiam",
+      "after": "phiam",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p027_pdf014_R",
+      "before": "philosopbando",
+      "after": "philosophando",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p027_pdf014_R",
+      "before": "pesse",
+      "after": "[OSÄKER: W-U04; sannolikt posse]",
+      "count": 1,
+      "reason": "Svagt tryck i citerat ställe; båda OCR har pesse. Tolkningsförslag markeras.",
+      "status": "osäker"
+    },
+    {
+      "page": "p027_pdf014_R",
+      "before": "mibi",
+      "after": "mihi",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p027_pdf014_R",
+      "before": "\nPhilo-\n",
+      "after": "\n",
+      "count": 1,
+      "reason": "Kustod Philo- borttagen; nästa sida börjar Philosophiæ.",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p028_pdf015_S",
+      "before": "26\n",
+      "after": "",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p028_pdf015_S",
+      "before": "fuis",
+      "after": "suis",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "before": "jubens al.\nterum",
+      "after": "jubens al-\nterum",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p012_pdf007_L",
+      "before": "alio mo.\ndo",
+      "after": "alio mo-\ndo",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p016_pdf009_L",
+      "before": "non tantum.\nmodo",
+      "after": "non tantum-\nmodo",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p018_pdf010_L",
+      "before": "sem.\nper",
+      "after": "sem-\nper",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p018_pdf010_L",
+      "before": "rele.\ngamus",
+      "after": "rele-\ngamus",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p021_pdf011_R",
+      "before": "funt non",
+      "after": "sunt non",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p022_pdf012_L",
+      "before": "antiquio.\nres",
+      "after": "antiquio-\nres",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p024_pdf013_L",
+      "before": "commu\nnis",
+      "after": "commu-\nnis",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p024_pdf013_L",
+      "before": "in¬\nfint",
+      "after": "in-\nsint",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p024_pdf013_L",
+      "before": "Pos.\nsibile",
+      "after": "Pos-\nsibile",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    },
+    {
+      "page": "p024_pdf013_L",
+      "before": "atqve de\nterminata",
+      "after": "atqve de-\nterminata",
+      "count": 1,
+      "reason": "Bildkontrollerad OCR-rättelse",
+      "status": "bildkontrollerad"
+    }
+  ],
+  "input_manifest": [
+    {
+      "path": "01_source/pages_split/p001_pdf001_S.jpg",
+      "bytes": 469083,
+      "sha256": "ff554cca18ce248c4db3cd1019aa5351a36f0a16a7e34c81b9384c7db95cb79e"
+    },
+    {
+      "path": "01_source/pages_split/p002_pdf002_L.jpg",
+      "bytes": 444866,
+      "sha256": "291deb4c4d025af79f115f0553c74d0559c7a065090ce295a226822498dc836f"
+    },
+    {
+      "path": "01_source/pages_split/p003_pdf002_R.jpg",
+      "bytes": 573663,
+      "sha256": "4edcfce5d07d9a50a69dc0790ec9603f94d144b4a8c3a6ced7d375ce8a9dbfd3"
+    },
+    {
+      "path": "01_source/pages_split/p004_pdf003_L.jpg",
+      "bytes": 583266,
+      "sha256": "34980f059e00fb4d611f93b4bb23548326f6974f37e191df35e4f1e61477896a"
+    },
+    {
+      "path": "01_source/pages_split/p005_pdf003_R.jpg",
+      "bytes": 581505,
+      "sha256": "85d36c1a23585dfcdc4ebd2e4d2f12e0e991b112c7bd4b441597956ee6a7c935"
+    },
+    {
+      "path": "01_source/pages_split/p006_pdf004_L.jpg",
+      "bytes": 550179,
+      "sha256": "91fb0f801294d0ce180e425ee442456bb8271ebcbf3404ba540885307365c82e"
+    },
+    {
+      "path": "01_source/pages_split/p007_pdf004_R.jpg",
+      "bytes": 555334,
+      "sha256": "357a77375e133d20fb2bdbafbaa9fd0fc36b92b46e9dd2b9f531754f50b0af5b"
+    },
+    {
+      "path": "01_source/pages_split/p008_pdf005_L.jpg",
+      "bytes": 567248,
+      "sha256": "481a00fda989e83914b385dbc2fe5da8112c7d880a53b5d53a22e2085ead6ca1"
+    },
+    {
+      "path": "01_source/pages_split/p009_pdf005_R.jpg",
+      "bytes": 573991,
+      "sha256": "d48164bae09bfed354904682774516a84cc934efd5c72a0647c2200a701d2d3a"
+    },
+    {
+      "path": "01_source/pages_split/p010_pdf006_L.jpg",
+      "bytes": 557950,
+      "sha256": "8b4addc63de38a4b60ece8c5a7a594a67d3b4134cf0251c01b401cfb8c03909c"
+    },
+    {
+      "path": "01_source/pages_split/p011_pdf006_R.jpg",
+      "bytes": 564797,
+      "sha256": "45ea9717bb31e93fc89b26d162063631604ff8fc98c979ac00921ee0503a0838"
+    },
+    {
+      "path": "01_source/pages_split/p012_pdf007_L.jpg",
+      "bytes": 578111,
+      "sha256": "f6f3df854eb271c3ca1455a3003b40b575d7c32df3160ec802c7aeaad38f8c7f"
+    },
+    {
+      "path": "01_source/pages_split/p013_pdf007_R.jpg",
+      "bytes": 582740,
+      "sha256": "7b051585836501787a11345cf5ba4d41ae8eeabdceae86f1bef4e36c07efe074"
+    },
+    {
+      "path": "01_source/pages_split/p014_pdf008_L.jpg",
+      "bytes": 562088,
+      "sha256": "e1fa6b6f646b935015dd41c402313b07b813c8dec26e66473e4c2f1c58d7c3e9"
+    },
+    {
+      "path": "01_source/pages_split/p015_pdf008_R.jpg",
+      "bytes": 552657,
+      "sha256": "2cb9a5f01758eaeec46f5c4566ce9d1ee2c390bd84eb233b4e03f5204bde3c09"
+    },
+    {
+      "path": "01_source/pages_split/p016_pdf009_L.jpg",
+      "bytes": 572055,
+      "sha256": "1796b3cff39c960b5ad95c7bb78b962105c129bc1588247fc7e6a73fdc0eb589"
+    },
+    {
+      "path": "01_source/pages_split/p017_pdf009_R.jpg",
+      "bytes": 573202,
+      "sha256": "aa4596e4f00558f7b8759a30104c7f04d7244aeb531acd04521a2a9bf699fcea"
+    },
+    {
+      "path": "01_source/pages_split/p018_pdf010_L.jpg",
+      "bytes": 543658,
+      "sha256": "c6816f96da61f9232b2c51ab0ccffaf3b28396468115521b279cf264e0c1feba"
+    },
+    {
+      "path": "01_source/pages_split/p019_pdf010_R.jpg",
+      "bytes": 523830,
+      "sha256": "9f10cdb1b1d3ecf21e45b42ca869a1ac3be802b7fd5ba205d4895f081d1a29ee"
+    },
+    {
+      "path": "01_source/pages_split/p020_pdf011_L.jpg",
+      "bytes": 540020,
+      "sha256": "0d85faa45dc975e3df6124b0ea6db6718c85be89ac33289cbed421b7c1a5d81e"
+    },
+    {
+      "path": "01_source/pages_split/p021_pdf011_R.jpg",
+      "bytes": 528736,
+      "sha256": "7fe55e27b6c0df6196278e1d632f7797da6befd1dea751b194e6bf3ab4e09542"
+    },
+    {
+      "path": "01_source/pages_split/p022_pdf012_L.jpg",
+      "bytes": 524883,
+      "sha256": "97b2d633c74b4636a4306674db5fa83a6a24c9c7981b4721410931b68363b92c"
+    },
+    {
+      "path": "01_source/pages_split/p023_pdf012_R.jpg",
+      "bytes": 510945,
+      "sha256": "7020a7cf0559691b868e292dd1e64933d5a3ade752905c1cf51ac85f4d920d5c"
+    },
+    {
+      "path": "01_source/pages_split/p024_pdf013_L.jpg",
+      "bytes": 551414,
+      "sha256": "c4ff3571d0a486f001c514d537bf5c1647ff2d2e7ea46baaa4504766e00ef93d"
+    },
+    {
+      "path": "01_source/pages_split/p025_pdf013_R.jpg",
+      "bytes": 529051,
+      "sha256": "76da6abdb90687f5ecc2fee70df25e1bd31d5640e1812f538dbaa9deb0ca6d52"
+    },
+    {
+      "path": "01_source/pages_split/p026_pdf014_L.jpg",
+      "bytes": 567359,
+      "sha256": "72514b47b6745e184b5b062b919f5b7676dcda56f72714e3f2c73da8dd3a9842"
+    },
+    {
+      "path": "01_source/pages_split/p027_pdf014_R.jpg",
+      "bytes": 579118,
+      "sha256": "d230b7bb74906d23397f002d3efcc48b00c428b2bddb04226f887cff0503f524"
+    },
+    {
+      "path": "01_source/pages_split/p028_pdf015_S.jpg",
+      "bytes": 516764,
+      "sha256": "3b14152413a7be78314ad67dcb2062bbe58092f7d36d4847a19623362fadcbfb"
+    },
+    {
+      "path": "02_transcript/dual_ocr/catmus/p001_pdf001_S.txt",
+      "bytes": 394,
+      "sha256": "cd2ca2f43ee0d6f1c767f95293dd26632e9111e9dfb18bb74065ac57ec867861"
+    },
+    {
+      "path": "02_transcript/dual_ocr/catmus/p002_pdf002_L.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "02_transcript/dual_ocr/catmus/p003_pdf002_R.txt",
+      "bytes": 907,
+      "sha256": "36966858d0a03e88056c808838f86dd54c7995c38f96bf852fbe72f55baae19b"
+    },
+    {
+      "path": "02_transcript/dual_ocr/catmus/p004_pdf003_L.txt",
+      "bytes": 1393,
+      "sha256": "2f05e2fed8956d6d68dead2540665ac5353fbef36e7d81dca9e9c8f290c42c5e"
+    },
+    {
+      "path": "02_transcript/dual_ocr/catmus/p005_pdf003_R.txt",
+      "bytes": 1462,
+      "sha256": "12324ebca5e1f298908bad40d5cb50b928699891b201d6ec20b4968b082d7b26"
+    },
+    {
+      "path": "02_transcript/dual_ocr/catmus/p006_pdf004_L.txt",
+      "bytes": 1333,
+      "sha256": "9f6cee4a10131e266c71d2fe8cc585a9858ca5464725c9c13b507123bf6e0c17"
+    },
+    {
+      "path": "02_transcript/dual_ocr/catmus/p007_pdf004_R.txt",
+      "bytes": 1462,
+      "sha256": "172ed81e90c16ad4d30ebd9084eccb4c3c7405eb43529dadcf5b480a69a56193"
+    },
+    {
+      "path": "02_transcript/dual_ocr/catmus/p008_pdf005_L.txt",
+      "bytes": 1252,
+      "sha256": "4e8eab1e5d2876466a44fc88afaace16b5c4eebfc670b4cd5689631178de4bb4"
+    },
+    {
+      "path": "02_transcript/dual_ocr/catmus/p009_pdf005_R.txt",
+      "bytes": 1420,
+      "sha256": "ee8e94f1d39c2365ad54e74ebef9314eebf102f77e44b3597fbbde7623eefbc5"
+    },
+    {
+      "path": "02_transcript/dual_ocr/catmus/p010_pdf006_L.txt",
+      "bytes": 1290,
+      "sha256": "84173e2a0f8e30c55864facf3bac187dd12fa7516d15da09441dbb158fb3babe"
+    },
+    {
+      "path": "02_transcript/dual_ocr/catmus/p011_pdf006_R.txt",
+      "bytes": 1451,
+      "sha256": "5ea5d84e1ebd238d467015dd740baa6e5163ac152bdbcdc528d5f98a50574f23"
+    },
+    {
+      "path": "02_transcript/dual_ocr/catmus/p012_pdf007_L.txt",
+      "bytes": 1379,
+      "sha256": "bbde3316624656bf3cdbeb2731f8075c169e887ee4f5d9531d2af26d59bae5e2"
+    },
+    {
+      "path": "02_transcript/dual_ocr/catmus/p013_pdf007_R.txt",
+      "bytes": 1442,
+      "sha256": "9f4f13051a05d29307f61804cb6de6e12ceb4275d6067c1a5d27d084ad96eb48"
+    },
+    {
+      "path": "02_transcript/dual_ocr/catmus/p014_pdf008_L.txt",
+      "bytes": 1348,
+      "sha256": "0c10b35b5c82225dbda5036a1241f0c21d9412a4137e0a5850f961c971290ea3"
+    },
+    {
+      "path": "02_transcript/dual_ocr/catmus/p015_pdf008_R.txt",
+      "bytes": 1369,
+      "sha256": "db2fc8bb407e0b95e4dfa0886f5ac42a5e4f2124cc838d05638ebded6654dbf1"
+    },
+    {
+      "path": "02_transcript/dual_ocr/catmus/p016_pdf009_L.txt",
+      "bytes": 1314,
+      "sha256": "ccbeccd03331b5dbb3e41c095be0e28bd20302838c70dbf238d2921a7768ecd7"
+    },
+    {
+      "path": "02_transcript/dual_ocr/catmus/p017_pdf009_R.txt",
+      "bytes": 1462,
+      "sha256": "d032c92b72268e6cc93d5b0f428d758d383ccc383a624c6f90d8f1fb8d52c7ab"
+    },
+    {
+      "path": "02_transcript/dual_ocr/catmus/p018_pdf010_L.txt",
+      "bytes": 1418,
+      "sha256": "6f54947a056977dd39ac9c05d53fa33251991ab96a164f1a6a422e19e68e5c74"
+    },
+    {
+      "path": "02_transcript/dual_ocr/catmus/p019_pdf010_R.txt",
+      "bytes": 1478,
+      "sha256": "5e6aa98fb74cf4b8776d0a76a148d847e31251203c0c0183d364294536358862"
+    },
+    {
+      "path": "02_transcript/dual_ocr/catmus/p020_pdf011_L.txt",
+      "bytes": 1300,
+      "sha256": "4d02eb64bdd955c7d1c4990b3dd727b443c8347f778652bc28f2dc0173707cd7"
+    },
+    {
+      "path": "02_transcript/dual_ocr/catmus/p021_pdf011_R.txt",
+      "bytes": 1300,
+      "sha256": "4d45e3747140b30ba674a3ff78a04d24e043a1fde0830091b6fe6963b2232134"
+    },
+    {
+      "path": "02_transcript/dual_ocr/catmus/p022_pdf012_L.txt",
+      "bytes": 1192,
+      "sha256": "0cce3faea70450a693957068fc0af18f4efd901a8ac23334bdc598ef3d809b87"
+    },
+    {
+      "path": "02_transcript/dual_ocr/catmus/p023_pdf012_R.txt",
+      "bytes": 1436,
+      "sha256": "eadf3490f12a7b115e4b9e056d6af8f591ad5b5562f22b41f7f58450234d10bb"
+    },
+    {
+      "path": "02_transcript/dual_ocr/catmus/p024_pdf013_L.txt",
+      "bytes": 1385,
+      "sha256": "6c1d85b1d66b818b2de8f87516c9837b49783e2b8630a13509b5bec474db284c"
+    },
+    {
+      "path": "02_transcript/dual_ocr/catmus/p025_pdf013_R.txt",
+      "bytes": 1399,
+      "sha256": "53c109b17b705c892dc91c5fa2a39e68cd1a440f34434999a4739c30545fdc3e"
+    },
+    {
+      "path": "02_transcript/dual_ocr/catmus/p026_pdf014_L.txt",
+      "bytes": 1219,
+      "sha256": "6ea3dad22e463ae08b845f30f63f46be2272774935093bf292196b4e9666b569"
+    },
+    {
+      "path": "02_transcript/dual_ocr/catmus/p027_pdf014_R.txt",
+      "bytes": 1358,
+      "sha256": "c6931b4d3cd624b9ba7514e92240c1ee3efb8c658b7bf0a4c2ac857e8e9d5e2c"
+    },
+    {
+      "path": "02_transcript/dual_ocr/catmus/p028_pdf015_S.txt",
+      "bytes": 298,
+      "sha256": "188f76738e2c3fdc22b51db63e51f8e1b51e0c7d46602cca8a7652547c6e2574"
+    },
+    {
+      "path": "02_transcript/dual_ocr/ppocrv6/p001_pdf001_S.txt",
+      "bytes": 410,
+      "sha256": "ef4e7bf67326a6df2aab1addab6f732773e816077093f9fac6a86240ba0aae9c"
+    },
+    {
+      "path": "02_transcript/dual_ocr/ppocrv6/p002_pdf002_L.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "02_transcript/dual_ocr/ppocrv6/p003_pdf002_R.txt",
+      "bytes": 902,
+      "sha256": "79be6ffa2da099868e26285dfb3906da394f96bf01977efed89ec4bd0bfee1ef"
+    },
+    {
+      "path": "02_transcript/dual_ocr/ppocrv6/p004_pdf003_L.txt",
+      "bytes": 1396,
+      "sha256": "0a80bd67ba3a2ec9f05ed4bdd80d9f68f60ea6139c97e2f1d706b7b9571df7c3"
+    },
+    {
+      "path": "02_transcript/dual_ocr/ppocrv6/p005_pdf003_R.txt",
+      "bytes": 1446,
+      "sha256": "c5fb07ae28ccc190eef3a7e2e698d263c3fb8d4b1bd7dc85291646267ac82492"
+    },
+    {
+      "path": "02_transcript/dual_ocr/ppocrv6/p006_pdf004_L.txt",
+      "bytes": 1353,
+      "sha256": "1d2aed47bc439977b2cd4f55eb4b9a606f49345e3eeabe677d5b130b5bb3635e"
+    },
+    {
+      "path": "02_transcript/dual_ocr/ppocrv6/p007_pdf004_R.txt",
+      "bytes": 1481,
+      "sha256": "e66633ae5c70d015e72bd5d673a72a7280292a3624bc75f6d3f5b8b7c03c33e7"
+    },
+    {
+      "path": "02_transcript/dual_ocr/ppocrv6/p008_pdf005_L.txt",
+      "bytes": 1252,
+      "sha256": "e23c797ca4635cac4385a5875b96989450738ddfd779b68a8b154ab0d4547096"
+    },
+    {
+      "path": "02_transcript/dual_ocr/ppocrv6/p009_pdf005_R.txt",
+      "bytes": 1422,
+      "sha256": "7db571910ca90b4ecd1b58471a873bbbdb6aaee479195f19563f81d4fb5e6012"
+    },
+    {
+      "path": "02_transcript/dual_ocr/ppocrv6/p010_pdf006_L.txt",
+      "bytes": 1318,
+      "sha256": "ac6f4607c0ca66609f31c4fa0bc7250f4f5705ab248503b2f9182387368bc137"
+    },
+    {
+      "path": "02_transcript/dual_ocr/ppocrv6/p011_pdf006_R.txt",
+      "bytes": 1458,
+      "sha256": "013d853f3ce9efcd3a3070db9105d90bdb284fd22c70d8bb0a408463dc3a9532"
+    },
+    {
+      "path": "02_transcript/dual_ocr/ppocrv6/p012_pdf007_L.txt",
+      "bytes": 1392,
+      "sha256": "f7b589e1a6325f4fe621c9ac06efb1e42b7f7f1c470878f85d9d68fa4e264721"
+    },
+    {
+      "path": "02_transcript/dual_ocr/ppocrv6/p013_pdf007_R.txt",
+      "bytes": 1445,
+      "sha256": "6877268f402262bd3e76f084f9711a22141ed50fbc37f526ec7e64c545352aa8"
+    },
+    {
+      "path": "02_transcript/dual_ocr/ppocrv6/p014_pdf008_L.txt",
+      "bytes": 1352,
+      "sha256": "572eaebf21fab17c3fbf38ae381404782ac6860eedaef01f6d3fb52622ac662e"
+    },
+    {
+      "path": "02_transcript/dual_ocr/ppocrv6/p015_pdf008_R.txt",
+      "bytes": 1375,
+      "sha256": "796bb58b99eddfde191027c145786a3d67f38ae0f6f66209b32b27e869ab8621"
+    },
+    {
+      "path": "02_transcript/dual_ocr/ppocrv6/p016_pdf009_L.txt",
+      "bytes": 1329,
+      "sha256": "844b58e52432e0a1187223ea2b8a2070cefd6f0385f691b27fa9bf1762ccba95"
+    },
+    {
+      "path": "02_transcript/dual_ocr/ppocrv6/p017_pdf009_R.txt",
+      "bytes": 1465,
+      "sha256": "50dfaf67aa995be6647a9a6228cabd4fb0110250e43f0e737ae225b59a2e94fb"
+    },
+    {
+      "path": "02_transcript/dual_ocr/ppocrv6/p018_pdf010_L.txt",
+      "bytes": 1414,
+      "sha256": "51f795c041a2360fad1d4730ae0a104aa430dca50328f4a0318179e322a2e0c3"
+    },
+    {
+      "path": "02_transcript/dual_ocr/ppocrv6/p019_pdf010_R.txt",
+      "bytes": 1491,
+      "sha256": "40689481e385c46f84d4faf94de9bfd5d8c3d46fe44205c7fa08c3666778959c"
+    },
+    {
+      "path": "02_transcript/dual_ocr/ppocrv6/p020_pdf011_L.txt",
+      "bytes": 1331,
+      "sha256": "233dc5453d71c6aa45ef10f76ca06590b9f27cd691a4695f0d2f2ff61a93ef1d"
+    },
+    {
+      "path": "02_transcript/dual_ocr/ppocrv6/p021_pdf011_R.txt",
+      "bytes": 1329,
+      "sha256": "f8f2fea07d632f08de590968c292ac91bd92a111e23ad7585875eb5ce7586898"
+    },
+    {
+      "path": "02_transcript/dual_ocr/ppocrv6/p022_pdf012_L.txt",
+      "bytes": 1200,
+      "sha256": "150b76f1d48053441a5b480d86641d06a95f15ff4d4a4c933310280b00c38f50"
+    },
+    {
+      "path": "02_transcript/dual_ocr/ppocrv6/p023_pdf012_R.txt",
+      "bytes": 1456,
+      "sha256": "39dbb64a768f62ded7d9e9c7abb147d664b19c7327eafad24b031b68316801ce"
+    },
+    {
+      "path": "02_transcript/dual_ocr/ppocrv6/p024_pdf013_L.txt",
+      "bytes": 1406,
+      "sha256": "6b01ac42a089cc21fb427a531130fe18c9f43842397136fc5f413e256576a40c"
+    },
+    {
+      "path": "02_transcript/dual_ocr/ppocrv6/p025_pdf013_R.txt",
+      "bytes": 1424,
+      "sha256": "0e5d0175ef386b84d9493b57a13ecb680e90e4ccf32d92e1deeb3e57e7253ef4"
+    },
+    {
+      "path": "02_transcript/dual_ocr/ppocrv6/p026_pdf014_L.txt",
+      "bytes": 1233,
+      "sha256": "ee31009c482f918e2858c79eceb096f0f72362455b7808d40f32e31aebc94aa8"
+    },
+    {
+      "path": "02_transcript/dual_ocr/ppocrv6/p027_pdf014_R.txt",
+      "bytes": 1363,
+      "sha256": "b973eaefd27aad0742bdac2526bca248a8b23674411e85b58f5a787842c17b2d"
+    },
+    {
+      "path": "02_transcript/dual_ocr/ppocrv6/p028_pdf015_S.txt",
+      "bytes": 297,
+      "sha256": "8fae229cca8b55abf38ec271e495c3b8799d9bb3cd89ebf26e7de05a071d9766"
+    }
+  ],
+  "artifacts": {
+    "wallenius_brief.md": {
+      "bytes": 21954,
+      "sha256": "fc7d930e573d18946abaea0c3943348d97fcf1cfef2cd912b6f21a0708d04b8f"
+    },
+    "wallenius_source.txt": {
+      "bytes": 36190,
+      "sha256": "49d28b1234ccac692a9fe690c299a8e077656ecda9a408a1e6489d279ca26748"
+    },
+    "wallenius_source_changes.json": {
+      "bytes": 57311,
+      "sha256": "18fcbb5c3cc0537c75320dc728967f11d5fe9083ce533a6d63465bb82fa8e0dd"
+    }
+  },
+  "final_source_file": "Wallenius_1737_arbetsbas_v0.1.txt",
+  "final_source_sha256": "49d28b1234ccac692a9fe690c299a8e077656ecda9a408a1e6489d279ca26748",
+  "final_guide_file": "Wallenius_1737_Oversattningsunderlag_v0.1.docx",
+  "gemma_input_file": "Wallenius_1737_Gemma_underlag_v0.1.md"
+}

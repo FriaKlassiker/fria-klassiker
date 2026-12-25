@@ -1,0 +1,877 @@
+{
+  "work_id": "16_Unonius_Sacklinius_1666_De_cognitione_Dei_naturali",
+  "pages_total": 12,
+  "pages_visually_checked": 12,
+  "resolved_uncertainties": [
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "examini sistie",
+      "catmus": "examiui sistit",
+      "resolved_reading": "examini sistit",
+      "basis": "Faksimilkontroll (p001_mid.jpg): kursivt 'examini sistit.'",
+      "impact": "Rättar verbformen 'sistit' (framlägger) på titelbladet."
+    },
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "s r mus",
+      "catmus": "sae ra mtis",
+      "resolved_reading": "Sæ. Ræ. Mtis.",
+      "basis": "Faksimilkontroll (p001_mid.jpg): upphöjda förkortningar 'Sæ. Ræ. Mtis.' (Sacræ Regiæ Majestatis).",
+      "impact": "Fastställer respondentens stipendiattitel (Kungl. Maj:ts stipendiat / Alumnus)."
+    },
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "3 martr",
+      "catmus": "y a",
+      "resolved_reading": "3 Martij [handskriven ändring i marginalen]",
+      "basis": "Faksimilkontroll (p001_mid.jpg): samtida handskrift '3 Martij' till höger om tryckt 'ad diem 21. Febr. horis'.",
+      "impact": "Skiljer tryckt disputationsdatum (21 febr. 1666) från handskriven ändring (3 mars)."
+    },
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "upsalie",
+      "catmus": "upsaliae",
+      "resolved_reading": "UPSALIÆ",
+      "basis": "Faksimilkontroll (p001_bot.jpg): tydlig æ-ligatur i 'UPSALIÆ,'.",
+      "impact": "Korrekt latinsk tryckort."
+    },
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "henricus",
+      "catmus": "herricus",
+      "resolved_reading": "HENRICUS",
+      "basis": "Faksimilkontroll (p001_bot.jpg): 'Excudit HENRICUS CURIO'.",
+      "impact": "Korrekt boktryckarnamn."
+    },
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "academix",
+      "catmus": "ac ademix",
+      "resolved_reading": "Academiæ",
+      "basis": "Faksimilkontroll (p001_bot.jpg): tydlig æ-ligatur i 'Academiæ'.",
+      "impact": "Korrekt böjningsform i impressum."
+    },
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "mons sesil",
+      "catmus": "mon ca",
+      "resolved_reading": "Monsr: [OSÄKER: U-P01-MS2]",
+      "basis": "Faksimilkontroll (p001_bot.jpg): handskriven ägaranteckning i nedre högra marginalen, ej del av tryckt text; efternamn delvis avskuret/svårläst.",
+      "impact": "Avlägsnas ur tryckt löptext och markeras som öppen handskriftsfråga."
+    },
+    {
+      "page_id": "p003_pdf003_S",
+      "pp_ocr": "fuperat",
+      "catmus": "superat",
+      "resolved_reading": "superat",
+      "basis": "Faksimilkontroll (p003_suaretz.jpg): långt s 'ſuperat'.",
+      "impact": "Normaliserar långt s i Suarez-citatet ('överträffar alla övriga')."
+    },
+    {
+      "page_id": "p003_pdf003_S",
+      "pp_ocr": "sociniani",
+      "catmus": "sociniant",
+      "resolved_reading": "Sociniani",
+      "basis": "Faksimilkontroll (p003_pdf003_S.jpg): 'Sed etiam moderni Sociniani'.",
+      "impact": "Korrekt namn på de polemiska motståndarna (socinianerna)."
+    },
+    {
+      "page_id": "p004_pdf004_S",
+      "pp_ocr": "causalitatem",
+      "catmus": "cautalitatem",
+      "resolved_reading": "causalitatem",
+      "basis": "Faksimilkontroll (p004_top.jpg): 'cau-ſalitatem'.",
+      "impact": "Central filosofisk term i ändamålsargumentet (Arg. II)."
+    },
+    {
+      "page_id": "p004_pdf004_S",
+      "pp_ocr": "determiner",
+      "catmus": "determinet",
+      "resolved_reading": "determinet",
+      "basis": "Faksimilkontroll (p004_top.jpg): tydligt 'determinet' (konjunktiv parallellt med 'sit').",
+      "impact": "Bevarar konjunktivformen ('som utgör måttet för vår yttersta längtan och bestämmer den')."
+    },
+    {
+      "page_id": "p004_pdf004_S",
+      "pp_ocr": "iii arg",
+      "catmus": "iiiarg",
+      "resolved_reading": "III Arg.",
+      "basis": "Faksimilkontroll (p004_top.jpg): 'III Arg.' med mellanrum.",
+      "impact": "Tydlig avsnittsnumrering för tredje gudsbeviset."
+    },
+    {
+      "page_id": "p004_pdf004_S",
+      "pp_ocr": "cae1o",
+      "catmus": "caelo",
+      "resolved_reading": "cælo",
+      "basis": "Faksimilkontroll (p004_mid.jpg): 'lib. 1. de cæ-lo.'",
+      "impact": "Rättar siffra '1' till 'l' i Aristoteles-referensen (De cælo)."
+    },
+    {
+      "page_id": "p004_pdf004_S",
+      "pp_ocr": "qua",
+      "catmus": "quae",
+      "resolved_reading": "Quæ",
+      "basis": "Faksimilkontroll (p004_mid.jpg): kursivt 'Quæ enim gens'.",
+      "impact": "Korrekt frågepronomen i Cicero-citatet."
+    },
+    {
+      "page_id": "p004_pdf004_S",
+      "pp_ocr": "deorum",
+      "catmus": "deoruns",
+      "resolved_reading": "Deorum",
+      "basis": "Faksimilkontroll (p004_mid.jpg): 'anticipationem quandam Deorum.'",
+      "impact": "Korrekt genitiv plural i Cicero-citatet."
+    },
+    {
+      "page_id": "p004_pdf004_S",
+      "pp_ocr": "conscientiae",
+      "catmus": "conscientia",
+      "resolved_reading": "conscientiæ",
+      "basis": "Faksimilkontroll (p004_mid.jpg): kursivt 'Vis est conscientiæ'.",
+      "impact": "Korrekt genitiv i Cicero-citatet (Pro Milone): 'samvetets makt'."
+    },
+    {
+      "page_id": "p005_pdf005_S",
+      "pp_ocr": "queque afserit",
+      "catmus": "quoque asserit",
+      "resolved_reading": "quoque asserit",
+      "basis": "Faksimilkontroll (p005_pdf005_S.jpg): 'quoque aſſerit'.",
+      "impact": "Korrekt adverb och verb i Cicero-referensen."
+    },
+    {
+      "page_id": "p005_pdf005_S",
+      "pp_ocr": "haeret",
+      "catmus": "haetet",
+      "resolved_reading": "Hæret.",
+      "basis": "Faksimilkontroll (p005_greek.jpg): 'Iren. lib. 2. contra Hæret. cap. 9.'",
+      "impact": "Korrekt förkortning för Irenaeus Adversus Hæreses."
+    },
+    {
+      "page_id": "p005_pdf005_S",
+      "pp_ocr": "oca",
+      "catmus": "uocat o",
+      "resolved_reading": "vocat τὸ γνωστὸν τοῦ Θεοῦ",
+      "basis": "Faksimilkontroll (p005_greek.jpg): tydligt grekiskt Paulus-citat (Rom. 1:19) med 1600-talsligaturer (stigma och ou-ligatur).",
+      "impact": "Återställer hela det bärande grekiska nyckeluttrycket i Arg. VII."
+    },
+    {
+      "page_id": "p005_pdf005_S",
+      "pp_ocr": "uti",
+      "catmus": "utr",
+      "resolved_reading": "uti",
+      "basis": "Faksimilkontroll (p005_greek.jpg): 'Si ergo, uti ex Apost. liquet'.",
+      "impact": "Korrekt konjunktion."
+    },
+    {
+      "page_id": "p005_pdf005_S",
+      "pp_ocr": "utique",
+      "catmus": "urique",
+      "resolved_reading": "utique",
+      "basis": "Faksimilkontroll (p005_greek.jpg): 'utique etiam'.",
+      "impact": "Korrekt förstärkande adverb i slutsatsen."
+    },
+    {
+      "page_id": "p005_pdf005_S",
+      "pp_ocr": "cam",
+      "catmus": "eam",
+      "resolved_reading": "eam",
+      "basis": "Faksimilkontroll (p005_pdf005_S.jpg): 'notandum est, eam talem esse debere'.",
+      "impact": "Korrekt pronomen syftande på 'definitionem perfectam'."
+    },
+    {
+      "page_id": "p005_pdf005_S",
+      "pp_ocr": "porest",
+      "catmus": "potest",
+      "resolved_reading": "potest",
+      "basis": "Faksimilkontroll (p005_pdf005_S.jpg): 'non poteſt dari'.",
+      "impact": "Korrekt modalverb i Thesis II."
+    },
+    {
+      "page_id": "p005_pdf005_S",
+      "pp_ocr": "adaequatus",
+      "catmus": "adae quatus",
+      "resolved_reading": "adæquatus",
+      "basis": "Faksimilkontroll (p005_pdf005_S.jpg): 'conceptus directus & adæquatus'.",
+      "impact": "Korrekt filosofisk fackterm i ett ord."
+    },
+    {
+      "page_id": "p005_pdf005_S",
+      "pp_ocr": "deus",
+      "catmus": "oeus",
+      "resolved_reading": "Deus",
+      "basis": "Faksimilkontroll (p005_pdf005_S.jpg): 'I. Quia Deus nec Genus'.",
+      "impact": "Korrekt subjekt."
+    },
+    {
+      "page_id": "p005_pdf005_S",
+      "pp_ocr": "genus",
+      "catmus": "genui",
+      "resolved_reading": "Genus",
+      "basis": "Faksimilkontroll (p005_bot.jpg): 'si Deus Genus & Differentiam haberet'.",
+      "impact": "Korrekt logisk fackterm."
+    },
+    {
+      "page_id": "p005_pdf005_S",
+      "pp_ocr": "perfectiombis",
+      "catmus": "perfectiomb s",
+      "resolved_reading": "perfectionibus",
+      "basis": "Faksimilkontroll (p005_bot.jpg): svagt infärgat 'u' och tätt 'ni' i 'perfectionibus'.",
+      "impact": "Rättar böjningsformen i argumentet om begränsade fullkomligheter."
+    },
+    {
+      "page_id": "p006_pdf006_S",
+      "pp_ocr": "desiniri",
+      "catmus": "desiniti",
+      "resolved_reading": "definiri [trycket: desiniti]",
+      "basis": "Faksimilkontroll (p006_top.jpg): originaltrycket har tryckfelet 'deſiniti.', kontextuellt otvetydigt 'definiri'.",
+      "impact": "Återställer rätt verb i slutsatsen av Thesis II."
+    },
+    {
+      "page_id": "p006_pdf006_S",
+      "pp_ocr": "potest",
+      "catmus": "posest",
+      "resolved_reading": "potest",
+      "basis": "Faksimilkontroll (p006_pdf006_S.jpg): 'videri po-teſt'.",
+      "impact": "Korrekt modalverb."
+    },
+    {
+      "page_id": "p006_pdf006_S",
+      "pp_ocr": "sabricari",
+      "catmus": "fabricari",
+      "resolved_reading": "fabricari",
+      "basis": "Faksimilkontroll (p006_pdf006_S.jpg): kursivt 'fabricari' i Meisner-citatet.",
+      "impact": "Rättar f/ſ-förväxling ('bilda ett gemensamt förnuftsbegrepp')."
+    },
+    {
+      "page_id": "p006_pdf006_S",
+      "pp_ocr": "deo",
+      "catmus": "des",
+      "resolved_reading": "Deo",
+      "basis": "Faksimilkontroll (p006_pdf006_S.jpg): 'Deo simul & angelis competentem'.",
+      "impact": "Korrekt dativform av 'Deus'."
+    },
+    {
+      "page_id": "p006_pdf006_S",
+      "pp_ocr": "angelica",
+      "catmus": "angelita",
+      "resolved_reading": "angelica",
+      "basis": "Faksimilkontroll (p006_pdf006_S.jpg): 'naturam divinam ab angelica dif-ferre'.",
+      "impact": "Korrekt adjektiv i kontrasten mellan gudomlig och änglalik natur."
+    },
+    {
+      "page_id": "p006_pdf006_S",
+      "pp_ocr": "potentia",
+      "catmus": "potentiz",
+      "resolved_reading": "potentia",
+      "basis": "Faksimilkontroll (p006_pdf006_S.jpg): 'cui potentia passiva minimè competit'.",
+      "impact": "Korrekt fackterm (potentia passiva)."
+    },
+    {
+      "page_id": "p006_pdf006_S",
+      "pp_ocr": "ipfi",
+      "catmus": "ipsi",
+      "resolved_reading": "ipsi",
+      "basis": "Faksimilkontroll (p006_pdf006_S.jpg): 'Rationi ipſi repugnat'.",
+      "impact": "Normaliserar långt s."
+    },
+    {
+      "page_id": "p006_pdf006_S",
+      "pp_ocr": "sit absolute",
+      "catmus": "fit ablolute",
+      "resolved_reading": "sit absolutè",
+      "basis": "Faksimilkontroll (p006_bot.jpg): 'quod non ſit abſolutè perfectum'.",
+      "impact": "Rättar f/ſ-förväxling i konjunktiv ('som inte vore absolut fullkomligt')."
+    },
+    {
+      "page_id": "p006_pdf006_S",
+      "pp_ocr": "compositio",
+      "catmus": "compofitio",
+      "resolved_reading": "compositio",
+      "basis": "Faksimilkontroll (p006_bot.jpg): 'compoſitio'.",
+      "impact": "Normaliserar långt s i nyckelterm."
+    },
+    {
+      "page_id": "p006_pdf006_S",
+      "pp_ocr": "muratio u",
+      "catmus": "muranio iu",
+      "resolved_reading": "mutatio [OSÄKER: U-P06-MURATIO]; kustod 'IV.' borttagen",
+      "basis": "Faksimilkontroll (p006_bot.jpg): skadad typ/tryckfel 'muratio.' för 'mutatio', följt av kustoden 'IV.' nedtill till höger.",
+      "impact": "Återställer filosofisk term ('förändring') och rensar kustoden."
+    },
+    {
+      "page_id": "p007_pdf007_S",
+      "pp_ocr": "i u lumini",
+      "catmus": "iu lumint",
+      "resolved_reading": "IV. Lumini",
+      "basis": "Faksimilkontroll (p007_pdf007_S.jpg): rubrik 'I V.' följd av 'Lumini rationis'.",
+      "impact": "Korrekt tesnumrering och rubrik för Thesis IV."
+    },
+    {
+      "page_id": "p007_pdf007_S",
+      "pp_ocr": "infinitas",
+      "catmus": "infimnitas",
+      "resolved_reading": "infinitas",
+      "basis": "Faksimilkontroll (p007_pdf007_S.jpg): 'infinitas divina'.",
+      "impact": "Korrekt nyckelterm i rubriken till Thesis IV."
+    },
+    {
+      "page_id": "p007_pdf007_S",
+      "pp_ocr": "effentiae diuinae",
+      "catmus": "essentin diuinz",
+      "resolved_reading": "essentiæ divinæ",
+      "basis": "Faksimilkontroll (p007_pdf007_S.jpg): 'eſſentiæ divinæ'.",
+      "impact": "Normaliserar långt s och bevarar genitiv."
+    },
+    {
+      "page_id": "p007_pdf007_S",
+      "pp_ocr": "ipse",
+      "catmus": "iple",
+      "resolved_reading": "ipse",
+      "basis": "Faksimilkontroll (p007_pdf007_S.jpg): 'quod nec ipſe Deus omnia poſſit'.",
+      "impact": "Korrekt pronomen i Plinius-referensen."
+    },
+    {
+      "page_id": "p007_pdf007_S",
+      "pp_ocr": "quinuera",
+      "catmus": "quin uera",
+      "resolved_reading": "quin vera",
+      "basis": "Faksimilkontroll (p007_pdf007_S.jpg): 'quin vera ſit'.",
+      "impact": "Två ord i syllogismens översatsbekräftelse."
+    },
+    {
+      "page_id": "p007_pdf007_S",
+      "pp_ocr": "ausem",
+      "catmus": "autem",
+      "resolved_reading": "autem [trycket: auſem]",
+      "basis": "Faksimilkontroll (p007_mid.jpg): originaltrycket har kursivt 'auſem', uppenbart tryckfel för 'autem'.",
+      "impact": "Återställer konjunktionen i Jacob Martini-citatet."
+    },
+    {
+      "page_id": "p007_pdf007_S",
+      "pp_ocr": "essentie",
+      "catmus": "essentiae",
+      "resolved_reading": "essentia",
+      "basis": "Faksimilkontroll (p007_mid.jpg): tydligt 'in Deo autem eſt ipſa eſſentia.' (nominativ, ej genitiv!).",
+      "impact": "Båda OCR-motorerna läste fel ändelse; nominativ krävs för tesen att Guds kraft är själva hans väsen."
+    },
+    {
+      "page_id": "p007_pdf007_S",
+      "pp_ocr": "a3 d",
+      "catmus": "a 2 de",
+      "resolved_reading": "[borttagen arksignatur 'A 3' och kustod 'De-']",
+      "basis": "Faksimilkontroll (p007_pdf007_S.jpg): arksignatur 'A 3' och kustod 'De-' nedtill.",
+      "impact": "Avlägsnas ur löptexten."
+    },
+    {
+      "page_id": "p008_pdf008_S",
+      "pp_ocr": "imperfectionem",
+      "catmus": "imperfect onem",
+      "resolved_reading": "Imperfectionem",
+      "basis": "Faksimilkontroll (p008_pdf008_S.jpg): 'propter Imperfectionem'.",
+      "impact": "Ett sammanhängande ord."
+    },
+    {
+      "page_id": "p008_pdf008_S",
+      "pp_ocr": "iplo",
+      "catmus": "ipso",
+      "resolved_reading": "ipso",
+      "basis": "Faksimilkontroll (p008_bot.jpg): 'Perfecto ex ſe ipſo'.",
+      "impact": "Normaliserar långt s."
+    },
+    {
+      "page_id": "p008_pdf008_S",
+      "pp_ocr": "aur ex superftitione",
+      "catmus": "aut ex superstitione",
+      "resolved_reading": "aut [trycket: aur] ex superstitione",
+      "basis": "Faksimilkontroll (p008_bot.jpg): trycket har 'aur' (tryckfel för 'aut') och långt s i 'ſuperſtitione'.",
+      "impact": "Korrekt disjunktion i Thesis VI."
+    },
+    {
+      "page_id": "p008_pdf008_S",
+      "pp_ocr": "intellectu",
+      "catmus": "ntellectu",
+      "resolved_reading": "intellectu",
+      "basis": "Faksimilkontroll (p008_bot.jpg): 'in-tellectu' över radbyte.",
+      "impact": "Återställer initialt 'i'."
+    },
+    {
+      "page_id": "p008_pdf008_S",
+      "pp_ocr": "unum",
+      "catmus": "uoum",
+      "resolved_reading": "unum",
+      "basis": "Faksimilkontroll (p008_bot.jpg): 'qui unum bonum'.",
+      "impact": "Korrekt räkneord om manikeiska/dualistiska kättare."
+    },
+    {
+      "page_id": "p008_pdf008_S",
+      "pp_ocr": "alterum",
+      "catmus": "ale terum",
+      "resolved_reading": "alterum",
+      "basis": "Faksimilkontroll (p008_bot.jpg): 'al-terum' över radbyte.",
+      "impact": "Sammanfogat ord utan extra 'e'."
+    },
+    {
+      "page_id": "p008_pdf008_S",
+      "pp_ocr": "ulhil",
+      "catmus": "nlhil",
+      "resolved_reading": "nihil [trycket: nlhil]",
+      "basis": "Faksimilkontroll (p008_bot.jpg): tryckfel 'nlhil' för 'nihil'.",
+      "impact": "Rättar negation ('om kättarna ... ska vi intet säga')."
+    },
+    {
+      "page_id": "p008_pdf008_S",
+      "pp_ocr": "ant",
+      "catmus": "aut",
+      "resolved_reading": "[borttagen kustod 'aut']",
+      "basis": "Faksimilkontroll (p008_bot.jpg): kustod 'aut' nedtill till höger.",
+      "impact": "Avlägsnas ur löptexten."
+    },
+    {
+      "page_id": "p009_pdf009_S",
+      "pp_ocr": "saepenumero",
+      "catmus": "sae penumero",
+      "resolved_reading": "sæpenumero",
+      "basis": "Faksimilkontroll (p009_pdf009_S.jpg): ett ord 'ſæpenumero'.",
+      "impact": "Korrekt adverb."
+    },
+    {
+      "page_id": "p009_pdf009_S",
+      "pp_ocr": "non sunt",
+      "catmus": "nonsunt",
+      "resolved_reading": "non sunt",
+      "basis": "Faksimilkontroll (p009_mid.jpg): 'tanti non ſunt'.",
+      "impact": "Två ord; bevarar negationen om treenighetsspårens otillräcklighet."
+    },
+    {
+      "page_id": "p009_pdf009_S",
+      "pp_ocr": "dec",
+      "catmus": "deo",
+      "resolved_reading": "Deo",
+      "basis": "Faksimilkontroll (p009_mid.jpg): rubrik 'Scientiam perfectissimam Ratio Deo attribuit.'",
+      "impact": "Rättar avgörande subjekt/objekt i rubriken till Thesis VII."
+    },
+    {
+      "page_id": "p009_pdf009_S",
+      "pp_ocr": "praestantislimarum",
+      "catmus": "praestantissimarum",
+      "resolved_reading": "præstantissimarum",
+      "basis": "Faksimilkontroll (p009_pdf009_S.jpg): 'præſtantiſſimarum'.",
+      "impact": "Normaliserar långt s."
+    },
+    {
+      "page_id": "p009_pdf009_S",
+      "pp_ocr": "perfectissimam",
+      "catmus": "perfectisfimam",
+      "resolved_reading": "perfectissimam",
+      "basis": "Faksimilkontroll (p009_pdf009_S.jpg): 'perfectiſ-ſimam'.",
+      "impact": "Normaliserar långt s."
+    },
+    {
+      "page_id": "p009_pdf009_S",
+      "pp_ocr": "infinitiab",
+      "catmus": "infiniti ab",
+      "resolved_reading": "infiniti ab",
+      "basis": "Faksimilkontroll (p009_pdf009_S.jpg): två ord 'infiniti ab'.",
+      "impact": "Tydlig avgränsning av prepositionen."
+    },
+    {
+      "page_id": "p009_pdf009_S",
+      "pp_ocr": "archirecto",
+      "catmus": "architecto",
+      "resolved_reading": "Architecto",
+      "basis": "Faksimilkontroll (p009_bot.jpg): 'Ut enim Architecto'.",
+      "impact": "Korrekt ord i byggmästarliknelsen."
+    },
+    {
+      "page_id": "p009_pdf009_S",
+      "pp_ocr": "notissima",
+      "catmus": "notissimae",
+      "resolved_reading": "notissimæ",
+      "basis": "Faksimilkontroll (p009_bot.jpg): tydlig æ-ligatur i 'notiſſimæ'.",
+      "impact": "Korrekt femininum plural kongruerande med 'partes'."
+    },
+    {
+      "page_id": "p009_pdf009_S",
+      "pp_ocr": "etiam",
+      "catmus": "ctiam",
+      "resolved_reading": "[borttagen kustod 'etiam']",
+      "basis": "Faksimilkontroll (p009_bot.jpg): kustod 'etiam' nedtill till höger.",
+      "impact": "Avlägsnas ur löptexten."
+    },
+    {
+      "page_id": "p010_pdf010_S",
+      "pp_ocr": "etiam",
+      "catmus": "ctiam",
+      "resolved_reading": "etiam",
+      "basis": "Faksimilkontroll (p010_pdf010_S.jpg): rad 1 'etiam Architecto Deo'.",
+      "impact": "Korrekt fortsättning av meningen från p009."
+    },
+    {
+      "page_id": "p010_pdf010_S",
+      "pp_ocr": "effe",
+      "catmus": "este",
+      "resolved_reading": "esse",
+      "basis": "Faksimilkontroll (p010_pdf010_S.jpg): 'incognitum eſſe'.",
+      "impact": "Normaliserar långt s."
+    },
+    {
+      "page_id": "p010_pdf010_S",
+      "pp_ocr": "sape",
+      "catmus": "saepe",
+      "resolved_reading": "sæpè",
+      "basis": "Faksimilkontroll (p010_top.jpg): kursivt 'ſæpè'.",
+      "impact": "Korrekt adverb i Meisner-citatet."
+    },
+    {
+      "page_id": "p010_pdf010_S",
+      "pp_ocr": "imponere",
+      "catmus": "impontre",
+      "resolved_reading": "imponere",
+      "basis": "Faksimilkontroll (p010_top.jpg): 'necessitatem imponere nequit'.",
+      "impact": "Korrekt verb i förutvetandeargumentet."
+    },
+    {
+      "page_id": "p010_pdf010_S",
+      "pp_ocr": "meiln",
+      "catmus": "meisn",
+      "resolved_reading": "Meisn.",
+      "basis": "Faksimilkontroll (p010_top.jpg): 'Meiſn. ſect. 4. quæſt. 3.'",
+      "impact": "Korrekt auktoritetsnamn (Balthasar Meisner)."
+    },
+    {
+      "page_id": "p010_pdf010_S",
+      "pp_ocr": "de dit",
+      "catmus": "dedit",
+      "resolved_reading": "dedit",
+      "basis": "Faksimilkontroll (p010_pdf010_S.jpg): 'de-dit' över radbyte.",
+      "impact": "Sammanfogat verb."
+    },
+    {
+      "page_id": "p010_pdf010_S",
+      "pp_ocr": "ab intellectu",
+      "catmus": "abintellectu",
+      "resolved_reading": "ab intellectu",
+      "basis": "Faksimilkontroll (p010_pdf010_S.jpg): 'ab in-tellectu'.",
+      "impact": "Två ord."
+    },
+    {
+      "page_id": "p010_pdf010_S",
+      "pp_ocr": "cxteris",
+      "catmus": "caeteris",
+      "resolved_reading": "cæteris",
+      "basis": "Faksimilkontroll (p010_bot.jpg): 'Nam cæteris etiam in rebus'.",
+      "impact": "Korrekt æ-ligatur."
+    },
+    {
+      "page_id": "p010_pdf010_S",
+      "pp_ocr": "sepe",
+      "catmus": "s epe",
+      "resolved_reading": "sæpè",
+      "basis": "Faksimilkontroll (p010_bot.jpg): svagt infärgat 'æ' i 'ſæpè'.",
+      "impact": "Korrekt adverb."
+    },
+    {
+      "page_id": "p010_pdf010_S",
+      "pp_ocr": "qua",
+      "catmus": "quae",
+      "resolved_reading": "quæ",
+      "basis": "Faksimilkontroll (p010_bot.jpg): tydligt antikva 'quæ cum eſſentia divina idem ſunt'.",
+      "impact": "Korrekt relativpronomen neutrum plural syftande på 'attributa'."
+    },
+    {
+      "page_id": "p010_pdf010_S",
+      "pp_ocr": "idemsunt",
+      "catmus": "idem sunt",
+      "resolved_reading": "idem sunt",
+      "basis": "Faksimilkontroll (p010_bot.jpg): två ord 'idem ſunt'.",
+      "impact": "Tydlig satsgräns ('som är identiska med det gudomliga väsendet')."
+    },
+    {
+      "page_id": "p011_pdf011_S",
+      "pp_ocr": "omnia",
+      "catmus": "emnia",
+      "resolved_reading": "omnia",
+      "basis": "Faksimilkontroll (p011_pdf011_S.jpg): 'omnia in Deo, ſunt ipſe Deus.'",
+      "impact": "Korrekt nyckelord i skolastisk maxim."
+    },
+    {
+      "page_id": "p011_pdf011_S",
+      "pp_ocr": "situt",
+      "catmus": "sieut",
+      "resolved_reading": "Sicut",
+      "basis": "Faksimilkontroll (p011_pdf011_S.jpg): 'Sicut Deo voluntas'.",
+      "impact": "Korrekt jämförelsekonjunktion."
+    },
+    {
+      "page_id": "p011_pdf011_S",
+      "pp_ocr": "ita ut",
+      "catmus": "itaut",
+      "resolved_reading": "ita ut",
+      "basis": "Faksimilkontroll (p011_pdf011_S.jpg): två ord 'ita ut'.",
+      "impact": "Korrekt konjunktionspar."
+    },
+    {
+      "page_id": "p011_pdf011_S",
+      "pp_ocr": "optima",
+      "catmus": "opt ma",
+      "resolved_reading": "optima",
+      "basis": "Faksimilkontroll (p011_pdf011_S.jpg): 'semper optima velit'.",
+      "impact": "Ett ord."
+    },
+    {
+      "page_id": "p011_pdf011_S",
+      "pp_ocr": "potest",
+      "catmus": "porest",
+      "resolved_reading": "potest",
+      "basis": "Faksimilkontroll (p011_pdf011_S.jpg): 'variare poteſt'.",
+      "impact": "Korrekt modalverb."
+    },
+    {
+      "page_id": "p011_pdf011_S",
+      "pp_ocr": "muiita",
+      "catmus": "multa",
+      "resolved_reading": "Multa",
+      "basis": "Faksimilkontroll (p011_pdf011_S.jpg): 'Multa adhuc eſſent attributa divina'.",
+      "impact": "Korrekt kvantifikator i avslutningen."
+    },
+    {
+      "page_id": "p011_pdf011_S",
+      "pp_ocr": "tranicursu",
+      "catmus": "trantcursu",
+      "resolved_reading": "transcursu [trycket: trantcursu]",
+      "basis": "Faksimilkontroll (p011_mid.jpg): trycket har 'trantcurſu.', uppenbart tryckfel för 'transcursu'.",
+      "impact": "Återställer uttrycket 'quasi in transcursu' ('liksom i förbigående')."
+    },
+    {
+      "page_id": "p011_pdf011_S",
+      "pp_ocr": "beneuole",
+      "catmus": "bene uole",
+      "resolved_reading": "benevole",
+      "basis": "Faksimilkontroll (p011_mid.jpg): 'lector benevole'.",
+      "impact": "Ett ord i läsartilltalet."
+    },
+    {
+      "page_id": "p011_pdf011_S",
+      "pp_ocr": "ignoscere",
+      "catmus": "ignolcere",
+      "resolved_reading": "ignoscere",
+      "basis": "Faksimilkontroll (p011_mid.jpg): 'ignoſcere'.",
+      "impact": "Normaliserar långt s ('förlåta/ha överseende')."
+    },
+    {
+      "page_id": "p011_pdf011_S",
+      "pp_ocr": "cuius",
+      "catmus": "cu us",
+      "resolved_reading": "cujus",
+      "basis": "Faksimilkontroll (p011_mid.jpg): 'in cujus ſanctiſſimi nominis gloriam'.",
+      "impact": "Korrekt pronomen."
+    },
+    {
+      "page_id": "p011_pdf011_S",
+      "pp_ocr": "praestantissimum ornatissimumq",
+      "catmus": "praestantissi mum ornatissimum",
+      "resolved_reading": "Præstantissimum Ornatissimumq;",
+      "basis": "Faksimilkontroll (p011_poem.jpg): 'Præſtantiſſimum Ornatiſſimumq;'.",
+      "impact": "Bevarar förkortat '-que' (-q;) i dedikationsöverskriften."
+    },
+    {
+      "page_id": "p011_pdf011_S",
+      "pp_ocr": "docte",
+      "catmus": "doce",
+      "resolved_reading": "doctè",
+      "basis": "Faksimilkontroll (p011_poem.jpg): 'do-ctè' över radbyte med ct-ligatur.",
+      "impact": "Korrekt adverb ('lärdt skrivande')."
+    },
+    {
+      "page_id": "p012_pdf012_S",
+      "pp_ocr": "signit oftenditur",
+      "catmus": "fignit ostenditur",
+      "resolved_reading": "signis ostenditur",
+      "basis": "Faksimilkontroll (p012_poem.jpg): tydligt 'ſignis oſtenditur'.",
+      "impact": "Rättar både substantivets ablativ plural ('genom verkens underbara tecken') och verbet ('visas')."
+    },
+    {
+      "page_id": "p012_pdf012_S",
+      "pp_ocr": "recteremque sium",
+      "catmus": "recturemque suum",
+      "resolved_reading": "Rectoremque suum",
+      "basis": "Faksimilkontroll (p012_poem.jpg): 'Rectoremque ſuum' (bläckfläck över 'to').",
+      "impact": "Återställer den poetiska raden ('och allt skapat besjunger sin styrare/härskare')."
+    },
+    {
+      "page_id": "p012_pdf012_S",
+      "pp_ocr": "speritus",
+      "catmus": "spiritus",
+      "resolved_reading": "Spiritus",
+      "basis": "Faksimilkontroll (p012_poem.jpg): 'Spiritus eſt ſimplex'.",
+      "impact": "Korrekt nyckelord i diktens sammanfattning av teserna."
+    },
+    {
+      "page_id": "p012_pdf012_S",
+      "pp_ocr": "originis expers",
+      "catmus": "origins expert",
+      "resolved_reading": "originis expers",
+      "basis": "Faksimilkontroll (p012_poem.jpg): 'originis expers,'.",
+      "impact": "Korrekt latinskt uttryck ('utan upphov / obegynnelig')."
+    },
+    {
+      "page_id": "p012_pdf012_S",
+      "pp_ocr": "liber",
+      "catmus": "liher",
+      "resolved_reading": "liber",
+      "basis": "Faksimilkontroll (p012_poem.jpg): 'omnia liber agit.'",
+      "impact": "Korrekt adjektiv ('handlar fritt i allt')."
+    },
+    {
+      "page_id": "p012_pdf012_S",
+      "pp_ocr": "hac",
+      "catmus": "haee",
+      "resolved_reading": "Hæc",
+      "basis": "Faksimilkontroll (p012_poem.jpg): 'Hæc quod Sacklini'.",
+      "impact": "Korrekt demonstrativt pronomen plural."
+    },
+    {
+      "page_id": "p012_pdf012_S",
+      "pp_ocr": "liungh",
+      "catmus": "con69",
+      "resolved_reading": "LIVNGH",
+      "basis": "Faksimilkontroll (p012_poem.jpg): dekorativ fraktur/versaler 'PETRUS LIVNGH' (Petrus Liungh, prof. i praktisk filosofi i Uppsala).",
+      "impact": "Bevarar gratulationsdiktens författarnamn."
+    },
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "Lυν θεω",
+      "catmus": "Eùr Otis",
+      "resolved_reading": "Σὺν Θεῷ",
+      "basis": "Faksimilkontroll (p001_top.jpg): tydligt grekiskt motto överst på titelbladet.",
+      "impact": "Återställer avhandlingens inledande grekiska devis ('Med Gud')."
+    },
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "psaliensi",
+      "catmus": "P psaliensi",
+      "resolved_reading": "Upsaliensi",
+      "basis": "Faksimilkontroll (p001_pdf001_S.jpg): kursivt 'Vpſalienſi'.",
+      "impact": "Återställer lärosätets namn (Uppsala universitet) på titelbladet."
+    },
+    {
+      "page_id": "p003_pdf003_S",
+      "pp_ocr": "Onsideratio",
+      "catmus": "Onsideratio",
+      "resolved_reading": "Consideratio",
+      "basis": "Faksimilkontroll (p003_pdf003_S.jpg): stor träsnittsinitial 'C' till vänster om 'Onſideratio'.",
+      "impact": "Återställer avhandlingens allra första ord."
+    },
+    {
+      "page_id": "p003_pdf003_S",
+      "pp_ocr": "Ver sin smb τῶν ἐν τῆψχῇ παθημάων .",
+      "catmus": "Verba sint symbola τῶν ἐν τῆ δυχῆ παθημάιων Meisn¬",
+      "resolved_reading": "Verba sint symbola τῶν ἐν τῇ ψυχῇ παθημάτων Meisn.",
+      "basis": "Faksimilkontroll (p003_greek.jpg): fullt läsligt Aristoteles-citat (De interpretatione 1, 16a3) följt av 'Meiſn.'.",
+      "impact": "Återställer det språkfilosofiska grundcitatet och hänvisningen till Balthasar Meisner."
+    },
+    {
+      "page_id": "p003_pdf003_S",
+      "pp_ocr": "catera",
+      "catmus": "catera",
+      "resolved_reading": "cætera",
+      "basis": "Faksimilkontroll (p003_suaretz.jpg): tydlig æ-ligatur i 'cætera'.",
+      "impact": "Korrekt latinsk stavning i Suarez-citatet."
+    },
+    {
+      "page_id": "p004_pdf004_S",
+      "pp_ocr": "ex sterent",
+      "catmus": "ex sterent",
+      "resolved_reading": "existerent",
+      "basis": "Faksimilkontroll (p004_top.jpg): svagt infärgat 'i' i 'existerent'.",
+      "impact": "Korrekt verbform i det första kausalitetsbeviset (Arg. I)."
+    },
+    {
+      "page_id": "p004_pdf004_S",
+      "pp_ocr": "panam",
+      "catmus": "panam",
+      "resolved_reading": "pœnam",
+      "basis": "Faksimilkontroll (p004_mid.jpg): kursivt 'pœnam' (œ-ligatur).",
+      "impact": "Återställer 'straff' i Cicero-citatet (Pro Milone) om samvetets makt."
+    },
+    {
+      "page_id": "p005_pdf005_S",
+      "pp_ocr": "bb pæd. 2.cap 12.",
+      "catmus": "bb pæd. 2. cap 12.",
+      "resolved_reading": "lib. pæd. 2. cap. 12.",
+      "basis": "Faksimilkontroll (p005_greek.jpg): svagt infärgat 'li' i 'lib' (Clemens av Alexandria, Pædagogus).",
+      "impact": "Korrekt bokreferens i kyrkofadersbelägget (Arg. VII)."
+    },
+    {
+      "page_id": "p009_pdf009_S",
+      "pp_ocr": "Meiln.",
+      "catmus": "Meiln.",
+      "resolved_reading": "Meisn.",
+      "basis": "Faksimilkontroll (p009_mid.jpg): 'Meiſn. Phil. ſobr.'",
+      "impact": "Korrekt auktoritetsnamn (Balthasar Meisner) i treenighetsavgränsningen."
+    },
+    {
+      "page_id": "p011_pdf011_S",
+      "pp_ocr": "instituro",
+      "catmus": "instituro",
+      "resolved_reading": "instituto",
+      "basis": "Faksimilkontroll (p011_mid.jpg): 'cum inſtituto noſtro'.",
+      "impact": "Korrekt substantiv ('vårt upplägg/syfte')."
+    },
+    {
+      "page_id": "p011_pdf011_S",
+      "pp_ocr": "Vlla quidem mens est",
+      "catmus": "Vlla quidem mens est",
+      "resolved_reading": "Nulla quidem mens est",
+      "basis": "Faksimilkontroll (p011_poem.jpg): stor initial 'N' till vänster om 'Vlla quidem mens est'.",
+      "impact": "KRITISKT NEGATIONSFEL: Båda OCR-motorerna tappade initialen N och vände diktens inledande tes ('Intet sinne i en dödlig kropp kan se Gud med full kunskap') till dess motsats ('Något/varje sinne...')."
+    },
+    {
+      "page_id": "p012_pdf012_S",
+      "pp_ocr": "pramia",
+      "catmus": "pramia",
+      "resolved_reading": "præmia",
+      "basis": "Faksimilkontroll (p012_poem.jpg): kursivt 'præmia' (æ-ligatur).",
+      "impact": "Korrekt ord ('värdiga belöningar') i slutraden av Petrus Liunghs dikt."
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "U-P01-MS1",
+      "page_id": "p001_pdf001_S",
+      "location": "Nedre vänstra marginalen på titelbladet",
+      "description": "Handskriven siffer-/hyllanteckning ('62' eller '6 r'). Inte del av den tryckta texten; ej entydigt läsbar utan arkivkontext."
+    },
+    {
+      "id": "U-P01-MS2",
+      "page_id": "p001_pdf001_S",
+      "location": "Nedre högra marginalen på titelbladet",
+      "description": "Handskriven ägaranteckning som inleds 'Monsr: ' följt av ett svårläst och vid högerkanten delvis avskuret efternamn. Inte del av den tryckta texten."
+    },
+    {
+      "id": "U-P01-DATUM",
+      "page_id": "p001_pdf001_S",
+      "location": "Högra marginalen vid disputationsdatumet",
+      "description": "Trycket anger 'ad diem 21. Febr.' 1666, medan en samtida handskrift i högermarginalen anger '3 Martij'. Båda bör redovisas med tydlig åtskillnad mellan tryck och handskriven ändring."
+    },
+    {
+      "id": "U-P06-MURATIO",
+      "page_id": "p006_pdf006_S",
+      "location": "Thesis III, sista ordet",
+      "description": "Originaltrycket visar en skadad typ eller ett tryckfel som ser ut som 'muratio.' där sammanhanget ('compositio, & fortè, quæ plerumque eam sequitur, aliqua ...') otvetydigt kräver 'mutatio' (förändring)."
+    },
+    {
+      "id": "U-P07-QUA",
+      "page_id": "p007_pdf007_S",
+      "location": "Thesis IV, Jacob Martini-citatet",
+      "description": "Trycket har kursivt 'qua' ('ita ipsa Virtus Dei infinita, qua in aliis ab essentia fluit'), där syftningen på femininum 'Virtus' grammatiskt kräver 'quæ'. Bevaras markerad utan tyst emendation."
+    },
+    {
+      "id": "U-P10-QUA",
+      "page_id": "p010_pdf010_S",
+      "location": "Thesis VII, Meisner-citatet",
+      "description": "Trycket har kursivt 'qua' ('Hæc autem sola rerum causa est, qua quia â præscientia sæpè sejuncta est'), där syftningen på femininum 'voluntatem'/'Hæc' grammatiskt kräver 'quæ'. Bevaras markerad utan tyst emendation."
+    }
+  ]
+}

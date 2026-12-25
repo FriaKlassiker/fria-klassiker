@@ -1,0 +1,512 @@
+{
+  "work_id": "20_Sleincour_Stenhagen_1771_Cognitio_omnipraesentiae_divinae",
+  "pages_total": 18,
+  "pages_visually_checked": 18,
+  "resolved_uncertainties": [
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "MaG.",
+      "catmus": "MG.",
+      "resolved_reading": "MAG.",
+      "basis": "Faksimil p001_pdf001_S (kapitäler MAG.)",
+      "impact": "Korrekt akademisk titel (Magister) för preses Sleincour."
+    },
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "Ostrobotbniensis.",
+      "catmus": "Ostrobotbniensis.",
+      "resolved_reading": "Ostrobothniensis.",
+      "basis": "Faksimil p001_pdf001_S (delat OCR-fel b/h)",
+      "impact": "Korrekt landskapsbeteckning (Österbotten) för respondenten."
+    },
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "JoH.",
+      "catmus": "JOm.",
+      "resolved_reading": "JOH.",
+      "basis": "Faksimil p001_pdf001_S",
+      "impact": "Korrekt förkortning av boktryckarens förnamn (Johannes Edman)."
+    },
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "Typoge. 120 265",
+      "catmus": "Typogr. 1110 L05",
+      "resolved_reading": "Typogr. [handskriven bibliotekssignatur L120 / 265 utelämnad]",
+      "basis": "Faksimil p001_pdf001_S (övre högra marginalen)",
+      "impact": "Förhindrar att bibliotekets hyllsignatur blandas in i tryckort och tryckare."
+    },
+    {
+      "page_id": "p002_pdf002_S",
+      "pp_ocr": "Præposito",
+      "catmus": "Præpofito",
+      "resolved_reading": "Præposito",
+      "basis": "Faksimil p002_pdf002_S (långt ſ)",
+      "impact": "Korrekt ämbetstitel (Archi Præposito = domprost)."
+    },
+    {
+      "page_id": "p002_pdf002_S",
+      "pp_ocr": "DNO GABRIEL",
+      "catmus": "D.NO GABRIEL",
+      "resolved_reading": "D:NO GABRIELI",
+      "basis": "Faksimil p002_pdf002_S (dativändelse -I tydligt tryckt)",
+      "impact": "Korrekt latinsk dativ i dedikationen till Gabriel Mathesius."
+    },
+    {
+      "page_id": "p002_pdf002_S",
+      "pp_ocr": "MAPHESTO.",
+      "catmus": "MAFHESI&.",
+      "resolved_reading": "MATHESIO.",
+      "basis": "Faksimil p002_pdf002_S",
+      "impact": "Avgörande personidentifikation: domprosten och teologiprofessorn Gabriel Mathesius i Uppsala, ej 'Maphesto'."
+    },
+    {
+      "page_id": "p002_pdf002_S",
+      "pp_ocr": "D:o MAG. TETR.NC. / MA PHESIO,",
+      "catmus": "D.O MAG. FETR.EMC. / MAFTIESTeS,",
+      "resolved_reading": "D:O MAG. PETR. NIC. / MATHESIO,",
+      "basis": "Faksimil p002_pdf002_S",
+      "impact": "Avgörande personidentifikation: kyrkoherden Petrus Nicolaus Mathesius i Pyhäjoki."
+    },
+    {
+      "page_id": "p002_pdf002_S",
+      "pp_ocr": "ς δύναμαι",
+      "catmus": "ς ωύναμιαι",
+      "resolved_reading": "Ὡς δύναμαι",
+      "basis": "Faksimil p002_pdf002_S (delförstoring p002_greek.jpg; stor anfang Ὡ tappad av båda OCR)",
+      "impact": "Återställer den grekiska dedikationens inledningsord ('Så fromt jag förmår')."
+    },
+    {
+      "page_id": "p002_pdf002_S",
+      "pp_ocr": "δίστιχον ... ΙΣHΠΟΣ ΣΚΑΛΑΝΟΣ ἐδιδαζεν",
+      "catmus": "diσιχν ... IOEHHOE ERAAANOE ἐθιθαβεν",
+      "resolved_reading": "δίστιχον ΔΙΟΝΥΣΙΟΥ ΚΑΤΩΝΟΣ, ὃν μὲν ΙΩΣΗΠΟΣ ΣΚΑΛΑΝΟΣ ἐδίδαξεν οὕτως ἑλληνίζειν·",
+      "basis": "Faksimil p002_pdf002_S (delförstoring p002_greek.jpg; στ-ligatur ϛ och ου-ligatur ȣ)",
+      "impact": "Identifierar källan korrekt: Dionysius Catos distikon i Joseph Scaligers grekiska version."
+    },
+    {
+      "page_id": "p002_pdf002_S",
+      "pp_ocr": "Τῶν ἐυεργεσιῶν χάριν ἴσθ ... ἀκούσης.",
+      "catmus": "Τῶν εὐεργεσιῶν χάρην ἰθ ... ακέgye.",
+      "resolved_reading": "Τῶν εὐεργεσιῶν χάριν ἴσθ’, ἵνα φίλτερος εἴης / Κἂν μὴ ὁ θρυλληθεὶς ὀλεσίχαρις αὐτὸς ἀκούσῃς.",
+      "basis": "Faksimil p002_pdf002_S (delförstoring p002_greek.jpg)",
+      "impact": "Återställer det citerade grekiska versparet fullständigt (och kustoden Ἀμε- avlägsnas)."
+    },
+    {
+      "page_id": "p003_pdf003_S",
+      "pp_ocr": "λμέλει ... ἀπορίχν ... ἐγνωμιον ... Ἰμῖν ... Ὑφίσω ... ἐυδαιμοιίας",
+      "catmus": "Αμέλει ... ἀποςίαν ... ἐγγωμιον ... [kraftigt förvanskad grekiska]",
+      "resolved_reading": "Ἀμέλει ... ἀπορίαν ... ἐγγώμιον [tryckfel för ἐγκώμιον] ... Ὑμῖν ... Ὑψίστῳ ... εὐδαιμονίας",
+      "basis": "Faksimil p003_pdf003_S (delförstoring p003_greek.jpg)",
+      "impact": "Återställer hela den grekiska dedikationstexten på p003 utan gissning; upplöser στ- och ου-ligaturer."
+    },
+    {
+      "page_id": "p003_pdf003_S",
+      "pp_ocr": "Vestrorum",
+      "catmus": "Vestroruu",
+      "resolved_reading": "Vestrorum",
+      "basis": "Faksimil p003_pdf003_S",
+      "impact": "Korrekt latinsk genitiv i underskriften."
+    },
+    {
+      "page_id": "p004_pdf004_S",
+      "pp_ocr": "Tär",
+      "catmus": "Iar",
+      "resolved_reading": "Här",
+      "basis": "Faksimil p004_pdf004_S (stor anfang H i den svenska dedikationsdikten)",
+      "impact": "Återställer diktens inledningsord ('Här vill en tacksam hand...')."
+    },
+    {
+      "page_id": "p004_pdf004_S",
+      "pp_ocr": "lifvet",
+      "catmus": "lituet",
+      "resolved_reading": "lifvet",
+      "basis": "Faksimil p004_pdf004_S",
+      "impact": "Bevarar korrekt svenskt ord ('lifvet')."
+    },
+    {
+      "page_id": "p004_pdf004_S",
+      "pp_ocr": "sag",
+      "catmus": "ag",
+      "resolved_reading": "Jag",
+      "basis": "Faksimil p004_pdf004_S",
+      "impact": "Korrekt subjekt ('Jag ser min stora skuld')."
+    },
+    {
+      "page_id": "p004_pdf004_S",
+      "pp_ocr": "skal",
+      "catmus": "slcal",
+      "resolved_reading": "skal",
+      "basis": "Faksimil p004_pdf004_S",
+      "impact": "Korrekt verbform i 1700-talssvenska ('Det städs skal vörda Er')."
+    },
+    {
+      "page_id": "p004_pdf004_S",
+      "pp_ocr": "Adel / bår / vorda / sallhet / vål",
+      "catmus": "Adel / bår / vorda / sallhet / vâl",
+      "resolved_reading": "Ädel / bär / vörda / sällhet / väl",
+      "basis": "Faksimil p004_pdf004_S (1700-talets ä/ö med litet e över bokstaven)",
+      "impact": "Rättar systematiska vokalfel (å/a/o → ä/ö) i den svenska dedikationsdikten."
+    },
+    {
+      "page_id": "p005_pdf005_S",
+      "pp_ocr": "C. I. / um certe in finem",
+      "catmus": "S. I. / um certe in finem",
+      "resolved_reading": "§. I. / Eum certe in finem",
+      "basis": "Faksimil p005_pdf005_S (illustrerad anfang E missad av båda OCR-modellerna)",
+      "impact": "Återställer avhandlingens allra första ord ('Eum certe in finem') och paragraftecknet §. I."
+    },
+    {
+      "page_id": "p005_pdf005_S",
+      "pp_ocr": "delectatioA= nis",
+      "catmus": "delectatioanis",
+      "resolved_reading": "delectatio- [fortsätter på p006 som nis → delectationis]",
+      "basis": "Faksimil p005_pdf005_S (arksignatur A 2 och kustod nis stod under raden)",
+      "impact": "Rensar bort hopblandad arksignatur A 2 och kustod så ordet delectationis blir korrekt."
+    },
+    {
+      "page_id": "p006_pdf006_S",
+      "pp_ocr": "Oprimi,",
+      "catmus": "Optimi,",
+      "resolved_reading": "Optimi,",
+      "basis": "Faksimil p006_pdf006_S",
+      "impact": "Korrekt epitet i formeln Dei, Optimi, Maximi."
+    },
+    {
+      "page_id": "p006_pdf006_S",
+      "pp_ocr": "nunc",
+      "catmus": "nune",
+      "resolved_reading": "nunc",
+      "basis": "Faksimil p006_pdf006_S",
+      "impact": "Korrekt tidsadverb ('nunc non interpretamur')."
+    },
+    {
+      "page_id": "p007_pdf007_S",
+      "pp_ocr": "fejungi",
+      "catmus": "seiungi",
+      "resolved_reading": "sejungi",
+      "basis": "Faksimil p007_pdf007_S (långt ſ i ſejungi)",
+      "impact": "Korrekt verb ('skiljas från hans verksamhet') i § II:s centrala tes."
+    },
+    {
+      "page_id": "p007_pdf007_S",
+      "pp_ocr": "nltra",
+      "catmus": "nitra",
+      "resolved_reading": "nltra [REDAKTION: tryckfel för ultra]",
+      "basis": "Faksimil p007_pdf007_S (tryckaren har satt upp-och-nedvänt u = n i originaltrycket)",
+      "impact": "Skiljer originalets sättfel från OCR-fel och ger översättaren rätt preposition ('bortom universums begynnelse')."
+    },
+    {
+      "page_id": "p008_pdf008_S",
+      "pp_ocr": "prasentia",
+      "catmus": "præsentia",
+      "resolved_reading": "præsentia",
+      "basis": "Faksimil p008_pdf008_S",
+      "impact": "Korrekt stavning av nyckeltermen præsentia."
+    },
+    {
+      "page_id": "p008_pdf008_S",
+      "pp_ocr": "cessatio-",
+      "catmus": "cesfatic¬",
+      "resolved_reading": "ces- [fortsätter på p009 som sationem → cessationem]",
+      "basis": "Faksimil p008_pdf008_S (kustod satio- sammanslagen med radslutet ces-)",
+      "impact": "Förhindrar dubblerad stavelse (cessatiosationem) över sidgränsen p008–p009."
+    },
+    {
+      "page_id": "p009_pdf009_S",
+      "pp_ocr": "difficulter",
+      "catmus": "diffieulter",
+      "resolved_reading": "difficulter",
+      "basis": "Faksimil p009_pdf009_S",
+      "impact": "Korrekt adverb ('haud difficulter' = utan svårighet)."
+    },
+    {
+      "page_id": "p009_pdf009_S",
+      "pp_ocr": "IV.",
+      "catmus": "S IV.",
+      "resolved_reading": "§. IV.",
+      "basis": "Faksimil p009_pdf009_S",
+      "impact": "Korrekt paragrafrubrik."
+    },
+    {
+      "page_id": "p010_pdf010_S",
+      "pp_ocr": "ca",
+      "catmus": "ea",
+      "resolved_reading": "ea",
+      "basis": "Faksimil p010_pdf010_S",
+      "impact": "Betydelseavgörande pronomen ('ea ... quæ' = sådant som vi eljest aldrig skulle ha företagit oss)."
+    },
+    {
+      "page_id": "p011_pdf011_S",
+      "pp_ocr": ".",
+      "catmus": "S.",
+      "resolved_reading": "§. V.",
+      "basis": "Faksimil p011_pdf011_S",
+      "impact": "Återställer den tappade paragrafrubriken §. V."
+    },
+    {
+      "page_id": "p011_pdf011_S",
+      "pp_ocr": "læto",
+      "catmus": "læeto",
+      "resolved_reading": "læto",
+      "basis": "Faksimil p011_pdf011_S",
+      "impact": "Korrekt adjektiv ('qui læto est animo' = den som är vid glatt mod)."
+    },
+    {
+      "page_id": "p011_pdf011_S",
+      "pp_ocr": "po- / ten.",
+      "catmus": "po¬ / B / ten¬",
+      "resolved_reading": "po- [fortsätter på p012 som tentiorum → potentiorum]",
+      "basis": "Faksimil p011_pdf011_S (arksignatur B och kustod ten. avlägsnade)",
+      "impact": "Förhindrar dubblerad stavelse över sidgränsen p011–p012."
+    },
+    {
+      "page_id": "p012_pdf012_S",
+      "pp_ocr": "sunt",
+      "catmus": "sont",
+      "resolved_reading": "sunt",
+      "basis": "Faksimil p012_pdf012_S",
+      "impact": "Korrekt hjälpverb ('conditæ sunt')."
+    },
+    {
+      "page_id": "p012_pdf012_S",
+      "pp_ocr": "earum",
+      "catmus": "carum",
+      "resolved_reading": "earum",
+      "basis": "Faksimil p012_pdf012_S",
+      "impact": "Betydelseavgörande: pronomen 'earum' (av tingen), ej adjektivet 'carum' (kära/dyrbara)."
+    },
+    {
+      "page_id": "p012_pdf012_S",
+      "pp_ocr": "usuram",
+      "catmus": "ufuram",
+      "resolved_reading": "usuram",
+      "basis": "Faksimil p012_pdf012_S (långt ſ)",
+      "impact": "Korrekt term (nyttjanderätt/bruk)."
+    },
+    {
+      "page_id": "p012_pdf012_S",
+      "pp_ocr": "sunc",
+      "catmus": "sunt",
+      "resolved_reading": "[kustod 'sunt' utelämnad; p013 börjar med 'sunt experti']",
+      "basis": "Faksimil p012_pdf012_S",
+      "impact": "Avlägsnar kustod så att 'sunt' inte dubbleras."
+    },
+    {
+      "page_id": "p013_pdf013_S",
+      "pp_ocr": "vitiofa",
+      "catmus": "vitiofa",
+      "resolved_reading": "vitiosa",
+      "basis": "Faksimil p013_pdf013_S (delat OCR-fel f/ſ)",
+      "impact": "Korrekt adjektiv ('vitiosa delectamenta' = lastbara nöjen)."
+    },
+    {
+      "page_id": "p013_pdf013_S",
+      "pp_ocr": "reddit",
+      "catmus": "red. dit",
+      "resolved_reading": "reddit",
+      "basis": "Faksimil p013_pdf013_S",
+      "impact": "Sammanfogar avstavat verb utan felaktig punkt."
+    },
+    {
+      "page_id": "p013_pdf013_S",
+      "pp_ocr": "gratia",
+      "catmus": "gratie",
+      "resolved_reading": "gratia",
+      "basis": "Faksimil p013_pdf013_S",
+      "impact": "Korrekt nominativ ('summa præsentissimi Numinis gratia')."
+    },
+    {
+      "page_id": "p013_pdf013_S",
+      "pp_ocr": "ad / B 2 / f.",
+      "catmus": "ad / B 2 / Hi¬",
+      "resolved_reading": "ad- [fortsätter på p014 som fligentium → adfligentium]",
+      "basis": "Faksimil p013_pdf013_S (arksignatur B 2 och kustod fli.)",
+      "impact": "Återställer sammansättningen adfligentium över sidgränsen."
+    },
+    {
+      "page_id": "p014_pdf014_S",
+      "pp_ocr": "ipirantes",
+      "catmus": "lpirantes",
+      "resolved_reading": "spirantes",
+      "basis": "Faksimil p014_pdf014_S (långt ſ i ſpirantes)",
+      "impact": "Betydelseavgörande particip ('tyrannidem quasi spirantes' = hot som liksom andas tyranni)."
+    },
+    {
+      "page_id": "p014_pdf014_S",
+      "pp_ocr": "adversus",
+      "catmus": "aduersos",
+      "resolved_reading": "adversus",
+      "basis": "Faksimil p014_pdf014_S",
+      "impact": "Korrekt preposition ('mot de ondas oförrätter')."
+    },
+    {
+      "page_id": "p014_pdf014_S",
+      "pp_ocr": "vindictæ",
+      "catmus": "vindittæ",
+      "resolved_reading": "vindictæ",
+      "basis": "Faksimil p014_pdf014_S",
+      "impact": "Korrekt nyckelterm ('vindictæ cupido' = hämndbegär)."
+    },
+    {
+      "page_id": "p014_pdf014_S",
+      "pp_ocr": "pensare",
+      "catmus": "penfare",
+      "resolved_reading": "pensare",
+      "basis": "Faksimil p014_pdf014_S (långt ſ)",
+      "impact": "Korrekt verb ('mala malis pensare' = vedergälla ont med ont)."
+    },
+    {
+      "page_id": "p014_pdf014_S",
+      "pp_ocr": "suscipiendis",
+      "catmus": "fus. cipiendis",
+      "resolved_reading": "suscipiendis",
+      "basis": "Faksimil p014_pdf014_S (långt ſ)",
+      "impact": "Korrekt gerundivum ('vel suscipiendis, vel patiendis' = både i det man företar sig och i det man får utstå)."
+    },
+    {
+      "page_id": "p014_pdf014_S",
+      "pp_ocr": "simul",
+      "catmus": "fimul",
+      "resolved_reading": "simul",
+      "basis": "Faksimil p014_pdf014_S (långt ſ)",
+      "impact": "Korrekt adverb ('på samma gång')."
+    },
+    {
+      "page_id": "p014_pdf014_S",
+      "pp_ocr": "maletactis",
+      "catmus": "maletactis",
+      "resolved_reading": "malefactis",
+      "basis": "Faksimil p014_pdf014_S (delat OCR-fel t/f)",
+      "impact": "Betydelseavgörande substantiv ('kränka med missgärningar')."
+    },
+    {
+      "page_id": "p015_pdf015_S",
+      "pp_ocr": "pœenæ",
+      "catmus": "pœnæ",
+      "resolved_reading": "pœnæ",
+      "basis": "Faksimil p015_pdf015_S",
+      "impact": "Korrekt nyckelterm ('formidini pœnæ' = fruktan för straff)."
+    },
+    {
+      "page_id": "p015_pdf015_S",
+      "pp_ocr": "periculis",
+      "catmus": "perieulis",
+      "resolved_reading": "periculis",
+      "basis": "Faksimil p015_pdf015_S",
+      "impact": "Korrekt substantiv ('utsätta för faror')."
+    },
+    {
+      "page_id": "p015_pdf015_S",
+      "pp_ocr": "impensius",
+      "catmus": "impenfius",
+      "resolved_reading": "impensius",
+      "basis": "Faksimil p015_pdf015_S (långt ſ)",
+      "impact": "Korrekt komparativt adverb ('omsorgsfullare')."
+    },
+    {
+      "page_id": "p015_pdf015_S",
+      "pp_ocr": "gra- / B 3 / tiב",
+      "catmus": "gra- / B 3 / tiz",
+      "resolved_reading": "gra- [fortsätter på p016 som tiæ → gratiæ]",
+      "basis": "Faksimil p015_pdf015_S (arksignatur B 3 och kustod tiæ avlägsnade)",
+      "impact": "Avlägsnar korrupt kustod och bevarar sammanfogningen gratiæ."
+    },
+    {
+      "page_id": "p016_pdf016_S",
+      "pp_ocr": "confervari",
+      "catmus": "conseruari",
+      "resolved_reading": "conservari",
+      "basis": "Faksimil p016_pdf016_S (långt ſ i confer-fel i PP)",
+      "impact": "Betydelseavgörande verb ('bevaras och styras av samma gemensamme Faders omsorg')."
+    },
+    {
+      "page_id": "p016_pdf016_S",
+      "pp_ocr": "cum",
+      "catmus": "eum",
+      "resolved_reading": "cum",
+      "basis": "Faksimil p016_pdf016_S",
+      "impact": "Betydelseavgörande preposition ('cum Deo' = med Gud, ej ackusativpronomen 'eum')."
+    },
+    {
+      "page_id": "p016_pdf016_S",
+      "pp_ocr": "lacrimæ",
+      "catmus": "la. crimæ",
+      "resolved_reading": "lacrimæ",
+      "basis": "Faksimil p016_pdf016_S",
+      "impact": "Sammanfogar avstavat ord i § X:s inledande fråga."
+    },
+    {
+      "page_id": "p016_pdf016_S",
+      "pp_ocr": "ob11.",
+      "catmus": "obli¬",
+      "resolved_reading": "ob- [fortsätter på p017 som liviscimur → obliviscimur]",
+      "basis": "Faksimil p016_pdf016_S (kustod li- avlägsnad)",
+      "impact": "Återställer den bärande slutsatsen i § X ('obliviscimur, Deum esse præsentem')."
+    },
+    {
+      "page_id": "p018_pdf018_S",
+      "pp_ocr": "palæstris",
+      "catmus": "pa¬ A læstris",
+      "resolved_reading": "palæstris",
+      "basis": "Faksimil p018_pdf018_S",
+      "impact": "Avlägsnar falskt A i kursiv gratulation ('Musarum in palæstris')."
+    },
+    {
+      "page_id": "p018_pdf018_S",
+      "pp_ocr": "pulcbrum",
+      "catmus": "pulchrum",
+      "resolved_reading": "pulchrum",
+      "basis": "Faksimil p018_pdf018_S (kursivt h)",
+      "impact": "Korrekt adjektiv ('pulchrum specimen')."
+    },
+    {
+      "page_id": "p018_pdf018_S",
+      "pp_ocr": "mibi / bac / bæc / bumanarum / bonestissimis",
+      "catmus": "mibi / bac / bæc / bumanarum / bonestissimis",
+      "resolved_reading": "mihi / hac / hæc / humanarum / honestissimis",
+      "basis": "Faksimil p018_pdf018_S (delat OCR-fel b/h i kursiv stilsort)",
+      "impact": "Rättar fem kursiva b/h-fel som annars förvanskar bl.a. 'honestissimis' (hedervärdaste) och 'humanarum' (mänskliga)."
+    },
+    {
+      "page_id": "p018_pdf018_S",
+      "pp_ocr": "desiderium",
+      "catmus": "defiderium",
+      "resolved_reading": "desiderium",
+      "basis": "Faksimil p018_pdf018_S (långt ſ)",
+      "impact": "Korrekt substantiv ('innersta önskan')."
+    },
+    {
+      "page_id": "p018_pdf018_S",
+      "pp_ocr": "præmia;",
+      "catmus": "præmias",
+      "resolved_reading": "præmia;",
+      "basis": "Faksimil p018_pdf018_S",
+      "impact": "Korrekt plural ackusativ neutrum (præmia), ej icke-existerande form præmias."
+    },
+    {
+      "page_id": "p018_pdf018_S",
+      "pp_ocr": "н. H.",
+      "catmus": "H. H.",
+      "resolved_reading": "H. H.",
+      "basis": "Faksimil p018_pdf018_S",
+      "impact": "Rättar kyrilliskt н till latinskt H i gratulantens initialer."
+    },
+    {
+      "page_id": "p018_pdf018_S",
+      "pp_ocr": "Tuæ",
+      "catmus": "Tux",
+      "resolved_reading": "Tuæ",
+      "basis": "Faksimil p018_pdf018_S",
+      "impact": "Korrekt possessivt pronomen i J. Roos' gratulation."
+    },
+    {
+      "page_id": "p018_pdf018_S",
+      "pp_ocr": "servaverit",
+      "catmus": "fervaverit",
+      "resolved_reading": "servaverit",
+      "basis": "Faksimil p018_pdf018_S (långt ſ)",
+      "impact": "Korrekt verb ('må Gud bevara dig sådan')."
+    }
+  ],
+  "open_questions": []
+}

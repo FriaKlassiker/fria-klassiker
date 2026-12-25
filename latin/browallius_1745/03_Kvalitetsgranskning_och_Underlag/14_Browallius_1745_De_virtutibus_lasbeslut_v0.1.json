@@ -1,0 +1,271 @@
+{
+  "work_id": "14_Browallius_1745_De_virtutibus",
+  "pages_total": 24,
+  "pages_visually_checked": 24,
+  "resolved_uncertainties": [
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "De A inter IES INTELLECI ALESMORALES",
+      "catmus": "De NEXU inter VIRTUTES INTELLECTUALES MORALES",
+      "resolved_reading": "De NEXU INTER VIRTUTES INTELLECTUALES & MORALES,",
+      "basis": "Fullständig visuell kontroll av titelbladet p001_pdf001_S.jpg.",
+      "impact": "Återställer avhandlingens fullständiga latinska titel, som i PP-OCRv6 saknade centrala ord (NEXU, VIRTUTES) och bindeordet &."
+    },
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "GABRIEL G. HOLMUDD ... JOH. KIAMPE",
+      "catmus": "GABRIEL G. 5serudd ... JOH. KIÆMPE",
+      "resolved_reading": "GABRIEL G. HOLMUDD ... JOH. KIÆMPE",
+      "basis": "Visuell kontroll av titelbladet p001_pdf001_S.jpg; HOLMUDD är satt i frakturversaler och tryckarens namn har tydlig Æ-ligatur.",
+      "impact": "Säkerställer korrekt namn på respondenten (Holmudd) och akademitryckaren i Åbo (Joh. Kiämpe)."
+    },
+    {
+      "page_id": "p002_pdf002_L",
+      "pp_ocr": "Gnoscite ... munuseulum hoc levi. / audacia ... amet gratu or",
+      "catmus": "foroscite ... munusculum hoc levi / audacia ... mihimet gratulor",
+      "resolved_reading": "Ignoscite, Patroni & Fautores, quod munusculum hoc levidense, Vobis consecrare sustinuerim. ... In sinu quapropter tam opportunam mihimet gratulor occasionem",
+      "basis": "Visuell kontroll av uppslaget p002_pdf002_L.jpg och p003_pdf002_R.jpg: dedikationens löptext löper radvis över mittvecket från p002 till p003, med stor anfang I i Ignoscite.",
+      "impact": "Återställer den verkliga läsordningen i den latinska dedikationen; båda OCR-motorerna klöv varje mening mitt itu vid sidgränsen."
+    },
+    {
+      "page_id": "p002_pdf002_L",
+      "pp_ocr": "Ecclefiarum, quæ DEO Wαιæ ... Prapοsito ... Patrovo ... Quaftori ... Reperendo ... Sacellaso",
+      "catmus": "ecclesiarum ... uasae ... prapofito ... patroro ... quesipri ... reuerendo ... sacellano",
+      "resolved_reading": "Ecclesiarum, quæ DEO Wasæ ... Præposito ... Patrono ... Quæstori ... Reverendo ... Sacellano",
+      "basis": "Visuell kontroll av p002_pdf002_L.jpg.",
+      "impact": "Korrigerar ortnamn (Wasa) och kyrkliga/administrativa ämbetstitlar (prost, landskamrerare/räntmästare, kapellan)."
+    },
+    {
+      "page_id": "p003_pdf002_R",
+      "pp_ocr": "integritaci 8 fidei ... Politiæ Consati ... Restori ... Waix ... conferrare ... OCMUDD",
+      "catmus": "integritatis & fidei ... Consuli ... Rectori ... waiae ... confecrare ... tcemnon",
+      "resolved_reading": "probatæque integritatis & fidei ... Politiæ Consuli ... Rectori ... Wasæ ... consecrare ... HOLMUDD",
+      "basis": "Visuell kontroll av p003_pdf002_R.jpg.",
+      "impact": "Korrigerar ämbetstitlar (politieborgmästare i Åbo, rektor vid trivialskolan i Wasa), verbet consecrare ('tillägna') och respondentens signatur."
+    },
+    {
+      "page_id": "p004_pdf003_L",
+      "pp_ocr": "Gancs illa ... drémmalm ... frdan lärer ei blifwa jå swårt ... goda à ska ... Prof af CDCR ynnest ... GARRIEL G. HOPMIUDD",
+      "catmus": "grrde ila ... dremma om ... sedan larer ei blifwa ... goda alska ... Prof af EDER ... carriel c poswiuxz",
+      "resolved_reading": "Ganska illa ... drömma om. ... sedan lärer ei blifwa så swårt ... goda älska ... Prof af EDER ynnest ... GABRIEL G. HOLMUDD.",
+      "basis": "Visuell kontroll av p004_pdf003_L.jpg och högupplöst beskärning av mittpartiet (/tmp/crops/p004_mid.jpg).",
+      "impact": "Återställer sammanhängande 1700-talssvenska i dedikationen till handelsmannen Jobst Niclas Schultz, särskilt verbet 'älska' och tilltalsordet 'EDER'."
+    },
+    {
+      "page_id": "p005_pdf003_R",
+      "pp_ocr": "Et wore ett pref ... wihan ... naflätelig ... Handism",
+      "catmus": "et mort ett prof ... wiljan ... oaflatelig ... danblem",
+      "resolved_reading": "Det wore ett prof ... wiljan ... oaflåtelig ... Handlsm.",
+      "basis": "Visuell kontroll av p005_pdf003_R.jpg; initialen D är en ornamenterad anfang som båda OCR-motorerna tappade.",
+      "impact": "Återställer begynnelseordet 'Det', centraltermen 'wiljan' och 'oaflåtelig' i dedikationen till borgare i Wasa."
+    },
+    {
+      "page_id": "p006_pdf004_L",
+      "pp_ocr": "Ngen ... stattas bor ... odödliga siät ... din lyckliga Skrift ... lärdoms krannare wittre ... ISR. BIORK",
+      "catmus": "ngen ... skattas bor ... sial ... I din lyckliga ... kiannare ... 33658",
+      "resolved_reading": "Ingen ... skattas bör ... odödliga siäl ... I din lyckliga Skrift ... lärdoms kiännare wittre ... ISR. BIÖRK.",
+      "basis": "Visuell kontroll av p006_pdf004_L.jpg; stor anfang I i 'Ingen' och tydligt 'I' i versradens början.",
+      "impact": "Återställer versmått, mening ('odödliga siäl', 'lärdoms kiännare') och författarnamnet Israel Biörk."
+    },
+    {
+      "page_id": "p007_pdf004_R",
+      "pp_ocr": "oooooooooooooooo / Xperientia, Mater Philoiophiæ ... llle ... determinatæ lunt ... Obteruamus",
+      "catmus": "o000co0000000000 / Xperientia ... philotophiae ... ille ... sunt ... obferuamus",
+      "resolved_reading": "Experientia, Mater Philosophiæ ... Illæ ... determinatæ sunt ... Observamus",
+      "basis": "Visuell kontroll av p007_pdf004_R.jpg; 'oooooooooooooooo' är en tryckt ornamentbård, E är en stor anfang.",
+      "impact": "Tar bort ornamentbrus och återställer avhandlingens öppningsmening och distinktionen mellan actiones naturales (Illæ) och liberæ (Hæ)."
+    },
+    {
+      "page_id": "p008_pdf005_L",
+      "pp_ocr": "bas prohibet ... exlecutus ... felicitare gaudear ... legi natural ... Erfectio ... adparer ... conicia",
+      "catmus": "has prohibet ... exsecutus ... felicitate gaudeat ... legi naturali ... ierfectio ... adparet ... conscia",
+      "resolved_reading": "has prohibet ... exsecutus ... felicitate gaudeat ... legi naturali ... Perfectio ... adparet ... conscia",
+      "basis": "Visuell kontroll av p008_pdf005_L.jpg; P i Perfectio är en anfang.",
+      "impact": "Korrigerar pronomenet 'has' (som kontrasterar mot 'illas' i samma mening), konjunktivformen 'gaudeat' samt Wolffs definition av 'Perfectio' och själens självmedvetande ('conscia')."
+    },
+    {
+      "page_id": "p009_pdf005_R",
+      "pp_ocr": "lenium perfectionis in voluptate durabili lecum fert",
+      "catmus": "lentum perfectionis in voluptate durabili secum fert",
+      "resolved_reading": "sensum perfectionis in voluptate durabili secum fert",
+      "basis": "Visuell kontroll av p009_pdf005_R.jpg; långt ſ lästes som l av båda modellerna.",
+      "impact": "Avgörande filosofisk korrigering: 'sensum perfectionis' ('känsla/förnimmelse av fullkomlighet') förvanskades till obegripligt 'lenium' / 'lentum' ('långsam')."
+    },
+    {
+      "page_id": "p009_pdf005_R",
+      "pp_ocr": "in perpetuam posfesfionem concessa ז.",
+      "catmus": "inperpetuam possesfionem concessa fint as ili",
+      "resolved_reading": "in perpetuam possessionem concessa sint.",
+      "basis": "Visuell kontroll av p009_pdf005_R.jpg; 'sint.' är sista ordet på raden, medan 'A2' är arksignatur och '§. III.' är kustod.",
+      "impact": "Återställer satsens finita verb ('sint') som PP-OCRv6 tappade helt och ersatte med hebreiskt tecken."
+    },
+    {
+      "page_id": "p010_pdf006_L",
+      "pp_ocr": "5. iuI. / Xperientia ... perfectionẽ ... contentiunt ... conseniu ... nabitus",
+      "catmus": "§. III. / Xperientia ... perfectionem ... confentiunt ... consensu ... habitus",
+      "resolved_reading": "§. III. / Experientia ... perfectionem ... consentiunt ... consensu ... habitus",
+      "basis": "Visuell kontroll av p010_pdf006_L.jpg; E är anfang och makron över e i perfectionẽ markerar -em.",
+      "impact": "Återställer paragrafnumret §. III., begreppet 'consentiunt' (som PP gjorde till 'contentiunt') och grundtermen 'habitus'."
+    },
+    {
+      "page_id": "p011_pdf006_R",
+      "pp_ocr": "Iximus ... derecta iunt ... woffus ... bomini ... bhominis ... babitus adquifici ... Am ratio tractationis poitulat",
+      "catmus": "Diximus ... detecta sunt ... Wolffius ... homini ... hominis ... habitus adquisiti ... Jam ratio ... postulat",
+      "resolved_reading": "Diximus ... detecta sunt ... Wolffius ... homini ... hominis ... habitus adquisiti ... Jam ratio tractationis postulat",
+      "basis": "Visuell kontroll av p011_pdf006_R.jpg; D och J är anfanger.",
+      "impact": "Återställer inledningsorden i §§ IV–V, namnet Wolffius samt definitionen av dygder som 'habitus adquisiti' ('förvärvade färdigheter')."
+    },
+    {
+      "page_id": "p012_pdf007_L",
+      "pp_ocr": "de oft. ... Aristotete ... dudũ ... Quinq́",
+      "catmus": "de off. ... Aristotele ... dudum ... Quinque",
+      "resolved_reading": "de off. ... Aristotele ... dudum ... Quinque",
+      "basis": "Visuell kontroll av p012_pdf007_L.jpg; nasaltilde och q́-förkortning upplösta.",
+      "impact": "Säkerställer Ciceros verktitel (De officiis), namnet Aristoteles och antalet fem intellektuella dygder."
+    },
+    {
+      "page_id": "p013_pdf007_R",
+      "pp_ocr": "1 / prafunditatem ... THIIMMIG ... virtur. ... fect. 11. ... virrutes ... morates ... CHRISIPPUS ... PHIIO JUDÆUs ... bumanitatem ... §. f1. ... WOLFFIAS",
+      "catmus": "7 / profunditatem ... THUMMIG ... virtut. ... sect. II. ... virtutes ... morales ... CHRYSIPPUS ... PHILO JUDÆUS ... humanitatem ... §. 11. ... WOLFFIUS",
+      "resolved_reading": "profunditatem ... THUMMIG ... virtut. ... sect. II. ... virtutes ... morales ... CHRYSIPPUS ... PHILO JUDÆUS ... humanitatem ... §. 11. ... WOLFFIUS",
+      "basis": "Visuell kontroll av p013_pdf007_R.jpg (tryckt sida 7).",
+      "impact": "Korrigerar sidtal (7, inte 1), filosofnamn (Thümmig, Chrysippos, Filon från Alexandria, Wolff) och paragrafhänvisningen (§ 11)."
+    },
+    {
+      "page_id": "p014_pdf008_L",
+      "pp_ocr": "moratib. ... utrius ... tuere ... iufficit ... Qnamobrem ... Uc usque ... babitus ... fitum",
+      "catmus": "moralib. ... utriusque ... fuere ... sufficit ... Quamobrem ... Huc usque ... habitus ... situm",
+      "resolved_reading": "moralib. ... utriusque ... fuere ... sufficit ... Quamobrem ... Huc usque ... habitus ... situm",
+      "basis": "Visuell kontroll av p014_pdf008_L.jpg; H i Huc är en anfang, u i Quamobrem är ett uppochnedvänt n/u i satsen.",
+      "impact": "Återställer övergången till Cap. II § I och begreppen 'moralib.' och 'habitus'."
+    },
+    {
+      "page_id": "p015_pdf008_R",
+      "pp_ocr": "Per vexum aliud non intelligimus ... causia ... diverlæ ipeciei ... UNtellectus ... repræCentandi ... babitus",
+      "catmus": "Per nexum aliud non intelligimus ... caussa ... diversae speciei ... Intellectus ... repraesentandi ... habitus",
+      "resolved_reading": "Per nexum aliud non intelligimus ... caussa ... diversæ speciei ... Intellectus ... repræsentandi ... habitus",
+      "basis": "Visuell kontroll av p015_pdf008_R.jpg; I i Intellectus är en anfang.",
+      "impact": "Kritisk begreppskorrigering: 'Per nexum' (avhandlingens definition av 'samband') förvanskades i PP-OCRv6 till 'Per vexum', och 'Intellectus' till 'UNtellectus'."
+    },
+    {
+      "page_id": "p016_pdf009_L",
+      "pp_ocr": "Hinc Ariso libr. 1.Eth. cap. 2.πς ηι πράρισς αγαθοι όρεγεται.",
+      "catmus": "Hinc Aristot. libr. 1. Eth. cap. 2. [korrupt grekiska]",
+      "resolved_reading": "Hinc Aristot. libr. 1. Eth. cap. 2. πᾶσα γνῶσις καὶ προαίρεσις ἀγαθοῦ τινος ὀρέγεται.",
+      "basis": "Visuell kontroll av högupplöst beskärning (/tmp/crops/p016_greek.jpg) av p016_pdf009_L.jpg; 1700-talets grekiska ligaturer för οῦ, ος och ται tydligt läsbara.",
+      "impact": "Återställer hela Aristotelescitatet (EN I.4, 1095a14–15: 'varje kunskap och varje val eftersträvar något gott'), som var oläsligt i båda OCR-körningarna."
+    },
+    {
+      "page_id": "p016_pdf009_L",
+      "pp_ocr": "Sl quid ... bonurnduntaxat ... adspiare ... omnus ... Quarere ... benum",
+      "catmus": "Si quid ... bonum duntaxat ... adspirare ... omnis ... Quaerere ... bonum",
+      "resolved_reading": "Si quid ... bonum duntaxat ... adspirare ... omnis ... Quærere ... bonum",
+      "basis": "Visuell kontroll av p016_pdf009_L.jpg; S är anfang.",
+      "impact": "Återställer inledningen av Cap. II § III och begreppet 'bonum' (som PP läste 'benum')."
+    },
+    {
+      "page_id": "p017_pdf009_R",
+      "pp_ocr": "quid intellectualis virtus conterat ad actum voluntatis",
+      "catmus": "quid intellectualis virtus conferat ad actum voluntatis",
+      "resolved_reading": "quid intellectualis virtus conferat ad actum voluntatis",
+      "basis": "Visuell kontroll av p017_pdf009_R.jpg.",
+      "impact": "Hög filosofisk betydelse: 'conferat' ('bidrar med') lästes av PP-OCRv6 som 'conterat' ('krossar/nöter ned'), vilket skulle ha vänt tesen upp och ned."
+    },
+    {
+      "page_id": "p017_pdf009_R",
+      "pp_ocr": "led dum ... led sub ... Nibil ... adpecendum & avertandum ... se dimoverinon patitur ... zoluntas ... nibil ... Ec Poeca",
+      "catmus": "sed dum ... sed sub ... Nihil ... adpetendum & aversandum ... se dimoveri non patitur ... voluntas ... nihil ... Et Poeta",
+      "resolved_reading": "sed dum ... sed sub ... Nihil ... adpetendum & aversandum ... se dimoveri non patitur ... voluntas ... nihil ... Et Poëta",
+      "basis": "Visuell kontroll av p017_pdf009_R.jpg.",
+      "impact": "Säkerställer negationerna 'Nihil' och 'non patitur' (sammanfluten i PP), motsatsparet 'adpetendum & aversandum' samt filosofiska maximer och Ovidiuscitatet 'ignoti nulla cupido'."
+    },
+    {
+      "page_id": "p018_pdf010_L",
+      "pp_ocr": "voluntute ... Augast. ... quis ditiget ... quæ ignerat ... non ditigi ... DEUIM ... senfitiuum",
+      "catmus": "voluntate ... August. ... quis diliget ... quae ignorat ... non diligi ... DEUM ... sensitivum",
+      "resolved_reading": "voluntate ... August. ... quis diliget ... quæ ignorat ... non diligi ... DEUM ... sensitivum",
+      "basis": "Visuell kontroll av p018_pdf010_L.jpg (trycket har dock 'voluntute', tydligt tryckfel för 'voluntate'; övriga ord helt tydliga i trycket).",
+      "impact": "Återställer Augustinuscitatet ur De Trinitate VIII.4 ('ingen älskar Gud innan han känner honom') och facktermen 'adpetitum sensitivum'."
+    },
+    {
+      "page_id": "p019_pdf010_R",
+      "pp_ocr": "petest ... omitri ... WOLFFIUIS in hor. lublc. ... intellectuates infiuere ... omni prorsus navo carere debet ... tacultates",
+      "catmus": "potest ... omitti ... WOLFFIUS in hor. subsc. ... intellectuales influere ... omni prorsus naevo carere debet ... facultates",
+      "resolved_reading": "potest ... omitti ... WOLFFIUS in hor. subsc. ... intellectuales influere ... omni prorsus nævo carere debet ... facultates",
+      "basis": "Visuell kontroll av p019_pdf010_R.jpg.",
+      "impact": "Korrigerar Wolffs citat: 'nævo' ('fläck/brist') lästes i PP-OCRv6 som 'navo' ('flitig'), vilket skulle ha förvanskat innebörden i citatet."
+    },
+    {
+      "page_id": "p020_pdf011_L",
+      "pp_ocr": "+ / licer ... pertectionem ... pag. 57 18 ... e si ... conir. ... officio tuo satisfecerit intellectus",
+      "catmus": "14 / licet ... perfectionem ... pag. 57. 58. ... etsi ... confr. ... officio suo satisfecerit intellectus",
+      "resolved_reading": "licet ... perfectionem ... pag. 57. 58. ... etsi ... confr. ... officio suo satisfecerit intellectus",
+      "basis": "Visuell kontroll av p020_pdf011_L.jpg (tryckt sida 14).",
+      "impact": "Kritiskt pronomenfel korrigerat: 'officio suo' ('sin egen plikt') blev i PP-OCRv6 'officio tuo' ('din plikt'); även sidhänvisningen till Wolff (pag. 57. 58., ej 57 18) rättad."
+    },
+    {
+      "page_id": "p021_pdf011_R",
+      "pp_ocr": "SIV. / Ostrum jam esset (pecialius ... (ed ... Poluit voluntatem ... Ivadentes ... Θεῶ Mora δόξa.",
+      "catmus": "§ IV. / Nostrum jam esset specialius ... sed ... Posuit voluntatem ... svadentes ... [korrupt grekiska]",
+      "resolved_reading": "§ IV. / Nostrum jam esset specialius ... sed ... Posuit voluntatem ... svadentes ... Θεῷ Μόνῳ δόξα.",
+      "basis": "Visuell kontroll av p021_pdf011_R.jpg och högupplöst beskärning av slutformeln (/tmp/crops/p021_greek.jpg; trycket sätter cirkumflex på Μονῷ).",
+      "impact": "Avgörande korrigering: 'Posuit' ('satte/instiftade') blev i PP 'Poluit' (förväxlingsbart med 'polluit', 'besudlade'), 'svadentes' ('som hävdar/tillråder') blev 'Ivadentes', och den grekiska slutformeln ('Gud allena äran') återställdes."
+    },
+    {
+      "page_id": "p022_pdf012_L",
+      "pp_ocr": "A fincere amitié ... uns preuve si convanicante ... ISRAEL MIMELÆUS, Ofrebotn. de nation.",
+      "catmus": "La sincere amitie ... une preuve si convaincante ... ISRAEL AEIMELAEUS, Ostrobotn. de nation.",
+      "resolved_reading": "LA sincere amitié ... une preuve si convaincante ... ISRAEL ÆIMELÆUS, Ostrobotn. de nation.",
+      "basis": "Visuell kontroll av p022_pdf012_L.jpg; stor anfang L och tydlig Æ-ligatur i ÆIMELÆUS.",
+      "impact": "Korrigerar gratulantens släktnamn (Israel Æimelæus, inte Mimelæus) och hans nationstillhörighet (Österbottniska nationen)."
+    },
+    {
+      "page_id": "p023_pdf012_R",
+      "pp_ocr": "Fter Förståndet ... åtstilia ... margehanda ... bwilket / Skall",
+      "catmus": "efter ... atskilja ... mangehanda ... hwilket / Skall",
+      "resolved_reading": "EFter Förståndet ... åtskilja ... mangehanda ... hwilket",
+      "basis": "Visuell kontroll av p023_pdf012_R.jpg; ornamenterad anfang E, kustoden 'Skall' avlägsnad.",
+      "impact": "Återställer inledningen och centrala ord i Jobst Niclas Schultz d.y:s svenska gratulation."
+    },
+    {
+      "page_id": "p024_pdf013_S",
+      "pp_ocr": "jä mäste ... fä⸗aͤn ... sanstyldiga ... inbårga",
+      "catmus": "sa maste ... fa-an ... sanskyldiga ... inbarga",
+      "resolved_reading": "så måste ... fä- än ... sanskyldiga ... inbärga",
+      "basis": "Visuell kontroll av p024_pdf013_S.jpg.",
+      "impact": "Korrigerar bl.a. nyckelordet 'sanskyldiga' ('sanna/verkliga', ej 'sanstyldiga') och den retoriska jämförelsen 'mehra fä- än menniskio-lijk'."
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "B-D05-01",
+      "page_id": "p005_pdf003_R",
+      "reading_in_base": "EDEN [OSÄKER: B-D05-01; trycket har \"EDEN\", sannolikt tryckfel för \"EDER\"]",
+      "note": "I den svenska dedikationen till borgarna i Wasa står bokstavligen 'uti EDEN widare Gynnande åtancka', vilket av sammanhanget (jfr 'EHR ynnest' raden före) är ett tryckfel för 'EDER'."
+    },
+    {
+      "id": "B-D06-01",
+      "page_id": "p006_pdf004_L",
+      "reading_in_base": "Kapade [OSÄKER: B-D06-01; trycket har \"Kapade\", sannolikt tryckfel för \"skapade\"]",
+      "note": "I Israel Biörks gratulationsdikt står bokstavligen 'bland Kapade tingen', sannolikt ett sättningsfel för 'skapade' (jfr 'Skapares' fyra rader tidigare)."
+    },
+    {
+      "id": "B-I02-01",
+      "page_id": "p009_pdf005_R",
+      "reading_in_base": "reprehenduntur [OSÄKER: B-I02-01; trycket har \"reprehenduntur\", sannolikt tryckfel för \"deprehenduntur\"]",
+      "note": "I Cap. I § II står 'adeoque eidem fini destinata esse reprehenduntur'. I kontexten (att kroppens organ befinnes bestämda för samma ändamål som själens förmågor) avses nästan säkert 'deprehenduntur' ('befinnes/påträffas'), inte 'reprehenduntur' ('klandras')."
+    },
+    {
+      "id": "B-I05-01",
+      "page_id": "p013_pdf007_R",
+      "reading_in_base": "MEDEMNUS ERETRIENSIS [OSÄKER: B-I05-01; trycket har \"MEDEMNUS\", sannolikt åsyftas Menedemus från Eretria]",
+      "note": "I uppräkningen av stoiker/antika filosofer (med hänvisning till Golius och Plutarchos) trycks 'MEDEMNUS ERETRIENSIS', vilket avser Menedemos från Eretria (jfr Plutarchos De virtute morali 440e)."
+    },
+    {
+      "id": "B-G22-01",
+      "page_id": "p022_pdf012_L",
+      "reading_in_base": "tuojurs [OSÄKER: B-G22-01; trycket har \"tuojurs\" för \"toujours\" och nedan \"compler\" för \"combler\"]",
+      "note": "I Israel Æimelæus franska gratulation förekommer två tydliga sättningsfel i originaltrycket: 'tuojurs' (toujours) och 'compler' (combler), samt äldre stavning som 'tems', 'éclatte', 'atteignies'."
+    }
+  ]
+}

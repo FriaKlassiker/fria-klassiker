@@ -1,0 +1,15 @@
+{
+  "work_id": "18_Torner_Bergius_1717_De_casu_necessitatis",
+  "underlag_version": "v0.1",
+  "gemma_md_sha256": "bcf54fa55c7672ab0b00dc62b7df4565c54fa975254b80a3c649c7f1d25ca512",
+  "arbetsbas_sha256": "fb65d234120d34ce48610d41ab24fb032c67e73611187910456ae8fab0d3a643",
+  "model": "gemma3:27b",
+  "ollama_digest": "6be2e2ba6843",
+  "temperature": 0.1,
+  "num_ctx": 32768,
+  "num_predict": 8192,
+  "chunks_total": 8,
+  "source_words_chunked": 4380,
+  "elapsed_sec": 3108.28,
+  "completed_at_utc": "2026-12-25T01:30:15.086212+00:00"
+}

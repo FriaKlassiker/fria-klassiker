@@ -1,0 +1,493 @@
+{
+  "work_id": "02_Mesterton_1752_De_utilitate_metaphysicae_I",
+  "version": "0.1",
+  "date": "2026-12-21",
+  "title_latin": "De utilitate et necessitate metaphysicæ, pars prior",
+  "title_swedish_proposed": "Om metafysikens nytta och nödvändighet. Första delen",
+  "praeses": "Carolus Mesterton",
+  "respondent": "Sven M. Algeér",
+  "place": "Åbo",
+  "printer": "Jacob Merckell",
+  "disputation_date": "1752-03-28",
+  "authorship_note": "Titelbladets roller avgör inte fördelningen av det intellektuella författarskapet.",
+  "source_pages": 12,
+  "printed_text_pages": 8,
+  "ppocr_pages": 9,
+  "catmus_pages": 0,
+  "legacy_raw_page_records": 7,
+  "reported_inter_model_disagreement": null,
+  "reason_no_inter_model_score": "Treverksrapporten omfattar inte detta verk; CATMuS saknas i paketet.",
+  "review_scope": "Samtliga nio PP-OCR-texter och sju äldre råposter lästa; samtliga originalsidor kontrollerade som titelblad, fem uppslag och sista sidan. Tre saknade PP-OCR-sidor avlästa från faksimil. Riktad andra AI-läsning av §§ II–VI och tysk dedikation. Ingen fullständig oberoende mänsklig slutkollation.",
+  "normalizations": [
+    "ſ→s",
+    "inre radavstavningar förenade",
+    "sid-ID behållna",
+    "kustoder och arksignaturer inte som löptext",
+    "citatgränser redaktionellt markerade",
+    "not-ID unika trots återanvänd tryckt bokstav"
+  ],
+  "terms": [
+    {
+      "Latin eller tyska": "metaphysica / metaphysice",
+      "Rekommenderad svenska": "metafysik",
+      "Avgränsning och belägg": "Samma disciplin i olika böjningsformer; titel och genomgående."
+    },
+    {
+      "Latin eller tyska": "utilitas",
+      "Rekommenderad svenska": "nytta",
+      "Avgränsning och belägg": "Epistemisk och teologisk nytta; inte enbart praktisk lönsamhet. Titel, §§ IV–VII."
+    },
+    {
+      "Latin eller tyska": "necessitas",
+      "Rekommenderad svenska": "nödvändighet",
+      "Avgränsning och belägg": "Här i första hand metafysikens behövlighet; gör inte varje förekomst till modal nödvändighet. Titel, § VI."
+    },
+    {
+      "Latin eller tyska": "philosophia prima",
+      "Rekommenderad svenska": "den första filosofin",
+      "Avgränsning och belägg": "Filosofisk fackterm i § I; förklara vid första förekomsten."
+    },
+    {
+      "Latin eller tyska": "scientia / disciplina",
+      "Rekommenderad svenska": "vetenskap / disciplin",
+      "Avgränsning och belägg": "Äldre bred betydelse som även omfattar teologi och metafysik. §§ I, IV."
+    },
+    {
+      "Latin eller tyska": "prima principia",
+      "Rekommenderad svenska": "första principer",
+      "Avgränsning och belägg": "Grundläggande utgångspunkter, inte historiskt tidigast gjorda upptäckter. §§ I, IV."
+    },
+    {
+      "Latin eller tyska": "præcepta",
+      "Rekommenderad svenska": "grundsatser, lärosatser",
+      "Avgränsning och belägg": "”Regler” kan passa lokalt. Inte automatiskt moraliska föreskrifter. §§ II, IV, VI."
+    },
+    {
+      "Latin eller tyska": "ens",
+      "Rekommenderad svenska": "det varande; något som är",
+      "Avgränsning och belägg": "I resonemanget om begreppets omfång i § II. Skilj från essentia/väsen om en sådan term tillkommer i jämförelsematerial."
+    },
+    {
+      "Latin eller tyska": "Ens infinitum",
+      "Rekommenderad svenska": "det oändliga varandet",
+      "Avgränsning och belägg": "Syftar här på Gud, § II. Förklara hellre än att införa ”det oändliga universum”."
+    },
+    {
+      "Latin eller tyska": "latitudo / latius",
+      "Rekommenderad svenska": "begreppsomfång / mer omfattande",
+      "Avgränsning och belägg": "”Bredare” behöver en begreppslig förklaring. § II."
+    },
+    {
+      "Latin eller tyska": "prius / prioritas",
+      "Rekommenderad svenska": "tidigare eller före; prioritet",
+      "Avgränsning och belägg": "I § II uttryckligen prioritet i tänkandet. Bevara kontrasten mot temporis."
+    },
+    {
+      "Latin eller tyska": "intellectus noster",
+      "Rekommenderad svenska": "vårt förstånd",
+      "Avgränsning och belägg": "”Vårt intellekt” är möjligt. Tillför inte Kants särskilda teori om förståndet. § II."
+    },
+    {
+      "Latin eller tyska": "conceptus communes",
+      "Rekommenderad svenska": "gemensamma begrepp",
+      "Avgränsning och belägg": "Gemensamma för Gud och skapade ting i argumentet. § II."
+    },
+    {
+      "Latin eller tyska": "universalia / singularia",
+      "Rekommenderad svenska": "det allmänna / det särskilda",
+      "Avgränsning och belägg": "Sakrament, nattvard och dop illustrerar allmänna och mer bestämda former; tvinga inte fram en motsats mellan begrepp och individuella ting. § II."
+    },
+    {
+      "Latin eller tyska": "potentia cognoscitiva",
+      "Rekommenderad svenska": "kunskapsförmåga",
+      "Avgränsning och belägg": "Ingen statistisk sannolikhet eller fysisk potential. § II."
+    },
+    {
+      "Latin eller tyska": "ratio",
+      "Rekommenderad svenska": "förnuft, skäl, sätt",
+      "Avgränsning och belägg": "Sanæ rationi: sunt förnuft; rationis nostræ prioritate: vårt tänkandes prioritet; qua ratione: på vilket sätt. §§ II, VI."
+    },
+    {
+      "Latin eller tyska": "caussa",
+      "Rekommenderad svenska": "orsak; skäl; sak",
+      "Avgränsning och belägg": "Juridiska analogin i § I använder saken som ska bedömas; genera caussarum i § IV gäller orsakstyper."
+    },
+    {
+      "Latin eller tyska": "cognitio / notitia",
+      "Rekommenderad svenska": "kunskap / kännedom",
+      "Avgränsning och belägg": "Undvik att automatiskt göra båda till ”information”. §§ I, IV, VI."
+    },
+    {
+      "Latin eller tyska": "certitudo",
+      "Rekommenderad svenska": "visshet",
+      "Avgränsning och belägg": "Kan förklaras som kunskapssäkerhet. § IV."
+    },
+    {
+      "Latin eller tyska": "soliditas",
+      "Rekommenderad svenska": "välgrundadhet, stadga",
+      "Avgränsning och belägg": "Solid kunskap, inte materiell fasthet. § IV."
+    },
+    {
+      "Latin eller tyska": "notiones universalissimæ",
+      "Rekommenderad svenska": "de mest allmänna begreppen",
+      "Avgränsning och belägg": "Wallerius-citatet i § IV."
+    },
+    {
+      "Latin eller tyska": "principia communissima",
+      "Rekommenderad svenska": "de mest allmänna principerna",
+      "Avgränsning och belägg": "Behåll superlativen och kopplingen till alla discipliner. § IV."
+    },
+    {
+      "Latin eller tyska": "debitis limitationibus",
+      "Rekommenderad svenska": "med vederbörliga begränsningar",
+      "Avgränsning och belägg": "Regler får inte tillämpas alltför generellt; § IV."
+    },
+    {
+      "Latin eller tyska": "usus / abusus",
+      "Rekommenderad svenska": "bruk / missbruk",
+      "Avgränsning och belägg": "Bärande motsats i § V. Behåll negationen non … sed."
+    },
+    {
+      "Latin eller tyska": "Theologia",
+      "Rekommenderad svenska": "teologi",
+      "Avgränsning och belägg": "Författarens egen disciplin- och sanningsuppfattning ska förmedlas utan moderna tillägg. §§ VI–VII."
+    },
+    {
+      "Latin eller tyska": "habitus Theologiæ",
+      "Rekommenderad svenska": "förvärvad teologisk förmåga",
+      "Avgränsning och belägg": "Avser befäst kompetens; ”teologins vana” blir missvisande. § VI."
+    },
+    {
+      "Latin eller tyska": "adminiculum",
+      "Rekommenderad svenska": "stöd, hjälpmedel",
+      "Avgränsning och belägg": "Metafysiken som stöd för teologisk kompetens. § VI."
+    },
+    {
+      "Latin eller tyska": "implicat … et non …",
+      "Rekommenderad svenska": "det innebär en motsägelse att … och inte …",
+      "Avgränsning och belägg": "Fechtius-citatet i § VI; ordet betyder inte här bara ”implicerar” följt av två fristående påståenden."
+    },
+    {
+      "Latin eller tyska": "umbratici / quisquiliæ",
+      "Rekommenderad svenska": "kammarlärda / hårklyverier eller strunt",
+      "Avgränsning och belägg": "Polemiska uttryck, inte neutrala klassifikationer. §§ I, III."
+    },
+    {
+      "Latin eller tyska": "existimation / Brodkorb",
+      "Rekommenderad svenska": "anseende eller värdering / brödkorg",
+      "Avgränsning och belägg": "Smeitzels blandade tyska och latin; brödkorgen är en försörjningsmetafor. § II."
+    },
+    {
+      "Latin eller tyska": "præjudicia",
+      "Rekommenderad svenska": "fördomar, förutfattade meningar",
+      "Avgränsning och belägg": "Sådant som lärare ingjutit; inte juridiska prejudikat här. § II."
+    }
+  ],
+  "page_level_revisions": [
+    {
+      "page": "p001_pdf001_S",
+      "method": "faksimilkontrollerad omläsning på sidnivå; normaliserad lästext",
+      "ppocr_input_exists": true,
+      "before_ppocr": "B. C. D.\nDISSERTATIO PHILOSOPHICA,\nDE\n1A\n\nNECESSITATE\nMETA\nnsieM,\nCUIs\nPARTEM PRIOREM,\nDivina adspirante gratia\nEt\nConſentiente Ampliſſ. Pacult. Philoſoph.\nin Reg. Acad. Aboënſi,\nSub PRÆSIDIO\nMAXIME REVER. atque AMPLISSMI VIRI,\n\n Mag CAROL\nMESTERTON,\nLog. & Metaph. PROFESS. Reg. & Ord.\nPublico bonorum examini ſubmittit\nSVEN M. ALGEÉR,\nSMOLANDIS.\nIn Audic. Acad. Majori S.D.V.Die XXVIII.Mart. MDCCLII.\nHoris ante meridiem ſolitis.\nABOÆ, imprefſit DIRECT. & Typogr. Reg. Magn. Duc.\nFinland. JACOB. MERCKELL.",
+      "after_source_page": "[PAGE p001_pdf001_S | titelblad]\n[BLOCK M-TITEL | latin]\nB. C. D.\nDISSERTATIO PHILOSOPHICA, DE UTILITATE ET NECESSITATE METAPHYSICÆ, CUJUS PARTEM PRIOREM, Divina adspirante gratia Et Consentiente Ampliss. Facult. Philosoph. in Reg. Acad. Aboënsi, Sub PRÆSIDIO MAXIME REVER. atque AMPLISSIMI VIRI, Dn. Mag. CAROLI MESTERTON, Log. & Metaph. PROFESS. Reg. & Ord. Publico bonorum examini submittit SVEN M. ALGEÉR, SMOLANDUS. In Audit. Acad. Majori S. D. V. Die XXVIII. Mart. MDCCLII. Horis ante meridiem solitis. ABOÆ, impressit DIRECT. & Typogr. Reg. Magn. Duc. Finland. JACOB. MERCKELL.",
+      "reference_status": "preliminary_AI_reading_not_human_gold"
+    },
+    {
+      "page": "p002_pdf002_L",
+      "method": "faksimilkontrollerad omläsning på sidnivå; normaliserad lästext",
+      "ppocr_input_exists": true,
+      "before_ppocr": "VIRO Aamodum Renerendo atque Praclariſſimo,\nDn. Mag. ANDREÆ ROGBE\nEccleſiæ, quæ in Åsheda colligitur PASTORI Vigilantir\nSincero animi adfectu jugiter Venerando.\nVIRO Plurimum Reverendo atque Praclariſſimo,\nDn. Mag. JOHANNI ROGBERO\nRegii Gymnalii, quod Wexioniæ floret ADJIINCTO De\nterrimo, ut olim PRÆCEPTORI Fideliſſimo;\nIra nunc PROMOTORI Benigniſsimo,\nQuovis observantiæ cultu suspiciendo.\nD.\nPlurimum Reverendo & Doctisſimu VIRO,\nCAROLO AGERTHI\nCOMMINISTRO in Åsheda, Meritiſſimo,\nFAUTORI & BENEFACTORI ſingulari,\nMultis nominibus ſemper venerando.\nMnes ferme scientias a quibusdam gentibus nuao nom\npore dispari modo excultas & magni astimatas; con\nvero ab atiis quasi exstinctas, vel saltem depravata\ndeſpectui babitas eſſe, nemo, qui, vel a limine diſcipiinas\ntaverit, dubitat: id quod etiam de Scientia Metaphy\nquæ usque a tempore Ariſtotelis ſiniſtris obnoxia fuit judicii\nadhuc a catumniis omnino libera eſſe videtur. Quapropter\nforſan audacia verti poſſet, qui tam mutilis perbis conari",
+      "after_source_page": "[PAGE p002_pdf002_L | onumrerad latinsk dedikation, början]\n[BLOCK M-DED-LAT-1 | latin]\nVIRO Admodum Reverendo atque Præclarissimo,\nDn. Mag. ANDREÆ ROGBERG,\nEcclesiæ, quæ in Åsheda colligitur PASTORI Vigilantissimo,\nSincero animi adfectu jugiter Venerando.\n\nVIRO Plurimum Reverendo atque Præclarissimo,\nDn. Mag. JOHANNI ROGBERG,\nRegii Gymnasii, quod Wexioniæ floret ADJUNCTO Dexterrimo, ut olim PRÆCEPTORI Fidelissimo;\nIta nunc PROMOTORI Benignissimo,\nQuovis observantiæ cultu suspiciendo.\n\nPlurimum Reverendo & Doctissimo VIRO,\nDn. CAROLO AGERTHIN,\nCOMMINISTRO in Åsheda, Meritissimo,\nFAUTORI & BENEFACTORI singulari,\nMultis nominibus semper venerando.\n\nOmnes ferme scientias a quibusdam gentibus nullo non tempore dispari modo excultas & magni æstimatas; contra vero ab aliis quasi exstinctas, vel saltem depravatas & despectui habitas esse, nemo, qui, vel a limine disciplinas salutaverit, dubitat: id quod etiam de Scientia Metaphysica, quæ usque a tempore Aristotelis sinistris obnoxia fuit judiciis, nec adhuc a calumniis omnino libera esse videtur. Quapropter mihi forsan audaciæ verti posset, qui tam mutilis verbis conari ausus",
+      "reference_status": "preliminary_AI_reading_not_human_gold"
+    },
+    {
+      "page": "p003_pdf002_R",
+      "method": "faksimilkontrollerad omläsning på sidnivå; normaliserad lästext",
+      "ppocr_input_exists": true,
+      "before_ppocr": "sim, aliquid de Necesſitate Metaphyſices, ejusque Uti¬\nlitate, quam omnibus reliquis illa adfert ſcientius, oſtendere.\nHoc in cauſſa fuit, cur diu dubius beſi an tale meum conamen,\nſine opprobrio notum facere, & magis, an opuſculum hoc levi.\ndenſe Nominibus Veſtris adſcribere auderem. Cum autem\nnonnulla tantummodo illorum beneficiorum, que, ſicut a teneris\nannis ad bunc usque diem in me collata ſunt; ita & innumera,\nperpenderem, animum meum faciebat audaculum benevolen¬\ntia Veſtra, que in illo tam altas egit radices, ut eidem era¬\ndicande nullum par ſit tempus. Optatus itaque mibi eluceſcit\ndies, quo occaſio gratiſſimi & venerabundi erga Vos animi\nmunuſcuto hocce publice declarandi, ſeſe obtulit; quod tamen,\nut palam fatear, ne vel unico praſtitorum beneſiciorum, neque\nvoto meo reſpondet. Sed cum nullum majus & melius ſpecimen\ngrate mentis edere valeam, ſpero & bumillimus oro, ut Vos,\ntanquam æquiſſimi Centores hoc serena fronte excipiatis,\nmeque in posterum benigno adfectu amplecti haud dedignemini,\nquo adfticta mea fortuna aſylum quoddam inveniat. Pro per¬\nenni Veſtra incolumitate vota ad Supremum Numen fundere\ncalidisſima nunquam intermittam. Summa animi veneratione\nad cineres usque permanfurus\nAdmodum atque Plurimum Reverendorum\nNominum VESTRORUM,\ncultor bumillimus, obſervantiſſimus\nSVEN ALGEéR.",
+      "after_source_page": "[PAGE p003_pdf002_R | latinsk dedikation, fortsättning]\n[BLOCK M-DED-LAT-2 | latin, samma mening fortsätter]\nsim, aliquid de Necessitate Metaphysices, ejusque Utilitate, quam omnibus reliquis illa adfert scientiis, ostendere. Hoc in caussa fuit, cur diu dubius hæsi an tale meum conamen, sine opprobrio notum facere, & magis, an opusculum hoc levidense Nominibus Vestris adscribere auderem. Cum autem nonnulla tantummodo illorum beneficiorum, quæ, sicut a teneris annis ad hunc usque diem in me collata sunt; ita & innumera, perpenderem, animum meum faciebat audaculum benevolentia Vestra, quæ in illo tam altas egit radices, ut eidem eradicandæ nullum par sit tempus. Optatus itaque mihi elucescit dies, quo occasio gratissimi & venerabundi erga Vos animi munusculo hocce publice declarandi, sese obtulit; quod tamen, ut palam fatear, ne vel unico præstitorum beneficiorum, neque voto meo respondet. Sed cum nullum majus & melius specimen gratæ mentis edere valeam, spero & humillimus oro, ut Vos, tanquam æquissimi Censores hoc serena fronte excipiatis, meque in posterum benigno adfectu amplecti haud dedignemini, quo adflicta mea fortuna asylum quoddam inveniat. Pro perenni Vestra incolumitate vota ad Supremum Numen fundere calidissima nunquam intermittam. Summa animi veneratione ad cineres usque permansurus\n\nAdmodum atque Plurimum Reverendorum Nominum VESTRORUM,\ncultor humillimus, observantissimus\nSVEN ALGEÉR.",
+      "reference_status": "preliminary_AI_reading_not_human_gold"
+    },
+    {
+      "page": "p004_pdf003_L",
+      "method": "faksimilkontrollerad omläsning på sidnivå; normaliserad lästext",
+      "ppocr_input_exists": true,
+      "before_ppocr": "Dem Großachtbaren Kauffman,\nIn der beruͤhmten See-und Handels-Stadt ÅBO,\nN\nHerrn I4\nSЛCUВ\nВR\nSeinem Hochgeſchaͤtzten Gönner.\n\nZich verpflichten viele Urſachen, Ew. Großachtbaren\nmeinen erſten Academiſchen Entwurff des Nutz\nder Nothwaͤndigkeit/ der Metaphyſique in uͤ\nWiſſenſchafften zu zueignen; inſonderheit erfordert ſolches, die\nbachtung meiner ſchuldigkeit, die mit aufrichtigem Ausdruck n\nſtime, gegen Ew. Großachtbaren Perſon immer begleite\nperknuͤpffet iſt. Nun weil ſich viele Leute finden, deren\nſo viel von der Metaphyſique machen, daß ſie darbey eine Bi\nrie zu begehen ſcheinen; andere wiederum ſo geſtaltet ſind,\nauch das gantze Metaphyſiſche Studium als dem Menſchlichem\n\nſchlechte ſehr verderblich auszuſchreyen kein bedencken tragen;\nda ich in jetziger Abhandlung deſſen wahren Nutzen und deſſe\npernuͤnftigen Gebrauch darzuthun mir vorgenommen habe; ſe\nzu gleicher Zeit Ew. Großachtbaren belieben dieſes mein unterneb\n\nguͤtigſt zu billigen. Eine gruͤndliche Erkaͤntnis der Wiſſenſch\nwird in der Metaphyſique als in ihrem erſten Stofft eingeh\nund die allgemeine Begriffe der Dinge, die im gemeinem leben g\nſonſten nur unausfuͤhrlich und undeutlich uns vorkommen, werd\nbenfals in derſelben aus den richtigen Gruͤnden am deutlichſten erk\nret. Dieſes iſt die Bewandtnis meines Vorhabens; auſſer dieſem\nſind Ew. Großachtbaren mir erzeigte große Guͤte und Wohlthan\ndie kraͤftigſte Bewegungs⸗Gruͤnde geworden, warum ich zu bez\ngung meines danckbahren Gemuͤths habe Ew. Großachtbaren die\nWerck dediciren, und um fernerhin in Ew. Großachtbaren genen\ntes andencken empfohlen zu ſeyn, Ew. Großachtbaren und derſelbe\nlieben Anhoͤrigen alles erſprießliches Leibes und Seelen Heil, ſan\nproſperité anwuͤnſchen wollen. Verbleibe mit meiner Hochachtt\nWohlverdienter Gönner,\nDero\nergebenſter Diener,\nSVEN ALGEÉR.",
+      "after_source_page": "[PAGE p004_pdf003_L | tysk dedikation]\n[BLOCK M-DED-DE | tyska; preliminär läsning]\nDem Großachtbaren Kauffman,\nIn der berühmten See- und Handels-Stadt ÅBO,\nHerrn JACOB BREMER,\nSeinem Hochgeschätzten Gönner.\n\nMich verpflichten viele Ursachen, Ew. Großachtbaren diesen meinen ersten Academischen Entwurff des Nutzes und der Nothwändigkeit der Metaphysique in übrigen Wissenschafften zu zueignen; insonderheit erfordert solches, die Beobachtung meiner schuldigkeit, die mit aufrichtigem Ausdruck meiner estime, gegen Ew. Großachtbaren Person immer begleitet und verknüpffet ist. Nun weil sich viele Leute finden, deren einige so viel von der Metaphysique machen, daß sie darbey eine Bigoterie zu begehen scheinen; andere wiederum so gestaltet sind, daß sie auch das gantze Metaphysische Studium als dem Menschlichem Geschlechte sehr verderblich auszuschreyen kein bedencken tragen; also da ich in jetziger Abhandlung dessen wahren Nutzen und desselben vernünfftigen Gebrauch darzuthun mir vorgenommen habe; so hoffe zu gleicher Zeit Ew. Großachtbaren belieben dieses mein unternehmen gütigst zu billigen. Eine gründliche Erkäntnis der Wissenschafften wird in der Metaphysique als in ihrem ersten Stofft [OSÄKER M-D04-01: läsningen Stofft behöver en andra kontroll] eingehalten; und die allgemeine Begriffe der Dinge, die im gemeinem leben oder sonsten nur unausführlich und undeutlich uns vorkommen, werden ebenfals in derselben aus den richtigen Gründen am deutlichsten erkläret. Dieses ist die Bewandtnis meines Vorhabens; ausser diesem aber sind Ew. Großachtbaren mir erzeigte große Güte und Wohlthaten die kräftigste Bewegungs-Gründe geworden, warum ich zu bezeigung meines danckbahren Gemüths habe Ew. Großachtbaren dieses Werck dediciren, und um fernerhin in Ew. Großachtbaren geneigtes andencken empfohlen zu seyn, Ew. Großachtbaren und derselben lieben Angehörigen alles ersprießliches Leibes und Seelen Heil, samt prosperité anwünschen wollen. Verbleibe mit meiner Hochachtung\n\nWohlverdienter Gönner,\nDero\nergebenster Diener,\nSVEN ALGEÉR.",
+      "reference_status": "preliminary_AI_reading_not_human_gold"
+    },
+    {
+      "page": "p005_pdf003_R",
+      "method": "faksimilkontrollerad omläsning på sidnivå; normaliserad lästext",
+      "ppocr_input_exists": true,
+      "before_ppocr": "\nK,\nnichtdaren de\n\n\n\nu\nNutzes\nin üb\ndie\nuck i\nsen\nn\n\n\n\n\n\n\n0\n\ngleiter\nen e\ni di\n\nen\ndes\n\n\n\n\n\n\n\n\n\n\nALGEeK.\nDiener,\n\nI. N. J.\n5. I.\nE\nUllum omnino lcientiarum genus eſt, cujus\nprima principia ex philoſophiæ primæ fontibus\nnon ſunt petenda, Interim tamen, ſi aliqua\nphilolophiæ pars laceretur, Metaphysica ſane\nerit, a plerisque stultitia, Doctorumque umbratico¬\nrum quisquiliæ dicta. A Metaphyſica commendari in¬\nquit III. PUFFENDORFFIUS (a) valde pedanticam\nlaudem esse, & cum eloquentiæ tam in ecclesia,\nquam republica maximus sit splendor, exquisitissi¬\nmam Metapηysice ſcientiam nihil eſſe, niſi umbram\n& pulverem. Tenebrarum Reginam peſſimam appel-\nlavit CHRISTIANUS THOMASIUS Metapbyſicam (6).\nAtque id genus alii perplurimi Metapbyſico Maſtiges\ncontra Metaphysicam quam argutissime declama¬\nrunt. Inſignem laudem ingenii adquiſiviſſe ſibi per¬\nſvaium habebant, qui in jocum ludibriumque ver-\ntere eandem, licet persæpe inepte satis poterant.\nA\nQuid\n(4) In comment. fuper invenuſto veneris Lipſie pullo.\n(6) In Ausubung der Logic.",
+      "after_source_page": "[PAGE p005_pdf003_R | tryckt s. 1]\n[BLOCK M-I-A | § I, latin]\nI. N. J.\n§. I.\nNullum omnino scientiarum genus est, cujus prima principia ex philosophiæ primæ fontibus non sunt petenda. Interim tamen, si aliqua philosophiæ pars laceretur, Metaphysica sane erit, a plerisque stultitia, Doctorumque umbraticorum quisquiliæ dicta. A Metaphysica commendari inquit Ill. PUFFENDORFFIUS [NOT M-N01], valde pedanticam laudem esse, & cum eloquentiæ tam in ecclesia, quam republica maximus sit splendor, exquisitissimam Metaphysices scientiam nihil esse, nisi umbram & pulverem. Tenebrarum Reginam pessimam appellavit CHRISTIANUS THOMASIUS Metaphysicam [NOT M-N02]. Atque id genus alii perplurimi Metaphysico Mastiges contra Metaphysicam quam argutissime declamarunt. Insignem laudem ingenii adquisivisse sibi persvasum habebant, qui in jocum ludibriumque vertere eandem, licet persæpe inepte satis poterant.\n\n[ORIGINALNOT M-N01 | tryckt (a)] In comment. super invenusto veneris Lipsiæ pullo. [OSÄKER M-N01-TITEL: återgivning av den förkortade titeln, ingen bibliografisk upplösning fastställd.]\n[ORIGINALNOT M-N02 | tryckt (b)] In Ausübung der Logic.",
+      "reference_status": "preliminary_AI_reading_not_human_gold"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "method": "faksimilkontrollerad omläsning på sidnivå; normaliserad lästext",
+      "ppocr_input_exists": true,
+      "before_ppocr": "\n(\nQuid quaſo, Metaphysica nostra abjectius, vilius inanius\nsum est muleis non infemi subsellii piris, inquit Cel. GOI\nS(HEDIUS (c), adeo ut in proverbium abierit quis\nlias Metaphyſicas eſſe, quicquid ab uſu vita remotum via\ntur, quiequid a sensibus quodam modo alienum, quio\ntandem abſtractius paulo esſet illo cognitionis genere\nvulgus eruditorum ſequi fvevit. Umbraticas vero\ntota agitare credita est scientia nostra, eaque propter\nmultis habita, qua, ex eruditionis circule proſcribereti\nnitus, nunquam in academias nostras reducenda. Se\ntum eſt, quod judicium ex inſufficiente cauſlæ\ngnitione profectum cauſlæ bonitatem atque juſt\nnon tollat: ergo nec modo allegata judicia M\nphyſicæ obeſle, vel infamiam conciliare poſſt\nutpote contra illam non fatis auditam lata.\nquando decreta illa ab adverfariis nimis moroſe\ngentur, potest Metaphyfica pro tuenda innoce\nsua a judicibus male informatis ad judices me\ninformandos provocare.\n§. II.\nOI placeret in cauſſas inquirere, propter quas, ta\nabiecte de Meraphysica judicant, tantoque\nillam odio feruntur permulti, intelligeremus, pli\nmos inprimis ex hac causla in hanc adduci sent\n(«) In Oratione pro utilitate & neceffitate Metaphysi\nin contemtores ejus p. 7.",
+      "after_source_page": "[PAGE p006_pdf004_L | tryckt s. 2]\n[BLOCK M-I-B | § I fortsätter]\n[CITAT: Gottsched, inquit infogat i originalets citat]\nQuid quæso, Metaphysica nostra abjectius, vilius inanius visum est multis non infimi subsellii viris, inquit Cel. GOTTSCHEDIUS [NOT M-N03], adeo ut in proverbium abierit quisquilias Metaphysicas esse, quicquid ab usu vitæ remotum videretur, quicquid a sensibus quodam modo alienum, quicquid tandem abstractius paulo esset illo cognitionis genere quod vulgus eruditorum sequi svevit. Umbraticas vero nugas tota agitare credita est scientia nostra, eaque propter digna multis habita, quæ, ex eruditionis circulo proscriberetur penitus, nunquam in academias nostras reducenda.\n[CITAT SLUT]\nSed notum est, quod judicium ex insufficiente caussæ cognitione profectum caussæ bonitatem atque justitiam non tollat: ergo nec modo allegata judicia Metaphysicæ obesse, vel infamiam conciliare possunt, utpote contra illam non satis auditam lata. Unde quando decreta illa ab adversariis nimis morose urgentur, potest Metaphysica pro tuenda innocentia sua a judicibus male informatis ad judices melius informandos provocare.\n\n[BLOCK M-II-A | § II börjar]\n§. II.\nSi placeret in caussas inquirere, propter quas, tam abjecte de Metaphysica judicant, tantoque in illam odio feruntur permulti, intelligeremus, plurimos imprimis ex hac caussa in hanc adduci senten-\n\n[ORIGINALNOT M-N03 | tryckt (c)] In Oratione pro utilitate & necessitate Metaphysicæ in contemtores ejus p. 7.",
+      "reference_status": "preliminary_AI_reading_not_human_gold"
+    },
+    {
+      "page": "p007_pdf004_R",
+      "method": "faksimilkontrollerad omläsning på sidnivå; normaliserad lästext",
+      "ppocr_input_exists": true,
+      "before_ppocr": "\n\ntiam & ad hoc inflammari odium, quia præcepta\nMetaphyficorum non ſatis sibi cognita atque per¬\nspecta habent. Hoc astertum exemplo suo satis\nluperque comprobat Polyhiſtor REIMMANNUS (⁴).\nPrimum offendit Cel. Virum, quod Metaphyſica do¬\ncet, dari ens, quol ſua latitudine iplum Ens infini¬\ntum ſub le comprehendic, iten dari aliquid Deo\nprius & latius. Dari aliquid Deo latius ſanæ rationi\nnec repugnat nec a veritate alienum est. Cur quæ¬\nso intellectus noster conceptus Deo rebusque crea¬\ntis communes fabricare nequit? universalia enim\nſemper priora ſunt potentiæ noſtræ cognoſcitivæ ſin¬\ngularibus. Prius intelligimus, quid Sacramentum ſit,\nac Cœnam & Baptismum tale vocamus. Prius datur\naliquod Deo non temporis ſed rationis noſtræ prio¬\nritate. Mirandum ſane genuinum horum termino¬\nrum, harumque locutionum fenſum ita Polyhiſtori\nREIMMANNO ignorari, ut in illis principia ad\natheilmum ducentia invenire fibi pertvadeat. Dein-\nde, was das leidige intereſſe thun könne, iſt auch\nbekant, inquit Cel. SMEITZEL (e). Mancher\nſchilt und ſchändet auf dieſe und jene Wiſſenſchaft,\naus keiner anderen Urſache, als, daſs diejenigen ſehr\nnützlich und nötbig mögen gehalten werden, davon\n\nA 2\n(d) Vide ejusdem Hiſt. lit. antediluvianam p. 61.\n(e) Vide ejusdem Verfuch zu einer Hiſtorie der Ge-\nlarthet p. 490.",
+      "after_source_page": "[PAGE p007_pdf004_R | tryckt s. 3]\n[BLOCK M-II-B | § II fortsätter; senten- + tiam = sententiam]\ntiam & ad hoc inflammari odium, quia præcepta Metaphysicorum non satis sibi cognita atque perspecta habent. Hoc assertum exemplo suo satis superque comprobat Polyhistor REIMMANNUS [NOT M-N04]. Primum offendit Cel. Virum, quod Metaphysica docet, dari ens, quod sua latitudine ipsum Ens infinitum sub se comprehendit; item dari aliquid Deo prius & latius. Dari aliquid Deo latius sanæ rationi nec repugnat nec a veritate alienum est. Cur quæso intellectus noster conceptus Deo rebusque creatis communes fabricare nequit? universalia enim semper priora sunt potentiæ nostræ cognoscitivæ singularibus. Prius intelligimus, quid Sacramentum sit, ac Cœnam & Baptismum tale vocamus. Prius datur aliquod Deo non temporis sed rationis nostræ prioritate. Mirandum sane genuinum horum terminorum, harumque locutionum sensum ita Polyhistori REIMMANNO ignorari, ut in illis principia ad atheismum ducentia invenire sibi persvadeat. Deinde,\n[CITAT: Smeitzel, tyska; inquit infogat]\nwas das leidige interesse thun könne, ist auch bekant, inquit Cel. SMEITZEL [NOT M-N05]. Mancher schilt und schändet auf diese und jene Wissenschaft, aus keiner anderen Ursache, als, daß diejenigen sehr nützlich und nöthig mögen gehalten werden, davon\n\n[ORIGINALNOT M-N04 | tryckt (d)] Vide ejusdem Hist. lit. antediluvianam p. 61.\n[ORIGINALNOT M-N05 | tryckt (e)] Vide ejusdem Versuch zu einer Historie der Gelarthet p. 490. [OSÄKER M-N05-TITEL: tryckets sista titelord, behåll hänvisningen utan konstruerad modern titel.]",
+      "reference_status": "preliminary_AI_reading_not_human_gold"
+    },
+    {
+      "page": "p008_pdf005_L",
+      "method": "faksimilkontrollerad omläsning på sidnivå; normaliserad lästext",
+      "ppocr_input_exists": true,
+      "before_ppocr": "\n\nrung, daſs ihrer viele die exiſtimation dieſer un\nner Wiſſenſchaft nach dem Brodkorb abzumeſſe\ngen, was denſelben fein geſehwind zu füllen ſe\nmuſs nötbig und nützlich beiſſen. Was auch di\njudicia thun können, die uns von unſern\nptorihus in Kopf geſetzet werden, iſt auch\ngenug.\ner Profeſſion machet. So lebret auch die Er\n§. III.\nCholaſticos Metapbyſicam in barbararum\ncum, atque ineptissimarum, de Ente, Deo\nſpiritibus quæſtiuncularum & opinationum lexico\naliquod convertisse ambabus largimur. Quo p\ntinent innumera eademque ſatis luculenta iſtiusm\ndi ineptiarum ſpecimina ex. gr. passionabilitates,\nmoneitates, aptitudinabilitates, nucceitates, bacceitates,\ntentionabilitudinalitates, bujusque generis monſtra plurin\nHanc tamen ob rationem non cum rerum imper\n\ntis putabimus Metaphysicam esse penitus repudien\ndam & eliminandam, ut potius in illa emendand\n& a quisquiliis repurganda egregiam operam inde\nfessoque labores præstare necesse habuerint erudit\nincomparabiles Viri BACO DE VERULAMIO\nLEIBNITIUS & WOLFFIUS, quorum placita, de\nMetaphylico argumento, hoc loco enarrare, tem¬\nporis & paginæ anguſtia nobis non permittit.\n5IV.",
+      "after_source_page": "[PAGE p008_pdf005_L | tryckt s. 4]\n[BLOCK M-II-C | tyskt Smeitzel-citat fortsätter]\ner Profession machet. So lehret auch die Erfahrung, daß ihrer viele die existimation dieser und jener Wissenschaft nach dem Brodkorb abzumessen pflegen, was denselben fein geschwind zu füllen scheinet, muß nöthig und nützlich heissen. Was auch die præjudicia thun können, die uns von unsern Præceptoribus in Kopf gesetzet werden, ist auch bekant genug.\n[CITAT SLUT]\n\n[BLOCK M-III | § III]\n§. III.\nScholasticos Metaphysicam in barbararum vocum, atque ineptissimarum, de Ente, Deo & spiritibus quæstiuncularum & opinationum lexicon aliquod convertisse ambabus largimur. Quo pertinent innumera eademque satis luculenta istiusmodi ineptiarum specimina ex. gr. passionabilitates, homoneitates [OSÄKER M-III-01: första bokstaven i homoneitates behöver andra kontroll], aptitudinabilitates, nucceitates, bacceitates, potentionabilitudinalitates, hujusque generis monstra plurima. Hanc tamen ob rationem non cum rerum imperitis putabimus Metaphysicam esse penitus repudiendam & eliminandam, ut potius in illa emendanda & a quisquiliis repurganda egregiam operam indefessoque labores præstare necesse habuerint eruditi incomparabiles Viri BACO DE VERULAMIO, LEIBNITIUS & WOLFFIUS, quorum placita, de Metaphysico argumento, hoc loco enarrare, temporis & paginæ angustia nobis non permittit.",
+      "reference_status": "preliminary_AI_reading_not_human_gold"
+    },
+    {
+      "page": "p009_pdf005_R",
+      "method": "faksimilkontrollerad omläsning på sidnivå; normaliserad lästext",
+      "ppocr_input_exists": true,
+      "before_ppocr": "die E\n\n(\n§. IV.\n\nNEtaphyſica dum prima principia ubivis ferme\nobvia suppeditat, dum multas regulas expli¬\ncat, ac debitis limitationibus circumſcribit, ne ni¬\nת\nmia ipiarum universalitate fallamur, dum varios\nterminos exponit, quorum uſus apud fcriptores eſt\nfrequentissimus, dum genera caussarum tradit, qua¬\nrum notitia cuilibet erudito eſt maxime neceſſaria,\nfacile patet, hujus diſciplinæ ulus per omnia ſcien¬\ntiarum genera le longe lateque diffundere. U/us\nMetapbyſices, inquit Cel. WALLERIUS (ƒ), per omnes\ndiſciplinas philoſophicas exinde quoque elucefcit, quod ſine\nilla in reliquis diſciplinis nulla obtineatur certa & folida\ncognitio. Certitudinem vero & ſoliditatem in diſciplinis eſſe\nquarendam nemo facile negabit, largiendum ergo ſimul eſt,\nmaxime eſſe utilitatis, qua Metaphyſica tradit præcepta re¬\nliquis philoſophia partibus. Intelligimus itaque Metaphyſi¬\nca eſſe tanquam praſidium, munimentum & fulcrum, cui\ncatere diſciplinæ philoſophice ruinam vitatura innuitentur.\nHinc etiam veteribus vocata eſt, Judex, Domina, caput,\n\nPrinceps reliquarum diſciplinarum, non quod de nobiliſſimo\n& principe objecto Deo agat, ſed quod principis inſtar di¬\nrigat ceteras diſciplinas omnes, notiones univerſaliſſimas\n& principia communiſſima evolvendo proponendo & sta-¬\nbitiendo.\n(f) In Syſt. Met. p.p. 25. & 26.\n§.V.",
+      "after_source_page": "[PAGE p009_pdf005_R | tryckt s. 5]\n[BLOCK M-IV | § IV]\n§. IV.\nMetaphysica dum prima principia ubivis ferme obvia suppeditat, dum multas regulas explicat, ac debitis limitationibus circumscribit, ne nimia ipsarum universalitate fallamur, dum varios terminos exponit, quorum usus apud scriptores est frequentissimus, dum genera caussarum tradit, quarum notitia cuilibet erudito est maxime necessaria, facile patet, hujus disciplinæ usus per omnia scientiarum genera se longe lateque diffundere.\n[CITAT: Wallerius, inquit infogat i originalets citat]\nUsus Metaphysices, inquit Cel. WALLERIUS [NOT M-N06], per omnes disciplinas philosophicas exinde quoque elucescit, quod sine illa in reliquis disciplinis nulla obtineatur certa & solida cognitio. Certitudinem vero & soliditatem in disciplinis esse quærendam nemo facile negabit, largiendum ergo simul est, maximæ esse utilitatis, quæ Metaphysica tradit præcepta reliquis philosophiæ partibus. Intelligimus itaque Metaphysica esse tanquam præsidium, munimentum & fulcrum, cui cæteræ disciplinæ philosophicæ ruinam vitaturæ innitentur. Hinc etiam veteribus vocata est, Judex, Domina, caput, Princeps reliquarum disciplinarum, non quod de nobilissimo & principe objecto Deo agat, sed quod principis instar dirigat cæteras disciplinas omnes, notiones universalissimas & principia communissima evolvendo proponendo & stabiliendo.\n[CITAT SLUT]\n\n[ORIGINALNOT M-N06 | tryckt (f)] In Syst. Met. p. p. 25. & 26.",
+      "reference_status": "preliminary_AI_reading_not_human_gold"
+    },
+    {
+      "page": "p010_pdf006_L",
+      "method": "faksimilkontrollerad omläsning på sidnivå; normaliserad lästext",
+      "ppocr_input_exists": false,
+      "before_ppocr": null,
+      "after_source_page": "[PAGE p010_pdf006_L | tryckt s. 6; ny avläsning eftersom PP-fil saknas]\n[BLOCK M-V | § V]\n§. V.\nSed videor mihi audire vocem eorum, qui obvertunt ipsos Atheos non raro principia Metaphysica adhibere, & in hac potissimum scientia erroribus suis pestilentissimis præsidium quærere; quemadmodum HENRICUS CORNELIUS AGRIPPA disserte fatetur [NOT M-N07], multa Atheorum principia originem debere Metaphysicæ Scholasticæ. Ambabus concedimus, Atheos interdum abuti Metaphysica & tela, quæ in nos vibrent ex ejus pharetra petere, id quod Cel. FRANSCISCUS BUDDEUS ingenue fatetur [NOT M-N08]. [CITAT: Buddeus, inquit infogat]\nUt legitimum inquit Metaphysicæ usum admittimus; ita abusum eo diligentius evitandum merito censemus, quo is est subinde gravior. Ipsos nempe Atheos non alibi magis, quam in Metaphysica, invenire, quibus impia sua dogmata involvant, vel BENEDICTI DE SPINOZA exemplo constat.\n[CITAT SLUT]\nHocce vero testimonio suo Cel. BUDDEUS luce meridiana clarius ostendit, non genuinum Metaphysicæ usum sed perversum ejus abusum Atheis arma supeditare. Studium qui Metaphysicum ex hoc capite improbandum esse existiment, dici non potest, quantum eos fugit ratio.\n\n[ORIGINALNOT M-N07 | tryckt (g)] In libro de ventate scientiarum cap. VIII. [OSÄKER M-N07-TITEL: den tryckta läsningen förefaller ventate; skriv inte in en annan titel som om den stod i trycket. Möjlig avsedd bibliografisk titel kan diskuteras separat.]\n[ORIGINALNOT M-N08 | tryckt (h)] In Isagoge Historico Theol. p. 260.",
+      "reference_status": "preliminary_AI_reading_not_human_gold"
+    },
+    {
+      "page": "p011_pdf006_R",
+      "method": "faksimilkontrollerad omläsning på sidnivå; normaliserad lästext",
+      "ppocr_input_exists": false,
+      "before_ppocr": null,
+      "after_source_page": "[PAGE p011_pdf006_R | tryckt s. 7; ny avläsning eftersom PP-fil saknas]\n[BLOCK M-VI-A | § VI]\n§. VI.\nMetaphysicam Theologiæ præstare utilitatem prorsus insignem, immo habitum Theologiæ pro hodierno ecclesiæ statu vix ac ne vix quidem sine Metaphysicæ adminiculo obtineri posse, magnus Theologus, Doctor FECHTIUS [NOT M-N09], confidenter adserit:\n[CITAT: Fechtius, inquit infogat]\nImplicat Theologum esse, inquit, & non esse Metaphysicum.\n[CITAT SLUT]\nInprimis vero Metaphysica cultoribus Theologiæ suam commendat utilitatem, quando in scriptis aliorum explicandis versentur, cumque adversariis cœlestem veritatem impugnantibus, in arenam conscendant. Qua, quæso, ratione intelligent libros, usum axiomatum & terminorum Metaphysicorum frequentissime adhibentes, nisi notitia Metaphysicæ sint imbuti? Quo pacto adversariis obviam ibunt, ex Metaphysica tela petentibus, si rerum Metaphysicarum sint ignari? Metaphysicæ utilitatem ac necessitatem ostendit Ill. Cancellarius PFAFFIUS in oratione II. Hexadis orationum Academicarum, ubi disserte fatetur, se adversus Bœlium, ex pharetra Metaphysica contra religionem nostram tela depromtentem pugnare non potuisse, nisi præceptis Metaphysicorum fuisset imbutus. [CITAT: Pfaff, fortsätter över sidbytet]\nCerte nolim, inquit Ill. PFAFFIUS l. c. p. 34. Theologiæ studiosos Metaphysicam negligere. Opus est, opus est, hæc sacra,\n\n[ORIGINALNOT M-N09 | tryckt (g), återanvänd bokstav] In noctibus Christianis, p. 81.",
+      "reference_status": "preliminary_AI_reading_not_human_gold"
+    },
+    {
+      "page": "p012_pdf007_S",
+      "method": "faksimilkontrollerad omläsning på sidnivå; normaliserad lästext",
+      "ppocr_input_exists": false,
+      "before_ppocr": null,
+      "after_source_page": "[PAGE p012_pdf007_S | tryckt s. 8; ny avläsning eftersom PP-fil saknas]\n[BLOCK M-VI-B | Pfaff-citat fortsätter]\nut adjuverint, mysteria Metaphysica, ut degustaverint, linguam Theologorum, linguam adversariorum, cum quibus manus conferre debent, alias haud intellecturi.\n[CITAT SLUT]\n[OSÄKER M-VI-01: adjuverint förefaller vara den tryckta läsningen; möjlig läsning/adekvat emendation adiverint får endast diskuteras som förslag, inte införas tyst.]\n\n[BLOCK M-VII | § VII]\n§. VII.\nSupervacaneum videri posset, si pluribus ageremus de utilitate, quam Metaphysica cultoribus Theologiæ adfert, siquidem illa ipso facto, quotidiana experientia comprobato satis constat. Gratulamur nobis, si æquis rerum æstimatoribus dicta quomodo sufficiant. Iniquis vero censoribus nec plura sufficere auguraremur.\n\n[SLUT PÅ MEDFÖLJANDE HUVUDTEXT]\n[TRYCKSIGNAL: §. VIII. står nedtill på sista sidan efter slutvinjetten. Ingen text till § VIII medföljer; rubriken är en fortsättningssignal och får inte fyllas ut.]",
+      "reference_status": "preliminary_AI_reading_not_human_gold"
+    }
+  ],
+  "input_manifest": [
+    {
+      "file": "01_source/pages/p001.jpg",
+      "sha256": "921855db60f60f47f65b634d79e984de7fc043e378dfcc6a66bec3dca7ae37e5",
+      "bytes": 284547
+    },
+    {
+      "file": "01_source/pages/p002.jpg",
+      "sha256": "afacc0d5f49e980ac4669690eefc605fb5d5bc76fdaac5bbb92f75e4de100306",
+      "bytes": 658786
+    },
+    {
+      "file": "01_source/pages/p003.jpg",
+      "sha256": "ed3c7d69ea2c2d0e4caf9b2b0b3f91e41c3fdc28ad04e010032eea115da559e8",
+      "bytes": 732087
+    },
+    {
+      "file": "01_source/pages/p004.jpg",
+      "sha256": "95b35dd3141ccf78311a419939c7bf04f229f65feacbdcbe668e08edff6d71d0",
+      "bytes": 667945
+    },
+    {
+      "file": "01_source/pages/p005.jpg",
+      "sha256": "287f8ca93b2c9559bacc8d954e02a12aeef8abdd7fe90c68bb62b15b56a21229",
+      "bytes": 699452
+    },
+    {
+      "file": "01_source/pages/p006.jpg",
+      "sha256": "f328d6382e647183a2b5460b948910806fe5227cbd45e987bed7ec7ffbc7714a",
+      "bytes": 669534
+    },
+    {
+      "file": "01_source/pages/p007.jpg",
+      "sha256": "9e065637498200cd95886336f1d913c90284dc98a3406329fb8f94403cc95ce2",
+      "bytes": 335737
+    },
+    {
+      "file": "01_source/pages_split/p001_pdf001_S.jpg",
+      "sha256": "82149f0afbf4563481a71764fdaaceae8d07da604a12e23e0e9164493e4b9337",
+      "bytes": 444519
+    },
+    {
+      "file": "01_source/pages_split/p002_pdf002_L.jpg",
+      "sha256": "09ea800d36e432a10e71c6575ad647729e909a7fb2a2a90698454de5a04b71be",
+      "bytes": 553909
+    },
+    {
+      "file": "01_source/pages_split/p003_pdf002_R.jpg",
+      "sha256": "32907858f28b5d51a7286ad8db13ff00be6529de901265c0947cd78286cbc096",
+      "bytes": 516400
+    },
+    {
+      "file": "01_source/pages_split/p004_pdf003_L.jpg",
+      "sha256": "cbf9452e1533b460c6784a77b6eda3a16bc01cf85f499d8da287cb98b24fca09",
+      "bytes": 622124
+    },
+    {
+      "file": "01_source/pages_split/p005_pdf003_R.jpg",
+      "sha256": "6ecc1e557e3eb4012fe5261f3410760dacc2543441ea546deb99a7e0587a6769",
+      "bytes": 575163
+    },
+    {
+      "file": "01_source/pages_split/p006_pdf004_L.jpg",
+      "sha256": "424b3c2af334f1f4b3403ba025a8049147606527a48e4da7708cb605172f3366",
+      "bytes": 547000
+    },
+    {
+      "file": "01_source/pages_split/p007_pdf004_R.jpg",
+      "sha256": "cbecfcb61eb7a20f7c082b5bb07dd454bdb5e77e4b102a9128325aa848565a4a",
+      "bytes": 540328
+    },
+    {
+      "file": "01_source/pages_split/p008_pdf005_L.jpg",
+      "sha256": "a5819dc2e486e0c337ac2e1cf9855a79c1f567bae26bdc42aab3d951d20f0bfc",
+      "bytes": 580164
+    },
+    {
+      "file": "01_source/pages_split/p009_pdf005_R.jpg",
+      "sha256": "204f92604f1902231759158b8cc799bf80025eb0a9961070f3c4417e2b814649",
+      "bytes": 562305
+    },
+    {
+      "file": "01_source/pages_split/p010_pdf006_L.jpg",
+      "sha256": "db6677fedceae996a48ac3f12e2ac74dadacb689fe165dc6a482372ab6942e16",
+      "bytes": 555930
+    },
+    {
+      "file": "01_source/pages_split/p011_pdf006_R.jpg",
+      "sha256": "8643a01bd01968a80cc13cdd0ddc96290ed76fbac5995df6d8018316653f4194",
+      "bytes": 532554
+    },
+    {
+      "file": "01_source/pages_split/p012_pdf007_S.jpg",
+      "sha256": "310408a2a3a7cc9f9e74510c764223b48ecd34ed51ddf6ed7ccbc8d420b57abb",
+      "bytes": 522088
+    },
+    {
+      "file": "01_source/source_registry.json",
+      "sha256": "b5c2dcdd50fd1f35ba2ba8af5f9ca2bac4e639000f9341120de2e8e9dc6c94ca",
+      "bytes": 595
+    },
+    {
+      "file": "02_transcript/dual_ocr/ppocrv6/p001_pdf001_S.txt",
+      "sha256": "42419f4ebaa3161be3b19f19d15bcd1bebd0b0051b5a96b7fb172e95d5369a1f",
+      "bytes": 521
+    },
+    {
+      "file": "02_transcript/dual_ocr/ppocrv6/p002_pdf002_L.txt",
+      "sha256": "37c17329fecc5b0b040d4f0a113f0a85fb3a0802a0a7dd18785868ed4f007d23",
+      "bytes": 1033
+    },
+    {
+      "file": "02_transcript/dual_ocr/ppocrv6/p003_pdf002_R.txt",
+      "sha256": "d07758d9169df79352e22128d7a39c0c209029e3506da66fa630f615dfdd7596",
+      "bytes": 1363
+    },
+    {
+      "file": "02_transcript/dual_ocr/ppocrv6/p004_pdf003_L.txt",
+      "sha256": "48980fd2b648e1c621c5e5a3d3a58bb72f4162b41fa6312542e2b49e24f1c346",
+      "bytes": 1910
+    },
+    {
+      "file": "02_transcript/dual_ocr/ppocrv6/p005_pdf003_R.txt",
+      "sha256": "c77f02a34ae52ea6a26a4e1ba090c4d013e8fbb9e6fe7e352b66ebc8d1302e7b",
+      "bytes": 1070
+    },
+    {
+      "file": "02_transcript/dual_ocr/ppocrv6/p006_pdf004_L.txt",
+      "sha256": "3770f2a3e01719a002040af1e71e321eb018df6a215d34404494d3f0e2e66ade",
+      "bytes": 1235
+    },
+    {
+      "file": "02_transcript/dual_ocr/ppocrv6/p007_pdf004_R.txt",
+      "sha256": "8d2bd4cbfe1dd5f8b1164d058c3f3a1c903e1a08a3a5e215c01e04fb16845acd",
+      "bytes": 1363
+    },
+    {
+      "file": "02_transcript/dual_ocr/ppocrv6/p008_pdf005_L.txt",
+      "sha256": "0c7a9b7412d77bfb5b925be94ae7a79599b3c4db793b59d6a713fd2d22905b75",
+      "bytes": 1176
+    },
+    {
+      "file": "02_transcript/dual_ocr/ppocrv6/p009_pdf005_R.txt",
+      "sha256": "12fca4d9d13a2984cfc7967312f0d5896e178381880c7f2c21c9611ba72a0a97",
+      "bytes": 1381
+    },
+    {
+      "file": "02_transcript/full_transcript.txt",
+      "sha256": "746ea67de7e4f25e415d169f480d5852da253c406d0ef969953f36f73a3f99b3",
+      "bytes": 12548
+    },
+    {
+      "file": "02_transcript/raw_transcript.json",
+      "sha256": "5615801ee48c3991542b31e1fd4cf3063b949486a06e78648266080269ace6e7",
+      "bytes": 13871
+    },
+    {
+      "file": "03_structured/passage_alignment.json",
+      "sha256": "dff3cdaa5f32965435ab1ee4fb46439e0056598c1d04c12397b6ed5e634f2822",
+      "bytes": 21796
+    },
+    {
+      "file": "04_drafts/draft_gemma3_27b.json",
+      "sha256": "aa93466cb7e5378dd0b0c0c9e4af834347a491d0da9c4a7a5f47b972815263ca",
+      "bytes": 19781
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "M-D04-01",
+      "page": "p004_pdf003_L",
+      "reading": "Stofft",
+      "status": "två AI-bildläsningar stöder formen; kvar för mänsklig slutkontroll"
+    },
+    {
+      "id": "M-III-01",
+      "page": "p008_pdf005_L",
+      "reading": "homoneitates",
+      "status": "andra bildläsning stöder h; ovanlig ordform kvar för slutkontroll"
+    },
+    {
+      "id": "M-N01-TITEL",
+      "page": "p005_pdf003_R",
+      "reading": "In comment. super invenusto veneris Lipsiæ pullo.",
+      "status": "förkortad hänvisning behöver slutlig läsning/identifikation"
+    },
+    {
+      "id": "M-N05-TITEL",
+      "page": "p007_pdf004_R",
+      "reading": "Gelarthet",
+      "status": "sista ordet i förkortad tysk titel inte slutligt fastställt"
+    },
+    {
+      "id": "M-N07-TITEL",
+      "page": "p010_pdf006_L",
+      "reading": "ventate",
+      "status": "ovanlig tryckt läsning; ev bibliografisk emendation separat"
+    },
+    {
+      "id": "M-VI-01",
+      "page": "p012_pdf007_S",
+      "reading": "adjuverint",
+      "status": "ovanlig tryckt läsning; adiverint endast ett konjekturförslag"
+    }
+  ],
+  "final_source_file": "Mesterton_1752_arbetsbas_v0.1.txt",
+  "final_source_sha256": "536989845f01593843d44c4457f03bbd91d885be2bc3f51da727dc5ac2cd7498",
+  "final_guide_file": "Mesterton_1752_Oversattningsunderlag_v0.1.docx",
+  "gemma_input_file": "Mesterton_1752_Gemma_underlag_v0.1.md"
+}

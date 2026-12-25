@@ -1,0 +1,15 @@
+{
+  "work_id": "14_Browallius_1745_De_virtutibus",
+  "underlag_version": "v0.1",
+  "gemma_md_sha256": "9285c40b28cc219a320a6b81b20ff25bdfc4eb513f8cf4dc4f54e0a23aff1ce4",
+  "arbetsbas_sha256": "d046a62a25e7c12804aedf1d31a28d08564938c55a4101cf92194e0250aa66d9",
+  "model": "gemma3:27b",
+  "ollama_digest": "6be2e2ba6843",
+  "temperature": 0.1,
+  "num_ctx": 32768,
+  "num_predict": 8192,
+  "chunks_total": 8,
+  "source_words_chunked": 4600,
+  "elapsed_sec": 2922.97,
+  "completed_at_utc": "2026-12-24T23:07:33.858632+00:00"
+}

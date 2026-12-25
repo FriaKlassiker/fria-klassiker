@@ -1,0 +1,344 @@
+{
+  "work_id": "19_Ullen_Helsingius_1739_De_natura_constitutione_metaphysicae",
+  "pages_total": 52,
+  "pages_visually_checked": 37,
+  "resolved_uncertainties": [
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "I. N. J.",
+      "catmus": "LN. 5",
+      "resolved_reading": "I. N. J.",
+      "basis": "Faksimilkontroll av titelblad p001_pdf001_S.jpg",
+      "impact": "Bevarar inledningsformeln In Nomine Jesu."
+    },
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "NATURA ... METATATSIGAE,",
+      "catmus": "DE NΠTORT ... MEΡΑTIIIOICIES",
+      "resolved_reading": "DE NATURA ET CONSTITUTIONE METAPHYSICÆ;",
+      "basis": "Faksimilkontroll av titelblad p001_pdf001_S.jpg",
+      "impact": "Återställer verkets fullständiga och korrekta latinska titel."
+    },
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "PRÆESIDE ... WIBURGENSIS.",
+      "catmus": "PRÆSIDE ... VIBHRGENSIS.",
+      "resolved_reading": "PRÆSIDE ... WIBURGENSIS.",
+      "basis": "Faksimilkontroll av titelblad p001_pdf001_S.jpg",
+      "impact": "Fastställer akademisk roll och respondentens härkomst (Viborg)."
+    },
+    {
+      "page_id": "p002_pdf002_S",
+      "pp_ocr": "Maxin ... endo ... Ecordatio",
+      "catmus": "Maxin ... rudo ... Ecordatio",
+      "resolved_reading": "Maxime Reverendo atque Amplissimo VIRO ... Recordatio",
+      "basis": "Faksimilkontroll av dedikation p002_pdf002_S.jpg (papperslagning/nötning överst samt anfang R)",
+      "impact": "Återställer dedikationens adressat och inledningsord till fadern Georgius Helsingius."
+    },
+    {
+      "page_id": "p002_pdf002_S",
+      "pp_ocr": "jubit ... luerit,",
+      "catmus": "subit ... Iuerit,",
+      "resolved_reading": "subit ... fuerit,",
+      "basis": "Faksimilkontroll av p002_pdf002_S.jpg",
+      "impact": "Rättar verbformerna (subit = kommer för sinnet; fuerit = har varit), avgörande för dedikationens grammatik."
+    },
+    {
+      "page_id": "p003_pdf003_S",
+      "pp_ocr": "es tamen nomine",
+      "catmus": "ce tamen nomine",
+      "resolved_reading": "eo tamen nomine",
+      "basis": "Faksimilkontroll av p003_pdf003_S.jpg",
+      "impact": "Båda OCR-motorerna missade 'eo'; återställer den kausala förbindelsen ('av det skälet')."
+    },
+    {
+      "page_id": "p003_pdf003_S",
+      "pp_ocr": "potest ... lætus ... restat, ... Ecclesiæ",
+      "catmus": "petest ... letus ... reffat, ... Ecclefic",
+      "resolved_reading": "potest ... lætus ... restat, ... Ecclesiæ",
+      "basis": "Faksimilkontroll av p003_pdf003_S.jpg",
+      "impact": "Bevarar korrekt latin i dedikationens avslutning."
+    },
+    {
+      "page_id": "p004_pdf004_S",
+      "pp_ocr": "Eddenda ... læpius ... Usuale.",
+      "catmus": "Eddenda ... sæpius ... Osuale.",
+      "resolved_reading": "Reddenda ... sæpius ... Usuale.",
+      "basis": "Faksimilkontroll av förordet p004_pdf004_S.jpg (anfang R)",
+      "impact": "Återställer inledningsordet Reddenda samt det tredje kapitlets namn (Usuale)."
+    },
+    {
+      "page_id": "p005_pdf005_S",
+      "pp_ocr": "Aput Historicum",
+      "catmus": "Aput Historicum",
+      "resolved_reading": "Caput Historicum",
+      "basis": "Faksimilkontroll av p005_pdf005_S.jpg (ornamental anfang C)",
+      "impact": "Återställer inledningsordet i första kapitlet."
+    },
+    {
+      "page_id": "p006_pdf006_S",
+      "pp_ocr": "ῶν μεὰ lὰ φυσικὰ, ... βιβλία.",
+      "catmus": "loν uelà là Oυσιὰ, ... eigλía.",
+      "resolved_reading": "τῶν μετὰ τὰ Φυσικὰ, scilicet βιβλία.",
+      "basis": "Faksimilkontroll av p006_pdf006_S.jpg (1700-talets grekiska typografi med τ-ligatur)",
+      "impact": "Återställer den grekiska titeln på Aristoteles Metafysik."
+    },
+    {
+      "page_id": "p006_pdf006_S",
+      "pp_ocr": "με]ὰ ... univeríalitatis ... μeέ)ὰ, ... cobærentes",
+      "catmus": "uélà ... universalitatis ... μélà, ... cohærentes",
+      "resolved_reading": "μετὰ ... universalitatis ... μετὰ, ... cohærentes",
+      "basis": "Faksimilkontroll av p006_pdf006_S.jpg",
+      "impact": "Bevarar den etymologiska analysen av prepositionen μετὰ (Trans vs Post)."
+    },
+    {
+      "page_id": "p006_pdf006_S",
+      "pp_ocr": "αληθῶς ... ἡ μετὰ τὰ φυσικὰ πραγμάτεις ... διδασκαλίαν κὶ μάθησιν οὐδὲν ἑ̓́χουσα χρήσιμον...",
+      "catmus": "ἀλπθῶς ... 7 uelà là Qυσικὰ πραγμάιεια ... ἀθασκαλίαν πι μάθησην...",
+      "resolved_reading": "ἀληθῶς γὰρ, inquit, ἡ μετὰ τὰ Φυσικὰ πραγματεία πρὸς διδασκαλίαν καὶ μάθησιν οὐδὲν ἔχουσα χρήσιμον, ὑπόδειγμα τοῖς πεπαιδευμένοις ἀπ’ ἀρχῆς γέγραπται",
+      "basis": "Faksimilkontroll av p006_pdf006_S.jpg (Plutarchos, Vita Alexandri 7.5)",
+      "impact": "Återställer hela det grekiska Plutarchoscitatet som författaren bygger sitt historiska omdöme på."
+    },
+    {
+      "page_id": "p006_pdf006_S",
+      "pp_ocr": "4) In Vita Alexandri Magni p. 668,",
+      "catmus": "2) In Vita Alexandri Magni p. cót.",
+      "resolved_reading": "a) In Vita Alexandri Magni p. 668.",
+      "basis": "Faksimilkontroll av originalnot längst ned på p006_pdf006_S.jpg",
+      "impact": "Bevarar notmarkören a) och sidhänvisningen p. 668."
+    },
+    {
+      "page_id": "p008_pdf008_S",
+      "pp_ocr": "Ουσίαι δὲ γρεῖς, ... αισθηιή. ... σοιχεῖα ... ἀκίνηιος.",
+      "catmus": "Oυσίαι dὲ τρετσ, ... ἄιηι. ... coιχεῖαa ... ἀκινloς.",
+      "resolved_reading": "Οὐσίαι δὲ τρεῖς, μία μὲν αἰσθητή. ἧς ἡ μὲν ἀΐδιος, ἡ δὲ φθαρτὴ ἣν πάντες ὁμολογοῦσιν, οἷον τὰ φυτὰ καὶ ζῶα ἡ δ’ ἀΐδιος, ἧς ἀνάγκη τὰ στοιχεῖα λαβεῖν, εἴτε ἓν εἴτε πολλὰ ἄλλη δὲ ἀκίνητος.",
+      "basis": "Faksimilkontroll av p008_pdf008_S.jpg (Aristoteles, Metafysiken XII.1, 1069a30–33)",
+      "impact": "Återställer den centrala grekiska texten om de tre substansslagen hos Aristoteles."
+    },
+    {
+      "page_id": "p008_pdf008_S",
+      "pp_ocr": "τὰ πρὸς ὲν, ... οῖς ἐφ ένὸς ... divulium,",
+      "catmus": "là xρòς èν, ... Joĩt ἀd' ἐνdς ... divulsum,",
+      "resolved_reading": "τὰ πρὸς ἓν, ... τοῖς ἀφ’ ἑνὸς ... divulsum,",
+      "basis": "Faksimilkontroll av p008_pdf008_S.jpg",
+      "impact": "Återställer Aristoteles facktermer för analogi (τὰ πρὸς ἓν / τοῖς ἀφ’ ἑνὸς), avgörande för hela Caput Historicums tes om skolastikernas avvikelse från Aristoteles."
+    },
+    {
+      "page_id": "p009_pdf009_S",
+      "pp_ocr": "10. A3",
+      "catmus": "1°. A 2",
+      "resolved_reading": "[ORIGINALNOT U-N02 | tryckt b)] p. m. 10.",
+      "basis": "Faksimilkontroll av nederkanten på p009_pdf009_S.jpg",
+      "impact": "Återställer den tappade fotnoten b) till Adam Tribbechovius, De Doctoribus Scholasticis."
+    },
+    {
+      "page_id": "p011_pdf011_S",
+      "pp_ocr": "Pneumatice,",
+      "catmus": "Pneumaticæ,",
+      "resolved_reading": "Pneumaticæ,",
+      "basis": "Faksimilkontroll av p011_pdf011_S.jpg",
+      "impact": "Korrekt genitiv ('vilket är pneumatikens ursprung')."
+    },
+    {
+      "page_id": "p012_pdf012_S",
+      "pp_ocr": "natuta",
+      "catmus": "natuxa",
+      "resolved_reading": "natura",
+      "basis": "Faksimilkontroll av p012_pdf012_S.jpg",
+      "impact": "Båda OCR-motorerna felstavade 'natura'."
+    },
+    {
+      "page_id": "p013_pdf013_S",
+      "pp_ocr": "Hune ... sale",
+      "catmus": "Hunc ... lale",
+      "resolved_reading": "Hunc ... sale",
+      "basis": "Faksimilkontroll av p013_pdf013_S.jpg",
+      "impact": "Korrekt pronomen och talesättet 'non sine sale & aceto'."
+    },
+    {
+      "page_id": "p016_pdf016_S",
+      "pp_ocr": "D quamlibet ... I.",
+      "catmus": "D quamlibet ... S. L",
+      "resolved_reading": "Ad quamlibet ... §. I.",
+      "basis": "Faksimilkontroll av p016_pdf016_S.jpg (anfang A)",
+      "impact": "Återställer inledningsordet i Caput Dogmaticum och paragrafnumreringen."
+    },
+    {
+      "page_id": "p017_pdf017_S",
+      "pp_ocr": "abturde ... aquilatera rectangu, ... rectan3",
+      "catmus": "ablurde ... equilatera rectanguN, ... rectanB2",
+      "resolved_reading": "absurde ... æquilatera & rectangu- ... ut rectan-",
+      "basis": "Faksimilkontroll av p017_pdf017_S.jpg",
+      "impact": "Återställer geometriskt exempel i § 3 och tar bort arksignaturen B 3 som blandats in i ordet rectangula."
+    },
+    {
+      "page_id": "p020_pdf020_S",
+      "pp_ocr": "2:o ... nulram anae else",
+      "catmus": "1:0 ... nuldat ele",
+      "resolved_reading": "2:o ... nullum aliud esse",
+      "basis": "Faksimilkontroll av p020_pdf020_S.jpg",
+      "impact": "Återställer den centrala tesen om tanketing (entia rationis): utöver att de tänks har de inget annat vara och kan inte heller ha det."
+    },
+    {
+      "page_id": "p021_pdf021_S",
+      "pp_ocr": "9.9. ... in το non-esse",
+      "catmus": "6. 9. ... in ro non-esse",
+      "resolved_reading": "§. 9. ... in τῷ non-esse",
+      "basis": "Faksimilkontroll av p021_pdf021_S.jpg",
+      "impact": "Återställer paragrafnumret och den grekiska dativartikeln τῷ i definitionen av ens negativum/privativum."
+    },
+    {
+      "page_id": "p022_pdf022_S",
+      "pp_ocr": "genesi & basi ... (Ø. 11.)",
+      "catmus": "genei & basi ... (S. 11.)",
+      "resolved_reading": "generi & basi ... (§. 11.)",
+      "basis": "Faksimilkontroll av p022_pdf022_S.jpg",
+      "impact": "Båda OCR-motorerna förvanskade 'generi' till 'genesi'/'genei'; återställer tesen att allt i en disciplin måste underordnas objektet såsom sitt släkte (genus) och sin grundval."
+    },
+    {
+      "page_id": "p023_pdf023_S",
+      "pp_ocr": "ανφαικέν.",
+      "catmus": "ἀνλφαλμέν.",
+      "resolved_reading": "ἀντιφατικόν.",
+      "basis": "Faksimilkontroll av p023_pdf023_S.jpg",
+      "impact": "Återställer den grekiska termen för 'självmotsägande' i § 14 mot att abstrahera ett gemensamt begrepp ur varande och icke-varande."
+    },
+    {
+      "page_id": "p024_pdf024_S",
+      "pp_ocr": "cegito, ... αανοοr ὰρρητον ὰφθεγκτον ᾶλογον. ... α’xuρολουιαν ... simia",
+      "catmus": "rogito, ... ἀδιανοιιον ἀρρήιον ἀφθεγκ́ιον ἀλεγον. ... ακυρολογιαν ... simie",
+      "resolved_reading": "cogito, ... ἀδιανόητον καὶ ἄῤῥητον καὶ ἄφθεγκτον καὶ ἄλογον. ... ἀκυρολογίαν ... simiæ",
+      "basis": "Faksimilkontroll av p024_pdf024_S.jpg (Clauberg-citat, Platon Sofisten 238c10, Calovius)",
+      "impact": "Återställer Claubergs cogito-argument, Platons fyra epitet om icke-varat, facktermen ἀκυρολογίαν samt Calovius metafor simiæ entium (plural)."
+    },
+    {
+      "page_id": "p025_pdf025_S",
+      "pp_ocr": "petentia sit",
+      "catmus": "potentia fit",
+      "resolved_reading": "potentia sit",
+      "basis": "Faksimilkontroll av p025_pdf025_S.jpg",
+      "impact": "Kombinerar och verifierar rätt substantiv (potentia) och rätt verb (sit, inte fit) i Rudrauff-citatet om ens in potentia."
+    },
+    {
+      "page_id": "p026_pdf026_S",
+      "pp_ocr": "Assectiones ... abstracto,",
+      "catmus": "Affectiones ... abstracte,",
+      "resolved_reading": "Affectiones ... abstracto,",
+      "basis": "Faksimilkontroll av p026_pdf026_S.jpg",
+      "impact": "Rättar facktermen Affectiones och bevarar abl. participium abstracto i § 17."
+    },
+    {
+      "page_id": "p028_pdf028_S",
+      "pp_ocr": "Stalie ... ternarius 5 ... aqualitas ... triangule",
+      "catmus": "Stalio ... rernarius ... aqualitas ... mriangule",
+      "resolved_reading": "Stalio ... ternarius & ... æqualitas ... tri-",
+      "basis": "Faksimilkontroll av p028_pdf028_S.jpg",
+      "impact": "Bevarar hänvisningen till metafysikern Daniel Stahl (Stalio) och triangelexemplet i § 21."
+    },
+    {
+      "page_id": "p029_pdf029_S",
+      "pp_ocr": "9 22. ... aquales. ... xquilateri",
+      "catmus": "S. 22. ... equales. ... æquilateri",
+      "resolved_reading": "§. 22. ... æquales. ... æquilateri",
+      "basis": "Faksimilkontroll av p029_pdf029_S.jpg",
+      "impact": "Återställer paragrafnumret § 22 (definitionen av affectiones och modi)."
+    },
+    {
+      "page_id": "p030_pdf030_S",
+      "pp_ocr": "hen casecanenlso.",
+      "catmus": "Pran cuo. S.",
+      "resolved_reading": "Affectiones enti constanter insunt; modi contin-",
+      "basis": "Faksimilkontroll av p030_pdf030_S.jpg",
+      "impact": "Båda OCR-motorerna havererade helt på den kursiverade huvudtesen för § 23; faksimilkontrollen återställer den bärande distinktionen mellan affektioner och modi."
+    },
+    {
+      "page_id": "p031_pdf031_S",
+      "pp_ocr": "complexα ... (§. 21.) ... denonstrationes",
+      "catmus": "complex¬ ... (S. 11.) ... de1 gnonstrationes",
+      "resolved_reading": "complexæ ... (§. 21.) ... demonstrationes",
+      "basis": "Faksimilkontroll av p031_pdf031_S.jpg",
+      "impact": "Bevarar termen essentia complexa och rätt korshänvisning (§ 21, inte § 11)."
+    },
+    {
+      "page_id": "p033_pdf033_S",
+      "pp_ocr": "solitarie Son convertitur ... disjunctæ. ... in le continet 3",
+      "catmus": "solitarie mon convertitur ... disjuncta. ... in se continet D3",
+      "resolved_reading": "solitarie non convertitur ... disjunctæ. ... in se continet",
+      "basis": "Faksimilkontroll av p033_pdf033_S.jpg",
+      "impact": "Kritisk negation! Båda OCR-motorerna förvanskade 'non' till 'Son'/'mon'; utan 'non' vänds definitionen av disjunktiva affektioner till sin motsats."
+    },
+    {
+      "page_id": "p035_pdf035_S",
+      "pp_ocr": "nostra assertioni ... caussæ Logice, immo Analytica",
+      "catmus": "nostræ assertioni ... caussæ Logicæ, immo Analytice",
+      "resolved_reading": "nostræ assertioni ... caussæ Logicæ, immo Analyticæ",
+      "basis": "Faksimilkontroll av p035_pdf035_S.jpg",
+      "impact": "Korrekt kongruens (nom. plur. fem.) för termerna caussæ Logicæ / Analyticæ i § 31."
+    },
+    {
+      "page_id": "p037_pdf037_S",
+      "pp_ocr": "immortalitatis anima.",
+      "catmus": "immortalitatis animæ.",
+      "resolved_reading": "immortalitatis animæ.",
+      "basis": "Faksimilkontroll av p037_pdf037_S.jpg",
+      "impact": "Korrekt genitiv ('själens odödlighet') i exemplet från psykologin."
+    },
+    {
+      "page_id": "p039_pdf039_S",
+      "pp_ocr": "Etaphysices ... iniuper ... maE2 gni",
+      "catmus": "Etaphysices ... insuper ... maE 2 gui",
+      "resolved_reading": "Metaphysices ... insuper ... ma-",
+      "basis": "Faksimilkontroll av p039_pdf039_S.jpg (anfang M och arksignatur E 2)",
+      "impact": "Återställer inledningsordet i Caput Usuale och rensar arksignaturen E 2 ur avstavningen ma-gni."
+    },
+    {
+      "page_id": "p041_pdf041_S",
+      "pp_ocr": "generi denique interiori",
+      "catmus": "generi denique Inferiori",
+      "resolved_reading": "generi denique inferiori",
+      "basis": "Faksimilkontroll av p041_pdf041_S.jpg",
+      "impact": "Avgörande filosofisk-logisk skillnad: 'lägre släkte' (generi inferiori) i kontrast till 'högre släkte' (generis superioris), inte 'inre släkte' (interiori)."
+    },
+    {
+      "page_id": "p044_pdf044_S",
+      "pp_ocr": "de entibus Siitis tantum.",
+      "catmus": "de entibus mitis tantum.",
+      "resolved_reading": "de entibus finitis tantum.",
+      "basis": "Faksimilkontroll av p044_pdf044_S.jpg (radavstavning fi- / nitis)",
+      "impact": "Kritisk metafysisk distinktion! Båda OCR-motorerna misslyckades på 'finitis'; satsen avgränsar åtskillnaden mellan väsen och existens till ändliga varande ting (till skillnad från Gud)."
+    },
+    {
+      "page_id": "p046_pdf046_S",
+      "pp_ocr": "cur ca, quæ ... superficiariam,",
+      "catmus": "cur ea, quæ ... superficiariem,",
+      "resolved_reading": "cur ea, quæ ... superficiariam,",
+      "basis": "Faksimilkontroll av p046_pdf046_S.jpg",
+      "impact": "Korrekt pronomen och adjektivform i Caput Usuale §§ 3–4."
+    },
+    {
+      "page_id": "p051_pdf051_S",
+      "pp_ocr": "5.7. ... (§. 23.),",
+      "catmus": "S. 7. ... (S. 27.),",
+      "resolved_reading": "§. 7. ... (§. 23.),",
+      "basis": "Faksimilkontroll av p051_pdf051_S.jpg",
+      "impact": "Bevarar korrekt korshänvisning till § 23 i Spinoza-kritiken i slutet av avhandlingen."
+    },
+    {
+      "page_id": "p052_pdf052_S",
+      "pp_ocr": "TELSINGI, ... fodere ... eras. ... Mura, ... sala ... JACOBUS KKOOK.",
+      "catmus": "(ELSINGI, ... fœdere ... cras. ... Aura, ... sale ... JACOPUS RXCOR",
+      "resolved_reading": "HELSINGI, ... fœdere ... eras. ... Aura, ... Sala ... JACOBUS KROOK.",
+      "basis": "Faksimilkontroll av gratulationsdikten p052_pdf052_S.jpg (anfang H och frakturstil i KROOK)",
+      "impact": "Återställer respondentens namn, orden fœdere ('förbund', ej 'gräva'), eras ('du var', ej 'i morgon'), flodnamnen Aura (Åbo) och Sala (Uppsala) samt diktförfattarens namn Jacobus Krook."
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "U-P01-01",
+      "page_id": "p001_pdf001_S",
+      "issue": "Handskriven dagsiffra i disputationens datum på titelbladet ('d. 14. Aprilis ANNI MDCCXXXIX').",
+      "assessment": "Högupplöst beskärning visar tydligt handskriven bläcksiffra som sannolikt lyder '14.', men streckföringen i andra siffran kan eventuellt tyda på rättelse eller '17.'. Tryckåret MDCCXXXIX (1739) och månaden Aprilis är helt säkra i tryck.",
+      "recommendation": "Återge 14 april 1739 med kort redaktionell not om att dagsiffran är handskriven och något otydlig."
+    }
+  ]
+}

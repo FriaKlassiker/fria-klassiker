@@ -1,0 +1,346 @@
+ARBETSBAS FÖR ÖVERSÄTTNING, v0.1, 2026-12-21
+Verk: Frans Mikael Franzén (preses) / Karl Henrik Forssman (respondent), Specimen academicum de principio ultimo officiorum hominis, Åbo 1798 (Typis Frenckellianis).
+Work-ID: 13_Franzen_1798_De_principio_officiorum
+Källstatus: Preliminär bildkontrollerad lästext upprättad genom fullständig visuell faksimilkontroll av samtliga 24 delade sidbilder (p001_pdf001_S–p024_pdf013_S) mot dual-OCR (PP-OCRv6 och CATMuS) samt närbildsbeskärningar. Inte en textkritisk eller mänskligt slutkollationerad utgåva; ingen jämförelse med andra tryckexemplar har utförts.
+Normalisering: Långt ſ är normaliserat till s. Säkra radavstavningar inom sida är sammanfogade; radbrytningar inom stycken är borttagna utom på titelblad, dedikation och i Horatius-verscitatet på p016. Æ/æ, Œ/œ, qv och & behålls enligt trycket. Avstavning över sidgräns visas med bindestreck i slutet av föregående sida och fortsättningen i början av nästa (sammanfogas vid översättning). Kustoder (t.ex. sti-, tem, ficæ, cul-, Sic, sus, ne-, §. 7., sur-, Ratio-, Uni-, rica, num, con-, qvippe, nem-, ho-, nempe, pla-, Qvam-), arksignaturer (A, A 2, A 3, B, B 2, C, C 2) samt handskriven/stämplad katalogmärkning ("Gadolin", blyerts "3" på p001) har avlägsnats ur löptexten. Avklippta radslut på p004_pdf003_L har återställts med direkt bildbelägg ur vänstermarginalen på p005_pdf003_R. Originalnoter är tydligt avgränsade med [ORIGINALNOT ...] och unika ID:n (F-N01–F-N04). Tydligt tryckta sättfel i 1798 års tryck bevaras eller kommenteras öppet utan tyst emendation. Markörer inom hakparentes är redaktionella och ska inte översättas som originaltext.
+
+=== p001_pdf001_S ===
+[REDAKTION: Titelblad; överst t.v. finns samlings-/proveniensmärkning "Gadolin" och överst t.h. blyertssiffran "3", utelämnade ur titeltexten.]
+SPECIMEN ACADEMICUM
+DE PRINCIPIO ULTIMO OFFICIORUM HOMINIS.
+QUOD,
+CONS. FAC. PHILOS. R. ACAD. ABOENSIS,
+PRÆSIDE
+FRANCISCO M. FRANZEN,
+Reg. Acad. Bibliothecario,
+PRO GRADU
+publico examini modeste offert
+CAROLUS HENRICUS FORSSMAN,
+V. D. M. Nylandus.
+In Audit. Minori d. 6 Jun. 1798,
+H. A. M. C.
+ABOÆ,
+TYPIS FRENCKELLIANIS.
+
+=== p002_pdf002_L ===
+[REDAKTION: Onumrerad latinsk dedikation på titelbladets baksida. Obs: respondentens efternamn stavas här FORSMAN med enkelt s, mot FORSSMAN på titelbladet.]
+VIRO
+Admodum Reverendo
+Domino
+ANDREÆ GADOLIN
+Pastori Ecclesiarum in Bjerno, Finnby & Öfverby,
+nec non
+Contractus Adjacentis Præposito Meritissimo,
+Fautori Optimo,
+Has pagellas Sacratas voluit, debuit
+Nominis Sui
+Cultor observantissimus
+CAROLUS HENRICUS FORSMAN.
+
+=== p003_pdf002_R ===
+[REDAKTION: Tryckt s. [1], onumrerad.]
+§. 1.
+Contentiones Philosophorum de ultimo principio officiorum hominis, varie qvidem institutæ, omnes tamen ad qvæstionem, a Stoicis & Epicuræis olim agitatam: an honestum ab utili differat? referri possunt.
+
+Qvæ disputatio, omni tempore celebris, nuperrime etiam renovata est: recentiorum scilicet Eudæmonistarum doctrinam novissima philosophia, qvam Criticam nominant, penitus evertere nitente; atqve in nostra qvoqve patria virorum, cum ingenii tum eruditionis laude insigium [REDAKTION: tryckform för insignium], subtilissima de hac re argumentatione, liberalis cujusqve lectoris animum advertente [NOT F-N01].
+
+Qvemqve sane, qvi sensu dignitatis humamanæ [REDAKTION: tryckform huma-manæ för humanæ] movetur, sollicitum esse decet de firmo con-
+
+[ORIGINALNOT F-N01 | tryckt (*)] Vide Recentionem [REDAKTION: tryckform för Recensionem] libri Kantiani, Svetice traducti, Grundläggning til Metaphysiken för seder, in operis [REDAKTION: tryckform för opere], qvod inscribitur Läsning i blandade ämnen, N:is 2. & 3 occurrentem; nec non traductoris Cel. Boëthii de principio honesti commentationem, in Ephemeridum Literarum Svecarum, a Silfverstolpe, editarum vol. I. p. 273. legendam.
+
+=== p004_pdf003_L ===
+[REDAKTION: Tryckt s. 2. Samtliga radslut som kapats i högerkanten av p004_pdf003_L har återställts med bildbelägg från vänstermarginalen i p005_pdf003_R.]
+stituendo rei moralis fundamento: qva nempe vacillante, leges & religio, pœnis & superstitione, non hominum societatem, sed animalium continebunt.
+
+Ad rem igitur, qvæ ad omnes utiqve pertinet homines, etiam nos mentem attendisse: id non est, de qvo nos excusemus. In exponenda autem nostra ejus notione, qvam nempe, disqvisitione ista summorum Philosophorum eruditi, nobis concepimus: si judicii aciem, re examinanda dignam, haud exhibemus, hoc juvenili conatui benigne indulgeatur.
+
+§. 2.
+Tres omnino leges rerum naturam, qvam novimus, regere videntur: vis Mechanica, sensus, ratio. Mechanice moventur res inanimatæ, animantes vero & ista vi & sensu; homo & illis duabus & ratione.
+
+Mechanica est caussa, qvæ sangvinis circuitum, cibi digestionem, respirationem & ceteras auimalium [REDAKTION: tryckform med upp-och-nedvänt n för animalium] functiones vitales agit. Eademqve plantarum vitam vegetabilem, qvam dicunt, efficit.
+
+Sensus vero vel cæce, vel intellectu conscio, cum hominem, tum bestias movet. Si cæce, instinctum nominamus; si intellectu conscio, amorem sui: qvi nempe e sensu grati vel ingrati nascitur.
+
+Ratio deniqve liberam hominis voluntatem gubernat.
+
+Animalem hominis naturam vi mechanica & instinctu conservari, nullum est dubium: moralem au-
+
+=== p005_pdf003_R ===
+[REDAKTION: Tryckt s. 3.]
+tem, an amor sui solus, an ratio sola, an utraqve conjunctim constituant? hæc igitur est qvæstio, de qva disputamus.
+
+§. 3.
+De externis adminiculis, qvæ humanam sustinent societatem, educatione scilicet & legibus civilibus & religione, nil monemus. Eorum enim vis internis illis stimulis tota debetur.
+
+Statuunt qvidem nonnulli, honesti fundamentum religionem, sive Dei voluntatem esse. Religionis vero sensum virtutis idea antecedat, necesse est. Qvam nobis Dei concipiamus notionem, nisi sanctissimi, h. e. honestissimi, a qvo omne turpe absit? atqve qvid aliud de voluntate ejus nos ratio doceat, qvam justum ei placere, injustum vero displicere? Oportet itaqve honesti & justi naturam antea nobis esse definitam, qvam Dei, ejusqve voluntatis, ullam nobis formemus ideam.
+
+Sunt præterea, qvi sensum moralem, cum a sensu physico, tum a ratione diversum, hominem interne & immediate movere, contendant. Illum vero nil esse nisi effectum, vel sensus physici in idealem transmutati, vel rationis in voluntatem superiorem agentis, ex iis, qvæ postea dicentur, manifestum fore speramus.
+
+Ejusdem esse indolis benevolentiam illam naturalem, qvam principii loco, hominem ad honestum ducentis, statuit illustris auctor Examinis sagacissimi Metaphy-
+
+=== p006_pdf004_L ===
+[REDAKTION: Tryckt s. 4.]
+sicæ Morum Kantianæ [NOT F-N02], defendere audemus. Videtur ille duobus præsertim fundamentis assertum suum confirmare; qvorum unum in propensione benefaciendi latet, qvam in hominis natura, a sui amore cupidinumqve illecebris non abrepti, inesse contendit [NOT F-N03]. Alterum vero in bonæ conscientiæ testimonio, suiqve ipsius applausu, ad animi tranquillitatem servandam unicuiqve, in qvemcunqve fortunæ gradum sublatus sit, necessario, positum est. Benignitatis vero istius originem a sensu physico duci facile posse, existimamus, atqve postea paucis ostendere conabimur. Conscientiæ vero testimonium ideam honesti definire haud potest: illud nempe hæc præcedat, necesse est. Non sane sentit, opus sibi esse sui ipsius applausu ille, qvem
+
+[ORIGINALNOT F-N02 | tryckt (*)] v. Läsning i blandade ämnen l. c.
+[ORIGINALNOT F-N03 | tryckt (**), början; fortsätter på p007_pdf004_R] "Et inifrån verkande, icke utifrån härkommit begär til medvarelsers lycksalighet, oåtskiljeligen förenadt med alla ändliga, efter begrepp verkande varelser, och derföre hos dem lika ursprungeligt med sjelfva förnuftet". (p. 129). Non sane audemus cum tanto viro luctari: ingenue tamen fatemur, nos non intelligere posse, qvid sit felicitatis humanæ studium, in mente hominis innatum, & a priori agens; confessa enim est res, homini, qvi nil sensibus expertus sit, nullam omnino fore ideam felicitatis vel suæ vel alienæ. Acutissime qvidem deinde (p. 161). hoc felicitatis studium e nisu qvodam extra se agendi, enti rationali sed finito, necessarie attribuendo derivat: qvæ autem actio non nisi in felicitatem intendere possit. Sed omnem extra se agendi nisum in homine a sensu excitari, nec a priori existere, pro concesso habe-
+
+=== p007_pdf004_R ===
+[REDAKTION: Tryckt s. 5.]
+culpæ pudor adhuc non punxerit: culpæ autem notio nulla esse potest, nisi officio antea cognito.
+
+Difficillime omnino probari posse asserimus, in homine aliqvam esse propensionem, qvæ sive a sensu physico, sive a ratione originem suam non ducat.
+
+In eo igitur cardine tota hæc versari disputatio nobis videtur, ut disqviratur: qvid sensus vel amor sui, & qvid ratio ad honesti principium definiendum valeat?
+
+§. 4.
+Qvi totam rem moralem solo amore sui fundant, si ipsi sibi consentiunt, ad sensum physicum omnem non modo desiderandi, sed etiam cogitandi vim referunt, atqve ita rationem plane tollunt.
+
+[ORIGINALNOT F-N03 FORTS. | fortsättning från p006_pdf004_L: habe- + mus = habemus] mus. Perpetuo sane dormiat, qvem nullæ res externæ moverint. Earum vero sensu excitati hominis rationem a priori qvidem ita agere, ut in unum qvoddam & absolutum intendat, ad felicitatem autem, cujus notio tota empirica est, adniti haud posse: indubiis probasse argumentis, recentiores mentis humanæ Anatomi nobis qvidem videntur. Hypothesin autem illam ingeniosissimam, qvæ hoc saltem indubie probat, auctori ejus istam esse benevolentiam felicitatisqve humanæ augendæ ardorem, qvem homini innatum esse vult, ut qva par est subtilitate refelleremus, tantum nobis haud arrogavimus. Hæc solum, occasione data, monuimus, ne obstaculum, qvod definituris nobis principia hominem moventia occurrebat, transsiliisse videremur. Speramus tamen ea, qvæ postea dicemus, nostram sententiam satius confirmatura esse.
+
+=== p008_pdf005_L ===
+[REDAKTION: Tryckt s. 6.]
+Sic Helvetius, qvi hanc præ plurimis asseclarum suorum meruit laudem, qvod Philosophum sibi consentaneum se præstiterit, cum totam nostram rerum cognitionem non nisi memoriam esse eorum qvæ sentimus, tum omnem nostram voluntatem e sensu grati vel ingrati oriundam esse, contendit.
+
+Qvo facto virtus nil erit nisi computatio callidissima eorum, qvæ sensum gratissime afficiunt.
+
+Qvamvis contraria veræ virtutis notioni, hæc ejus definitio mox tibi videatur: difficillime tamen aliam hujus loco substituas, si principium honesti in solo amore sui ponere pergas. Qvem nempe doloris & voluptatis memoria totum contineri; nec ullam esse felicitatis humanæ ideam, cujus origo e sensu physico derivari neqveat: extra omne posuit dubium, princeps ille recentiorum Epicuræorum, qvem nominavimus.
+
+§. 5.
+Transformant autem, ac pulchriori induunt habitu, ut vix cognoscatur, sensualem hunc sui amorem duæ proprietates naturæ humanæ, singulares sane ac egregie notandæ.
+
+Una est adminiculi cum fine transmutatio: altera autem sympathia qvædam, vel unius hominis in alterius locum tranlatio [REDAKTION: tryckform för translatio]: utraqve nempe phantasiæ ope, ideas mire associante, effecta.
+
+Illa est caussa, cur miles, qvi initio non nisi honorum ac præmiorum studio, qvibus, domum rever-
+
+=== p009_pdf005_R ===
+[REDAKTION: Tryckt s. 7.]
+sus, frueretur, ad audaces excitabatur conatus, consilii sui qvasi oblitus, ipsam amet fortitudinem, & dulce sentiat esse, pro patria mori.
+
+Hæc mater est animi affectionum admodum præclararum, qvæ humanam maxime decent naturam: qvibus commotus, unus alteri succurrit, illius gaudet felicitate, eum felicem reddendo se felicem sentit, ejusqve commodum suo præfert. Hæc etiam efficit, ut circulus ille, in qvo suam qvisqve qværit felicitatem, magis magisqve sese extendat. Parentes primum, deinde amicos, tum cives, omnes deniqve homines amore proseqvimur: qvi sui amori insitus, stirpem illam turpem pulcherrimis obtegit virtutum humanarum floribus. Gratum nempe sensum, qvem a parentibus & ceteris, benigna nos curantibus affectione, in infantia jam experti sumus, ab omnibus humana indutis forma ingenue exspectamus: atqve nostram cum aliena felicitate intime esse conjunctam mature perspicientes, hanc cum illa confundimus: ac demum nil humani a nobis alienum putamus.
+
+Ita igitur oriri unum benevolentiæ genus, qvod sensuale dixeris, nobis videtur. Cujus in brutis etiam animantibus, in cane v. c. grato, fideli, benevolo, amico elucentem, non sine admiratione observamus speciem. Alterum vero, qvod rationale nomines, non nisi judicium est rationis, id singulis esse qværendum, qvod generaliter bonum sit, jubentis. Illud est hominis vivida gaudentis phantasia: hoc vero cogitandi & abstrahendi vi eminentis: qvapropter poëtam fere sensualiter benevolum, philosophum autem rationaliter ho-
+
+=== p010_pdf006_L ===
+[REDAKTION: Tryckt s. 8.]
+nestum reperies: sublato nempe utriqve sui amore, suæqve felicitatis studio.
+
+§. 6.
+Ex his itaqve jam perspeximus: ensualem [OSÄKER: F-P010-01; trycket har 'ensualem', sannolikt bortfallet initialt 'ſ' för 'sensualem'] illam voluptatem, qva primum excitamur, in idealem qvandam, qvæ tamen a sensu exit & ad sensum revertit, sæpe transformari; atqve amorem sui felicitate aliena, tanqvam speculo suæ, delectari.
+
+Qva qvidem ratione, species qvædam virtutis, amabilis certe & haud spernendæ, in homine nascitur. Ejus vero æqve ac ingenii laudem, felicem potius naturæ dotem, de qva sibi qvisqve, qvi eam obtinuit, ceteriqve, qvi ejus fruuntur calore, valde gratulentur, qvam finem esse certum, in qvem intendere, absolutum sit cujusqve hominis officium, ipsa ejus origo luculenter monstrat.
+
+Nam sane nimis vagæ sunt illæ phantasiæ operationes, qvæ hoc efficiunt, qvam ut firmum constituere principium actionum humanarum valeant; pendent nempe cum a diversa corporis constitutione, qvæ sensus vel vividiores vel hebetiores reddit, tum ab educatioue [REDAKTION: tryckform med upp-och-nedvänt n för educatione] variisqve casibus: atqve ad vitium non rarius fere, qvam ad virtutem ducunt. Ex eodem enim fonte avaritia & benevolentia, mortis pro patria contemtus & parricidium effluunt. Non insolita occurrunt exempla parentum, qvi infantes suos ex benignitate trucidaverunt, ne scilicet æqve turpem miseramqve agerent vitam, ac ipsi egerant.
+
+=== p011_pdf006_R ===
+[REDAKTION: Tryckt s. 9. Rubriken §. 7. återställd från faksimilet (saknades i PP-OCR).]
+§. 7.
+Rationis itaqve auxilio in dirigendo amore sui, vel sensualem vel idealem, vel propriam vel alienam felicitatem qværant, opus sibi esse: Eudæmonistarum plurimi perspiciunt.
+
+Diversam ergo a sensu, unum ex variis connectendi vim, rationis, tacite saltem, agnoscunt: regulas scilicet generales felicitatis qværendæ constituendo.
+
+Qvapropter, duce qvidem utuntur ratione: finis tamen loco, in qvem omnes intendant hominis actiones, sui amorem ponunt.
+
+Sic temperantiæ & justitiæ tibi studendum esse, præcipiunt: qvia illa sanitatem corporis, hæc societatem humanam conservat, qvibus autem læsis felix esse haud possis. Atqve sic generalis tibi præscribitur officiorum norma: si te ipse amas, virtuti stude, qvia virtutem felicitas seqvitur.
+
+§. 8.
+An vero semper seqvitur? Experientia haudqvaqvam affirmat. Communis est qverela, probos opprimi, improbos exsultare.
+
+Qvid ergo illos consolabitur, qvi virtuti operam dedere, ut felices forent, infelices autem facti sunt? Conscientiæ testimonium, se honeste egisse: Epicuræi respondent, sed parum prudenter. Honeste enim agere, ex eorum sententia, qvid est? felicitatem perseqvi. Solatium itaqve hoc illis erit: se felicitatem qvæsivisse, sed non obtinuisse. Qvid vero ab-
+
+=== p012_pdf007_L ===
+[REDAKTION: Tryckt s. 10.]
+surdius, qvam dicere: hanc ipsam rem te consolari, qvæ doloris tui caussa est, atqve, opera perdita, id ipsum te ægritudine levare, qvod operam perdideris?
+
+Ex his patet, Epicuræis ipsis ideam honesti, ab utili plane diversi, ante oculos obversari; internum enim animi applausum summum esse bonum consentiunt: qvem vero officii definitio antecedat, necesse est.
+
+§. 9.
+Videmus igitur, præceptum illud generale Epicuraeorum, de virtute seqvenda, ita tantum valere, si nullus occurrat casus, ubi præcepto neglecto, amori sui melius consulatur.
+
+Qvis vero non sentit, qvam damnosa sit ejusmodi conditio, legi morali adjuncta? Viam aperiat nebuloni cuiqve, nefanda committendi scelera: dummodo certus sit, illa occulte fieri posse, nec in ullum posthac se inductura esse periculum.
+
+Callidissimus qvisqve ita erit honestissimus, nec alia turpis & honestæ actionis differentia, qvam qvod illa sit imprudentius, hæc prudentius patrata: atqve omnis morum doctrina nil erit, nisi astutiæ disciplina.
+
+§. 10.
+Persvasis itaqve, rationem, sensus vel amoris sui ministram, ad virtutem tuta non ducere via, nil nobis restat, nisi ut consideremus, qvid ratio sola, a sensuqve libera, ad honesti principium constituendum valeat.
+
+=== p013_pdf007_R ===
+[REDAKTION: Tryckt s. 11.]
+Rationis igitur eam esse indolem, ut ad unitatem adnitatur absolutam, jam observavimus. Ex variis nempe & singularibus rebus, qvas sensum experientia, intellectusqve judicia ei suppeditant, unum qvoddam & universale connectere studet.
+
+Talem ei esse nisum, vel promtitudo illa probat, qva generales affirmamus theses. Paucis animadversis factis, mox, lege qvadam generali connexa, in unum ea colligimus.
+
+Qva qvidem re humana natura excellentiam suam maxime prodit: bruta enim animantia ea, qvæ senserunt, memoria qvidem tenent, casusqve exspectant similes; abstrahendi vero vi & generalia formandi judicia, cum plane distituta [REDAKTION: tryckform för destituta] sint, in singulis hærent objectis, nec nisi sensu & sensus memoria moventur.
+
+§. 11.
+Hæc igitur rationis vis mundum & physicum & moralem homini creat.
+
+Qvod enim sensibus percipitur, si ratio id non ordinaverit, nil nisi chaos foret, ubi animal humanum impetu cœco circumageretur.
+
+Experientia vero materiam præbebit: ex nihilo enim ratio nihil conficere valet.
+
+Hæc autem materia, neqve universam rerum naturam comprehendit; neqve earum, qvales sunt, sed qvales nobis videntur, cognitionem continet.
+
+=== p014_pdf008_L ===
+[REDAKTION: Tryckt s. 12.]
+Universum itaqve physicum, qvod ratio creat, non est nisi phænomenorum sparsim collectorum systema haud integrum, legibus tamen generalibus connexum: qvalis est v. c. lex attrahendi.
+
+Qvæ autem leges, non nisi inductione nixæ, ad ordinem qvidem, qvem homo, res physicas explorans, in easqve agens, illisqve actus, servat, definiendum sufficiunt: absoluta tamen & universali carent necessitate, ita tantum valentes, si nullo tollantur phænomeno. Unde docemur, legem moralem, qvam qværimus, universalem & absolute necessariam, a legibus, ex physica rerum natura abstractis, totam differre.
+
+§. 12.
+Hæc igitur est differentia mundi physici & moralis, in qvibus homo versatur: qvod illum, a sensibus oblatum, & ab intellectu gradatim examinatum, hypothetice & particulatim ratio ordinet, hujus vero formam absolutam & universalem a priori definiat, cui deinde actiones humanæ aptandæ sint, magis vel minus ei appropinqvantes.
+
+Sed hoc ipsum qværitur: an hæc forma moralis actionum huamanum [REDAKTION: tryckform för humanarum] a ratione mera, omni experientia abstracta, definiri possit?
+
+Hac autem qvæstione simul qværitur: an ullum certum & categoricum honesti principium constitui possit? Ex iis enim, qvæ jam atttulimus [REDAKTION: tryckform för attulimus], satis patere speramus, id neqve a sensu, neqve a ratione empi-
+
+=== p015_pdf008_R ===
+[REDAKTION: Tryckt s. 13.]
+rica fieri posse: fieri ergo a ratione pura, pro probato nobis ponendum est, nisi omnem virtutis certe definiendæ spem mittamus.
+
+Credimus vero ita, non demonstramus; sed demonstrabimus etiam, si pro concesso nobis detur, liberam esse homini voluntatem.
+
+Qvod sane dandum est: qvisqve enim se liberum sentit. Servum qvidem se sentit, qvatenus mundi physici particula est, sensuqve & ideis, ab experientia oriundis, movetur: liberum vero, qvatenus mundi rationalis civem se agnoscit, rationisqve meræ ductui obseqvitur.
+
+Sed hæc propius consideranda sunt.
+
+§. 13.
+In felicitate perseqvenda, hominem libere non agere, facile est intellectu. Bonum nempe non potest non desiderare, nec malum non aversari: sensu nempe impellitur grati vel ingrati.
+
+Ita tantum liber est, ut majus e duobus bonis, minus e duobus malis eligat. Nam non modo sentit, sed etiam sensorum meminit, comparatqve ea & judicat: qva re malum & bonum verum ab apparenti, constans ab inconstanti, præsens a futuro, commune ab individuali, sensuale ab ideali distingvere discit. Illum autem esse vere liberum, qvi bonum mittere & malum eligere ita tantum potest, si ea re bo-
+
+=== p016_pdf009_L ===
+[REDAKTION: Tryckt s. 14.]
+num asseqvatur majus, & majus effugiat malum: qvis dicat, qvi justam libertatis ideam sibi conceperit?
+
+Deinde delectus ille, in felicitate perseqvenda instituendus, a notionibus boni & mali pendet, qvas sibi qvisqve formaverit. Qvarum vero caussæ, cum in corporis sui fabrica, tum in externarum rerum, qvæ eum moverunt, fortuita constitutione latentes, libero suo arbitrio haud erant subjectæ.
+
+Variæ idcirco sunt felicitatis imagines, qvæ singulos homines alliciunt: nec forte magis vituperandus est, qvi
+nec veteris pocula Massici
+nec partem solido demere de die
+spernit: nunc viridi membra sub arbuto
+stratus, nunc ad aqvæ lene caput sacræ,
+qvam ille, qvem
+doctarum hederæ præmia frondium
+dis miscent superis:
+si uterqve nimirum non nisi felicitati studet.
+
+Qvatenus itaqve orbis sensualis objectis homo movetur, non potest non felicitatem perseqvi. Id vero ei præcipere, ad qvod physica impellitur vi: superfluum sane est. Legem ergo moralem felicitatis qværendæ principio constituere: legis notioni repugnat, qvæ non nisi liberum obligare potest.
+
+Regulæ autem felicitatis obtinendæ, de qvibus supra monuimus, homini non libero qvidem, sed intelligenti tamen, præscribi possunt. Sed illæ non nisi
+
+=== p017_pdf009_R ===
+[REDAKTION: Tryckt s. 15.]
+consilia sunt majus e minori bono vel malo distingvendi; nec cum lege morali, liberam dirigente voluntatem, confundi debent.
+
+§. 14.
+Cum igitur pateat, hominem, qvatenus in mundo physico, ideis ex eo haustis ductus, agit, liberum non esse, nec lege morali obligari posse; inde colligere licet: vel libertatem humanam nullam omnino esse, virtutemqve ideo nou [REDAKTION: tryckform med upp-och-nedvänt n för non] nisi vanum esse verbum: vel hominem a sensuum mundo in alium, ubi ratio sola gubernat, se translatum cogitare posse, atqve ita tantum liberum esse legeqve morali obstringi, qvatenus orbis istuis [REDAKTION: tryckform för istius] rationalis membrum se cogitat.
+
+Nemo autem, qvi animi sui naturam observaverit, facile neget, id sæpe fieri, ut, omni experientia sibi abstracta, se agentem sentiat.
+
+Theoreticam qvidem vim rationi puræ inesse, nullum est dubium. An vero practica etiam sit? hæc difficilior est qvæstio.
+
+Maximi sane momenti est res, hic in dubium vocata. Ab ea enim totæ pendent, cum libertas & virtus hominis, tum etiam vera Dei notio.
+
+Si neges, hominem, qvatenus mere rationalem se
+
+=== p018_pdf010_L ===
+[REDAKTION: Tryckt s. 16.]
+cogitat, voluntatem habere: moralem ejus naturam plane tollas. Non nisi animal erit, sensibus servum: a ceteris animalibus non nisi latiori felicitatis notione, superiori intellectu formata, diversum: illis vero multo infelicius, qvippe qvod felicitatem, in qvam intendit, obtinere neqveat.
+
+Deinde facias, ut Deus nobis videatur non nisi otiosus cogitationum suarum spectator. Si enim homini rationalem esse voluntatem, non sentiamus: neqve Deo eam attribuere possimus. Aliam enim Dei nobis formare notionem neqvimus, qvam qvæ oritur, rationis, libertatis, honestatis, qvas in nobismet ipsis sentimus, ei summam attribuendo vim.
+
+Sed sentimus indubie, nos libere velle. Cum mendacium v. c. vituperamus, non qvia nocet, sed qvia sibi ipsum repugnat; cum suum cuiqve reddendum esse jubemus, qvia suum est: libere volumus: nulla scilicet idea, ab experientia oblata, voluntatem movente.
+
+Libere nempe velle, idem est ac rationaliter velle. Ea ipsa re continetur libertas hominis, qvod, nullis sensuum illecebris vel experientiæ ideis commotus, rationi soli obtemperet.
+
+Atqve ita qvisqve erit plene liber, si rationis absoluto imperio subjectus sit. Deum vero solum plene liberum nobis concipimus, qvippe qvem solum mere rationalem non modo se cogitare, sed esse, credimus.
+
+§. 15.
+Pro certo igitur ponimus homini esse liberam vel rationalem voluntatem, qvam etiam superiorem nominant. Atqve ab ea sola honesti principium esse petendum, asserimus.
+
+=== p019_pdf010_R ===
+[REDAKTION: Tryckt s. 17.]
+Qvid autem est, qvod a priori ratio velit? Idem nisus est rationis practicæ ac theoreticæ. Qvam nempe unitatem phænomenis physicis, ea connectendo, & ex communibus causis derivando, hæc tribuit: eandem illa actionibus dare liberis, legi universali easdem subjiciendo, nititur.
+
+Sed dum hæc, a particularibus ad generalia ascendens, nec integrum, nec certum conficit systema naturæ, manca scilicet & vaga superstructum experientia; illa ab universali descendens lege, a priori lata, absoluto ejus imperio omnia, a qvocunqve ente rationali gerenda, subjicit.
+
+Ratio enim, qvatenus ratio est, non potest non in unum qvoddam absolutum & universale intendere. Qvisqve idcirco, qvi ratione gaudet, non potest non nisum istum rationis suæ sentire: ejusqve legi subjectum se confiteri.
+
+Honesti igitur principium, qvod qvæsivimus, jam invenimus: ex ipsa rationis natura effluens, universale, qvia omnibus ratione præditis commune est, & absolute necessarium, qvia, eo sublato, etiam ratio tollitur.
+
+§. 16.
+Dicas autem, nondum patere, qvid homini jubeat lex ista meræ rationis?
+
+Diligenter observandum est, hoc qvid vel formam vel materiam actionis significare posse.
+
+Si materiam qværis: eam non ratio, sed experientia præbet. Si formam, ea jam definita est. Eadem
+
+=== p020_pdf011_L ===
+[REDAKTION: Tryckt s. 18.]
+nempe forma actionum suarum homini qværenda est, ac omnibus ratione præditis entibus: Absoluta scilicet earum unitas.
+
+Lex igitur moralis, a ratione lata, homini sic jubet: Stude harmoniæ actionum tuarum cum lege, qvam omnibus ratione præditis absolute observandam ipse statuis.
+
+Si jam qværis qvid sit justum? id esse justum respondemus, qvod omnibus in omni casu agendum esse, uniuscujusqve hominis ratio judicat. Atqve eum, qvi nil agit, qvod non semper, ab omnibusqve agendum esse, velit, honestum esse, jure contendimus.
+
+Unicuiqve observare licet, se, qvando ad peccandum seducitur, a ratione qvasi mendicari, ut unicam illam actionem, ad qvam committendam libido eum trahit, ab universali lege excipere, sibi ex gratia permittatur. Actione autem peracta, conscientiæ ægritudo, (si conscientiæ nomen mereatur, nec ejusdem sit generis, ac dolor furis, qvem poenitet, se vel majorem pecuniam, occasione data, vel prudentius non abrepisse), ex persvasione oritur: legem rationis nullam permittere exceptionem. Hac enim ipsa re lex moralis a regulis differt, qvas ejus loco statuerunt, qvi felicitatis principium defenderent, qvod illa absoluta sit, de his vero valeat tritum illud: nulla regula sine exceptione.
+
+§. 17.
+Qvamvis autem principium honesti, sic definitum, firmum sit, & unum: inde tamen non efficitur:
+
+=== p021_pdf011_R ===
+[REDAKTION: Tryckt s. 19.]
+honesti ideam variis hominibus variam esse neqvire. Sed plurium, diverse agentium, singulus juste agere potest.
+
+Qvisqve enim, qvi persvasus est, actionem suam ejusmodi esse, ut omnibus & in omni casu eam patrandam velit, ille honeste agit: qvamvis falsa ejus persvasio sit. Valent hic Pauli verba: qvidqvid cum persvasione fit, non peccatum est, & contra.
+
+Hæc vero persvasio pendet, cum a diversa cultura mentis cujusqve, tum a diversa constitutione rerum, in qvibus qvisqve versatur.
+
+Lex enim moralis, qvam ratio statuit, non nisi formam definit honesti, qvæ una eademqve semper est. Materia autem, cui illa applicanda est, varia esse potest: experientia enim eam suppeditat.
+
+In eo igitur consistit virtus humana, ut formam absolutæ unitatis, qvam ratio a priori definit, varietati rerum, qvas experentia [REDAKTION: tryckform för experientia] colligit, applicare studeat.
+
+Haud inepte idcirco virtutem pulchritudinem moralem nomines: si communem pulchritudinis notionem, qva unitas in varietate esse definitur, approbes.
+
+Illustremus autem hanc virtutis notionem similitudine qvadam. Patellæ faciendæ sunt alicui: placet ei maxime figura circuli, qvippæ [REDAKTION: tryckform för qvippe] qvæ pulcherrima menti ejus videtur. A priori igitur decernit: ut patellæ istæ figuram circuli imitentur. Forma itaqve petellarum [REDAKTION: tryckform för patellarum] antea data est. Qvantæ autem erunt: & cujus materiæ? id demum a posteriori dijudicat: postqvam
+
+=== p022_pdf012_L ===
+[REDAKTION: Tryckt s. 20.]
+nempe sciverit, qvænam materies vel durissima sit, vel mundissima, vel minime sumtuosa, & qvænam magnitudo usui earum aptissime conveniat. Sic formam honesti ratio a priori definit: materiam vero ejus experientia offert.
+
+§. 18.
+Videamur autem forte hic in eundem ipsi incidere errorem, qvem antea illis exprobravimus, qvi rationem sensuum ministram facerent: cum scilicet & rationis & experientiæ auxilio ad virtutem humanam constituendam utimur.
+
+Valde tamen tamen [REDAKTION: dittografi i trycket] differt nostra ab illorum sententia. Illi amorem sui, qvi e sensuum nascitur experientia, in re morali obligandi, rationem autem cognoscendi principium, esse statuunt. Nos contra illud a ratione pura, hoc ab experientia petimus [NOT F-N04]. Illis
+
+[ORIGINALNOT F-N04 | tryckt (*), början; fortsätter på p023_pdf012_R] Cum ratio nil creare possit, nec sit nisi formandi facultas, patet, eam homini jubere non posse: hoc age. Cum autem qværitur: an qvoddam, cujus ideam experientia obtulit, faciendum sit nec ne? ratio apodictice, nec respectu habito effectuum ejus, qvos experientia ostendit, affirmat vel negat. Ad definiendum autem id, qvod justum proprie vocatur, sufficit, ut qvæstio nuda rationi proponatur. Sic cum qværitur: an suum cuiqve reddendum sit? ratio mox affirmat, qvia, si suum est, alterius esse haud potest. Ad constituenda vero officia humanitatis, necesse est, ut materia eorum latius explicetur. Sic cum qværitur: an pauperi subveniendum sit? prius consideranda est pictura humanitatis, qvam experientia sistit. Deinde autem ra-
+
+=== p023_pdf012_R ===
+[REDAKTION: Tryckt s. 21.]
+placet, honestatem actionis materialem esse, qvæ ab efectu [REDAKTION: tryckform för effectu] ejus ad felicitatem humanam pendeat: nos vero eam esse formalem, qvæ convenientia ejus legi rationis [REDAKTION: i trycket är i svagt/bortfallet i "ration s"] contineatur, probare conati sumus. Ex singularibus ad generalia eorum ratiocinatio adscendit; nec unqvam ad universale qvoddam & absolutum pervenit: qvale est principium, unde nos rem moralem derivamus.
+
+Deinde nobis objiciatur: neminem hominum absolutam hanc unitatem actionum suarum asseqvi posse.
+
+Hoc non negamus: nemo enim mortalium est, qvi rationi absolute obtemperet, nullis seductus sensuum illecebris.
+
+Si homo mere rationalis foret, lege morali non magis egeret, qvam, si mere sensualis foret. Nam ut in hoc casu nil aliud, qvam felicitas sua, eum moveret: sic in illo non posset non rationi obseqvi, atqve semper honeste agere.
+
+Cum autem homo ex duplici consistat natura, sensuali et rationali: lege ei opus est, qva ratio sensus coerceat.
+
+Sic omnis virtus humana non nisi pugna erit perpetua rationis & sensuum, liberæ voluntatis & cupidinum, a sensu grati & ingrati natarum.
+
+[ORIGINALNOT F-N04 FORTS. | fortsättning från p022_pdf012_L: ra- + tio = ratio; kustoden "Qvam-" hör till brödtexten på p024] tio hominibus, natura socialibus & mutua ope indigentibus, legem fert: qva qvisqve, vel si certus sit, se nunqvam aliorum auxilio opus habiturum fore, ad alios juvandos obstringitur. Aliis igitur opem ferre, vel sympathiæ vi motum, vel suæ indigentiæ memorem: pulchrum qvidem est & utile, sed non honestum. Officio autem obstrictum id facere, vere honesti viri est.
+
+=== p024_pdf013_S ===
+[REDAKTION: Tryckt s. 22, slutsida med slutlinje.]
+Qvamvis vero virtutis perfectum [REDAKTION: tryckform för perfectam] asseqvi ideam neqveamus: num tamen nullam esse, contendamus? Atqve num virtus ad nostram demittenda est infirmitatem, vel nos ad ejus sublimitatem extollendi? Ut pulchritudinem artifici, sic virtutem homini petendam, idealem esse oportet. Nubi similis, qvæ Israelitas per deserta Arabiæ duxit: Virtus superius apparens, e pecorum cohorte, glebæ adfixorum, hominis mentem extollat; nec in cœlum tamen oculis ejus, cui viam in terra monstrabit, subducatur.
+
+§. 19.
+Prohibent nos cancelli dissertatiunculæ hujus, ne hanc honesti notionem, qvam, doctrinæ Kantianæ de morum metaphysica intelligendæ incumbentes, nobis formavimus, plenius explicemus.
+
+Hoc tantum deniqve observemus: illam communi hominum opinioni aptissime convenire; qvæ qvidem res ad veritatem ejus confirmandam valde facere nobis videtur. Sæpenumero enim, in re morali præsertim, vulgi sententia, qvamvis distinctam ejus reddere rationem nesciat, proxime ad veritatem accedit.
+
+Illa autem omni tempore honestum ab utili distinxit: aliud esse, officii, aliud, commodi causa agere, affirmans. Atqve virtutis vim in eo posuit, ut sensuum libidines rationis lege illa refrenaret.
+
+[SLUT PÅ AVHANDLINGEN]

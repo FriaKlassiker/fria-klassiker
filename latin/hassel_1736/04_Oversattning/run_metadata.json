@@ -1,0 +1,15 @@
+{
+  "work_id": "04_Hassel_1736_De_criterio_veritatis",
+  "underlag_version": "v0.1",
+  "gemma_md_sha256": "2f856a1f04bd55c0183857b343d316d6eca491852b3cbaa05d10546e5722215b",
+  "arbetsbas_sha256": "6d37454f50923404e708ad898b3c244944719fa3ac727dfbbe9a8f1f1fb1b6d7",
+  "model": "gemma3:27b",
+  "ollama_digest": "6be2e2ba6843",
+  "temperature": 0.1,
+  "num_ctx": 32768,
+  "num_predict": 8192,
+  "chunks_total": 5,
+  "source_words_chunked": 3237,
+  "elapsed_sec": 0.0,
+  "completed_at_utc": "2026-12-24T21:12:51.037120+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "work_id": "16_Unonius_Sacklinius_1666_De_cognitione_Dei_naturali",
+  "underlag_version": "v0.1",
+  "gemma_md_sha256": "7df4da359cf01fb83d6c458c3ee4608bbf08d3cbcd22c42f407cb3019d884741",
+  "arbetsbas_sha256": "0bd26fdacc1cf045891ca15383c77f374483c87c46f8e6ee0deaed8a355276e3",
+  "model": "gemma3:27b",
+  "ollama_digest": "6be2e2ba6843",
+  "temperature": 0.1,
+  "num_ctx": 32768,
+  "num_predict": 8192,
+  "chunks_total": 5,
+  "source_words_chunked": 2875,
+  "elapsed_sec": 1743.46,
+  "completed_at_utc": "2026-12-25T00:04:24.877401+00:00"
+}

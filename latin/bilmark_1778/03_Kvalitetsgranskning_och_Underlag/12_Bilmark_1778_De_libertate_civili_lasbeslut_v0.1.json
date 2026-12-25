@@ -1,0 +1,268 @@
+{
+  "work_id": "12_Bilmark_1778_De_libertate_civili",
+  "pages_total": 17,
+  "pages_visually_checked": 17,
+  "dual_ocr_word_disagreements_total": 101,
+  "resolved_uncertainties_grouped_count": 26,
+  "resolved_uncertainties": [
+    {
+      "page_id": "p002_pdf001_R",
+      "pp_ocr": "D. 0. D.",
+      "catmus": "D. 0D.",
+      "resolved_reading": "D. O. D.",
+      "basis": "Faksimilkontroll av p002_pdf001_R.jpg: tydligt versalt O i inledningsformeln (Deo Optimo Duce).",
+      "impact": "Korrekt akademisk inledningsformel på titelbladet."
+    },
+    {
+      "page_id": "p002_pdf001_R",
+      "pp_ocr": "LIBERTA / ILI,",
+      "catmus": "LIBERTA / ILI,",
+      "resolved_reading": "LIBERTATE / CIVILI,",
+      "basis": "Faksimilkontroll av p002_pdf001_R.jpg: båda OCR-modellerna kapade stora versaler i huvudtiteln; bilden visar tydligt LIBERTATE CIVILI,.",
+      "impact": "Återställer avhandlingens fullständiga titel."
+    },
+    {
+      "page_id": "p002_pdf001_R",
+      "pp_ocr": "PRÆESIDE / JOHANNI",
+      "catmus": "PRÆSIDE / JOHANN",
+      "resolved_reading": "PRÆSIDE / JOHANNE",
+      "basis": "Faksimilkontroll av p002_pdf001_R.jpg: ablativformen PRÆSIDE MAG. JOHANNE BILMARK.",
+      "impact": "Korrekt latinsk ablativform och presesnamn."
+    },
+    {
+      "page_id": "p002_pdf001_R",
+      "pp_ocr": "Job. Christopb. Frenckell",
+      "catmus": "Job. cbristopb. Frenckell",
+      "resolved_reading": "Joh. Christoph. Frenckell",
+      "basis": "Faksimilkontroll av p002_pdf001_R.jpg: akademiboktryckaren Johan Christopher Frenckell i Åbo.",
+      "impact": "Korrekt tryckarnamn i kolofonen."
+    },
+    {
+      "page_id": "p003_pdf002_L",
+      "pp_ocr": "[saknas mellan DOMINO. och REGII.]",
+      "catmus": "[saknas mellan DOMINO. och REGII.]",
+      "resolved_reading": "JOHANNI. / IGNATIO.",
+      "basis": "Faksimilkontroll av p003_pdf002_L.jpg: båda OCR-modellerna hoppade helt över de två största namngivande raderna på dedikationssidan.",
+      "impact": "Avgörande: återställer dedikationens adressat (Johan Ignatius, vicepresident vid Åbo hovrätt)."
+    },
+    {
+      "page_id": "p003_pdf002_L",
+      "pp_ocr": "S.AE. R:Æ. M:TIS.",
+      "catmus": "S. L RÆ. M:TIS.",
+      "resolved_reading": "S:Æ. R:Æ. M:TIS.",
+      "basis": "Faksimilkontroll av p003_pdf002_L.jpg: förkortning för Sacræ Regiæ Majestatis.",
+      "impact": "Korrekt kunglig titelformel i dedikationen."
+    },
+    {
+      "page_id": "p003_pdf002_L",
+      "pp_ocr": "FIDEI / COMMENDABILE",
+      "catmus": "FIDEL / COMMENBABILE",
+      "resolved_reading": "FIDEI. / COMMENDABILE.",
+      "basis": "Faksimilkontroll av p003_pdf002_L.jpg: PP-OCRv6 har korrekt läsning mot CATMuS.",
+      "impact": "Bevarar korrekt latinsk böjning och ordform."
+    },
+    {
+      "page_id": "p004_pdf002_R",
+      "pp_ocr": "VIRO / Præclarissimo / DNO MAG. ERIC / LENCGV IST,",
+      "catmus": "firo / praclarisimo / ERIO / IITIOSUTOES",
+      "resolved_reading": "VIRO / Præclarissimo, / D:NO MAG. ERICO / LENCQVIST,",
+      "basis": "Faksimilkontroll av p004_pdf002_R.jpg: tydliga versaler för morbrodern, kyrkoherden och prosten Erik Lencqvist i Orivesi och Eräjärvi.",
+      "impact": "Återställer adressatens korrekta namn (Erik Lencqvist)."
+    },
+    {
+      "page_id": "p004_pdf002_R",
+      "pp_ocr": "t specimen pietatis meæ",
+      "catmus": "t specimen pietatis mec",
+      "resolved_reading": "Ut specimen pietatis meæ",
+      "basis": "Faksimilkontroll av p004_pdf002_R.jpg: stor anfang U i början av dedikationstexten föll bort i OCR.",
+      "impact": "Återställer bisatsinledaren Ut som bär hela dedikationens mening."
+    },
+    {
+      "page_id": "p004_pdf002_R",
+      "pp_ocr": "Rudiorum meorum primitias",
+      "catmus": "fudtorum meorum primitias",
+      "resolved_reading": "studiorum meorum primitias",
+      "basis": "Högupplöst beskärning p004_studiorum2.png: kursiv ligatur ſt + udiorum = studiorum.",
+      "impact": "Betydelseavgörande: 'förstlingsfrukterna av mina studier', inte 'av mina grövre/råare (arbeten)'."
+    },
+    {
+      "page_id": "p004_pdf002_R",
+      "pp_ocr": "mibi non licet ... oro obtestor",
+      "catmus": "mibi non licet ... oro obtestor",
+      "resolved_reading": "mihi non licet ... oro & obtestor",
+      "basis": "Faksimilkontroll av p004_pdf002_R.jpg: mihi samt et-ligaturen (&) i början av raden före obtestor.",
+      "impact": "Återställer korrekt latin och samordningskonjunktion."
+    },
+    {
+      "page_id": "p004_pdf002_R",
+      "pp_ocr": "habitus / hanc / serena / summa / Ecclesiæ / tempestatibus / Sie / quam / addictissimus / balitum / humillimus",
+      "catmus": "babitus / banc / ferena / fumma / ecclesic / tempestotibus / sic / quem / aduictiffimus / balitum / bumillimus",
+      "resolved_reading": "habitus / hanc / serena / summa / Ecclesiæ / tempestatibus / Sic / quam / addictissimus / halitum / humillimus",
+      "basis": "Faksimilkontroll av p004_pdf002_R.jpg: CATMuS förväxlade genomgående kursivt h/b och ſ/f; båda missade halitum ('andetag') som balitum; CATMuS hade rätt på Sic mot PP:s Sie.",
+      "impact": "Återställer läsligt latin i hela den kursiverade dedikationen, bl.a. ad extremum usque vitæ meæ halitum ('intill mitt sista andetag')."
+    },
+    {
+      "page_id": "p005_pdf003_L",
+      "pp_ocr": "WALADLA FRUN ... VVid ... tilfaͤlle ... Allmaͤnheten ... wàg ... forsta ... wordnad ... saͤllhets tilonskan ... aͤran ... ARCKENHOL'TZ,",
+      "catmus": "ARCRENHOLTZ ... uid ... fan ... iordnad ... fom ... sayldig ... ssadeplats ... iuid ... dugdenes iag ... nioders omicardnad ... iardig ... lgalgierningar ... stal ... uticifa sicarar ... tictifiuelsmal ... iitna ... icordnad hiuarmed ... fallhets tilonstan ... odmiul iydigste",
+      "resolved_reading": "WÄLÄDLA FRUN ... Wid ... tilfälle ... Allmänheten ... wäg ... första ... wördnad ... sällhets tilönskan ... äran ... ARCKENHOLTZ.",
+      "basis": "Faksimilkontroll av p005_pdf003_L.jpg: svensk 1700-talskursiv med ä/ö (delvis tryckta med litet överställt e) och stor anfang W; CATMuS hade stora problem med kursivt w och k.",
+      "impact": "Återställer samtliga 20 flaggade ord i den svenska dedikationen till modern Hedvig Arckenholtz (född Roering)."
+    },
+    {
+      "page_id": "p006_pdf003_R",
+      "pp_ocr": "Ist ea hominum",
+      "catmus": "ust ea hominum",
+      "resolved_reading": "Est ea hominum",
+      "basis": "Faksimilkontroll av p006_pdf003_R.jpg: stor anfang E + ſt = Est.",
+      "impact": "Återställer avhandlingens allra första ord (predikatsverbet Est)."
+    },
+    {
+      "page_id": "p006_pdf003_R",
+      "pp_ocr": "animantia / filvis / optimum fit",
+      "catmus": "ania mantia / silvis / optimum sit",
+      "resolved_reading": "animantia / silvis / optimum sit",
+      "basis": "Faksimilkontroll av p006_pdf003_R.jpg: tydligt ſilvis ('skogar') och ſit ('är', konjunktiv av esse, inte fit 'blir').",
+      "impact": "Korrekt ordform (silvis) och korrekt verb (sit i stället för fit)."
+    },
+    {
+      "page_id": "p007_pdf004_L",
+      "pp_ocr": "in causla sunt / œestro / sanctitatem / saltem ipso / ipsa / quan0",
+      "catmus": "in caussa sunc / aestro / fanctitatem / faltem ipfo / ipia / quanto",
+      "resolved_reading": "in caussa sunt / œstro / sanctitatem / saltem ipso / ipsa / quan- (forts. to på s. 3 = quanto)",
+      "basis": "Faksimilkontroll av p007_pdf004_L.jpg: caussa (cauſſa), œstro (av œstrus, 'yrsel/sting'), samt avstavat quan- + kustoden to.",
+      "impact": "Bevarar korrekt latin och korrelationsparet tanto perfectior, quanto adcuratiores över sidgränsen."
+    },
+    {
+      "page_id": "p008_pdf004_R",
+      "pp_ocr": "centetur liber / sponto / sobrius / ipsum / magis / didicissent / § m. / libera2",
+      "catmus": "censetur liber / sponte / fobrius / ipfum / mogis / didiciflent / §. III. / libera 2",
+      "resolved_reading": "censetur liber / sponte / sobrius / ipsum / magis / didicissent / §. III. / liber- (forts. tatis på s. 4 = libertatis; arksignatur A 2 borttagen)",
+      "basis": "Högupplöst beskärning p008_censetur2.png och p008_censetur_actlonibus.png samt helsida p008_pdf004_R.jpg.",
+      "impact": "Rättar centrala verb (censetur), adverb (sponte i frihetsdefinitionen) och paragrafnumreringen (§. III.)."
+    },
+    {
+      "page_id": "p009_pdf005_L",
+      "pp_ocr": "salutem / iplo actu / ejusdem ulus",
+      "catmus": "falutem / ipfo actu / ejusdem ufus",
+      "resolved_reading": "salutem / ipso actu / ejusdem usus",
+      "basis": "Faksimilkontroll av p009_pdf005_L.jpg: långt ſ i ipſo och uſus misstogs av PP som l och av CATMuS som f.",
+      "impact": "Återställer nyckeltermen usus ('bruk') och ipso actu ('i själva handlingen')."
+    },
+    {
+      "page_id": "p010_pdf005_R",
+      "pp_ocr": "obligationum / observantia / -suos / penates / causla / infurgendi / pœnarum / fub imperio",
+      "catmus": "obligationun / obferuantia / suos / penotes / caussa / insurgendi / panarum / sub imperio",
+      "resolved_reading": "obligationum / observantia / suos / penates / caussa / insurgendi / pœnarum / sub imperio",
+      "basis": "Faksimilkontroll av p010_pdf005_R.jpg: kombinerar korrekta läsningar från båda modellerna och tar bort PP:s felaktiga bindestreck före suos.",
+      "impact": "Återställer centrala juridisk-politiska termer (insurgendi, pœnarum, sub imperio)."
+    },
+    {
+      "page_id": "p011_pdf006_L",
+      "pp_ocr": "qusd / sunt / liberté / Laix / independance / faire / 5. v.",
+      "catmus": "quid / funt / liherte / loix / independonce / foire / §. V.",
+      "resolved_reading": "quid / sunt / liberté / Loix / independance / faire / [kustod §. V. borttagen]",
+      "basis": "Faksimilkontroll av p011_pdf006_L.jpg: tydligt quid i brödtexten, des Loix i Montesquieu-citatet (not c), samt kustoden §. V. längst ned till höger.",
+      "impact": "Bevarar Montesquieus exakta franska nyckelord (Loix, liberté, independance, faire) och hindrar att kustoden läses som en extra paragrafrubrik."
+    },
+    {
+      "page_id": "p012_pdf006_R",
+      "pp_ocr": "S / facitque / sed / α’καὶ libertatis",
+      "catmus": "§. V. / facirque / fed / [mangled Greek]",
+      "resolved_reading": "§. V. / facitque / sed / ἀκμὴν libertatis",
+      "basis": "Högupplöst beskärning p012_akmen.png och p012_facitque.png samt helsida p012_pdf006_R.jpg: tydligt grekiskt ἀκμὴν (ack. sg. av ἀκμή, 'höjdpunkt/spets').",
+      "impact": "Filosofiskt avgörande: OCR-förvanskningen α’καὶ var obegriplig; ἀκμὴν visar att motståndarna felaktigt upphöjer oavhängighet till 'frihetens höjdpunkt'."
+    },
+    {
+      "page_id": "p013_pdf007_L",
+      "pp_ocr": "salutem / suis / PROPER TIUS / bumiliter / babere / aut / quæ / ANACHARSIS / corum / insipientes / effrenæ",
+      "catmus": "falutem / fuis / propertius / humiliter / habere / out / que / anachiarsis / eorum / infipientes / esttenx",
+      "resolved_reading": "salutem / suis / PROPERTIUS / humiliter / habere / aut / quæ / ANACHARSIS / eorum / insipientes / effrenæ",
+      "basis": "Faksimilkontroll av p013_pdf007_L.jpg: tydliga bokstäver i Livius- och Anacharsis-citaten; CATMuS korrigerade eorum, humiliter, habere; PP korrigerade effrenæ och insipientes.",
+      "impact": "Återställer korrekta auktoritetsnamn (Propertius, Anacharsis) och nyckelord i Livius-citatet (humiliter, habere) samt effrenæ licentiæ ('tygellöst självsvåld')."
+    },
+    {
+      "page_id": "p014_pdf007_R",
+      "pp_ocr": "nemo sit / privari pofsit / Bene iB / gitur",
+      "catmus": "nemo fit / priyari possit / Bene i- B / gituz",
+      "resolved_reading": "nemo sit / privari possit / Bene i- (forts. gitur på s. 10 = igitur; arksignatur B borttagen)",
+      "basis": "Faksimilkontroll av p014_pdf007_R.jpg: tydligt ſit, poſſit, samt avstavningen i- / gitur med arksignaturen B nedtill.",
+      "impact": "Bevarar korrekt modalverb (possit) och kopplingen över sidgränsen till Montesquieu-citatet."
+    },
+    {
+      "page_id": "p015_pdf008_L",
+      "pp_ocr": "Lib 8. Eleg. I. / Roman. / sermo / a se lacis;",
+      "catmus": "libi 3. Eleg. I. / romau / lermo / a se latis;",
+      "resolved_reading": "(a) Vid. Libr. 3. Eleg. I. / Roman. / sermo / a se la- (forts. tis; på s. 11 = latis;)",
+      "basis": "Högupplöst beskärning p015_note_a_and_Ptincipatus.png samt helsida p015_pdf008_L.jpg: tydligt (a) Vid. Libr. 3. Eleg. I. och legibus a se la- / tis.",
+      "impact": "Återställer den borttappade notmarkören (a) och rätt boknummer i Propertius-hänvisningen (bok 3, inte 8) samt nyckeluttrycket legibus a se latis ('lagar som de själva stiftat')."
+    },
+    {
+      "page_id": "p016_pdf008_R",
+      "pp_ocr": "suos / adipirant / compores / mobilius / præcipitat",
+      "catmus": "fuos / adspirant / compotes / mobilins / praecipirat",
+      "resolved_reading": "suos / adspirant / compotes / mobilius / præcipitat",
+      "basis": "Högupplöst beskärning p016_compotes2.png och helsida p016_pdf008_R.jpg: tydligt adſpirant ('strävar efter') och com-potes ('delaktiga av / uppnår sina önskningar').",
+      "impact": "Korrekt latinsk fras (votorum fiant compotes, 'når sina önskningars mål') och verb (adspirant)."
+    },
+    {
+      "page_id": "p017_pdf009_S",
+      "pp_ocr": "sefe / inlignia / eorum",
+      "catmus": "sese / insignia / corum",
+      "resolved_reading": "sese / insignia / eorum",
+      "basis": "Faksimilkontroll av p017_pdf009_S.jpg: tydligt ſeſe, inſignia ('värdighetstecken') och eorum.",
+      "impact": "Bevarar kontrasten mellan kungatitel/värdighetstecken (Regis titulus & insignia) och den faktiska maktutövningen."
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "B-DED2-01",
+      "page_id": "p004_pdf002_R",
+      "printed_form": "iufortunii",
+      "likely_intended": "infortunii",
+      "note": "Trycket har tydligt 'iufortunii' (upp-och-nervänt 'n', kontrollerat i p004_iufortunii.png). Behålls i källtexten; översätt som 'olycka/motgång' och ange i kommentar."
+    },
+    {
+      "id": "B-II-01",
+      "page_id": "p008_pdf004_R",
+      "printed_form": "actlonibus",
+      "likely_intended": "actionibus",
+      "note": "Trycket har 'actlonibus' (sättfel 'l' för 'i', kontrollerat i p008_censetur_actlonibus.png). Behålls i källtexten; översätt som 'handlingar'."
+    },
+    {
+      "id": "B-IV-01",
+      "page_id": "p010_pdf005_R",
+      "printed_form": "consistic",
+      "likely_intended": "consistit",
+      "note": "Trycket har 'conſiſtic' (sättfel 'c' för 't', kontrollerat i p010_consistic.png). Behålls i källtexten; översätt som 'består (inte) i'."
+    },
+    {
+      "id": "B-IV-02",
+      "page_id": "p010_pdf005_R",
+      "printed_form": "Insurrectio (a) sed facultas",
+      "likely_intended": "Insurrectio (a) seu facultas",
+      "note": "Trycket har tydligt 'ſed' (kontrollerat i p010_sed_seu.png). Syntaktiskt och innehållsligt är detta sannolikt ett sättfel för 'seu' ('eller / det vill säga') som förklarar termen Insurrectio i uppräkningen av falska frihetskriterier (vel Liberum veto ... vel Insurrectio ...). Får inte ändras tyst i källtexten, men översättaren måste redovisa konjekturen öppet."
+    },
+    {
+      "id": "B-IV-03",
+      "page_id": "p010_pdf005_R",
+      "printed_form": "civisis",
+      "likely_intended": "civilis",
+      "note": "Trycket har 'civiſis' (sättfel 'ſ' för 'l', kontrollerat i p010_civilis.png). Behålls i källtexten; översätt som 'medborgerlig (frihet)'."
+    },
+    {
+      "id": "B-VI-01",
+      "page_id": "p013_pdf007_L",
+      "printed_form": "disere",
+      "likely_intended": "dicere",
+      "note": "Trycket har 'diſere' (sättfel 'ſ' för 'c', kontrollerat i p013_dicere.png). Behålls i källtexten; översätt som 'säga' (Anacharsis brukade säga)."
+    },
+    {
+      "id": "B-VII-01",
+      "page_id": "p015_pdf008_L",
+      "printed_form": "Ptincipatus",
+      "likely_intended": "Principatus",
+      "note": "Trycket har 'Ptincipatus' (sättfel 't' för 'r', kontrollerat i p015_note_a_and_Ptincipatus.png). Behålls i källtexten; översätt som 'furstemakt / monarkiskt styre'."
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+ARBETSBAS FÖR ÖVERSÄTTNING, v0.1, 2026-12-21
+Verk: Algot Scarin (preses) / Johan Frosterus (respondent), Meletema philosophicum de prudentia philosophantium, Åbo 1744.
+Status: preliminär AI-granskad lästext kontrollerad mot samtliga 17 delade faksimilsidor (p001_pdf001_S–p017_pdf009_R). Inte en färdig diplomatisk eller textkritisk utgåva.
+Källor: samtliga 17 sidor i pages_split/*.jpg, dual-OCR (PP-OCRv6 och CATMuS) samt oenighetsrapport (disagreement_report.json). Särskilt svårlästa ställen (titelbladets handskrivna datum, tre grekiska ställen, sectarium i § IX, rubriken till § XI och sista uppslagets paginering) har kontrollerats i högupplösta delförstoringar.
+Normalisering: långt s (ſ) återges s; vanliga radslutsavstavningar inom sida sammanförs; tryckta förkortningar med nasalmärke eller q-ligatur upplöses konsekvent (qvoq́; → qvoqve, eorumq́; → eorumqve, itemq́; → itemqve, namq́; → namqve, neq́; → neqve, prolatarumq́; → prolatarumqve, hujꝰ → hujus, cōmittuntur → committuntur, accōmodatæ → accommodatæ, in congruũ → incongruum). Æ/æ, œ, qv och & behålls. Sidövergång i ett delat ord visas med bindestreck vid sidslutet och sammanfogas vid översättning. Kustoder (dum,, §. III., more, illum, qvam, qva-, cu-, ba-, in, fi-, &, po-, mu-, do-) och arksignaturer (A, A2, B, B2) har tagits bort ur löptexten. Avhandlingen saknar tryckta fotnoter; samtliga källhänvisningar står i brödtexten. Markörer inom hakparentes är redaktionella och ska inte översättas som originaltext.
+
+=== p001_pdf001_S ===
+D. A. G.
+MELETEMA PHILOSOPHICUM
+De
+PRUDENTIA
+PHILOSOPHANTIUM
+Qvod
+Suffragante Ampliss. Fac. Philos. in Reg. academ. Aboënsi,
+Sub MODERAMINE
+VIRI CL.
+DN. ALGOTHI A. SCARIN,
+Hist. & phil. civ. prof. reg. & ord.
+Pro GRADU
+publico examini modeste submittit
+STIPENDIARIUS REGIUS
+JOHANNES FROSTERUS
+Ostro-Botn.
+die [OSÄKER: S-P01-01; tryckt tomrum med handskrivet "19" i detta exemplar] Decembr. Anno MDCCXLIV.
+loco horisqve solitis.
+ABOÆ, Excud. Joh. Kiæmpe, R. A. Typ.
+
+=== p002_pdf002_L ===
+[REDAKTION: Blank sida (titelbladets baksida med genomslag från p001_pdf001_S; ingen egen brödtext).]
+
+=== p003_pdf002_R ===
+§. I.
+Ostenditur necessitas prudentiæ philosophantium.
+Qvam ardua & salebrosa sit via ad solidam & utilem scientiam rerum, qvæ existunt, qvarumlibet, præsertim naturalium ostendunt errores freqventes, qvi in veri inqvisitione committuntur; testantur qvoqve lentæ in illo studio progressiones; qvantumvis strenui naturæ scrutatores, per tot secula, omnes ingenii sui vires, ut ad scopum, qvem sibi præfixere, pervenirent, intenderint. Imo difficilis sit, necesse est, hæc via, cum res creatæ infinita sapientia sint conditæ, noster vero intellectus non tantum finitus sit, sed etiam vires ejus primitivæ ad asseqvendum fines naturales redditæ ineptæ, ad errores autem amplectendos maxime proclives. Ex qvo apparet, maxima cum prudentia in scientiis esse versan-
+
+=== p004_pdf003_L ===
+dum; de qva pauca ingenii exercendi causa commentari constituimus. Ut igitur innoxiis nostris conatibus, Candide Lector, æqvo judicio faveas, est qvod reverenter & officiose rogamus.
+
+§. II.
+De necessaria intellectus emendatione.
+Qvi animum ad philosophandum appellit, in ipso limine hujus studii sollicitus esse debet de intellectus & voluntatis emendatione eorumqve culturam deinde per omnem cursum philosophicum arcte conjungere oportet. Qvod intellectum præcipue attinet, non opus est, ut multis assertum nostrum demonstremus, cum veritas ejus facile cuivis pateat. Neqve nostrum nunc est inculcare regulas emendandi intellectum & ejus vires, cum de his in Logicà pariterqve Morali disciplina agi soleat. Sed hoc tantummodo, tanqvam generalem observationem addimus: Qvod qvi prudenter in utroqve genere versari velit, debeat esse bene instructus distincta cognitione regularum logicarum & habitu gaudere eas rite applicandi; Neqve enim dubitamus, qvin multi viri insignes non paucos errores evitassent, si distinctam habuissent cognitionem harum regularum. Regulæ autem omnes erunt qvam maxime accommodatæ animæ naturæ, & indoli & ex ea derivatæ, si aliàs earum aliqvis erit usus in praxi.
+
+=== p005_pdf003_R ===
+§. III.
+De necessaria Voluntatis emendatione.
+Qvam necessaria autem philosopho est rationis cultura, tam necessaria qvoqve censenda est emendatio voluntatis, affectuumqve justum regimen atqve temperamentum, qvæ si omittatur cura, non potest non philosophus in officio suo turpiter hallucinari. Ex affectuum enim prædominio intellectus sæpissime præoccupatur & impeditur, ne veritatem asseqvi possit; sæpe voluptatibus, tædio laboris & meditationis, φιλαυτίᾳ, nimio amore & æstimatione aliorum, fastu & æmulatione in transversum abripimur: errores non solum adoptamus, sed etiam correctionis impatientes eosdem mordicus tenemus defendimusqve: hinc pueriles & sæpe impiæ contentiones, cavillationes & hostiles persecutiones exsistunt. Infestissimi qvoqve errores, ut atheismus, naturalismus, scepticismus & qvi reliqvi sunt horrendi scopuli philosophantium, maxima ex parte voluntatis vitiis primam originem debent. Freqvens est philosophia intricatis & spinosis qvæstionibus; multa qvoqve impia exstant scripta, per qvæ facile seduci possunt mortales, præsertim qvi imbecilliores animo sunt, qvorum vitiosa natura per se libenter amplectitur ea, qvæ vitiis ejus aliqvo modo faveant eaqve palliare videri possint. Propterea in principio hujus stadii illud qvam maxime studendum, ut animus in vera virtute confirmetur, & inflammetur puro veritatis a-
+
+=== p006_pdf004_L ===
+more; ut affectus temperentur, & sic excludantur præjudicia & antiqvitatis & novitatis, auctoritatis & nimiæ confidentiæ, qvibus vitiis exclusis & qvasi in prima herba suffocatis, brevis & magis expeditus datur labor, erit & ex consvetudine incrementum philosophiæ propemodum sine negotio. Cumprimis studendum, ut humilitas & modestia altas agant radices in animo; humilitas nempe erga Deum & doctrinam cœlestem. alias enim qvadrabit in nos illud qvod apostolus Paulus prædicat de gentium philosophis: Φάσκοντες εἶναι σοφοὶ, ἐμωράνθησαν. Humilitas ita erit infixa animis ut semper retineamus vivam reminiscentiam tenuitatis nostræ. Multi, inqvit Seneca, ad scientiam pervenissent, nisi se jam pervenisse existimarent. vix enim dici potest, qvantam cladem adferat scientiis fastus & vana sui præsumtio; segnitiam certe & contemtum veritatum ab aliis anxiæ [OSÄKER: S-P06-01; tryckt med ligatur æ för anxiæ, sannolikt avsett adverbialt anxie] qvæsitarum prolatarumqve parit, imo multorum fabulosissimorum commentorum mater est, ad qvæ confugiunt nonnulli cum ignorantiam prodere nolunt, sed supra alios doctrinæ laude eminere cupiunt.
+
+§. IV.
+Eandem ulterius commendat.
+Si, prout dictum modo fuit, intellectus & voluntatis emendationem arcte conjungimus, non solummodo evitamus multos errores, in qvos per affectuum turbinem conjicimur, sed evadit ad
+
+=== p007_pdf004_R ===
+illum modum conformata cognitio nostra philosophica, genuina etiam, & splendorem, qvem intendit conseqvitur nativum. Per philosophiam enim, qvæ studium sapientiæ importat, intendi debet, & qvantum fieri potest, promoveri ejusmodi scientia, qvæ in relatione ad legem, nosmet bonos reddit, in convictu aliorum hominum qvod ad vitam, moratos sociales, itemqve tranqvillos & hilares; qvod ad affectus, compositæ mentis, & deniqve prudentes in actionibus peragendis. verbo, qvæ ad promovendum nostrum & aliorum commodum instruere & conformare poterit. Qvod si vero scientia nostra philosophica ad talem perfectionem non adscenderit, manca adhuc est & jejuna. Qvamobrem dolendum qvam maxime illud est, qvod, licet Deus gemino nosmet lumine instruxerit, revelationis nempe & rationis, ut eorum significatione ductuqve ad veram virtutem duceremur, accidat satis sæpe tamen, ut tam doctrina cœlestis, qvam potissimum rationis, apud plerosqve in nuda & otiosa cognitione sine affectu subsistat, cum plurimi de gloria & pane lucrandis philosophentur, non respicientes ad finem hujus studii primarium & ultimum, ex qvo pretium suum & splendorem conseqvitur, Divinarum ut puta perfectionum agnitionem & venerationem ad qvam tota natura nos tamen trahat atqve sollicitet. Rudiores homines in sua simplicitate majore percelluntur rerum divinarum voluptate, cum Creatoris opera considerant,
+
+=== p008_pdf005_L ===
+qvam qvi doctiores videri volunt, qvibus qvotidie plura documenta Divinæ bonitatis, potentiæ & sapientiæ consideranda offeruntur. Caussa forte est, qvod hi meditationes suas dirigant tantummodo ad nova indies mirabilia detegenda, eorumqve rationes explicandas, non alio fine, qvam ut vel expleant curiositatem suam, vel scientiæ gloriam conseqvantur, cum inaudita semper & curiosa, qvæ curiosis exponant referantqve, habent in promtu. Hinc crebro fit, ut philosophiæ tractatio non primario dirigatur aut accommodetur ad virtutis & pietatis exercitium, sed potius ad subtiles, easdemqve, si usum attenderimus, qvem vitæ humanæ adferunt, steriles sæpe otiosasqve speculationes.
+
+§. V.
+De adminiculis studii Philosophici.
+Porro ut in Philosophia facilior detur progressus, prudentia reqvirit, ut adminicula hujus studii comparandi ad manus sint. Primum igitur est, ut veritates ab aliis inventas studiose nobis familiares reddamus, qvod fieri minime potest sine bonorum librorum supellectile & præceptoribus. Non nostrum hic est agere de prudentia in eligendis libris, neqve de methodo eos legendi. Monemus tantummodo cavendum esse a desultoria, deproperatâ & confusa lectione, qvæ animo indiscretos nos efficit, meditationem magis implicat qvam explicat, & demum attentionem omnem turbat & interpellat. Inde definitiones & propositiones, de
+
+=== p009_pdf005_R ===
+qvarum veritate convicti sumus, fideliter memoriæ mandandæ; tantum enim scimus quantum memoriâ tenemus. Qvin efficiendum qvoqve crebra repetitione, ut definitiones & propositiones tam familiares nobis fiant, ut sponte memoriam subeant, & demum usum suum exserant in novis veritatibus inveniendis iisdemqve demonstrandis. Librorum autem lectioni non ita inhærendum, ut ex iis tantummodo nos discere posse existimemus, qvæ scitu sint necessaria. Freqventari debent scholæ virorum eruditissimorum, qvi ingenui sunt in veritate communicanda eorumqve consortium & consilia qværenda, qvibus tamen omni sine auctoritatis præjudicio adhærendum. Insigne prudentiæ philosophicæ exemplum ediderunt, qvi societates litterarias instituerunt, qvo invento scientiarum auctus & incrementa admodum multum sunt procurata. Et certe, si qvæ unqvam justa sint speranda scientiarum augmenta ad illum modum, vires multorum, plurimæ opes ad arduum iter illud exantlandum in medium conferri oportuit; unius enim hominis attentio, judicium, opes, tempus & occasio non sufficiunt tanto labori. Ex eadem ratione utilissima censenda sunt commercia litteraria itemqve discursus & familiaria colloqvia virorum eruditorum inter se, cum nempe ingenue communicant suas observationes & judicia, auxiliatricesqve manus sibi invicem porrigunt. Neqve negligenda sunt colloqvia hominum
+
+=== p010_pdf006_L ===
+cujuscumqve status & conditionis, artificum, nautarum, eorumqve, qvi in rebus œconomicis versantur. Illis qvippe interdum talia observare contingit, qvæ alias nunqvam philosopho in mentem venire poterint. Commendanda qvoqve sunt itinera non solum per exteras regiones, verum etiam per unius cujusqve patriam. Qvi deniqve in philosophia, præsertim naturali, cum fructu versari vult, oportet illum non leviter esse versatum in Mathesi & Chymia. comparabit qvoqve instrumenta necessaria, ut observationes & experimenta instituere possit. Per omnes autem philosophiæ partes historiæ utilitas se diffundit, qvippe non solummodo est prudentiæ philosophicæ mater, sed & cognitioni historicæ omnis cognitio philosophica tamqvam firmissimo fundamento unice est superstruenda: adeoqve apparet prudenti philosopho maxime necessariam esse historiæ cognitionem.
+
+§. VI.
+Generalia quædam circa principia & veritatum selectum monet.
+Anteqvam ulterius progredimur ad exponendam prudentiam in inqvirenda & tradenda veritate, qvædam adhuc monenda sunt in antecessum. Primo solliciti esse debemus de ipsis fontibus, ex qvibus veritatem deducere volumus. Deprehendimus namqve philosophiæ omni ævo maximum accessisse damnum ex eo, qvod philosophaturi experientiam unicam
+
+=== p011_pdf006_R ===
+basin & fundamentum cognitionis philosophicæ deseruerint, & ejus loco suas opiniones & hypotheses protruserint, vel omnes veritates a priori & per abstractiones suas detegere voluerint; cum commodius multo ab ipsa experientia detegi possint. Unde philosophia multis fabulis pridem referta, & loco solidæ doctrinæ, hominum mentes opinionum vanitatibus expletæ fuerunt. Ut igitur cognitio nostra certa sit & utilis, experientia fundamenti loco ponenda, neqve alia in medium adferenda, qvam qvæ ex ea rite derivari possunt. Culpandi deinde qvi limites rationis & revelationis transponunt, aut saltem uno thalamo miscent divinam & humanam sapientiam, qvippe qvibus accidere crebro solet, ut in summa incertitudine & densissimis tenebris demum subsistant. Etenim sicut naturali lumini plus virtutis, qvam vulgo creditur inest, & proinde rationis nullo modo negligenda dictamina: ita incongruum esset etiam imperium rationis in revelationem moliri. id qvod fieret, sicubi ex principiis rationis derivare aggrederetur qvisqvam abstrusas veritates revelatasqve, qvarum convictio & obsignatio devenit superne, & non impetratur ratiocinando & speculando, sed ἐν ὑπακοῇ τῆς πίστεως Joh. 3: 33 7: 17. Qvemadmodum ab altera parte iterum peccant, qvi sacram scripturam male interpretantur & falsis interpretationibus suis utuntur ad impugnandum veritates rationales & physicas. Tandem in philosophiæ studio perpendendum, an res,
+
+=== p012_pdf007_L ===
+in qvarum investigatione versamur, sint utiles & scitu necessariæ. Dolendum omni ævo philosophos multam operam impendisse in res obscuras & minus utiles; contra vero res utilissimas & proinde accuratiori cognitione dignissimas turpiter fuisse neglectas. Qvid multis? Philosophia, licet in novas subinde formas sit transfusa, semper tamen hæ scoriæ eidem adhæserunt. Propterea, cum ars sit longa, vita brevis, utiliaque primum quærenda, jucunda deinceps, selectum veritatum observare maximi est momenti.
+
+§. VII.
+De prudentia in invenienda veritate a posteriori.
+Duplex omnino datur ad veritatem accessus. Vel enim sensu duce detegimus veritatem, vel concludendo ex cognitis veritatibus eandem asseqvimur. In cognitione per sensus, curandum, ut sensibus sua debita constet certitudo, ut nempe adsint omnia ad rite sentiendum reqvisita. Diutius qvoqve inhærendum considerationi rei, & si fieri potest, sensuum non uni simpliciter subjicienda, qvo ipso clariorem forte conseqvi licebit ideam. In observationibus & experimentis instituendis causisqve phænomenorum assignandis probe considerandus est status rerum & minimæ circumstantiæ. inqvirendum an qvidpiam peregrini rebus inexsistat, ex qvo mutatio dependere posset. Observationes & experimenta prudenti dif-
+
+=== p013_pdf007_R ===
+fidentia sunt excutienda & diversis temporibus, locis & circumstantiis iteranda. Vires caussæ & effectus conferendæ & metiendæ; Qvæ autem rariores sunt observationes & experimenta accurate debent describi, & cum aliis communicari. Maxime autem hic cavendum, ne judicia nostra cum ipsis factis confundamus, & sic committamus horrendum illud vitium subreptionis. Prolixum nobis esset enumerare hic prudentiæ regulas, qvæ observandæ sunt circa aliorum narrationes, breviter illas complexus est Baumeisterus in Institution. Phil. Rat. Cap. IV.
+
+§. VIII.
+De prudentia in invenienda veritate a priori.
+In invenienda veritate a priori, prudenti oculo respiciendum ad principia qvibus utimur, & deinde ad modum concludendi. Ut vero errores evitemus, regulæ Logicæ, qvæ docent qvalia debeant esse principia & qvalis modus demonstrandi, familiares nobis esse debent, eæqve sedulo adplicandæ. Ne qvid de eo dicam, qvod ad examen ratiociniorum, propterea tempus justum atqve necessarium fuerit adhibendum. Veritatem autem a priori invenire res est difficillima, reqviritur namqve ad illam intellectus in meditando exercitatus, qvi cognitas veritates novit rite subordinare & connectere, reqviruntur artificia heuristica, & notitia principiorum plurimorum: qvæ principia adeo familiaria esse debent, ut sponte memoriam subeant
+
+=== p014_pdf008_L ===
+& præmissas syllogismorum offerant: Qvæ si abfuerint ab inventore, veritatem a priori detegere non valet. Constat experientia, qvod, qvi in una scientiarum parte multas invenerunt veritates, in alia iterum, irrito successu, operam impenderint, & graves lapsus commiserint, propterea qvod principia ejus studii ipsis non satis familiaria fuerint. Svadet igitur prudentia, ne inventoris laborem aggrediamur nisi certi fuerimus nos gaudere reqvisitis inventoris; præcipue cognitione principiorum necessariorum, vel ad minimum, nisi scierimus nos defectum illum facile supplere posse.
+
+§. IX.
+De prudentia in dijudicanda veritate.
+Incumbit philosopho, nisi sectarium agere velit, examinare aliorum sententias anteqvam eas adoptat. In qvo opere justo plus seduli sunt nonnulli; multi qvippe de rebus levissimis gravia movent certamina, non adeo solliciti de augmentis scientiarum, qvam potius ut aliorum clade, suum honorem & opes augeant. Sed veri nominis philosopho res tantummodo est de sola veritate utili & necessaria, cujus patrocinium suscipit, exploratis primum viribus suis. Multi qvippe pruritu altercandi ejusmodi rerum dijudicationem aggrediuntur, qvæ captum eorum superant, qvo ipso res magis confundunt qvam illustrant, ansamqve præbent multis controversiis & scriptis eristicis, qva in re prostant odiosa omnium tem-
+
+=== p015_pdf008_R ===
+porum exempla. Inconsultum qvoqve dijudicare & impugnare aliorum scripta, qvæ nondum legere nobismet ipsis licuit; Cum hac ratione multos frustra videmus in pugnam descendisse. Qvantum fieri potest sententia alterius candide explicanda, & si sufficienter non fuerit probata, prematurqve difficultatibus, non statim tamqvam erronea rejicienda & deridenda. Exspectandum donec tempus veritatem in lucem protrahet: opinionum quippe commenta delet dies, naturae judicia confirmat. Cicero de Nat. Deor. Lib. 2. Cavendum qvam maxime a præconceptis opinionibus, studio antiqvitatis & novitatis præpostero, partiumqve studio. Nec unqvam nisi cum modestia tractandus est auctor, de cujus sententia judicium est ferendum, neqve eidem conseqventiæ erroneæ & ridiculæ imputandæ & obtrudendæ. Consultum qvoqve est reticere interdum contrariæ sententiæ auctorem, cum sententia ejus est refutanda.
+
+§. X.
+De prudentia in communicanda veritate.
+Qvemadmodum unumqvemqve oportet in suo statu & conditione, qvantum potest, communi utilitati inservire, ita qvoqve Philosophus, qvi scientiis incumbit, easdem ad utilitatem communem conferre imprimis sibi propositum habet. Ejus finis ut rite compos evadat, neqve sibi soli sapere aliis existimetur, qvæ ipse invenerit aut addidicerit, cum aliis communicabit. in qvo tamen habebit rationem personæ, cui veritatem commu-
+
+=== p016_pdf009_L ===
+nicat & selectum veritatum prius instituet, attemperabitqve se cujusqve captui, ætati, statui & conditioni. item temporis habenda est ratio, & modi qvo veritas optime insinuari potest animis auditorum. Perspicuitati & soliditati qvam maxime studebit philosophus. Verba igitur obscura & indeterminati significatus explicanda, & constans significatus eis vindicandus. Non tamen convenit luxuriare definitionibus, qvod tædium adfert & interdum magis rem obscurat, qvam illustrat. Neqve negligenda est orationis elegantia, qvæ perspicuitati & brevitati non adversatur, studendumqve ut dicendi genus sit svave, promtum & expeditum. Evitanda qvoqve sunt verba obliqve pungentia, qvia animum turbant; abstinendum non minus a jactatione & meritorum in rem litterariam recitatione propriorum, qvæ qvorundam tædiosa est consvetudo. Soliditati, uti dixi, maximopere studendum, at simul evitandus est pædantismus demonstrandi, qvando sine caussa prolixæ demonstrationes adhibentur, neqve consultum ubiqve uti stylo mathematico, cum sine eo qvoqve evidentia rerum obtineri possit.
+
+§. XI.
+De prudentia phitosophantium, quodad [OSÄKER: S-P16-01; tryckfel i originalet för philosophantium, quod ad] mores.
+Restat ut pauca tantum de philosophantium, qvod ad mores, prudentia addamus. Philosophi qvi majore veritatum cognitione gaudent qvam alii, deberent qvoqve antecellere alios virtute, neqve
+
+=== p017_pdf009_R ===
+[OSÄKER: S-P17-01; sidan är tryckt paginerad "17" efter s. "14" på p016_pdf009_L, men kustoden "do-" → "doctrinam" visar direkt sammanhängande text och talar starkt för ren felpaginering av s. 15; annat exemplar bör jämföras.]
+doctrinam suam contrariis factis contaminare & aliorum ludibrio exponere, qvod deinde non potest non in studii philosophici damnum vergere. Docet usus ipse rerum, qvod philosophi, Principum aliorumqve in se & litteras excitarint odium, vernaculis & ad ipsos solum spectantibus vitiis, utpote morositate, rixis, decori neglectu, jactantia, vanitate studiorum & loqvacitate: præcipue verò cum ejus modi res & facta rigide & superbe taxare, imo de iisdem præcipere ausi fuerint, in qvibus nulla ipsis experientia nullus usus sed, tantum abstractæ & perverse adplicatæ ideæ argumento sunt. Oportet philosophum ab ejusmodi vitiis eo diligentius sibi cavere, qvanto facilius ea cum literarum studiis se insinuant. Moderandus insuper studiorum sive librorum amor, ut non plane negligantur res œconomicæ, debita corporis cura & exercitatio, qvæ sanitatem conservat; comparanda qvoqve necessaria cognitio rerum aliarum & artium, qvibus opus est in republica, cum non scholæ sed inprimis vitæ dum vita suppetit, homini sit discendum.
+[REDAKTION: Slutvinjett; texten avslutas här.]

@@ -1,0 +1,379 @@
+{
+  "work_id": "01_Mesterton_1751_De_cognitione",
+  "split_pages": 8,
+  "runtime_ppocrv6_s": 0.0,
+  "runtime_catmus_s": 0.0,
+  "inter_model_char_diff_pct": 2.28,
+  "inter_model_word_diff_pct": 9.61,
+  "ppocrv6_long_s_count": 175,
+  "catmus_long_s_count": 0,
+  "top_disagreeing_pages": [
+    {
+      "page": "p001_pdf001_S",
+      "char_diff_pct": 9.98,
+      "word_diff_pct": 29.03,
+      "pp_words": 62,
+      "cat_words": 62
+    },
+    {
+      "page": "p006_pdf004_L",
+      "char_diff_pct": 2.57,
+      "word_diff_pct": 11.43,
+      "pp_words": 172,
+      "cat_words": 175
+    },
+    {
+      "page": "p004_pdf003_L",
+      "char_diff_pct": 2.01,
+      "word_diff_pct": 6.93,
+      "pp_words": 197,
+      "cat_words": 202
+    },
+    {
+      "page": "p008_pdf005_S",
+      "char_diff_pct": 1.71,
+      "word_diff_pct": 9.94,
+      "pp_words": 156,
+      "cat_words": 161
+    },
+    {
+      "page": "p005_pdf003_R",
+      "char_diff_pct": 1.67,
+      "word_diff_pct": 6.91,
+      "pp_words": 186,
+      "cat_words": 188
+    },
+    {
+      "page": "p007_pdf004_R",
+      "char_diff_pct": 1.67,
+      "word_diff_pct": 8.81,
+      "pp_words": 188,
+      "cat_words": 193
+    },
+    {
+      "page": "p003_pdf002_R",
+      "char_diff_pct": 1.18,
+      "word_diff_pct": 7.19,
+      "pp_words": 151,
+      "cat_words": 153
+    }
+  ],
+  "total_word_disagreements": 63,
+  "word_disagreements": [
+    {
+      "page": "p001_pdf001_S",
+      "ppocrv6": "al gnitione",
+      "catmus": "uagnitione"
+    },
+    {
+      "page": "p001_pdf001_S",
+      "ppocrv6": "philos acad",
+      "catmus": "philosacad"
+    },
+    {
+      "page": "p001_pdf001_S",
+      "ppocrv6": "maxime",
+      "catmus": "mtaxime"
+    },
+    {
+      "page": "p001_pdf001_S",
+      "ppocrv6": "amplissimo",
+      "catmus": "amplussimo"
+    },
+    {
+      "page": "p001_pdf001_S",
+      "ppocrv6": "d m",
+      "catmus": "de mae"
+    },
+    {
+      "page": "p001_pdf001_S",
+      "ppocrv6": "mesterton",
+      "catmus": "mester ton"
+    },
+    {
+      "page": "p001_pdf001_S",
+      "ppocrv6": "obtisnendis publica censura",
+      "catmus": "obtignendis publicae censure"
+    },
+    {
+      "page": "p001_pdf001_S",
+      "ppocrv6": "ntaandus",
+      "catmus": "ntiandus"
+    },
+    {
+      "page": "p001_pdf001_S",
+      "ppocrv6": "horisque",
+      "catmus": "honisque"
+    },
+    {
+      "page": "p001_pdf001_S",
+      "ppocrv6": "aboens",
+      "catmus": "aboenf"
+    },
+    {
+      "page": "p003_pdf002_R",
+      "ppocrv6": "fic",
+      "catmus": "fit"
+    },
+    {
+      "page": "p003_pdf002_R",
+      "ppocrv6": "homo unus",
+      "catmus": "homounus"
+    },
+    {
+      "page": "p003_pdf002_R",
+      "ppocrv6": "ii ntelligere",
+      "catmus": "s hi intelligere"
+    },
+    {
+      "page": "p003_pdf002_R",
+      "ppocrv6": "pati",
+      "catmus": "pari"
+    },
+    {
+      "page": "p003_pdf002_R",
+      "ppocrv6": "sed",
+      "catmus": "ted"
+    },
+    {
+      "page": "p004_pdf003_L",
+      "ppocrv6": "solum",
+      "catmus": "tolum"
+    },
+    {
+      "page": "p004_pdf003_L",
+      "ppocrv6": "seire",
+      "catmus": "scire"
+    },
+    {
+      "page": "p004_pdf003_L",
+      "ppocrv6": "euclides",
+      "catmus": "euchdis"
+    },
+    {
+      "page": "p004_pdf003_L",
+      "ppocrv6": "poslu mus",
+      "catmus": "possumus"
+    },
+    {
+      "page": "p004_pdf003_L",
+      "ppocrv6": "faliam",
+      "catmus": "falsam"
+    },
+    {
+      "page": "p004_pdf003_L",
+      "ppocrv6": "sed",
+      "catmus": "led"
+    },
+    {
+      "page": "p004_pdf003_L",
+      "ppocrv6": "fallum",
+      "catmus": "talsum"
+    },
+    {
+      "page": "p005_pdf003_R",
+      "ppocrv6": "solet",
+      "catmus": "tolet"
+    },
+    {
+      "page": "p005_pdf003_R",
+      "ppocrv6": "fallum",
+      "catmus": "falsum"
+    },
+    {
+      "page": "p005_pdf003_R",
+      "ppocrv6": "ognitio",
+      "catmus": "iognitio"
+    },
+    {
+      "page": "p005_pdf003_R",
+      "ppocrv6": "est",
+      "catmus": "cest"
+    },
+    {
+      "page": "p005_pdf003_R",
+      "ppocrv6": "senius",
+      "catmus": "sentus"
+    },
+    {
+      "page": "p005_pdf003_R",
+      "ppocrv6": "iplae",
+      "catmus": "ipsae"
+    },
+    {
+      "page": "p005_pdf003_R",
+      "ppocrv6": "possit",
+      "catmus": "posfit"
+    },
+    {
+      "page": "p005_pdf003_R",
+      "ppocrv6": "dnbitari",
+      "catmus": "dubitari"
+    },
+    {
+      "page": "p005_pdf003_R",
+      "ppocrv6": "opposi",
+      "catmus": "oppoutae"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "ppocrv6": "dubium",
+      "catmus": "dabium"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "ppocrv6": "ubitare",
+      "catmus": "fubitare"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "ppocrv6": "fallitas ubsistat",
+      "catmus": "faltitas subustat"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "ppocrv6": "secundumo mnem",
+      "catmus": "lecundumomnem"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "ppocrv6": "huia",
+      "catmus": "hu1x"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "ppocrv6": "euie",
+      "catmus": "cuie"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "ppocrv6": "haber",
+      "catmus": "habet"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "ppocrv6": "caussa",
+      "catmus": "causia"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "ppocrv6": "lunt",
+      "catmus": "sunt"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "ppocrv6": "fallum subesle",
+      "catmus": "falsum subesse"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "ppocrv6": "qes",
+      "catmus": "des"
+    },
+    {
+      "page": "p006_pdf004_L",
+      "ppocrv6": "perfecta",
+      "catmus": "pertecta"
+    },
+    {
+      "page": "p007_pdf004_R",
+      "ppocrv6": "sese",
+      "catmus": "lese"
+    },
+    {
+      "page": "p007_pdf004_R",
+      "ppocrv6": "perfecte",
+      "catmus": "pertecte"
+    },
+    {
+      "page": "p007_pdf004_R",
+      "ppocrv6": "sicuti",
+      "catmus": "sieuti"
+    },
+    {
+      "page": "p007_pdf004_R",
+      "ppocrv6": "nilhil",
+      "catmus": "nlhil"
+    },
+    {
+      "page": "p007_pdf004_R",
+      "ppocrv6": "fecundum",
+      "catmus": "secundum"
+    },
+    {
+      "page": "p007_pdf004_R",
+      "ppocrv6": "secundum",
+      "catmus": "lecundum"
+    },
+    {
+      "page": "p007_pdf004_R",
+      "ppocrv6": "minus",
+      "catmus": "mii nus"
+    },
+    {
+      "page": "p007_pdf004_R",
+      "ppocrv6": "diuetio",
+      "catmus": "diuetto"
+    },
+    {
+      "page": "p007_pdf004_R",
+      "ppocrv6": "cognitio is",
+      "catmus": "cognitionis"
+    },
+    {
+      "page": "p008_pdf005_S",
+      "ppocrv6": "uniuerfale",
+      "catmus": "uni uerfale"
+    },
+    {
+      "page": "p008_pdf005_S",
+      "ppocrv6": "iplo",
+      "catmus": "ipso"
+    },
+    {
+      "page": "p008_pdf005_S",
+      "ppocrv6": "aslueuit",
+      "catmus": "assueuit"
+    },
+    {
+      "page": "p008_pdf005_S",
+      "ppocrv6": "uniuersale",
+      "catmus": "uni uersale"
+    },
+    {
+      "page": "p008_pdf005_S",
+      "ppocrv6": "uniuersales",
+      "catmus": "uniuerfales"
+    },
+    {
+      "page": "p008_pdf005_S",
+      "ppocrv6": "ordine",
+      "catmus": "on dine"
+    },
+    {
+      "page": "p008_pdf005_S",
+      "ppocrv6": "uniueriales",
+      "catmus": "uniuerlales"
+    },
+    {
+      "page": "p008_pdf005_S",
+      "ppocrv6": "esse",
+      "catmus": "esle"
+    },
+    {
+      "page": "p008_pdf005_S",
+      "ppocrv6": "uniuersales",
+      "catmus": "uniuertales"
+    },
+    {
+      "page": "p008_pdf005_S",
+      "ppocrv6": "uniuerfales",
+      "catmus": "uniuersales"
+    },
+    {
+      "page": "p008_pdf005_S",
+      "ppocrv6": "uniuersales",
+      "catmus": "umuerfales"
+    }
+  ]
+}

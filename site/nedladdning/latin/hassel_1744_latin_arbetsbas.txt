@@ -1,0 +1,261 @@
+ARBETSBAS FÖR ÖVERSÄTTNING, v0.1, 2026-12-21
+Verk: Henrik Hassel (preses) / Jonas G. Dahlgren (respondent), Disputatio academica, de libertate philosophandi, cujus partem priorem ..., Åbo 1744 (14 april 1744, tryckt hos Joh. Kiæmpe).
+Work-ID: 05_Hassel_1744_De_libertate_philosophandi_I
+Status: preliminär AI-granskad lästext kontrollerad mot samtliga 36 delade faksimilsidor (p001_pdf001_S–p036_pdf019_S) inklusive 6 detaljbeskärningar. Inte en färdig diplomatisk eller mänskligt slutkollationerad kritisk utgåva.
+Källor: 36 delade sidbilder i pages_split/*.jpg, jämförda med PP-OCRv6 och CATMuS samt disagreement_report.json.
+Normalisering: långt s (ſ) återges som s; säkra radslutsavstavningar inom sida har sammanfogats; radbrytningar inom stycken har avlägsnats i löptext. Æ/æ, Œ/œ, qv/qu och & behålls enligt trycket. Grekiska ord som tappats av OCR har återställts i polytonisk grekiska från faksimilet. Sidövergång i avstavat ord visas med bindestreck och ska sammanfogas vid översättning. Kustoder och arksignaturer (A, A 2, B, B 2, C, C 2, D, D 2) återges inte som löptext. Originalnoter har unika redaktionella ID ([ORIGINALNOT H-N01]–[ORIGINALNOT H-N05]). Redaktionella anmärkningar och kvarvarande osäkerheter står inom hakparentes och ska inte översättas som originaltext.
+Viktig strukturupplysning: i det skannade exemplaret är blad A2 (tryckt s. 2–3 = p010_pdf006_L–p011_pdf006_R) och blad A3 (tryckt s. 4–5 = p008_pdf005_L–p009_pdf005_R) felbundna i omvänd ordning. Arbetsbasen återger texten i riktig läsordning (s. [1], 2, 3, 4, 5, 6–30) med bevarade faksimil-ID:n. Den översta dedikationen på p004–p005 (till Olavus Osander) löper över uppslaget och återges sammanfogad under p004_pdf003_L.
+
+=== p001_pdf001_S ===
+[REDAKTION: Titelblad; handskrivet arkivnummer "4." och svagt "66" i övre högermarginalen återges inte som tryckt text.]
+Adsit Favor Jehovæ!
+DISPUTATIO ACADEMICA,
+De
+LIBERTATE PHILOSOPHANDI,
+Cujus
+Partem PRIOREM,
+Cum consensu Ampl. Facult. Phil. Acad. Aboëns.
+Sub PRÆSIDIO
+HENRICI HASSEL,
+Eloqvent. Profess. Reg. & Ord.
+Libere Philosophantium examini modeste submittit,
+S:æ R:æ M:tis ALUMNUS
+JONAS G. DAHLGREN
+Smolandus.
+D. XIV. Aprilis Anni MDCCXLIV.
+Loco horisqve solitis.
+ABOÆ, Excud. Joh. Kiæmpe, R. Acad. Typogr.
+
+=== p002_pdf002_L ===
+[REDAKTION: Onumrerad latinsk dedikation I, del 1 av 2, till biskop Ericus Alstrin i Växjö.]
+S:æ R:æ M:tis
+MAGNÆ FIDEI VIRO,
+Reverendissimo Patri ac Domino,
+Dn. ERICO ALSTRIN,
+S.S. Theologiæ DOCTORI Celeberrimo, Diœceseos Wexionensis EPISCOPO Eminentissimo, venerandi Consistorii Ecclesiastici ibidem PRÆSIDI Gravissimo, Gymnasiorum Scholarumqve per Diœcesin EPHORO & ANTISTITI Vigilantissimo,
+MÆCENATI MAXIMO.
+
+Dubius omnino haesi, an pagellas hasce incomptas, proprioque destitutas nitore, Nomini Tuo, Reverendissime Præsul, Celeberrimo, consecrare auderem; fama tamen singularis gra-
+
+=== p003_pdf002_R ===
+[REDAKTION: Onumrerad latinsk dedikation I, del 2 av 2; gra- + tiæ = gratiæ.]
+tiæ Tuæ, qua Musarum alumnos excipere soles, spem mihi attulit certissimam, Te, Reverendissime Pater, specimen hoc juvenile, qualecunque sit, ad pedes Tuos, ut testimonium perpetuæ venerationis & obseravntiæ [REDAKTION: trycket har obseravntiæ för observantiæ], depositum, serena & benigna adspecturum fore fronte. Hac igitur fiducia extitatus [REDAKTION: trycket har extitatus för excitatus], pagellas hasce & me measque fortunas, misero patriæ fato non ita pridem implicatas, favori Tuo humillime commendo. Mearum erit partium, Deum calidissimis sollicitare precibus, velit Te, Mæcenas Maxime, cum Nobilissima Familia salvum & incolumem in multos Nestoreosque annos conservare.
+
+REVERENDISSIMI NOMINIS TUI
+Devotissimus cliens
+JONAS G. DAHLGREN.
+
+=== p004_pdf003_L ===
+[REDAKTION: Onumrerad latinsk dedikation II, vänstersida. Översta dedikationen till Olavus Osander löper typografiskt över hela uppslaget p004_pdf003_L–p005_pdf003_R och återges här sammanfogad för korrekt läsordning; övriga adressater följer sidvis.]
+Maxime Reverendo atque Amplissimo Domino,
+D. OLAVO OSANDRO,
+S.S. Theologiæ DOCTORI Celeberrimo, Wexionensis Diœceseos Archi-PRÆPOSITO dignissimo, & ven. Consistorii Ecclesiastici Pro-PRÆSIDI æqvissimo,
+MÆCENATI MAGNO.
+
+Viro Admodum Reverendo nec non Præclarissimo Domino,
+Mag. ERICO FLEEGE,
+Ecclesiarum, qvæ Deo in Kimito, Hitis, Dragsfiärd & Wästanfiärd colliguntur, PASTORI meritissimo, & adjacentis districtus PRÆPOSITO dignissimo, ut per triennium & ad huc nutritio propensissimo, ita Patrono ac Promotori certissimo, qvovis observantiæ cultu ad cineres usqve devenerando.
+
+Viris Admodum Reverendis atque Præclarissimis
+DOMINIS MAGISTRIS,
+S.S. Theologiæ & Philosophiæ in Regio Gymnasio Wexionensi LECTORIBUS dexterrimis, Consistorii Ecclesiastici ADSESSORIBUS æqvissimis, ut antea Præceptoribus meis fidelissimis, ita & nunc Patronis & Promotoribus optimis, omni honoris genere proseqvendis.
+
+=== p005_pdf003_R ===
+[REDAKTION: Onumrerad latinsk dedikation II, högersida. Högerhalvan av dedikationen till Olavus Osander är sammanfogad under p004_pdf003_L ovan.]
+Admodum Reverendo ac Præclarissimo Domino,
+Mag. NICOLAO COLLJANDRO,
+Ecclesiæ in Elghult & Helleberga PASTORI meritissimo, & vicini districtus PRÆPOSITO adcuratissimo, ut antea Præceptori fidelissimo, ita jam Patrono propensissimo venerabunda mente suspiciendo.
+
+Admodum Reverendo & Præclarissimo
+Dno Mag. JACOBO STOCKE,
+In Näshult & Stenberga PASTORI [REDAKTION: slitet T i trycket, liknar PASIORI] meritissimo, Promotori & Evergetæ certissimo, qvavis observantia venerando.
+
+=== p006_pdf004_L ===
+[REDAKTION: Onumrerad latinsk dedikation II, avslutning.]
+Plurimum Reverendo & Præclarissimo
+Dn. Mag. NICOLAO GRÖNQVIST,
+In Lenhofda & Ekeberga PASTORI meritissimo, Fautori pia mente colendo.
+
+Tentamen hocce levidense, Vobis, Mæcenas, Patroni, Promotores, Benefactores & Fautores, optimi, benignissimi, qualecunque sit, in gratissimi animi pignus, ob varia sibi collata beneficia, qva decet reverentia & pietate, dat, dicat, dedicat.
+
+Max. Admod. Plur. Rever. Ampl. Præcl.
+NOMINUM VESTRORUM
+Humillimus & observantissimus cultor
+JONAS G. DAHLGREN.
+
+=== p007_pdf004_R ===
+[REDAKTION: Tryckt s. [1], arksignatur A. Huvudtexten börjar med § I.]
+§. I.
+Per Libertatem philosophandi intelligimus facultatem de rebus philosophicis veram animi sententiam cum aliis communicandi: Vox quidem facultatis πολύσημος est, hic autem in eo sensu accipitur, ut designet id, quo aliquid licite & sine justa reprehensione fieri potest, qui significatus nec infrequens est apud Optimos scriptores Latinos. Quid sit philosophia & res philosophicæ, qui vel tantillum literis operam dedit, fugere potest neminem. Animi sensa sive ore sive calamo, sive alio quocunque modo pandantur, nobis hic perinde est.
+
+In potestate quidem hominis est situm, attentionem ad varia objecta convertere, sed quod verum esse deprehendit, sive per experientiam, sive per ratiocinationem, id pro fal-
+
+=== p010_pdf006_L ===
+[REDAKTION: Tryckt s. 2. Följer direkt efter p007_pdf004_R (s. [1]); i skanningen felbunden efter p008–p009 (s. 4–5). fal- + so = falso.]
+so habere neqvit & contra. Quare veritas in se spectata libertati humanæ non subjacet. Id vero penes hominem est, suum de vero & falso judicium prodere vel supprimere, vel etiam contrarium proferre; adeoque hic locus omnino conceditur libertati.
+
+Hac igitur qui gaudet, aliis aperire potest, quid verum sibi, quid falsum de rebus videatur, imo suam proponere sententiam, prout ipsi visum fuerit.
+
+§. II.
+Oppositum vero ejus, seu servitus est: quando quis libertate philosophandi non fruitur, sed cogitur alienam sententiam tanquam veram defendere, utut a veritate maxime abhorreat, & plane ei contraria videatur. Servitutem hanc crassam serviunt omnes, qui necessitate quadam adducti certa quædam dogmata profitentur. Verum dantur quoque alii, qui nulla urgente necessitate externa, cœco quodam affectu occupati, huic vel isti sectæ ita se addicunt, ut ab ejus placitis ne latum quidem unguem discedant. Atque hi, licet nihil proferant ab animi sententia alienum, eorum tamen condi-
+
+=== p011_pdf006_R ===
+[REDAKTION: Tryckt s. 3, arksignatur A 2. Följer direkt efter p010_pdf006_L (s. 2). condi- + tio = conditio.]
+tio servituti æquipollet, in quantum auctoritati magis, quam rationibus obtemperant. Anima quippe libertatis est ratio, unde quæ præter ejus dictamina judicium determinant momenta, in foro saltem philosophico servitutem redolent. Et quæ quis sponte amplectitur, illis quoque tenacius inhæret, quam quæ coactione externa obtruduntur.
+
+§. III.
+Libertatem philosophandi maxime necessariam esse certissimis rationibus adstrui potest. Amplissime omnino patet Philosophia. Imo ad omnia, quæ unquam existunt, se extendit. Hinc pro multiplici objectorum varietate, plurimis quoque constat disciplinis. In singulis earum infinita occurrit veritatum multitudo. Has eruere non unius hominis est opus, sed multi in id operam conferre debent. Qui autem veram animi sententiam detegere non audet, quidquid cogitaverit, penes ipsum sepultum jacet, & cum suo auctore occidit. Nec ulla erit ætas, qua omnis, quæ exstat veritas in possessionem generis humani devenerit. Nova semper quærenda sunt scientiarum augmenta.
+
+=== p008_pdf005_L ===
+[REDAKTION: Tryckt s. 4. Följer direkt efter p011_pdf006_R (s. 3), kustod Hæc; i skanningen felbunden före p010–p011 (s. 2–3).]
+Hæc autem exspectari non possunt, nisi ab illis, qui quod invenerant in publicum edere, adeoque in communes societatis humanæ usus proferre sustinent. Nec majora incrementa scientiæ sibi polliceri possunt a sectariis. Hi namque jurant in verba Magistrorum, quorum ubi mentem perceperint, pedem ulterius proferre piaculum ducunt.
+
+§. IV.
+Quæ jam de necessitate Libertatis philosophandi adduximus, multum accipiunt lucis ubi experientiam temporum in subsidium vocaverimus. Imprimis autem ad Orientales attentionem convertere juvabit. Hi enim primi omnium philosophiam excoluerunt, & cum aliis deinde populis communicarunt. Quin autem in oriente olim floruerint scientiæ philosophicæ non est dubium, licet nulli eorum libri ad nostram ætatem pervenerint. Artes variæ ad illam provectæ perfectionem, qua tantum vitæ cultum, ornatum, imo splendorem producere valuerunt, sine scientiarum mathematicarum & physicarum subsidio ne fingi quidem possunt. Neque credibile est tam vasta imperia tanto temporis spa-
+
+=== p009_pdf005_R ===
+[REDAKTION: Tryckt s. 5. Följer direkt efter p008_pdf005_L (s. 4). spa- + tio = spatio.]
+tio stare potuisse, absque solida morum doctrina & politica. Quid? quod Græci, qui internecino quodam odio orientales persequebantur, & per contemtum barbaros vocitabant, eruditionis gloriam illis concedere coacti fuerint. Et confessionem hanc res ipsa extorsit. Multi namque eorum, philosophiæ discendæ caussa adierunt orientem, viros ibi doctos convenerunt, eorumque institutione usi, quam adquisiverant scientiam in patria propagarunt. Id constat de Pytagora, Platone, Aristotele, Euclide, Epicuro, ut ceteros prætereamus. Quemadmodum ex hisce liquet scientias in oriente viguisse, ita disquirendum nobis est ulterius, an ibi exstiterit Libertas Philosophandi. Apud Ægyptios (:nam & hos ad orientales referimus:) iidem erant & philosophi & sacerdotes. Horum ubique magna erat auctoritas, & quidam eorum, regibus ipsis etjam a consiliis erant. Auditoria, ubi docebant erant templa, ut doctrinam eo magis publicam facerent. Methodus eorum docendi erat duplex. Aut enim clare atque perspicue proponebant sapientiam, aut obscure sive per symbola. Res ad philosophiam pertinentes cla-
+
+=== p012_pdf007_L ===
+[REDAKTION: Tryckt s. 6. Följer direkt efter p009_pdf005_R (s. 5). cla- + ris = claris.]
+ris verbis docebant; arcana vero religionis characteribus involvebant hieroglyphicis, ut paucis nota eo plus venerationis haberent. De Chaldæis notamus, quod apud illos parentes ipsi filios erudiverint, ut scientia hic propagata fuerit ope traditionis πατροπαραδότου, ut loquitur Stanlejus, Part. XII. Cap. VIII. Præterea Philosophi amplissimis muneribus fungebantur. Institutioni autem huic privatæ vacabant, quantum per negotia publica licuit. Philosophi apud Persas, tantæ fuerunt dignationis eorumque doctrinæ, ut nemo ad rempublicam accesserit, nisi prius hisce scientiis probe fuerit instructus. Ex hisce jam positis consequitur, Philosophis orientalibus indultum fuisse libere philosophari. Nam cum in tanta constituti fuerint dignitate, quis impediret, quo minus quod de rebus philosophicis sentiebant, libere profiterentur? Neque ulla ostendi potest ratio in contrarium. Nec enim periculum erat, ne quid proferrent, reipublicæ noxium, quum in illa versarentur luce, ut partim propria experientia, partim usu & convictu eorum, qui publica administrabant negotia, quid societati humanæ & civili proficuum esset vel damno-
+
+=== p013_pdf007_R ===
+[REDAKTION: Tryckt s. 7. damno- + sum = damnosum.]
+sum optime perdiscere potuerint. Quin autem Patres tam libere, quam sincere cum filiis egerint, vel nobis tacentibus res ipsa loquitur.
+
+§. V.
+Quemadmodum Græci ab orientalibus hauserunt philosophiam, quod §. proxime superiori innuimus; ita nec in Græcia minor quam in Oriente exstitit libertas philosophandi. Multi admodum hic philosophiæ operam dederunt; nec ulla datur ejus pars, in qua excolenda & perficienda non elaboraverint Græci. Et quæ penes hunc populum diu viguit libertas Reipublicæ, spiritum quoque suum in Rem literariam & philosophiam transfudit. Tanta itaque opinionum ac dogmatum varietas & multitudo hic prodiit, tot fabricata sunt systemata philosophica, ut vix locum in orbe invenire liceat, ubi luxurians adeo ejusmodi novitatum extiterit proventus. Hasce autem doctrinas non privata solum institutione discipulis tradebant, verum etjam literis consignabant, & consignatas in publicum edebant, imo quacunque data occasione propagabant. Socrates quidem habuit
+
+=== p014_pdf008_L ===
+[REDAKTION: Tryckt s. 8.]
+scholam, quam discipuli magno numero frequentabant; idem nihilominus & loca ambulationibus destinata adiit, & in foro ambulavit, & eo se contulit, ubi inter plurimos versaretur. Nec ullam neglexit occasionem scientiæ & vertutis [REDAKTION: trycket har vertutis för virtutis] aliis instillandæ. Libros non scripsit, dogmata vero ejus posteritati trediderunt [REDAKTION: trycket har trediderunt för tradiderunt] discipuli Xenophon & Plato; quamvis hic in dialogis, quibus Socratem inducit loquentem, multa de suo ingenio addat, quæ nunquam ab illo tradita fuerant; unde Socrates, Lyside Platonis lecto, quam multa inquit de me hic mentitur adolescens. Æstimabatur Socrates ut Parens quidam philosophiæ Græcanicæ; quum sequioris ætatis Philosophi non pauci aliquid saltem de doctrina ejus decerptum magisque excultum suis systematibus insererent. Sic ex more Socratis de quocunque argumento in utramque partem disserendi, hoc maxime arripuit Arcesilas, nihil esse certi, quod aut sensibus aut animo percipi possit. Sic Aristoteles, sic Zeno, sic Epicurus & alii quædam ex Socrate desumserunt. Hoc tamen non efficit eos sectarios. Nam exigua admodum erat doctrinæ eorum portio,
+
+=== p015_pdf008_R ===
+[REDAKTION: Tryckt s. 9, arksignatur B.]
+quam acceperant mutuam, vel potius cui inveniendæ occasionem a Socrate habuerant. Nec tamen in Græcia defuerunt Sectarii. Multi enim exstiterunt, qvi vel Pythagoram, vel Platonem, vel Aristotelem, vel Zenonem vel Epicurum, aliosve Philosophos ita sequebantur, ut ne latum quidem ungvem ab eorum scitis deflexerint. Et hi secundum dicta §. II. servituti isti subtiliori obnoxii fuerunt. Sed objiciat aliquis, exemplo Socratis refutari, quæ de libertate philosophandi apud Græcos adduximus. Ideo enim supplicio mortis affectus perhibetur Socrates, quod ea de DEO rebusque divinis docuit, quæ fabulis Philosophorum, & erroribus vulgi contrariabantur. Sed hic erat prætextus, quo usus est Anytus odium ob caussam privatam in Socratem conceptum expleturus. Neque hoc unum ipsi intentabatur crimen, quin potius plurium, licet falso reus agebatur. [NOT H-N01] Nec parum ad damnationem contulit nimia sui & vitæ innocenter actæ confidentia, qua more consueto caussam agere apud judices detrectabat. Quid? quod vix ullum detur systema
+
+[ORIGINALNOT H-N01 | tryckt *] Confr. Stanlejus, Part: III. Cap. IX.
+
+=== p016_pdf009_L ===
+[REDAKTION: Tryckt s. 10.]
+philosophicum, quod cum figmentis Poëticis & religione vulgi pagani consistere posset.
+
+§. VI.
+Progredimur jam ad Romanos. His olim suspectum erat philosophiæ studium, quod vererentur, ne eo imbelles & legibus minus obsequentes redderentur cives. [NOT H-N02] Hunc vero metum inanem fuisse mox intelligebant. Inprimis Græcia in provinciæ formam redacta, cum incolis ejus frequentius & vitæ & negotiorum commercium intercessit Romanis; unde factum, ut artes Græcanicæ & præsertim philosophia sensim ad eos trasmigrarent [REDAKTION: trycket har trasmigrarent för transmigrarent]. In Græciam filios Eloquentia & philosophia instruendos miserunt Romani. Romam venerunt Græci Philosophi, ibique docuerunt. Et qui primi Romanorum se philosophiæ adplicuerunt, non erant homines e vulgo, sed primarii in civitate viri, ut E. g. Cato, Brutus, Lucullus, Cicero aliique. Quin autem hi magna gavisi fuerint libertate philosophandi, eo minus est dubitandum, quo acriores erant vindices publicæ libertatis præser-
+
+[ORIGINALNOT H-N02 | tryckt *] Plutrach. [REDAKTION: trycket har Plutrach. för Plutarch.] in vita Catonis cens.
+
+=== p017_pdf009_R ===
+[REDAKTION: Tryckt s. 11, arksignatur B 2. præser- + tim = præsertim.]
+tim Brutus & Cato. Nec post mutatam regiminis formam & introductam monarchiam in angustias redacta est philosophia. Octav. Augustus artium ingenuarum & philosophiæ maximus erat Patronus. Vespasianus constituit publicos Professores, iisdemqve salaria addixit. M. Aur. Antoninus non solum philosophiæ ejusq; cultoribus favit, sed ipse quoque insignis erat Philosophus, & scripta consignavit philosophica, quæ ad nostram quoque ætatem pervenerunt. Hic autem observandum est, Romanos didicisse tantum philosophiam Græcorum, sed parum vel nihil eidem addidisse. Sic Cicero lingva latina varia argumenta philosophica pertractavit, ita tamen, ut partim Academicos, partim Stoicos, & in paucis Aristotelicos sequeretur duces, eorumque dogmata, pro insigni qua polluit eloquentiæ facultate illustraret. Idem de Seneca adfirmandum, qui Stoicis potissimum subtilitatibus delectabatur, ut alios prætereamus. Quod vero Romani in philosophando intra metas ab aliis positas, ita substiterint, ejus rei caussa non absurde repeti potest ab ipsa imperii magnitudine & cum ejus administratione conjuncta multitudine negotio-
+
+=== p018_pdf010_L ===
+[REDAKTION: Tryckt s. 12. negotio- + rum = negotiorum.]
+rum. Viris practicis non plus temporis concedebatur philosophiæ impendendum, quam quod publicis negotiis suffurabantur. Et qui vivaciori erant ingenio, ad Rempublicam accedere voluerunt. Hinc plures eloquentiæ se consecrarunt, quam alam ad rempublicam esse credebant. Maxime quoque impediebatur Philosophiæ cursus & incrementa, tam bellis externis, quam potissimum motibus internis, quibus vasta illa imperii moles identidem conqvassabatur. Quod autem reliqvum fuit literarum & Philosophiæ lumen, id gentium barbararum incursiones cum ipso tandem imperio oppresserunt.
+
+§. VII.
+Exponendum quoque est, quæ sub Papismo fata subierit libertas philosophandi. Qvibus ex seminibus conceptus sit Papismus, quibus augmentis creverit, & qvomodo demum ad maturitatem pervenerit, viri eruditissimi ac perspicacissimi dudum explicuerunt. Id autem extra controversiam positum est, illum conflatum esse ex ineptiis, figmentis & fraudibus innumeris; qui omnis apparatus id sibi propositum habuit, ut Papa, & qui ipsi
+
+=== p019_pdf010_R ===
+[REDAKTION: Tryckt s. 13.]
+addicti erant, in conscientias primum, & mox in bona hominum, existimationem & vitam absolutum dominium exercerent, imo ipsa orbis imperia & eorum jura invaderent sibique subjicerent. Quum vero facile intelligerent mortalium callidissimi, huic instituto nihil magis esse contrarium libertate philosophandi, non postrema erat cura, hanc partim opprimere, partim ita flectere ac moderari, ut rebus inde suis nihil existeret periculi. Scholæ quidem in Papismo erant, in quibus prima duntaxat literarum & religionis rudimenta tradebantur. Qvi vero in hisce docebant clerici erant, adeoque arctissimo subjectionis vinculo Papæ obstricti. Hi discipulis instillabant principia servitutis, quorsum imprimis pertinet doctrina de eminentia & potestate Papæ, & obsequio illi, ut Vicario DEI sine exceptione præstando. Nec multo melior erat conditio Academiarum. Et hæ saltem qua maximam partem auctoritate Pontificis institutæ sunt, atque supremæ ejus inspectioni subjacebant omnes. Episcopi erant Cancellarii vel Rectores perpetui. Ex ordine clericorum eligebantur Professores. Qvis hoc rerum statu
+
+=== p020_pdf011_L ===
+[REDAKTION: Tryckt s. 14.]
+auderet libere philosophari? Nec desunt rerum testimonia. Virgilius Episcopus Salisburgensis a Bonifacio Archiepiscopo Moguntino publica censura castigatus est, quod statueret dari antipodes. Sunt, qui illum hanc ob culpam a Papa Zacharia munere privatum referant. [NOT H-N03] Id saltem indubium est, eundem Pontificem misisse legatos, qui hac de re quam diligentissime cognoscerent, additis mandatis ut si convictus fuisset reus, sacerdotii honore exutus Ecclesia pelleretur. Tanti discriminis erat Mathesin colere & Astronomiam. Nec periculi expers fuit scientia naturalis reliqua. Qvi enim in ea aliquantum supra vulgum sapiebant, his objiciebatur crimen magiæ, ut exempla Alberti Magni & Cornelii Agrippæ docent. Quid? quod ipse Papa Sylvester II. quum studio philosophico impensius operaretur Magiæ suspicionem non evitaverit. Politicam vel attingere vix ausus est quisquam. Hanc enim considerabant ut sapientiam quandam diabolicam, cui filii tantum hujus seculi studerent, & quæ veræ sapientiæ ac prudentiæ e diametro opposita esset. [NOT H-N04] Ratio ejusmodi proscriptionis est
+
+[ORIGINALNOT H-N03 | tryckt *] Conf. Baile. titulo Virgile.
+[ORIGINALNOT H-N04 | tryckt **] Conf. Gundlingii hist. Liter: Cap. IV. Sectio II. §. LXXXI.
+
+=== p021_pdf011_R ===
+[REDAKTION: Tryckt s. 15.]
+in promtu. Veræ namque politicæ palmarium est munus, Principum & imperii civilis jura adstruere, quæ ut proculcarentur exigebat ratio status Monarchiæ Papisticæ; quare altum de illis voluit esse silentium. Nec tamen ab omni Philosophia media hæc ætas abhorruit. Exstabant nimirum Scholastici, qvibus Aristotelica potissimum placita arridebant. Hi autem scripta Aristotelis non habebant, atque si habuissent, non intellexissent, utpote lingvæ Græcanicæ ignari, verum versionibus utebantur latinis, & quidem deductis ex alia versione nempe arabica, de qua quid sentiendum sit, vel inde judicari potest, quia interpretes Arabes, lingvam græcam vix recte intelligebant, [NOT H-N05] & qui ex Arabica in latinam Aristotelem transmitterent, vix Arabum sensum ubique adsequebantur. Quin itaqve loco veri Aristotelis monstrum quoddam vel spectrum ejus potius prodierit, nullum superest dubium. Interim umbra quædam libertatis philosophicæ apud Scholasticos mansit, quum de notionibus atque ideis acri-
+
+[ORIGINALNOT H-N05 | tryckt *] Confr. Salmasius in Præfat: ad tabul Cebet; [OSÄKER H-N05-TITEL: förkortad boktitel "ad tabul Cebet;" återges som i trycket utan tyst upplösning.]
+
+=== p022_pdf012_L ===
+[REDAKTION: Tryckt s. 16. acri- + ter = acriter.]
+ter inter se digladiarentur. Primaria litis materia erat quæstio: an in solo intellectu residerent universalia, an vero præterea in re ipsa agnoscerent fundamentum. Qvi priorem tuebantur opinionem Nominales, posterioris assertores Reales dicebantur. Neque hoc, qvidquid erat libertatis illis invidebat regnum papisticum. Ad ejus enim interesse spectabat, quod homines in speculationibus vanis atque sterilibus ingenio abuterentur, adeoque sic avocarentur ab investiganda vera ac genuina rerum divinarum & humanarum scientia, qua nihil esset aptius detegendo mysterio iniquitatis. Res planior erit, ubi seorsim in considerationem venerint variæ portiones doctrinæ scholasticæ, ejusque in illis indoles ac genius. In Logica sibi triumphare videbantur, quam instrumentum instrumentorum, artem artium & solem orbis rationalis appellabant, verum tantum abest, ut de veritate invenienda & apta methodo disponenda aliquid solidi docuerint, ut potius hanc doctrinam inanibus tricis & sterilibus quæstionculis corruperint perverterintque & in artem quandam nugatoriam transformaverint. Methaphysicam [REDAKTION: trycket har Methaphysicam med handskrivet streck över första h]
+
+=== p023_pdf012_R ===
+[REDAKTION: Tryckt s. 17, arksignatur C.]
+scientiarum reginam salutabant, sed qvam pariter tot entitatum, hæcceitatum aliarumque inutilium abstractionum panniculis induebant, ut nonnisi in regno tenebrarum regiam dignitatem tueri potuerit. Theologia naturalis ex principiis metaphysicis tantum, & illis qvidem, ut modo innuimus corruptis, tradebatur, non vero ab experientia & contemplatione mundi, qvæ una est vera ejus tradendæ ratio; qvare non potuit non fontis impuri retinere saporem. De Pneumatologia reliqva & Psychologia idem dictum esto. Philosophia deniqve moralis Scholasticorum variis qvoqve vitiis erat infecta & præsertim qvidem hisce: I. Neglexit considerationem naturæ humanæ, qva tamen in ista doctrina nihil magis est necessarium. Nam ut omnia officia naturæ humanæ convenire debent, ita qvæ circa illa versantur præcepta, accuratiorem ejus notitiam fundamenti instar præsupponunt. II. Metaphysicas speculationes intrusit, qvæ cum in omni philosophia parum, in hac disciplina minimum adferunt utilitatis. III. Quæstiones spinosas & ineptas magno numero concumulavit. IV. Certa non se-
+
+=== p024_pdf013_L ===
+[REDAKTION: Tryckt s. 18. se- + qvebatur = seqvebatur.]
+qvebatur principia, sed modo a ratione, modo a Scriptura, modo a Pontificum decretis argumenta depromsit. V. Dubitationem & incertitudinem fovit, adeoqve viam pandit scepticismo morali, imo probalismo [REDAKTION: trycket har probalismo för probabilismo] Jesuitico, qvo vitæ ac moribus nulla capitalior pestis existere potuit. Qvod autem magnus ille Grotius e sterqvilinio Scholasticorum aliqvantulum auri eruerit, id vasto ejus ingenio est tribuendum. Leibnitius qvoq; de Scholasticis mitiorem sententiam dixit. De cetero commune dudum orbis eruditi judicium exstitit, eos parum vel nihil ad promovenda philosophiæ augmenta contulisse.
+
+§. VIII.
+Deducit nos ratio ordinis ad considerandum, qvomodo libertas philosophandi restituta & in orbem Europæum postliminio fuerit reducta. Viam tantæ mutationi singularis qvædam fatorum conspiratio aperuit. Constantinopoli a Turcis occupata, viri qvidam doctissimi salutis caussa interiora Europæ loca petiverunt. Hi lingvæ græcæ notitiam, barbarie temporum intermortuam & propemodum exstinctam resuscitarunt; adeoqve id effecerunt, ut ab impu-
+
+=== p025_pdf013_R ===
+[REDAKTION: Tryckt s. 19, arksignatur C 2. impu- + ris = impuris.]
+ris rivulis ad ipsos veteris eruditionis fontes homines revocarentur. Exules isti magnam bonorum librorum suppellectilem secum attulerunt, aliisque faventiori mercurio usis, exstiterunt auctores, ut sumtus præberent, quibus hi thesauri, a Turcis auri non doctrinæ avidis redimerentur. Et quod mireris, multi eorum præter græcam, latinam quoque lingvam callebant, quare admodum erant idonei ad monumenta græcanica in hanc transferenda, quod & re ipsa præstiterunt; ceu de Trapezuntio, Bessarione, Gaza, Argyropylo, aliisque constat. Renascituræ philosophiæ obstetricias quoque manus præbuit liberalis Principum & Magnatum favor. Perennis hæc est gloria Alphonsi Neapolis & Arragoniæ, Ludovici XI. Galliæ, Mathiæ Corvini Hungariæ, Regum, ut & Mediceorum Cosmorumque, Principum Florentinorum, aliorumque. Accessit incomparabile Typographiæ inventum, quo factum est, ut ingeniorum fetus, qui ante non nisi tarde & multo cum labore ac sumtu propagabantur manu scribarum, jam facili negotio & leviori impensa in infinitam multitudinem excreverint.
+
+=== p026_pdf014_L ===
+[REDAKTION: Tryckt s. 20.]
+His ita præparatis, reformatio religionis, ardentissimis multorum votis dudum exoptata, tandem advenit, cum lumine divino humanum juxta orbi restituens. Erat Lutherus barbariei & præsertim philosophiæ scholasticæ infensissimus & irreconciliabilis osor, cujus Plautino sale perfricandæ nullam intermisit occasionem. Nec leve momentum ad literas & philosophiam revocandam præstitit acutum juxta ac modestum Melanchthonis ingenium, & multiplex ac profunda eruditio. Ad hoc suam quoque contulit symbolam Erasmus, & illam haud spernendam, licet professione externa sacris purioribus non esset addictus. Quid multis? ubi in exilium ejiciebatur papismus, impedimenta philosophiæ ab eodem enata, simul removebantur; & qui antea metu Papæ ne hiscere quidem ausi fuerant, jam suam de rebus divinis & humanis libere proferebant sententiam. Æqvis autem passibus procedebant lingvarum & philosophiæ studia, quod in illa præsertim ætate admodum fuit necessarium. Nam antequam ulterius provehi posset philosophia, prius indagandum erat, quid olim [OSÄKER H-VIII-01: bläckfläck på p026_pdf014_L täcker delvis "im" i olim; synliga staplar och sammanhang stödjer olim.] in orbe lucis fuerit. Id autem ut
+
+=== p027_pdf014_R ===
+[REDAKTION: Tryckt s. 21.]
+succederet negotium, e re erat, monumenta veterum undique conquirerentur, a mendis purgarentur, & omnia adhiberentur subsidia, quæ ad illa intelligenda aliquid possent conferre. Recte igitur, & quidem ex singulari providentia divina factum est, quod maxima quælibet ingenia studio lingvarum, Criticæ & Philologiæ se consecraverint, adeoque veterum sapientia reclusa, ad acquirenda nova scientiarum augmenta viam paraverint. Multis etjam post reformationem placuit philosophia Aristotelica, sed quam non e vitiosis versionibus, ut Scholastici sed ex Aristotele ipso didicerunt. Et si dicendum quod res est, ad tempora usque Cartesii maxima Aristotelis auctoritas mansit. Nec tamen deerant, qui aliis quoque Philosophis pretium statuerent. Sic philosophiam Stoicam excoluit Lipsius, Epicuream Gassendus; & Plato, ut olim, ita hac etjam ætate suos habuit admiratores. Progressu vero temporis non satis esse ducebant philosophiam veterum intelligere & explicare; sed novis quoque excogitandis & studium & operam accommodarunt. Nimis vero prolixum foret recensere omnes,
+
+=== p028_pdf015_L ===
+[REDAKTION: Tryckt s. 22.]
+qui hoc & superiori seculo vel novas veritates invenerant, vel saltem invenisse sibi sunt visi, quod vastum quoddam historiæ opus absolveret. Nostro instituto suffecerit, nonnullos tantum adduxisse, qui vel meritis vel fama prævaluerunt.
+
+Cæteros inter primum sibi locum jure quam optimo vendicat Illustris Baco de Werulamio; qui ingenio instructus erat subtili juxta ac solido & vere architectonico, quod non solum omnes ad scientias eadem vi propendebat, sed ad Rempublicam literariam instituendam ac dirigendam ipsa providentia destinatum videbatur. Admirationem auget, quod vir a primis adolescentiæ annis ad senectutem usque negotiis gerendis intentus, tantum profuit scientiis, quantum nemo unus eorum, quorum per integrum vitæ spatium, hoc unicum fuit negotium. Hic veterum defectus ingenue detexit, quod in unaquaque scientia desiderabatur, aperuit, & modum docuit, quo scientiæ & novis incrementis ditarentur, & generi humano redderentur proficuæ. Consilio ejus debentur societates scientiarum in Anglia, Gallia, Germania & alibi institutæ. Nec dubitamus, quin
+
+=== p029_pdf015_R ===
+[REDAKTION: Tryckt s. 23. Kustoden nedtill på sidan lyder "mi-", vilket avviker från nästa sidas "itaque" (sannolikt sättarfel i kustoden; meningen "Quum itaque eandem adhibeat..." är grammatiskt sammanhängande).]
+plurima eorum, quæ post Verulamium sunt inventa, aliquo saltem modo illi accepta ferenda sint. Et plura inveniri potuissent, si consilia ab hoc Mentore data, posteri pressius fuissent secuti; prout certo certius nobis persvademus, restare adhuc multa, in lucem & commodum societatis humanæ, suo tempore proditura, ubi viæ ab eo monstratæ sequens, si quæ futura est, institerit ætas.
+
+Renatus Cartesius, ingenium natura acutum artium mathematicarum cultura egregie expolivit. Quum vero inter eruditos, & præsertim in Academiis, maximam opinionum multitudinem ac varietatem observasset, omnem istam scientiam habuit dubiam & incertam, sibique proposuit nihil admittere, nisi quod ipse clare ac distincte perciperet, quod unicum statuit scientiæ omnis principum [REDAKTION: trycket har principum för principium]. Sic novum peperit philosophiæ systema. Sed quantocunque conatu certitudinem consectabatur, in multis tamen ingenio indulsit, adeoque in veterum incidit errorem, quo, experientia relicta, loco genuinæ veritatis hypotheses protulit. Ut alia prætermittam, κοσμογονία ejus est figmentum, ut ipse concedit, Quum
+
+=== p030_pdf016_L ===
+[REDAKTION: Tryckt s. 24.]
+itaque eandem adhibeat ad explicanda phœnomena naturæ, quid de rationibus ex ejusmodi principio enatis, statuendum sit, quilibet facile intelligit. Nec tamen censendus est, nihil omnino præstitisse. Primum enim philosophiæ scholasticæ, cujus adhuc magna erat auctoritas, gravissimum & propemodum lethale inflixit vulnus. Nec parum ad hoc effecit, ut mathesis ad scientiam naturalem studio majori applicaretur. Et quamvis in pneumaticis ipsum punctum veri non semper attigerit, multa tamen tradidit, quæ suum adhuc pretium retinent & retinebunt semper. Ad libere denique philosophandum singulare exemplum præbuit & incitamentum.
+
+Thomas Hobbes Anglus, Cartesio coævus, libertate philosophandi non utebatur solum, sed etiam abutebatur. In methaphysicis [REDAKTION: trycket har methaphysicis med handskrivet streck över första h], physicis, moralibus & politicis nova procudit dogmata, sed quæ maximam partem impia sunt & monstrosa. Ut ex pluribus unum adferram, horrendum utique erat, quod jus ac fas & honestum omne, imo ipsam religionem ab arbitrio imperii civilis suspenderet. Hoc tamen inter merita illius potissimum
+
+=== p031_pdf016_R ===
+[REDAKTION: Tryckt s. 25, arksignatur D.]
+habetur, quod ingenium humanum penitissime perscrutatus fuerit, adeoque occasionem præbuerit aliis inveniendi, quæ sine illo non reperissent, quod de se ipso fatetur Pufendorfius.
+
+In hæc tempora incidit ætas Hugonis Grotii, qui profundum ingenium & vastam suam eruditionem ad explicandum Jus naturæ adhibuit. Ut primus erat, qui hanc scientiam ex professo tractavit, ita tantum in ea præstitit, ut vix alius ei æquiparari possit. Sive enim extensionem ipsam tractationis ad plurimos casus, sive argumentorum soliditatem, sive fœcunditatem propositionum, sive exemplorum varietatem & copiam, quin reliquis palmam præripuerit, dubium est nullum. Rectius vero fecisset vir magnus, si a particularibus quibusdam religionis Christianæ scitis abstinuisset, quibus attactis, tot Theologorum censuras in se provocavit.
+
+Samuel Pufendorfius Juri Naturali excolendo se inprimis adplicuit. Doctrinas autem Grotianas partim adoptavit, partim quoque immutavit, quædam occasionem suppeditante Hobbesio invenit, nec pauca ex proprio inge-
+
+=== p032_pdf017_L ===
+[REDAKTION: Tryckt s. 26. inge- + nii = ingenii.]
+nii fundo protulit, adeoque scientiam hanc in formam justi systematis redegit. Variæ vero & quidem acerbissimæ querelæ, quas partim Theologi, partim Jurisconsulti quidam contra eum moverunt, vel ab inepto provenerunt Zelo, vel inde quod Pufendorffium ejusque dogmata parum intelligerent.
+
+Si quis unquam libertatem philosophandi exercuit, certe is erat Christianus Thomasius, cui proprius fundus Jurisprudentiæ nimis arctus videbatur; quare ad omnes philosophiæ partes exspatiatus est, ubique novatorem agens. In metaphysicis, pneumaticis & anthropologicis paradoxa tradit, imo ridicula & absurda. In doctrina morali ad subtilitates nimias, & ab indole istius disciplinæ abhorrentes delabitur. In jure naturali non male docuit, quamdiu vestigia Pufendorffii pressit; sed ubi illis rejectis adhibet propria, in transversum abripitur. Et quis tulerit, quod legem naturæ nullam esse dicat, in locum ejus consilium tantum substituens? Principia justi, honesti & decori, quibus destinata sunt nodis solvendis non sufficiunt. In Jurisprudentia Ecclesiastica cornicum oculos figere sibi videtur,
+
+=== p033_pdf017_R ===
+[REDAKTION: Tryckt s. 27, arksignatur D 2.]
+ita tamen ut Principibus ubique aduletur, & in illos omnia jura Ecclesiæ transscribat. Id vero recte & cordate ab eo factum, quod persecutiones religionis caussa omnes, nulla non occasione dissvadeat. De cetero varia passim apud illum obveniunt, quæ alibi frustra quæsiveris, & ubi recte fuerint applicata, suo non carebunt usu. Inprimis id habet cum Hobbesio commune, quod in detegendis vitiis humanis admodum sit oculatus.
+
+Gothofr. Wilhelmus Leibnitius vir stupendi ingenii, ad omnes artes ac scientias æque aptus, Mathematicus erat, Physicus, Metaphysicus, Historicus, Politicus, Jurisconsultus, imo Theologus; & cum viris, in singulis harum scientiarum versatissimis, frequens literarum commercium exercuit. In mathesi & metaphysica præsertim excelluit. Mathesin invento calculi integralis & differentialis auxit. In metaphysicis etiam novas hypotheses excogitavit, quorsum inprimis pertinet systema Harmoniæ præstabilitæ, cui doctrina de monadibus, nexu rerum & alia id genus subserviunt. Nodum de origene [REDAKTION: trycket har origene för origine] mali per mundum suum optimum sol-
+
+=== p034_pdf018_L ===
+[REDAKTION: Tryckt s. 28. sol- + vere = solvere.]
+vere voluit. Præterea circa singulas fere scientias aliquid consilii dedit, qualia in actis Lipsiensibus occurrunt non pauca; maluit quippe sua in alienis quam propriis hortis crescere.
+
+Christianus Wolfius doctrinas Leibnitianas partim integras, partim aliquantum immutatas suo systemati inseruit. Nec pauca ab aliis Philosophis præsertim Aristotelicis desumsit. Sic Aristotelem in eo sequitur, quod ab Ontologia exorsus, notiones istas abstractas in omnes disciplinas ingerit. Et vix ostendi potest dogma, quod Wolfii sit proprium. Id autem illi est peculiare, quod methodum Mathematicis familiarem, & inde mathematicam dictam, rigide magis, quam alius aliqvis ante eum, ad philosophiam applicuerit. Hac tamen methodo nemo sibi illudi patiatur, quasi omnia, quæ illa traduntur, ad certitudinem mathematicam sint evecta. Quæ apud Wolfium omnino inveniuntur hypotheses, ista licet methodo indutæ, hypotheses esse non desinunt. Observandum quoque est, eundem certaminibus cum Theologis, & quod illa comitabatur, tristi suo fato edoctum, in operibus deinde latinis hypotheses ab illis, quæ sub
+
+=== p035_pdf018_R ===
+[REDAKTION: Tryckt s. 29.]
+demonstrationem cadunt, veritatibus, aliquando separasse; quamvis id semper non fecerit. Ut paucis me explicem, qui hypothetica sejungere, & scholastica spernere didicit, non solum sine periculo, sed etiam cum fructu Wolfium legere poterit.
+
+Ex multis illis, qui de scientia naturali bene meruerunt, Duumviros istos celebratissimos Robertum Boylium & Jsaacum Newtonum nominabimus. Quod Boylium attinet, quam connatam habuit ingenii sagacitatem, hanc pertinaci cum labore, nec sine magnis sumtibus exercuit in arcanis naturæ per experimenta explorandis. Quantum vero præstiterit, varia ejus, quæ exstant opera, satis declarant. Merita vero ejus extollit cum solida eruditione sociata pietas non fucata; quippe quum naturam scrutaretur non solum ut homines nova luce perfunderet, vel commoda societatis humanæ augeret, sed etiam ut ex consideratione rerum variarum in mundo cognitionem Ipsius Creatoris erueret, & impietatem profligaret. Atque, ut post fata quoque salubre adeo institutum promoveret, salarium honorificum constituit
+
+=== p036_pdf019_S ===
+[REDAKTION: Tryckt s. 30; slut på del I (Pars prior).]
+viro docto, qui prælectionibus publicis ex contemplatione naturæ attributa divina illustraret. Inter alios quibus hæc tradita est sparta, locum quoque obtinuit Wilhelmus Derrhamus, cujus opere præstantissimo Physico-Theologico pari cum fructu & voluptate fruimur.
+
+Jsaacus Newton communi orbis eruditi judicio tantum fuit ingenium, quantum vix singulis seculis nascitur. Inventa methodo fluxionum, quæ eodem recidit, atque calculus integralis & differentialis Leibnitii, eo successu mathesin ad scientiam naturalem applicuit, quo ante eum nemo, nec post illum adhuc alius, quod vel ex Theoria motuum cœlestium patet. Præterea, quibus augmentis creverit mathesis & scientia naturalis acta societatum, scientiis perficiendis dicatarum, inprimis docent. Ex hisce, autem speciminis loco allatis, liquere arbitramur, quantum libertas philosophandi faciat ad promovenda scientiarum incrementa.
+
+SOLI DEO GLORIA.

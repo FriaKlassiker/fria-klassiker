@@ -1,0 +1,231 @@
+{
+  "work_id": "13_Franzen_1798_De_principio_officiorum",
+  "pages_total": 24,
+  "pages_visually_checked": 24,
+  "resolved_uncertainties": [
+    {
+      "page_id": "p001_pdf001_S",
+      "pp_ocr": "Gadolin / SPECIMEN ACADEMICUM / PRÆESIDE / BRO GRADU / ABОÆ / лоя",
+      "catmus": "cesoispecimen academtcum / officioe rum / fao phios / biblietbecario / aboae / quoiaman emaos",
+      "resolved_reading": "SPECIMEN ACADEMICUM DE PRINCIPIO ULTIMO OFFICIORUM HOMINIS. QUOD, CONS. FAC. PHILOS. R. ACAD. ABOENSIS, PRÆSIDE FRANCISCO M. FRANZEN, Reg. Acad. Bibliothecario, PRO GRADU ... ABOÆ, TYPIS FRENCKELLIANIS.",
+      "basis": "Full visuell faksimilkontroll av p001_pdf001_S.jpg.",
+      "impact": "Fastställer exakt titel, datering (6 jun. 1798), disputationsändamål (PRO GRADU, inte BRO GRADU) och avlägsnar samlingsmärkning ('Gadolin', blyerts '3') samt genomslag ('лоя')."
+    },
+    {
+      "page_id": "p002_pdf002_L",
+      "pp_ocr": "ANDREE GADOLIN ... Fautori Optimo ... voluit, debuit",
+      "catmus": "ANDREAE GADOLIN ... Feutori Optimo ... uolait dbuit",
+      "resolved_reading": "ANDREÆ GADOLIN ... Fautori Optimo ... voluit, debuit",
+      "basis": "Visuell faksimilkontroll av p002_pdf002_L.jpg samt närbildsbeskärning av 'Fautori Optimo'.",
+      "impact": "Säkrar korrekt latinsk dativform (Andreæ Gadolin) och dedikationsformel ('gynnsammaste gynnare', Fautori Optimo)."
+    },
+    {
+      "page_id": "p003_pdf002_R",
+      "pp_ocr": "5. 1. ... Metapbysiken ... Lásning ... occursentem ... Boëtbii de principie ... Svoarum ... legencam",
+      "catmus": "s i ... grundiaggning ... in cribitur ... cet ... principio ... sue arum ... silfoerstolpe ... legenuam",
+      "resolved_reading": "§. 1. ... Grundläggning til Metaphysiken för seder ... Läsning i blandade ämnen ... occurrentem ... Cel. Boëthii de principio ... Svecarum, a Silfverstolpe ... legendam",
+      "basis": "Visuell faksimilkontroll av p003_pdf002_R.jpg.",
+      "impact": "Återställer paragrafnumrering och samtliga svenska/latinska titlar och författarnamn (Boëthius, Silfverstolpe, Läsning i blandade ämnen) i den viktiga kontextnoten F-N01."
+    },
+    {
+      "page_id": "p004_pdf003_L",
+      "pp_ocr": "fituendo ... va / lante ... non / minum ... pertin ... non e ... nost ... fumm ... dicii ... exhibe ... indulgeatar ... no / mus ... sensus, ... animantes v ... hon / minem ... gu- / bernat",
+      "catmus": "stituendo ... sempe ... pertihomines ... uost ... indulgea rar i ... 8 mechaniea ... eaussa ... eibi ... coece ... ho",
+      "resolved_reading": "stituendo ... vacil-lante ... non ho-minum ... pertinet ... non est, ... nostra ... summo-rum ... si ju-dicii ... haud exhibemus, ... indulgeatur ... qvam novi-mus ... vis Mechanica, sensus, ratio. ... animantes vero ... cum ho-minem ... voluntatem gu-bernat.",
+      "basis": "Visuell faksimilkontroll av p004_pdf003_L.jpg kombinerad med vänstermarginalen på p005_pdf003_R.jpg (där de avklippta radsluten syns fullständigt) samt närbildsbeskärning av 'indulgeatur'.",
+      "impact": "Räddar 16 kapade radslut som annars stympade nyckelsatserna i §§ 1–2, inklusive den tredje naturlagen 'ratio' ('vis Mechanica, sensus, ratio.') och negationen 'non hominum societatem, sed animalium'."
+    },
+    {
+      "page_id": "p005_pdf003_R",
+      "pp_ocr": "5.3. ... scilicet ... cum ... Metaphy-sica",
+      "catmus": "s 3 ... seilicet ... eum ... Metaplyficae",
+      "resolved_reading": "§. 3. ... scilicet ... cum ... Metaphy-sicæ",
+      "basis": "Visuell faksimilkontroll av p005_pdf003_R.jpg och p006_pdf004_L.jpg.",
+      "impact": "Bevarar korrelatet 'cum ... tum' (både ... och), inte pronomenet 'eum', och rätt genitivform 'Metaphysicæ Morum Kantianæ'."
+    },
+    {
+      "page_id": "p006_pdf004_L",
+      "pp_ocr": "fica ... andemus ... posle ... hand ... ent(5) v. Låsning i blandade åmnen 1. c. ... fielfua",
+      "catmus": "ficae ... audemus ... fublacus ... posse ... cont fcientiae ... haud ... neceste ... sihi ... eul e ... dunen l ... tit ... sielfua",
+      "resolved_reading": "sicæ ... audemus ... sublatus ... posse ... conscientiæ ... haud ... necesse ... sibi ... (*) v. Läsning i blandade ämnen l. c. ... sjelfva",
+      "basis": "Visuell faksimilkontroll av p006_pdf004_L.jpg.",
+      "impact": "Återställer kritisk negation 'haud' (PP-OCR 'hand') i satsen 'ideam honesti definire haud potest' samt 'audemus' och det svenska citatet ur Läsning i blandade ämnen."
+    },
+    {
+      "page_id": "p007_pdf004_R",
+      "pp_ocr": "adhue ... moratem solo ... abfoNutum ... posfe ... exeitati ... transfiliisse",
+      "catmus": "adhuc ... punxeric ... moralem folo ... abfo4 utum ... hypothelin ... ingeniotisfimam ... transsiliisse",
+      "resolved_reading": "adhuc ... punxerit ... moralem solo ... absolutum ... posse ... excitati ... Hypothesin ... ingeniosissimam ... transsiliisse",
+      "basis": "Visuell faksimilkontroll av p007_pdf004_R.jpg.",
+      "impact": "Säkrar nyckeltermerna 'rem moralem solo amore sui', 'in unum qvoddam & absolutum intendat' (not F-N03) och 'Hypothesin ... ingeniosissimam'."
+    },
+    {
+      "page_id": "p008_pdf005_L",
+      "pp_ocr": "sibiconfentaneum ... else ... 5.5.",
+      "catmus": "fibi confentaneum ... esse ... s 5",
+      "resolved_reading": "sibi consentaneum ... esse ... §. 5.",
+      "basis": "Visuell faksimilkontroll av p008_pdf005_L.jpg.",
+      "impact": "Rättar kopulan 'esse' i satsen om att ingen idé om lycksalighet finns som inte kan härledas ur fysiskt sinne."
+    },
+    {
+      "page_id": "p009_pdf005_R",
+      "pp_ocr": "exeitabatur ... stirpemtillam ... lensum ... omnibushumana ... qyod sensuale ... poëtam fere fen / liter benevolum, philosophum autem rationaliter",
+      "catmus": "excitabatur ... patrig ... haee ... senfum ... atgque ... confondimusac ... quod fenfuale ... racionalite",
+      "resolved_reading": "excitabatur ... stirpem illam ... sensum ... omnibus humana ... qvod sensuale ... poëtam fere sensua-liter benevolum, philosophum autem rationaliter ho- [nestum på p010]",
+      "basis": "Visuell faksimilkontroll av p009_pdf005_R.jpg och p010_pdf006_L.jpg.",
+      "impact": "Återställer den centrala antitesen i § 5 ('poeten sinnligt välvillig, filosofen förnuftsmässigt rättskaffens') där båda OCR-motorerna tappade 'ua-' i 'sensualiter' och 'ho-' i 'honestum'."
+    },
+    {
+      "page_id": "p010_pdf006_L",
+      "pp_ocr": "selicitatis ... 5.6 ... enfualem ... transsormari ... landem",
+      "catmus": "felicitatis ... s 6 ... enfualem ... laudem ... rarins",
+      "resolved_reading": "felicitatis ... §. 6. ... ensualem [OSÄKER: F-P010-01 för sensualem] ... transformari ... laudem ... rarius",
+      "basis": "Visuell faksimilkontroll av p010_pdf006_L.jpg samt närbildsbeskärning av 'enfualem'.",
+      "impact": "Rättar 'landem' -> 'laudem' ('beröm/värde', avgörande för jämförelsen mellan medfödd begåvning och moralisk plikt) samt fastställer att 'ensualem' är ett faktiskt tryckfel i originalet."
+    },
+    {
+      "page_id": "p011_pdf006_R",
+      "pp_ocr": "suae / 1 [saknar §. 7.] ... 5.8. ... absur-",
+      "catmus": "fuae 9 s p ... agnoseunt ... felicitntis ... abb sur",
+      "resolved_reading": "§. 7. ... agnoscunt ... felicitatis ... §. 8. ... ab- [surdius på p012]",
+      "basis": "Visuell faksimilkontroll av p011_pdf006_R.jpg.",
+      "impact": "Återställer den helt bortfallna paragrafrubriken §. 7., rensar spilltext ('suae') från motstående sida och förhindrar dubblering av stavelsen 'sur' i 'absurdius'."
+    },
+    {
+      "page_id": "p012_pdf007_L",
+      "pp_ocr": "furdius ... 5.9. ... occurrat easus ... nee ... fensus",
+      "catmus": "surdius ... oeulos ... oceurrat eafus ... nec ... nisiout",
+      "resolved_reading": "surdius ... §. 9. ... occurrat casus ... nec ... sensus ... nisi ut",
+      "basis": "Visuell faksimilkontroll av p012_pdf007_L.jpg.",
+      "impact": "Säkrar negationen 'nec' (PP-OCR 'nee') i satsen 'nec alia turpis & honestæ actionis differentia' och 'occurrat casus' ('inträffar ett fall')."
+    },
+    {
+      "page_id": "p013_pdf007_R",
+      "pp_ocr": "unitanem ... §. II.",
+      "catmus": "unitaem ... s i1 ... phusicum ... chacs",
+      "resolved_reading": "unitatem ... §. 11. ... physicum ... chaos",
+      "basis": "Visuell faksimilkontroll av p013_pdf007_R.jpg.",
+      "impact": "Rättar kärntermen 'unitatem' ('ut ad unitatem adnitatur absolutam') som båda OCR-motorerna förvanskade, samt paragrafnumret §. 11."
+    },
+    {
+      "page_id": "p014_pdf008_L",
+      "pp_ocr": "earent ... 5. 12. ... fensihus ... poslit",
+      "catmus": "carent ... s e ... sensibus ... possit",
+      "resolved_reading": "carent ... §. 12. ... sensibus ... possit",
+      "basis": "Visuell faksimilkontroll av p014_pdf008_L.jpg.",
+      "impact": "Säkrar verbet 'carent' (saknar absolut nödvändighet), paragrafrubriken §. 12. och 'sensibus' / 'possit'."
+    },
+    {
+      "page_id": "p015_pdf008_R",
+      "pp_ocr": "raca ... §. 13In ... non ... difeit",
+      "catmus": "13 a ... libesam ... rasionalis ... son ... mittexe",
+      "resolved_reading": "rica [av empi-rica] ... §. 13. In ... non ... discit ... mittere",
+      "basis": "Visuell faksimilkontroll av p015_pdf008_R.jpg.",
+      "impact": "Återställer 'empirica' över sidgränsen, säkrar den avgörande negationen 'non' (CATMuS 'son') i 'hominem libere non agere' samt verbet 'discit'."
+    },
+    {
+      "page_id": "p016_pdf009_L",
+      "pp_ocr": "sovetur ... supersluum ... obtinende",
+      "catmus": "dieat ... idcireo ... feliceitati ... mnouetur ... obtinend e",
+      "resolved_reading": "dicat ... idcirco ... felicitati ... movetur ... superfluum ... obtinendæ",
+      "basis": "Visuell faksimilkontroll av p016_pdf009_L.jpg.",
+      "impact": "Rättar 'sovetur'/'mnouetur' till 'movetur' ('rörs/drivs av sinnevärldens föremål') samt 'superfluum' ('överflödigt')."
+    },
+    {
+      "page_id": "p017_pdf009_R",
+      "pp_ocr": "mineri ... nisilatiori ... qippe",
+      "catmus": "minori ... ompino ... theoretieam ... norio ... nisi latiori ... quippe",
+      "resolved_reading": "minori ... omnino ... Theoreticam ... notio ... nisi latiori",
+      "basis": "Visuell faksimilkontroll av p017_pdf009_R.jpg.",
+      "impact": "Säkrar jämförelsen 'majus e minori bono vel malo' och avlägsnar kustoden 'qvippe'."
+    },
+    {
+      "page_id": "p018_pdf010_L",
+      "pp_ocr": "5. 15.",
+      "catmus": "qyae ... ere-dimus ... s 15 ... ma",
+      "resolved_reading": "qvæ ... credimus ... §. 15.",
+      "basis": "Visuell faksimilkontroll av p018_pdf010_L.jpg.",
+      "impact": "Säkrar paragrafnumreringen §. 15. och avlägsnar skadad/inkorrekt kustod längst ned t.h."
+    },
+    {
+      "page_id": "p019_pdf010_R",
+      "pp_ocr": ") 12 ( ... uni2 / versali ... tellitur",
+      "catmus": "na 17 2 ... prieri ... xribuit ... umi i uerfali ensdem ... cedlitur s",
+      "resolved_reading": "Tryckt s. 17 ... universali easdem ... tollitur.",
+      "basis": "Visuell faksimilkontroll av p019_pdf010_R.jpg.",
+      "impact": "Rättar slutverbet 'tollitur' (PP-OCR 'tellitur', CATMuS 'cedlitur') i den bärande satsen 'eo sublato, etiam ratio tollitur' ('om denna princip upphävs, upphävs också förnuftet')."
+    },
+    {
+      "page_id": "p020_pdf011_L",
+      "pp_ocr": "prædicis ... seilicet ... 0-",
+      "catmus": "sempe ... et ... praeditis ... seilices ... harmonig ... proeditis ... c17 ... fic",
+      "resolved_reading": "nempe ... est ... præditis ... scilicet ... harmoniæ ... §. 17. ... sit",
+      "basis": "Visuell faksimilkontroll av p020_pdf011_L.jpg.",
+      "impact": "Rättar 'prædicis' -> 'præditis' ('omnibus ratione præditis entibus' = 'alla förnuftsbegåvade väsen'), avgörande för formuleringen av det kategoriska imperativet i § 16."
+    },
+    {
+      "page_id": "p021_pdf011_R",
+      "pp_ocr": "hane ... Cnempe",
+      "catmus": "haee ... pulehritudinem ... hanc ... c2",
+      "resolved_reading": "hæc ... pulchritudinem ... hanc",
+      "basis": "Visuell faksimilkontroll av p021_pdf011_R.jpg.",
+      "impact": "Säkrar demonstrativpronomenet 'hanc virtutis notionem' och avlägsnar sammanslagen arksignatur och kustod ('C 2' + 'nempe')."
+    },
+    {
+      "page_id": "p022_pdf012_L",
+      "pp_ocr": "sempe ... cognostendi ... poflit ... boc age ... desiniendum ... Eumanitatis, qvani",
+      "catmus": "mempe ... cognosrendi ... possit ... sit mit ... desiniendtm ... raumanitatis",
+      "resolved_reading": "nempe ... cognoscendi ... possit ... sit nisi ... hoc age ... definiendum ... humanitatis, qvam",
+      "basis": "Visuell faksimilkontroll av p022_pdf012_L.jpg samt närbildsbeskärning av not F-N04.",
+      "impact": "Räddar nyckeltermen 'cognoscendi principium' (kontra 'obligandi principium'), 'hoc age' ('gör detta'), 'definiendum' och 'pictura humanitatis, qvam experientia sistit'."
+    },
+    {
+      "page_id": "p023_pdf012_R",
+      "pp_ocr": "places ... qva ab efećtu ... esle ... Qvamtio hominibus ... id fadere",
+      "catmus": "placet ... qvae ab uectu ... esse ... corum ... adseendit ... nom ... fae cere",
+      "resolved_reading": "placet ... qvæ ab efectu [tryckform för effectu] ... esse ... eorum ... adscendit ... non ... [brödtextkustod Qvam- borttagen; not fortsätter:] tio hominibus [ra-tio] ... id facere",
+      "basis": "Visuell faksimilkontroll av p023_pdf012_R.jpg.",
+      "impact": "Löser PP-OCR:s allvarliga hopslagning av brödtextkustoden 'Qvam-' med fotnotens fortsättning 'tio' ('Qvamtio hominibus' -> 'Deinde autem ratio hominibus...'), samt rättar 'places' -> 'placet' och 'fadere' -> 'facere'."
+    },
+    {
+      "page_id": "p024_pdf013_S",
+      "pp_ocr": "aptillime",
+      "catmus": "cxtollendi ... afiud",
+      "resolved_reading": "extollendi ... aptissime ... aliud",
+      "basis": "Visuell faksimilkontroll av p024_pdf013_S.jpg.",
+      "impact": "Rättar superlativen 'aptissime convenire' ('stämmer ytterst väl överens' med allmänna omdömet) och säkrar 'extollendi' samt 'aliud'."
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "F-P001-01",
+      "page_id": "p001_pdf001_S",
+      "issue": "Handskrift/stämpel 'Gadolin' (uppe t.v.) och blyertssiffran '3' (uppe t.h.) på titelbladet.",
+      "recommendation": "Behandla som band- eller proveniensmärkning (ej del av avhandlingens titeltext); nämn vid behov i bibliografisk metadata."
+    },
+    {
+      "id": "F-P002-01",
+      "page_id": "p002_pdf002_L",
+      "issue": "Respondentens efternamn stavas 'FORSSMAN' på titelbladet (p001) men 'FORSMAN' i dedikationen (p002).",
+      "recommendation": "Bevara respektive tryckform i källtexten; använd 'Karl Henrik Forssman' i svensk metadata och förklara varianten i en kort not."
+    },
+    {
+      "id": "F-P003-01",
+      "page_id": "p003_pdf002_R",
+      "issue": "Not F-N01 har lätt förkortade/tryckfelsbehäftade referenser ('Recentionem', 'in operis', 'Ephemeridum Literarum Svecarum, a Silfverstolpe').",
+      "recommendation": "Översätt originalets formulering troget och lägg eventuell identifiering (Adlersparres Läsning i blandade ämnen nr 2–3; Silverstolpes Litteratur-Tidning) enbart i redaktionell kommentar."
+    },
+    {
+      "id": "F-P010-01",
+      "page_id": "p010_pdf006_L",
+      "issue": "Trycket saknar initialt 'ſ' i 'ensualem' (§ 6, rad 1) för tydligt avsett 'sensualem'.",
+      "recommendation": "Kvarstår markerad som [OSÄKER: F-P010-01] i arbetsbasen; översätt som 'sinnlig' med kort kommentar om tryckets läsning."
+    },
+    {
+      "id": "F-P018-01",
+      "page_id": "p018_pdf010_L",
+      "issue": "Skadad/inkorrekt kustod ('no...' med bläckfläck) längst ned t.h. på p018 trots att p019 inleds med 'Qvid autem est'.",
+      "recommendation": "Ingen text saknas mellan p018 och p019 (§ 15 slutar fullständigt med 'asserimus.'); kustoden är avlägsnad ur löptexten och behöver inte översättas."
+    }
+  ]
+}

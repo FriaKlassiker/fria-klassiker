@@ -88,9 +88,15 @@ def latin_section_html():
  return latin_homepage_section_html()
 
 
+def latin_stats():
+ from build_latin_section import count_latin_stats
+ return count_latin_stats()
+
+
 def homepage():
  cards='\n'.join(card(book_data[i]) for i in ordered)
  count=len(ordered)
+ latin_count, latin_terms = latin_stats()
  search_icon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>'
  return f'''<!doctype html><html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
  <title>Fria klassiker – Antik filosofi. Nytt liv på svenska.</title>
@@ -110,7 +116,7 @@ def homepage():
  <img class="hero-cover hero-cover-b" src="nedladdning/sokrates-sista-dagar-omslag.jpg" alt="">
  <img class="hero-cover hero-cover-c" src="nedladdning/sjalvbetraktelser-omslag.jpg" alt="">
  <div class="hero-stamp">Läs · Dela<br>Utforska<br>Fritt</div></div></div></section>
- <div class="stats-band"><div class="site-container stats-inner stats-4"><div class="stat"><b>{count}</b><span>antika utgåvor</span></div><div class="stat"><b>11</b><span>svenska latinverk (1665–1808)</span></div><div class="stat"><b>805</b><span>försokratiska textposter</span></div><div class="stat"><b>438</b><span>registrerade latinbegrepp</span></div></div></div>
+ <div class="stats-band"><div class="site-container stats-inner stats-4"><div class="stat"><b>{count}</b><span>antika utgåvor</span></div><div class="stat"><b>{latin_count}</b><span>svenska latinverk (1665–1808)</span></div><div class="stat"><b>805</b><span>försokratiska textposter</span></div><div class="stat"><b>{latin_terms}</b><span>registrerade latinbegrepp</span></div></div></div>
  <section class="site-container section-pad" id="bibliotek"><div class="section-heading"><div><div class="eyebrow">Bokhyllan</div><h2>Upptäck ett verk</h2></div>
  <p>Hitta en dialog att börja med, följ ett filosofiskt argument eller fördjupa dig i ett helt fragmentarkiv.</p></div>
  <div class="catalog-toolbar"><div class="filter-tabs" role="group" aria-label="Filtrera efter författare eller område">
@@ -224,6 +230,7 @@ if __name__=='__main__':
  # Documentation and the organization profile are managed as standalone files.
  if not (ROOT/'PUBLICERA_GITHUB.md').exists():update_docs()
  if not (ROOT/'org-profile/profile/README.md').exists():org_profile()
- from build_latin_section import build_all as build_latin_all
+ from build_latin_section import build_all as build_latin_all, count_latin_stats
  build_latin_all()
- print(f'Updated portal with {len(ordered)} library editions + 11 Svensk filosofi på latin volumes.')
+ n_lat, n_terms = count_latin_stats()
+ print(f'Updated portal with {len(ordered)} library editions + {n_lat} Svensk filosofi på latin volumes ({n_terms} terms).')
